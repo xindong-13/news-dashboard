@@ -14,6 +14,7 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict, Field
 # 列舉值
 # ---------------------------------------------------------------------------
 
+# threads（Threads 熱議）2026-11-28 已停用，只為了讀得進舊刊而保留
 Category = Literal["taiwan", "world", "finance", "esports", "threads"]
 EditionType = Literal["noon", "night"]
 Language = Literal["zh-TW", "zh-CN", "en", "ko"]
@@ -29,7 +30,7 @@ SUBCATEGORIES: dict[str, list[str]] = {
     "world": ["politics", "conflict", "disaster", "tech", "other"],
     "finance": ["tw_stock", "us_stock", "macro", "forex", "industry", "crypto", "other"],
     "esports": ["lol", "valorant", "cs2", "other"],
-    "threads": ["other"],  # Threads 上爆紅的貼文（2026-11-22 使用者要求），不再細分
+    "threads": ["other"],  # 已停用，只為了舊刊保留
 }
 
 

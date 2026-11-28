@@ -40,7 +40,12 @@ from pipeline.processing.edition import (
     recent_source_urls,
     write_edition,
 )
-from pipeline.processing.events import degraded_event, pick_headlines, select_for_edition
+from pipeline.processing.events import (
+    degraded_event,
+    drop_unwanted_esports,
+    pick_headlines,
+    select_for_edition,
+)
 from pipeline.processing.normalize import localize
 from pipeline.processing.select import filter_window, select_clusters
 from pipeline.textutil import TAIPEI, now_taipei
@@ -113,6 +118,10 @@ def build_edition(
         reason = "使用 --no-llm" if not use_llm else "沒有可用的 LLM provider（未設定任何 API key）"
         log.warning("本刊不經 AI 整理：%s", reason)
         events = [degraded_event(c, f"evt_{i:03d}") for i, c in enumerate(clusters, start=1)]
+        es = settings.esports
+        events = drop_unwanted_esports(
+            events, es.games, es.transfer_tags, es.transfer_min_importance
+        )
         events = select_for_edition(
             events,
             proc.edition_size,
@@ -186,7 +195,7 @@ def _summary(ed: Edition) -> str:
     multi = sum(1 for e in ed.events if len(e.sources) > 1)
     return (
         f"{ed.edition_id}：{len(ed.events)} 則事件"
-        f"（台灣 {cats['taiwan']}、國際 {cats['world']}、財經 {cats['finance']}、電競 {cats['esports']}、Threads {cats['threads']}；"
+        f"（台灣 {cats['taiwan']}、國際 {cats['world']}、財經 {cats['finance']}、電競 {cats['esports']}；"
         f"多來源 {multi}）、今日重點 {len(ed.headlines)} 則、來源錯誤 {len(ed.source_errors)} 個、"
         f"{'降級版' if ed.llm_usage.degraded else 'AI 整理版'}"
     )

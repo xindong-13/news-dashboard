@@ -36,6 +36,7 @@ from pipeline.models import SUBCATEGORIES, EditionType, Event
 from pipeline.processing.cluster import MAX_CLUSTER_SIZE, MIN_KEY_LEN_CJK, Cluster, publisher
 from pipeline.processing.events import (
     degraded_event,
+    drop_unwanted_esports,
     pick_headlines,
     select_for_edition,
     sources_of,
@@ -540,6 +541,16 @@ def process_with_llm(
         ev = _event_from(tid, w) if w.cls else degraded_event(Cluster(items=w.items), tid)
         drafts.append((tid, ev))
     drafts.sort(key=lambda d: (-d[1].importance, order[d[0]]))
+    es = settings.esports
+    wanted = {
+        e.id
+        for e in drop_unwanted_esports(
+            [ev for _, ev in drafts], es.games, es.transfer_tags, es.transfer_min_importance
+        )
+    }
+    if len(wanted) < len(drafts):
+        log.info("電競去掉 %d 則（其他遊戲、不重要的轉會）", len(drafts) - len(wanted))
+    drafts = [d for d in drafts if d[1].id in wanted]
     # 分類、去重都做完後才篩到每刊的則數，只替留下來的寫摘要
     proc = settings.processing
     kept = {

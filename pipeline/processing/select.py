@@ -16,7 +16,7 @@ log = logging.getLogger(__name__)
 
 FUTURE_TOLERANCE = timedelta(hours=1)
 MIN_TITLE_CHARS = 4  # 去掉標點後少於這個字數的標題視為無意義
-CATEGORIES: tuple[Category, ...] = ("taiwan", "world", "finance", "esports", "threads")
+CATEGORIES: tuple[Category, ...] = ("taiwan", "world", "finance", "esports")
 
 
 def filter_window(items: list[RawItem], plan: EditionPlan, seen_urls: set[str]) -> list[RawItem]:

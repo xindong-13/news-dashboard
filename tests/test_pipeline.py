@@ -274,24 +274,32 @@ def test_select_for_edition_keeps_valorant_and_cs2():
     assert [e.subcategory for e in got].count("lol") == 4
 
 
-def test_threads_not_in_headlines():
-    """Threads 熱議照樣出現在刊裡，但不當焦點。"""
+def test_drop_unwanted_esports():
+    """電競只留 LoL／Valorant／CS2；轉會、陣容異動只留重要度 ≥ 4 的。"""
     from pipeline.models import Event, SourceRef
-    from pipeline.processing.events import pick_headlines, select_for_edition
+    from pipeline.processing.events import drop_unwanted_esports
 
-    src = [SourceRef(name="x", url="https://x", language="zh-TW")]
-    events = [
-        Event(
-            id=f"{c}{i}",
-            category=c,
-            importance=5 if c == "threads" else 3,
+    src = [SourceRef(name="x", url="https://x", language="en")]
+
+    def ev(id_, sub, imp, tags=(), cat="esports"):
+        return Event(
+            id=id_,
+            category=cat,
+            subcategory=sub,
+            importance=imp,
+            esports_tags=list(tags),
             title_zh="t",
             sources=src,
         )
-        for c in ["taiwan", "threads"]
-        for i in range(6)
+
+    events = [
+        ev("match", "lol", 3, ["result"]),
+        ev("other_game", "other", 5),
+        ev("small_transfer", "valorant", 3, ["transfer"]),
+        ev("big_transfer", "lol", 5, ["transfer"]),
+        ev("roster", "cs2", 2, ["roster"]),
+        ev("degraded", None, 2),  # 降級版沒有子分類，照留
+        ev("tw", "politics", 1, cat="taiwan"),
     ]
-    kept = select_for_edition(events, 10, 5)
-    assert sum(e.category == "threads" for e in kept) == 5
-    got = pick_headlines(kept, 3, 5, 2, exclude=["threads"])
-    assert got and all(h.startswith("taiwan") for h in got)
+    got = drop_unwanted_esports(events, ["lol", "valorant", "cs2"], ["transfer", "roster"], 4)
+    assert [e.id for e in got] == ["match", "big_transfer", "degraded", "tw"]

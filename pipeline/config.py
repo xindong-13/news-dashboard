@@ -51,9 +51,7 @@ class ProcessingSettings(_Strict):
     headlines_min: int = 5
     headlines_max: int = 8
     headlines_max_per_category: int | None = 2  # 每個分類最多幾則今日重點（None＝不限）
-    headlines_exclude_categories: list[
-        Category
-    ] = []  # 這些分類不當焦點、不進導讀（例如 Threads 熱議）
+    headlines_exclude_categories: list[Category] = []  # 這些分類不當焦點、不進導讀
     # 分類裡某些子分類至少要有幾則（有新聞的話），例如電競 {valorant: 1, cs2: 1}，不讓 LoL 佔滿
     edition_min_per_subcategory: dict[Category, dict[str, int]] = {}
 
@@ -67,6 +65,9 @@ class EsportsSettings(_Strict):
     league_priority: list[League] = ["lck", "lpl", "international", "other"]
     offseason: list[OffseasonPeriod] = []
     offseason_boost_tags: list[EsportsTag] = ["transfer", "roster"]
+    games: list[str] = ["lol", "valorant", "cs2"]  # 只收這些遊戲（esports 的 subcategory）
+    transfer_tags: list[EsportsTag] = ["transfer", "roster"]
+    transfer_min_importance: int = 4  # 轉會、陣容異動低於這個重要度就不刊
 
 
 class ProviderSettings(_Strict):

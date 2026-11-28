@@ -12,7 +12,8 @@ from pydantic import BaseModel, Field
 
 from pipeline.models import SUBCATEGORIES, Category, EsportsTag, League
 
-CATEGORIES = ["taiwan", "world", "finance", "esports", "threads"]
+# models.Category 還留著 threads（舊刊用），但新的分類不再給 LLM 選
+CATEGORIES = ["taiwan", "world", "finance", "esports"]
 ALL_SUBCATEGORIES = sorted({s for subs in SUBCATEGORIES.values() for s in subs})
 ESPORTS_TAGS = ["transfer", "retirement", "tournament", "result", "controversy", "roster", "other"]
 LEAGUES = ["lck", "lpl", "international", "other"]

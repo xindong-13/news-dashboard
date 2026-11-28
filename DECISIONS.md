@@ -224,3 +224,10 @@
 - **Threads 熱議不當焦點、不進導讀**（`headlines_exclude_categories`）：它是網路話題，不是當天的新聞重點，LINE 推播也就不會出現。
 - **電競 5 則裡 Valorant、CS2 至少各 1 則**（`edition_min_per_subcategory`）：原本電競幾乎都是 LoL。做法是 LoL 照常選完後，用 Valorant／CS2 最好的一則換掉 LoL 排最後的一則，所以電競仍是 5 則；這一刊沒有 Valorant 或 CS2 新聞時，名額還是給 LoL。
 - **新增 `gnews_valorant_en`**：VLR.gg 常常一整天沒有新文章，Dexerto 的 Valorant feed 已經 12 天沒更新，不補來源的話 Valorant 名額常常是空的。
+
+## 拿掉 Threads 熱議、電競只收三款遊戲、少放轉會（2026-11-28）
+
+- **Threads 熱議停用**（使用者要求）：刪掉 `gnews_threads_tw` 來源、分類 prompt 裡的 `threads`，LLM 不能再選這個分類；每刊回到 20 則。`models.Category` 和網站的分類清單還留著 `threads`，只是為了讀得進、顯示得出舊刊；新刊沒有這類新聞，網站會自動隱藏空的分類。
+- **電競只收 LoL、Valorant、CS2**（`esports.games`）：其他遊戲的新聞 LLM 會標 subcategory `other`，分類完後直接去掉（`drop_unwanted_esports`）。
+- **轉會、陣容異動只留很重要的**：prompt 規定轉會／陣容新聞重要度最高 3，只有頂級選手轉會或退役、強隊大換血這種才給 4 以上；分類完後 tags 含 `transfer`／`roster` 且重要度 < 4（`esports.transfer_min_importance`）的不刊。休賽季的轉會加權拿掉（`offseason` 清空）。
+- **停用 Leaguepedia 兩個來源**：內容全是轉會紀錄。Valorant、CS2 的 Google 新聞搜尋也拿掉 roster／transfer／signs 關鍵字，改搜 esports。

@@ -50,6 +50,29 @@ def degraded_event(c: Cluster, event_id: str) -> Event:
     )
 
 
+def drop_unwanted_esports(
+    events: list[Event],
+    games: list[str],
+    transfer_tags: list[str],
+    transfer_min_importance: int,
+) -> list[Event]:
+    """電競只留 games 裡的遊戲；轉會、陣容異動只留重要度 ≥ transfer_min_importance 的。
+
+    降級版的事件（沒經過 AI）子分類可能是 None、也沒有 tags，這種照留。
+    """
+
+    def unwanted(e: Event) -> bool:
+        if e.category != "esports":
+            return False
+        if e.subcategory is not None and e.subcategory not in games:
+            return True
+        return bool(set(e.esports_tags) & set(transfer_tags)) and (
+            e.importance < transfer_min_importance
+        )
+
+    return [e for e in events if not unwanted(e)]
+
+
 def _rank(e: Event) -> tuple[int, int]:
     return (e.importance, len(e.sources))
 
