@@ -1,0 +1,852 @@
+{
+  "edition_id": "2026-11-29-noon",
+  "edition_type": "noon",
+  "published_at": "2026-11-29T11:50:28.673514+08:00",
+  "window": {
+    "from": "2026-11-28T20:50:27.687049+08:00",
+    "to": "2026-11-29T11:50:28.673514+08:00"
+  },
+  "briefing": [
+    "台灣九合一地方選舉落幕，國民黨贏得11個縣市，民進黨奪下10個縣市。",
+    "全國性公投第22案廢除非核家園獲得通過，投票率為65.04%。",
+    "美國加州洛杉磯近海發生規模5.0地震，為當地2014年以來最大地震。",
+    "南韓央行將基準利率調升至3.25%，並將今年GDP成長率上修至3.9%。",
+    "台股選後聚焦黃仁勳聽證會與美國利率決策，投顧看好行情反彈。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_009",
+    "evt_007",
+    "evt_006"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 39308.08,
+      "change": 156.27,
+      "change_pct": 0.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2180.0,
+      "change": 35.0,
+      "change_pct": 1.63,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50774.94,
+      "change": 591.99,
+      "change_pct": 1.18,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:45Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71,
+      "change_pct": 1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24129.5,
+      "change": 543.7,
+      "change_pct": 2.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9186.706,
+      "change": 411.844,
+      "change_pct": 4.693,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.935,
+      "change": -0.012,
+      "change_pct": -0.036,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-11-27T08:00:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.936,
+      "change": 0.07401,
+      "change_pct": 1.5222,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-11-27T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3651.01,
+      "change": 84.87,
+      "change_pct": 2.38,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T20:37:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 59329.48,
+      "change": -625.61,
+      "change_pct": -1.043,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-11-29T03:52:16Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "九合一大選投票率65.04% 廢除非核家園公投通過",
+      "summary_zh": "九合一大選於29日完成開票，直轄市長投票率為65.04%。全國性公投第22案「廢除非核家園」獲得743萬4677張同意票，同意票數多於不同意票且達投票權人總額四分之一以上，投票結果為通過。其中新北市同意票過關，僅核四廠所在的貢寮區不同意票大於同意票。",
+      "why_it_matters": "廢除非核家園公投過關，顯示台灣能源政策將迎來重大轉變，直接影響未來核能電廠的存續與重啟規劃。",
+      "original_title": "直轄市長投票率65.04% 廢除非核家園公投通過",
+      "published_at": "2026-11-28T16:30:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx",
+          "published_at": "2026-11-28T16:30:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290013.aspx",
+          "published_at": "2026-11-28T17:18:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9908414",
+          "published_at": "2026-11-28T19:00:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BB%A2%E9%99%A4%E9%9D%9E%E6%A0%B8%E5%AE%B6%E5%9C%92%E5%85%AC%E6%8A%95%E6%96%B0%E5%8C%97%E9%81%8E%E9%97%9C-%E6%A0%B8%E5%9B%9B%E5%BB%A0%E6%89%80%E5%9C%A8%E5%9C%B0%E8%B2%A2%E5%AF%AE%E6%9C%AA%E9%80%9A%E9%81%8E-032347553.html",
+          "published_at": "2026-11-28T19:23:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657309",
+          "published_at": "2026-11-29T03:23:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣九合一地方選舉落幕：民進黨贏得10縣市，國民黨守住台北與新北",
+      "summary_zh": "台灣九合一地方選舉於29日凌晨完成開票，執政的民進黨拿下10個縣市，席次較四年前翻倍並奪回台中市；在野的國民黨贏得11個縣市，繼續掌握台北、新北和桃園。其中在台北市長選戰中，國民黨現任市長蔣萬安擊敗民進黨候選人沈伯洋，成功連任。",
+      "why_it_matters": "地方選舉結果牽動國內政治版圖重整與各黨派對2028大選的佈局，國民黨成功守住雙北等重要票倉。",
+      "original_title": "台灣地方選舉：民進黨贏得10縣市 國民黨守住台北",
+      "published_at": "2026-11-28T21:25:14Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261128-%E5%8F%B0%E7%81%A3%E5%9C%B0%E6%96%B9%E9%81%B8%E8%88%89-%E6%B0%91%E9%80%B2%E9%BB%A8%E8%B4%8F%E5%BE%9710%E7%B8%A3%E5%B8%82-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%AE%88%E4%BD%8F%E5%8F%B0%E5%8C%97",
+          "published_at": "2026-11-28T21:25:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "2026九合一地方選舉落幕 六都國民黨獲11席、民進黨10席",
+      "summary_zh": "2026九合一地方選舉於今日進行投開票，中選會晚間公布六都直轄市長最新開票結果，由國民黨獲得11席、民進黨獲得10席、無黨籍1席。六都當選者包含國民黨的蔣萬安、李四川、張善政，以及民進黨的陳亭妃、賴瑞隆、何欣純。",
+      "why_it_matters": "六都席次分配底定，確立了未來四年國內六個主要直轄市的執政版圖與政治競合關係。",
+      "original_title": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
+      "published_at": "2026-11-28T16:01:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674608",
+          "published_at": "2026-11-28T16:01:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林縣長劉建國險勝173票 張嘉郡將聲請驗票",
+      "summary_zh": "雲林縣長選戰選情膠著，根據中選會最終數據，民進黨候選人劉建國以17萬8357票險勝國民黨候選人張嘉郡的17萬8184票，兩人僅相差173票。由於差距在法規門檻內，國民黨候選人張嘉郡已表態將聲請驗票，雲林地方法院也已啟動應變與整備機制。",
+      "why_it_matters": "雲林縣長選舉票數極為接近並進入驗票程序，最終結果將直接決定該縣執政權歸屬。",
+      "original_title": "雲林縣長選戰 劉建國險勝173票、張嘉郡喊驗票",
+      "published_at": "2026-11-28T16:01:46Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290002.aspx",
+          "published_at": "2026-11-28T16:01:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-11-28/1074401",
+          "published_at": "2026-11-28T16:11:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657045",
+          "published_at": "2026-11-28T16:15:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290010.aspx",
+          "published_at": "2026-11-28T16:32:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657062",
+          "published_at": "2026-11-28T16:48:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261129/3280312.htm",
+          "published_at": "2026-11-29T06:35:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "小笠原欣幸：沉默螺旋助蔣萬安連任台北市長",
+      "summary_zh": "台灣九合一地方選舉落幕後，日本學者小笠原欣幸分析指出，民進黨候選人沈伯洋掀起的聲勢雖大，但仍不敵國民黨支持者的沉默螺旋，加上藍白合作奏效，最終助蔣萬安成功連任台北市長。",
+      "why_it_matters": "日本學者對台北市長選戰的分析，提供外界評估選民投票心理與在野陣營合作效應的重要視角。",
+      "original_title": "洋流未能翻轉台北 小笠原欣幸：沉默螺旋助蔣萬安連任",
+      "published_at": "2026-11-28T18:21:05Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T18:21:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290031.aspx",
+          "published_at": "2026-11-29T01:32:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908705",
+          "published_at": "2026-11-29T01:36:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNQnhocTdxcWVGXzBZeHRfWEROXzRNZmY4UEZxeDNkUXFIUEJXLTl6c0tEOEw2T2lYZm10R2tPT21VNmp5TXRBN3BuSGpqTHQwS3hsR3lMU052Nk1SVU8tTldVbHZiWW1PeG1tZUpFdThxTUZfTWRqUm02bGstZHFCcmJyVEFZRWNlUlpnMkZBMlV1R0VnbkRuQUcyNERXRXM3R3FkQ3JOZXp0dkxreWZQMXpEeUd0YW1GZ1k4RFpDaE0xNWhTOW1ldmxkZDFtenR4NUg3WndzQ1d5VnJhblZka05HLXZjRi1MaUxMNkRqQ3RVMldEaE5uZGwwLWxPaDRCbFlYZWdMMmwtdWY1OXF4NFpYRjVNMWdIRFlnVXdYTktWX3hPSjJ0Q2hvMW1QVnpDNy12VUZmSkVvckdvZFJ3ZkxVTEpzZF9JSl9Ic0k2aXQxLVA3VWxjcGVHb2ZUY2Q0RjVwLVhkTW5OdkNlZ09yQmtQel9fY2tsNUJld2R1aUZwa0ZMOGZCRHF2YUNuNnVDRlhUVy1TRFNaa1NsWnhrTk4taTA?oc=5",
+          "published_at": "2026-11-29T01:47:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T02:17:31Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股選後聚焦黃仁勳聽證會與美利率決策，投顧看好行情反彈",
+      "summary_zh": "台股上週強勢反彈3274點但未收復4萬點大關，投顧分析指出，選後不確定因素已消除，市場期待資金迴流。12月將聚焦黃仁勳聽證會對AI產業的影響及美國利率決策，待利空出盡後行情有望迎來反彈。",
+      "why_it_matters": "選後台股走向牽動國內投資人信心，並受美國利率決策與AI產業動向等國際變數左右。",
+      "original_title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+      "published_at": "2026-11-29T01:49:14Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+          "published_at": "2026-11-29T01:49:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9908733",
+          "published_at": "2026-11-29T02:00:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "緬甸軍方空襲婚禮場地與學校造成多人死傷",
+      "summary_zh": "目擊者表示，緬甸軍方近日發動3起空襲，攻擊婚禮場地、市場與學校，造成至少30名平民喪生。此次攻擊發生在國際法院裁定緬甸內戰爆發前犯下種族滅絕罪之後，各地空襲死傷人數持續增加。",
+      "why_it_matters": "緬甸軍方持續對平民發動空襲造成重大死傷，加劇當地的國際人道危機與內戰衝突。",
+      "original_title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "published_at": "2026-11-28T16:53:20Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-28T16:53:20Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pcl8yN0dfMFIwUzFXdmNFTDI1b2J1TEdyd3U5c0Q0RXJ6ejkxQkNURkF0UHlzdmNkRlhXZG8tUXJBN3hQcU41d3k3SjRtRUpLUGFWUUlZZy0zWGM?oc=5",
+          "published_at": "2026-11-28T16:53:20Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261128-%E7%B7%AC%E7%94%B8%E8%BB%8D%E6%96%B9%E4%B8%89%E5%A4%A9%E7%A9%BA%E8%A5%B2%E8%87%B4%E7%B4%8460%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+          "published_at": "2026-11-28T21:49:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290018.aspx",
+          "published_at": "2026-11-28T22:41:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908630",
+          "published_at": "2026-11-28T22:54:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "華郵：伊朗利用星鏈衛星網路服務攻擊美軍",
+      "summary_zh": "華盛頓郵報引述消息人士報導，在美國與以色列對伊朗發動攻擊後，伊朗利用SpaceX的星鏈衛星網路服務攻擊美軍。相關指控顯示商業衛星通訊技術遭到軍事衝突波及與利用。",
+      "why_it_matters": "商業衛星網路被用於軍事攻擊若屬實，將引發國際社會對敏感通訊技術管制與安全漏洞的高度關注。",
+      "original_title": "華郵：伊朗藉星鏈衛星網路服務攻擊美軍",
+      "published_at": "2026-11-29T01:51:16Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290036.aspx",
+          "published_at": "2026-11-29T01:51:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908734",
+          "published_at": "2026-11-29T02:00:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "洛杉磯發生規模5.0地震創11年新高，釀40起餘震",
+      "summary_zh": "美國加州洛杉磯近海28日上午發生規模5.0地震，為當地2014年以來規模最大的地震，隨後並發生至少40起餘震。地震造成洛杉磯國際機場天花板板材掉落與玻璃碎裂，並迫使一架客機中止降落，目前未傳出重大災損或人員傷亡。",
+      "why_it_matters": "洛杉磯發生多年來罕見規模地震並伴隨大量餘震，對當地基礎設施安全與航班運作造成短暫影響。",
+      "original_title": "影/洛杉磯規模5.0地震！釀40起餘震 客機降落到一半緊急拉升畫面曝",
+      "published_at": "2026-11-28T19:02:22Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290015.aspx",
+          "published_at": "2026-11-28T19:02:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290022.aspx",
+          "published_at": "2026-11-29T00:00:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "published_at": "2026-11-29T00:12:00Z",
+          "language": "en"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908648",
+          "published_at": "2026-11-29T00:12:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T00:15:37Z",
+          "language": "en"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908656",
+          "published_at": "2026-11-29T00:36:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNX1JqSVMyamwzSElVX2NzYkc1OUxVRzdWZjVVS3Jzdl9XeGhHNEZSdk9RaXBqall0UDFwVk5CZHRDdnAtM1lnRjMzLTkzbWpVTnlNYTM1cDBEZy1LaWVJZXZMMkpZT21lSml3R3VnWm1VbEdCZWI3MHZ3ckl1Qk1ZY3c0aTRVdS1qNVJ4LTU4OWNsc0M3MUVrQlRlTmxiTG5zWWVubTZwQlJTSm82UGJhaEhzTjE0Q1h6QnRBLVM1VnVSYi14RjdwWHhKZy1Sa0I3UVBKdVdQczc4d19ubkVkcEZtOUhQVDJUUTBya3pPYklBanNBZzNOdUpuNHVnaWNjRGRjc2NDb1IzN1pXc1VNLWFGVnV6LTQ1NUtCcXhZNHVfczlmSHFjZWVR?oc=5",
+          "published_at": "2026-11-29T02:52:50Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "荷姆茲海峽通航受阻，美軍攔截散貨船、航運風險升高",
+      "summary_zh": "美軍因帛琉籍散貨船多次警告仍試圖突破海上封鎖，出面予以擊中；同時伊朗近兩個月至少六度對船隻進行二次打擊，導致荷姆茲海峽通航量遠低於戰前。分析師指出，該海峽要恢復正常通航已是不太可能的情境，航運風險顯著升高。",
+      "why_it_matters": "荷姆茲海峽航運風險持續升高且通航受阻，將對全球原油運輸與國際海運供應鏈造成長期衝擊。",
+      "original_title": "荷姆茲海峽恢復正常通航成「最不可能情境」！美國武力攔截、伊朗反覆襲船",
+      "published_at": "2026-11-28T23:00:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674588",
+          "published_at": "2026-11-28T23:00:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "南韓央行升息至3.25%，並將今年GDP成長率上修至3.9%",
+      "summary_zh": "南韓央行於11月26日決議將基準利率調升1碼至3.25%，創下近兩年新高。同時，南韓央行將今年GDP成長率預測由3.3%大幅上修至3.9%，主要受惠於人工智慧基礎設施投資帶動半導體出口爆衝。",
+      "why_it_matters": "南韓升息並上修經濟成長率，凸顯AI基礎設施與半導體出口強勁對其整體經濟的推升作用。",
+      "original_title": "半導體出口強勁、GDP 上修至3.9% 聚焦 AI 記憶體與韓流新商機",
+      "published_at": "2026-11-29T00:51:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9908665",
+          "published_at": "2026-11-29T00:51:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列看守總理尼坦雅胡提議輪流執政，由艾森科特先任總理",
+      "summary_zh": "以色列看守總理尼坦雅胡於28日提議，與主要政治對手艾森科特輪流出任總理，並由艾森科特先擔任，以籌組團結政府。艾森科特在聽取提議後，已同意與尼坦雅胡展開組閣談判並預料於數天內宣布新政府。",
+      "why_it_matters": "以色列政壇長期僵局有望透過權力分享協議打破，對該國接下來的政局穩定與內閣組成具關鍵影響。",
+      "original_title": "尼坦雅胡提議輪替總理 艾森科特先任籌組團結政府",
+      "published_at": "2026-11-28T18:01:18Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290014.aspx",
+          "published_at": "2026-11-28T18:01:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261128-%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%B0%87%E8%88%87%E5%8F%8D%E5%B0%8D%E6%B4%BE%E9%A0%98%E5%B0%8E%E4%BA%BA%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E7%B5%84%E9%96%A3%E5%B1%95%E9%96%8B%E8%AB%87%E5%88%A4",
+          "published_at": "2026-11-28T21:29:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGMnRBdjNSMUFwRXUwWVE3dUJ3dFNqbGMtbnc0b3REeHFENUpuXy0yZXhHZ294SnlJeVVZVGNzYmZlR2NnNDFJanlsN0Z5Nzg1?oc=5",
+          "published_at": "2026-11-29T00:00:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Washington Post（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5",
+          "published_at": "2026-11-29T03:14:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "選舉落幕台積電、世芯等17檔勝選概念股備受關注",
+      "summary_zh": "九合一選舉落幕，專家指出台積電、世芯-KY、潤泰新等17檔結合六都當選人政見與前十月營收表現的股票，可望成為台股30日開盤的勝選概念股。這些個股因連結市政題材與基本面而受到市場關注。",
+      "why_it_matters": "這17檔個股可能成為台股開盤焦點，牽動選後相關產業與市場資金走向。",
+      "original_title": "17檔勝選受惠股慶功 台積、世芯等搭上市政題材吸引目光",
+      "published_at": "2026-11-28T19:12:47Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9908410",
+          "published_at": "2026-11-28T19:12:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "五大名師看好選後台股回歸基本面 短多有望主導盤勢",
+      "summary_zh": "國內五大投顧與投信名師表示，隨著九合一選舉變數消弭，選後台股行情將回歸基本面與國際股市表現。專家預期，明（30）日開盤短多有望主導盤面走向。",
+      "why_it_matters": "五大名師對選後盤勢的看法有助於投資人評估明日台股開盤短線走勢與市場信心。",
+      "original_title": "選後拚台股 五大名師看好回歸基本面 短多主導明日盤勢",
+      "published_at": "2026-11-28T19:07:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9908324",
+          "published_at": "2026-11-28T19:07:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外媒關注AI伺服器流向東南亞 產業界呼籲強化法遵與KYC準則",
+      "summary_zh": "宏碁董事長暨台北市電腦公會理事長陳俊聖表示，針對外媒關注台灣AI伺服器大量流向東南亞地區的現象，產業界必須強化法遵與KYC準則。他強調台灣產業要先維持健康，才能追求進一步的發展。",
+      "why_it_matters": "突顯台灣科技產業在AI伺服器出口與國際合規上面臨的檢視與應對方向。",
+      "original_title": "外媒盯上台灣 AI 伺服器大量流向東南亞 科技業籲強化法遵",
+      "published_at": "2026-11-28T18:12:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9908437",
+          "published_at": "2026-11-28T18:12:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "2026치지직컵小組賽結果出爐，코리안 룰렛與뚱치즈晉級季後賽",
+      "summary_zh": "2026치지직컵小組賽結果出爐，코리안 룰렛以1勝1무拿下小組第一，뚱치즈則以2平緊隨其後，兩支隊伍皆確定晉級季後賽。而戰績1平1敗的뱅가드則將進入附加賽首輪。",
+      "why_it_matters": null,
+      "original_title": "[치지직컵] '소우릎'의 코리안 룰렛-'큐베'의 뚱치즈, 치지직 롤파크로!",
+      "published_at": "2026-11-28T14:37:31Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=323962",
+          "published_at": "2026-11-28T14:37:31Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FalleN談CS2 Major改革想法，並以Dota 2作為靈感來源",
+      "summary_zh": "FalleN發表了他對於CS2 Major賽事需要進行改革的想法，並以Dota 2作為其靈感來源。",
+      "why_it_matters": null,
+      "original_title": "FalleN releases his thoughts on what needs to change for CS2 Majors, citing Dota 2 as his inspiration",
+      "published_at": "2026-11-28T22:24:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Dust2.us（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbnhFX1JfM01OenduRThkQ2hGTDRLSkV0YUNlLXFjWHIwSkRrSHNBZUh3M0dNZzdhNHZrMmhMT0pCTzFJaU1hQ3RuZUxvVG1pTjY2dVg4LUpPWm5lcElVcjg0ZTMySEl2a05hX29uLWwxaVhSNVB6OVdDVG5iTG1qd0FtaEVYQktCRjZsWUFhUEJTNUUzeDM4T09OV1hfSTR5dGRjSnF1WFhjR2hwMzZrcWJ1ekNyWUpSZUFFZWlWT19IREUzT01CR3NpaXA?oc=5",
+          "published_at": "2026-11-28T22:24:08Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Aurora Gaming無緣晉級VCT 2027 EMEA Kickoff",
+      "summary_zh": "Aurora Gaming在VCT 2027 EMEA Kickoff的資格競爭中遭到淘汰，無緣晉級。",
+      "why_it_matters": null,
+      "original_title": "Aurora Gaming eliminated from VCT 2027 EMEA Kickoff contention",
+      "published_at": "2026-11-28T17:49:22Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkNkX2FUOHVSdFBLRlRPSFRyMGlkNjdkQVVWc3g0WXhBX0dLSWl4UzZBVVVZS29wZDgwbndtZjBpZThydzJZZ0oxQ1Vzek5OZDM1UTlIMDQ3dVRiOTEybi1MVUtqTkIyYkdQU25VREpSMGtvRmc1aUtzVFZCbUtzcVJ6T3VMaldRbXZFLWNGbHVpU0VJcGZYd29HNk5jdFNpMFZDTHV1V0lhZw?oc=5",
+          "published_at": "2026-11-28T17:49:22Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "MIBR對戰KRUB賽事報導",
+      "summary_zh": "MIBR與KRUB之間進行了一場VALORANT賽事。",
+      "why_it_matters": null,
+      "original_title": "MIBR VS KRUB",
+      "published_at": "2026-11-28T17:43:17Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "VALORANT Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40V1o4YXRUUE5aN1ZUVWpxenBtaWJjcl9hTTlveWpUNEdhQlRBMDB6aWtZYTYzemNQRkt4eHBYSmd6VGsxaDBKN25mUW14MTJ0TjAzWWUwcEliMnhWaFZlenVWY3NFOUlBV0E?oc=5",
+          "published_at": "2026-11-28T17:43:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PRX對戰VIT賽事報導",
+      "summary_zh": "PRX與VIT之間進行了一場VALORANT賽事。",
+      "why_it_matters": null,
+      "original_title": "PRX VS VIT",
+      "published_at": "2026-11-28T17:07:48Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "VALORANT Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EQlJ1RkZFeEdTaUJpeTNOU1hkMHFwZkFFZkF3VVppdXpXdjJCZFlfc2NmeGlkVFZVdjJUYWQ0eVdsUW53RTdzOWRWdFNEVkRQTDh3akFodHl5UndMeTlzOEZSRkdYamtyTW5fSjhjd0lUc2RzbV9CZ1p3?oc=5",
+          "published_at": "2026-11-28T17:07:48Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53776,
+    "output_tokens": 24336,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 53776,
+        "output_tokens": 24336
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_business_tw",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JYcG9MVlJYR2dKVVZ5Z0FQAQ?hl=zh-TW&gl=TW&ceid=TW:zh-Hant'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
