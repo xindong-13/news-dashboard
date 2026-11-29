@@ -1,0 +1,815 @@
+{
+  "edition_id": "2026-11-29-night",
+  "edition_type": "night",
+  "published_at": "2026-11-29T20:50:24.058916+08:00",
+  "window": {
+    "from": "2026-11-29T11:50:28.673514+08:00",
+    "to": "2026-11-29T20:50:24.058916+08:00"
+  },
+  "briefing": [
+    "台灣九合一選舉結果揭曉，國民黨籍台北市長蔣萬安順利連任，民進黨則翻轉六個縣市。",
+    "馬斯克的星鏈網路服務遭伊朗利用支援對美軍攻擊，美軍也被指控違規使用低價星盾服務。",
+    "全美資產額約五十九億美元的聯合富達銀行遭聯邦監管機關接管，為兩年多來最大宗銀行倒閉案。",
+    "台灣金融三業累計前十月稅前獲利達一兆三千九百九十七億餘元，全年獲利有望創新高。",
+    "傳出蘋果將成為台積電A14製程的首發客戶，並計畫跳過A16製程直接升級。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_014",
+    "evt_002",
+    "evt_004",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 39308.08,
+      "change": 156.27,
+      "change_pct": 0.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2180.0,
+      "change": 35.0,
+      "change_pct": 1.63,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50774.94,
+      "change": 591.99,
+      "change_pct": 1.18,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:45Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71,
+      "change_pct": 1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24129.5,
+      "change": 543.7,
+      "change_pct": 2.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9186.706,
+      "change": 411.844,
+      "change_pct": 4.693,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.935,
+      "change": -0.012,
+      "change_pct": -0.036,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-11-27T08:00:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.936,
+      "change": 0.07401,
+      "change_pct": 1.5222,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-11-27T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3651.01,
+      "change": 84.87,
+      "change_pct": 2.38,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T20:37:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 58855.28,
+      "change": -363.11,
+      "change_pct": -0.613,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-11-29T12:52:22Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "九合一選舉結果分析：蔣萬安連任、綠營縣市斬獲、各黨佈局2028",
+      "summary_zh": "台灣九合一選舉結果揭曉，國民黨候選人蔣萬安順利連任台北市長，民進黨則翻轉了六個縣市。各政黨已開始佈局2028年的選戰。",
+      "why_it_matters": "本次地方選舉結果直接反映台灣最新民意板塊移動，並牽動各政黨對2028年總統與立委大選的戰略佈局。",
+      "original_title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
+      "published_at": "2026-11-29T09:55:22Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82R0owQS1sXzNvbklQSl9SQ0FSbFZRZ1lPLWRpZ2pQSUJFc3NfbjVUQTV1NXhaa09KSThNS3g1R1lodzFqNXoxR3RMRHFwR20xV0RUb2N5aThZTEpfVHBuQVlkOGxwMUXSAWxBVV95cUxNMEYxcjZKRkFoRGdjc2Z4MC01Rm1hY1h3cG9HanU4VGozM2dWampRUDh1bzZ5MUxKcTJmNFBjTE1wUWlaMmJuOGJsUVp2dUN2OXZsUWtEWHRIenZJLTF6WlNDbWRPZ3FNUklwSGs?oc=5",
+          "published_at": "2026-11-29T09:55:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T10:39:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國兩年多來最大宗銀行倒閉案：聯合富達銀行遭接管",
+      "summary_zh": "全美擁有22家分行、資產額約59億美元的聯合富達銀行，遭到美國聯邦監管機關接管並關閉。這是美國兩年多來最大宗的銀行倒閉案。",
+      "why_it_matters": "美國大型銀行倒閉可能引發市場對金融體系穩定性的擔憂，並牽動美國監管機關對區域銀行的後續政策。",
+      "original_title": "美國2年多來最大宗銀行倒閉案 聯合富達銀行遭接管",
+      "published_at": "2026-11-29T07:48:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ETtoday財經雲（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlUzV4bVFyQm5DbVl6QUNPajA3cHBQMWF0UDZPLTFTT0JURGhIZTNVX3R6SC1XV1lfU0NEQUxTZHgzd1hlOENSbER1c1RfWk0xVEHSAVBBVV95cUxQczVTejhQcGZmWTd5Z0ZqTUd1RWVKQkQzbjdERkxVUkFhb29JNkFQLWRkZ3BLUEpoMDh3NW93eFV5bVdxX1hnLUpwYWNfVmp3eg?oc=5",
+          "published_at": "2026-11-29T07:48:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290123.aspx",
+          "published_at": "2026-11-29T09:10:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9909308",
+          "published_at": "2026-11-29T09:21:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWS1p5eEI3T3JtYU1TSm4zNnZGM1BCMVdlQ0tUYkY1QVpYYjJnbTJPb0YzNzhBckJrOHJpNm5ZVkRST253akFzWHdVWGZsZ29hTHNOdExHVC1vVGxJWGdF0gFkQVVfeXFMTTlxbi04TXBGOTl6TGU2LWtGUTRxX0hMM3Z3OGhQeElzdGdtaXJzZ1Z2UXBuWjB5QW5hY3NfRXlJV2FxWGRqaUJTMUJSZ29qcjY0Tl8zc2F2cTZKZXFMemg2WlN4Qw?oc=5",
+          "published_at": "2026-11-29T11:09:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黨政人士分析賴清德地方選戰佈局 打破期中考魔咒",
+      "summary_zh": "民進黨在九合一選舉中拿下10席縣市長。黨政人士指出，總統兼民進黨主席賴清德展現了三大布局與整合力，成功交出打破期中考魔咒的成績單。",
+      "why_it_matters": "執政黨打破期中考魔咒有助於鞏固黨內領導權，並對未來中央施政與政局穩定產生正面助益。",
+      "original_title": "黨政人士：賴清德地方選戰3大布局 打破期中考魔咒",
+      "published_at": "2026-11-29T08:05:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290109.aspx",
+          "published_at": "2026-11-29T08:05:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhVG9BYjdJRVFJeEdNNFBsVU4zSkhqTDQtZWUybUUxQmpyZnFHVGliZFdWeFZ1bE9VSVc1dGJucVdBOWhvLWJmb3NyeWRDR2E2clFIZ0oyTVZkUVZQZGJB?oc=5",
+          "published_at": "2026-11-29T08:05:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "巴基斯坦派兵進駐沙烏地阿拉伯 展現安全承諾",
+      "summary_zh": "巴基斯坦軍方宣布，已派兵進駐沙烏地阿拉伯。巴國表示此舉展現對沙烏地安全、主權及領土完整的堅定承諾。",
+      "why_it_matters": "此舉深化中東與南亞國家的安全同盟關係，對區域地緣政治及葉門叛軍相關衝突將帶來實質影響。",
+      "original_title": "麥加共同防禦協定簽署後 巴基斯坦派兵進駐沙烏地",
+      "published_at": "2026-11-29T08:59:43Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Reuters（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+          "published_at": "2026-11-29T08:59:43Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611290143.aspx",
+          "published_at": "2026-11-29T09:45:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9909357",
+          "published_at": "2026-11-29T09:54:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "published_at": "2026-11-29T11:29:44Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "九合一選舉結果不如預期 國民黨主席鄭麗文取消赴英訪問",
+      "summary_zh": "國民黨在九合一選舉中成績不如預期，黨主席鄭麗文原訂12月2日的英國訪問行程因此取消。國民黨表示現階段將以選後工作為重。",
+      "why_it_matters": "選戰失利加上取消訪英行程，凸顯國民黨內部面臨檢討壓力與選後權力重組的挑戰。",
+      "original_title": "九合一選舉結果揭曉 鄭麗文以選後工作為重、取消赴英訪問",
+      "published_at": "2026-11-29T09:24:38Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657615",
+          "published_at": "2026-11-29T09:24:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657651",
+          "published_at": "2026-11-29T09:53:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-11-29/1074494",
+          "published_at": "2026-11-29T09:59:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290149.aspx",
+          "published_at": "2026-11-29T10:20:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "蘇巧慧新北得票創新高惜敗 學者分析綠營北台灣結構考驗",
+      "summary_zh": "民進黨新北市長候選人蘇巧慧拿下逾105萬票，創下綠營在新北市的得票新高紀錄但仍惜敗。學者分析民進黨在北台灣的選民結構突破仍面臨考驗。",
+      "why_it_matters": "新北市作為全台最大票倉，其藍綠政黨板塊與得票消長將是未來全台大選的重要指標。",
+      "original_title": "蘇巧慧新北得票創新高惜敗 民進黨突圍北台灣仍存結構考驗",
+      "published_at": "2026-11-29T08:30:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290112.aspx",
+          "published_at": "2026-11-29T08:30:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "西班牙選民投票舉行國會大選 首相桑切斯面臨苦戰",
+      "summary_zh": "數百萬西班牙選民於28日參與國會大選投票，高昂住房成本與右翼陣營的崛起成為焦點。現任首相桑切斯正面臨保衛執政權的苦戰。",
+      "why_it_matters": "若右翼陣營勝出並與極右翼合作，將是西班牙獨裁統治結束半個世紀以來，極右翼首次進入中央政府。",
+      "original_title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "published_at": "2026-11-29T08:04:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T08:04:28Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T08:41:47Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E9%81%B8%E8%88%89-%E6%A1%91%E5%88%87%E6%96%AF%E8%83%8C%E6%B0%B4%E4%B8%80%E6%88%B0%EF%BC%8C%E4%BD%8F%E6%88%BF%E5%8D%B1%E6%A9%9F%E8%88%87%E6%A5%B5%E5%8F%B3%E7%BF%BC%E5%B4%9B%E8%B5%B7%E6%88%90%E9%81%B8%E8%88%89%E7%84%A6%E9%BB%9E",
+          "published_at": "2026-11-29T12:36:19Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳蘋果將成台積電A14首發客戶：跳過A16製程直接升級",
+      "summary_zh": "半導體業界傳出，蘋果將成為台積電A14製程的首發客戶，並計畫跳過A16製程直接進行升級。",
+      "why_it_matters": "蘋果作為台積電重要大客戶，其製程跳級與下單動向將牽動台灣半導體供應鏈的技術藍圖與營運表現。",
+      "original_title": "業界盛傳蘋果將成台積電 A14首發客戶 跳過 A16製程直接升級",
+      "published_at": "2026-11-29T06:10:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWm1rLWFaUlp2TlVMUFZHTm5kUzhyb19KUlkyR0xrTi1xM2U2bW1pYzdtSTFRdnFBcTY3RjJCNlJhSTBlTEdtd0F0c3p1NV9l0gFWQVVfeXFMUFdxbVlkcDZ4SjRQUWJLTnhNZHo3MTRsX3B1SE5XMFlWVlpzMkJMbzE2eUNYdTdxd21Zek9maTZZTnVpS2tCYjFFVHFhZ1Bob2RaY0hRSnc?oc=5",
+          "published_at": "2026-11-29T06:10:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9909132",
+          "published_at": "2026-11-29T06:10:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "金融三業前十月獲利衝1.3兆：全年獲利有望創新高",
+      "summary_zh": "受台股10月修正影響，台灣金融三業10月稅前獲利月減32%至681.83億元。不過累計前10月稅前獲利達1兆3397.27億元、年增59%，全年獲利有望創新高。",
+      "why_it_matters": "金融三業獲利表現反映台灣資本市場與銀行放款動能，對整體經濟與金融股表現具指標意義。",
+      "original_title": "金融三業前10月獲利衝1.3兆 全年有望創新高",
+      "published_at": "2026-11-29T07:57:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611290107.aspx",
+          "published_at": "2026-11-29T07:57:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣九合一選舉落幕 北京警告統一大勢不可阻擋",
+      "summary_zh": "台灣九合一選舉落幕後，中國國台辦發言人指出，選舉結果改變不了統一的歷史大勢。陸委會則呼籲北京尊重台灣民意。",
+      "why_it_matters": "兩岸官方在選舉後的言論交鋒，持續牽動台海局勢與區域安全穩定。",
+      "original_title": "台灣地方選舉 北京警告統一大勢不可阻擋",
+      "published_at": "2026-11-29T08:36:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261129-%E5%8F%B0%E7%81%A3%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E5%BE%8C-%E5%8C%97%E4%BA%AC%E7%A8%B1%E7%B5%B1%E4%B8%80%E5%A4%A7%E5%8B%A2%E4%B8%8D%E5%8F%AF%E6%93%8B-%E9%99%B8%E5%A7%94%E6%9C%83%E7%B1%B2%E5%B0%8A%E9%87%8D%E6%B0%91%E6%84%8F",
+          "published_at": "2026-11-29T08:36:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/台湾地方选举-北京警告统一大势不可阻挡/a-80089992?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-11-29T12:04:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "西班牙舉行激烈國會大選 極右翼政黨有望取得斬獲",
+      "summary_zh": "西班牙舉行備受關注的國會大選，住房危機與極右翼政黨的可能斬獲成為選戰核心。現任左翼首相桑切斯正力求政治生存。",
+      "why_it_matters": "此次大選結果可能改變西班牙的政治版圖，並影響歐洲南翼的政治穩定與移民及經濟政策方向。",
+      "original_title": "Spaniards vote in contentious election that could see far-right gains",
+      "published_at": "2026-11-29T09:38:16Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "published_at": "2026-11-29T09:38:16Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+          "published_at": "2026-11-29T10:34:59Z",
+          "language": "en"
+        },
+        {
+          "name": "AP News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+          "published_at": "2026-11-29T11:48:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "AI或已在密碼學取得重大突破：專家示警銀行與通訊面臨風險",
+      "summary_zh": "專家示警，多個可靠消息來源指出AI實驗室在密碼學取得未公開的重大突破。現有加密機制若遭破解，銀行交易與機密通訊最快在數月內將面臨安全風險。",
+      "why_it_matters": "密碼學遭突破將直接衝擊全球金融機構、政府機關與情報體系的資安防護，迫使產業加速升級防禦機制。",
+      "original_title": "AI或已在密碼學取得重大突破！專家示警銀行交易與機密通訊最快數月內面臨風險",
+      "published_at": "2026-11-29T11:10:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674724",
+          "published_at": "2026-11-29T11:10:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "ING示警美國貿易保護主義難逆轉：川普政府擬對多國再加新關稅",
+      "summary_zh": "ING指出美國貿易保護主義難以逆轉，川普政府計劃對16個貿易夥伴再度加徵新關稅。調查範圍涵蓋鋼鐵、汽車、半導體與太陽能板等產業，現有第301與232條款關稅也將持續擴大。",
+      "why_it_matters": "顯示美國未來貿易保護主義與關稅政策將持續擴大，牽動全球供應鏈與多國經貿佈局。",
+      "original_title": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
+      "published_at": "2026-11-29T08:10:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674590",
+          "published_at": "2026-11-29T08:10:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳星鏈遭伊朗用於軍事行動：美軍亦違規使用低價星盾服務引發震怒",
+      "summary_zh": "知情人士透露，馬斯克的星鏈網路服務遭到伊朗當局利用來支援對美軍的攻擊行動，同時美軍也被指控違規將價格較低的軍用版星鏈服務用於無人機作戰。執行長馬斯克得知後大發雷霆，並有至少2名高階主管遭到解僱。",
+      "why_it_matters": "凸顯商用衛星網路在國際地緣政治與軍事衝突中遭到濫用的風險，並引發SpaceX內部管理與高層人事地震。",
+      "original_title": "馬斯克震怒！星鏈遭伊朗用於軍事行動、美軍也違規使用低價星盾服務",
+      "published_at": "2026-11-29T04:20:05Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEV29nc1hsY203c0x0Y2tsTjFWZGxybFN4blNmNmVDOWZyTXlYd0lienUyLTVEZ2Fwd2wtbnFSSlNMMFUxMnlvM3l0UWtDM1dZ0gFWQVVfeXFMUGV2Q1JzQTVpWUstREdTZW04eFZfSWtocFlzSUEyYm9qMHZidTNCMWFCVGtIaEVvMzItM0c1WGtkWm1obW11QzAzc3laVjJwMVFCb2Z1M0E?oc=5",
+          "published_at": "2026-11-29T04:20:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9908985",
+          "published_at": "2026-11-29T04:20:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtakZxTzhNRjlSOU1kcHFyN3ljVVlFZUJtNzlkemN2aXNlZTZDYWhsTzJDN3Y4Wi1JcXJOajhPTXhPOHBSV3c4UE9qVnVCa0pXNTdzbUN2QXU0Z9IBX0FVX3lxTE9rbUIybVN0aHBDWHRJR1R6Q25jZV9WZzlwbTV6ajV2eVhpeTk5Z3pydm9ZSDhncWw1YXN2V0wwRHRleV9KVE91N21WQ2FRa2laanpZYjNtVGdMc3cwSmdj?oc=5",
+          "published_at": "2026-11-29T04:20:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674726",
+          "published_at": "2026-11-29T07:10:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261129-%E7%BE%8E%E5%AA%92-%E4%BC%8A%E6%9C%97%E6%9B%BE%E5%9C%A8%E9%87%9D%E5%B0%8D%E7%BE%8E%E8%BB%8D%E7%9A%84%E8%A5%B2%E6%93%8A%E4%B8%AD%E4%BD%BF%E7%94%A8%E4%BA%86spacex%E7%9A%84%E6%98%9F%E9%8F%88%E6%9C%8D%E5%8B%99",
+          "published_at": "2026-11-29T12:11:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "納坦雅衚衕意與艾森科特輪流出任以色列總理",
+      "summary_zh": "以色列總理納坦雅胡表示，願意與主要對手艾森科特在聯合政府中輪流擔任總理，並同意由艾森科特率先執政。雙方預計於29日展開直接談判，尋求組建聯合政府。",
+      "why_it_matters": "以色列政局動盪下的權力重組可能影響中東局勢與該國接下來的政治走向。",
+      "original_title": "納坦雅胡讓步！同意與艾森科特輪流出任以色列總理、由對手率先執政",
+      "published_at": "2026-11-29T05:10:03Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674725",
+          "published_at": "2026-11-29T05:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "published_at": "2026-11-29T11:46:08Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "published_at": "2026-11-29T12:23:02Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL傳出假賽爭議指控，引發社群關注",
+      "summary_zh": "LPL傳出假賽爭議指控，引發社群關注。",
+      "why_it_matters": null,
+      "original_title": "突如其來的大節奏！LPL裁判曝369和小天假賽，輸iG是計劃好的",
+      "published_at": "2026-11-29T04:09:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "网易新闻客户端（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4V0V2a18wV1FSUTgzR2xLcVdWWFFUNU5ZWjBUQUY5a2ppMGVVQ2RGNEQ0WTY4SkpzMXVxVmZJOG1mUXNkU3JaN1ZCN1hRaVA3NDBJ?oc=5",
+          "published_at": "2026-11-29T04:09:34Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "英雄聯盟世界賽收視下滑引發討論，直落三賽局過多成焦點",
+      "summary_zh": "英雄聯盟世界賽收視下滑引發討論，直落三賽局過多成焦點。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》世界賽收視暴跌原因找到了！今年竟是「直落三」最多一年引議：抽完籤就知道結果",
+      "published_at": "2026-11-29T10:01:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxORGJWM0JlbDlOWnExTDAzWUN0RFFXUFJOcmc2bUkzUF9jSUxZUU1FSkkzdUJVLWJJVDA4LXR4WW5kdzA4Sl9XalRlYWp1cGlsNlZxdmRkcjM1dUI0Z1pJb0wxZFdMWXdPTEd1WWNzS3dHOU5aLTEzcEQ0dnZrNEJFM2thMjZNc1I4c3RGa052a0NPekxiUWlqRHBTWFhlakxaMFZkYkctQ1JnWWJlVXl5cnBDaDRqd290cVFKa1lGLXEtak43enZQcFBaWWJQQzE0ODJhZDJDN1AzVld2ZWlVZ0FaZHd2NUs3aW5tT0lmZEs0aUNQRXh0eGxnc1h6UEJBNDVGZmFfbWxLMERFZGhKdXFfOC04STlpMktiZ19VYm1xSEJITkppb1d4bkppOWs4dUM4TkVVUU10eDFyZFlRdTR4dHpSa2xyV1V3bDl4WVY5MEdCRTFRaV9nWEZFV2FNZ0t0TGMwUDlkWjFtSUxHVW1fX2drTHhaeEQ0UXhEc2tUQ1RvbWJGb0k1dmppR2VjUTE1eDFUVGgxam9iREVxUWd5UEFQN1pUM0pGRmFDMDJoczA2bDQyUHNqZnBRUmstLXAxYnVpMEdrOEdrYmtYakE1bUNTNVRCck8xN2d0amxSWUVlSWVNVk9sbWVRdHZSSUZoSE9wNnc1QTRzSWE1THF2WktIeHBZV3E5anE3aHhURnBWLTJtTmw1eHVGRVhmRnllR3dQV1ZWcEFHRGFlSWxORWtYcDN6S1plTFNUUWd2aUZ3MHctLWc4emhBcGJvWGRsN2Y5QQ?oc=5",
+          "published_at": "2026-11-29T10:01:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Enterprise Esports擊敗GIANTX晉級VCT EMEA資格賽",
+      "summary_zh": "Enterprise Esports以2比1擊敗GIANTX，將英國籍隊伍淘汰出VCT EMEA資格賽。",
+      "why_it_matters": null,
+      "original_title": "Enterprise Esports beat GIANTX 2-1 to knock British-based side out of VCT EMEA qualifier",
+      "published_at": "2026-11-29T07:14:44Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlpJbng4UVJkbTZoYk5lZzNETzlvU0FoU2RoZUtpZFJpeGVjUzNEMHgtcTdlZTZwQlJtSUxqN1hFRUNINWNVUGFMeXNoS0FxVXRmdFVQY3dXdXNFVUFQanlnUWtMR01WcXlUUW1meUtaRk85a3lYeTlXcDRKOWlrQ2MzMGdsdlZ0WVpBUFk4WTRyMWc4RnVsRkFIUm1LMUN3QVhSNkpoTlJwRXFJMzVKMC1hbDVUWXlh?oc=5",
+          "published_at": "2026-11-29T07:14:44Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "新加坡Major賽事第二天：迎來首批晉級與淘汰名單",
+      "summary_zh": "新加坡Major賽事進入第二天，迎來首批晉級與淘汰名單。",
+      "why_it_matters": null,
+      "original_title": "Singapore Major Stage 2 day two live: first Stage 3 places and first exits on the line",
+      "published_at": "2026-11-29T11:08:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1SnFPNUNSeHJKSVNMYXJnUUZtQXRJbUlCTS0zd2FnYWpFWUpQUlFSTjdJQ25iVlA4TXpZR21vd243LWJNck1CNWhlTEV6YTgxeXZWaVVVM0ZSU0otcFMwY01XdWpPcUdqTThSMkV0b3dyQQ?oc=5",
+          "published_at": "2026-11-29T11:08:55Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "G2擊敗對手，以全勝之姿晉級新加坡Major第三階段",
+      "summary_zh": "G2在比賽中擊敗對手，以全勝之姿晉級新加坡Major第三階段。",
+      "why_it_matters": null,
+      "original_title": "r1nkle’s 18-9 on Inferno sends G2 to Stage 3 unbeaten",
+      "published_at": "2026-11-29T10:07:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02X3NxN0dodmhqZlF4eVdmYTNrVjZaVzVtYzA0VElZOGZlVTBxN3drY0lxcDRtbU85MEhWNkhzYmdMb3N6cElhVVlqblo5ZURlUTU3MWJaUC1KVHEtRnBZc1BTaGRDQ0FLSkZsVg?oc=5",
+          "published_at": "2026-11-29T10:07:23Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52439,
+    "output_tokens": 23917,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52439,
+        "output_tokens": 23917
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
