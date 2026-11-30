@@ -1,0 +1,961 @@
+{
+  "edition_id": "2026-11-30-noon",
+  "edition_type": "noon",
+  "published_at": "2026-11-30T11:50:30.132984+08:00",
+  "window": {
+    "from": "2026-11-29T20:50:24.058916+08:00",
+    "to": "2026-11-30T11:50:30.132984+08:00"
+  },
+  "briefing": [
+    "九合一選後台股開盤大漲逾1300點，加權指數一舉收復年線並重返4萬點大關。",
+    "輝達執行長黃仁勳本週將首度出席美國國會公開聽證會，就中國獲取先進晶片接受質詢。",
+    "西班牙大選保守派人民黨獲勝，預料將與極右派民聲黨組成聯合政府。",
+    "2026年九合一選舉結果揭曉，全台22個縣市中，民進黨執政版圖成長至10個縣市。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_005",
+    "evt_003",
+    "evt_004",
+    "evt_011"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 40921.06,
+      "change": 1612.98,
+      "change_pct": 4.1,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T03:52:45Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2270.0,
+      "change": 90.0,
+      "change_pct": 4.13,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T03:52:47Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50774.94,
+      "change": 591.99,
+      "change_pct": 1.18,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:45Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71,
+      "change_pct": 1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T18:38:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24129.5,
+      "change": 543.7,
+      "change_pct": 2.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9186.706,
+      "change": 411.844,
+      "change_pct": 4.693,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-27T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.932,
+      "change": -0.003,
+      "change_pct": -0.009,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-11-30T03:51:54Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.948,
+      "change": 0.015952,
+      "change_pct": 0.3234,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-11-30T03:52:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3664.0,
+      "change": 12.94,
+      "change_pct": 0.35,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T03:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 60527.36,
+      "change": 1193.69,
+      "change_pct": 2.012,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-11-30T03:52:33Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達執行長黃仁勳將首度出席國會聽證會，聘請菁英律師團隊備戰",
+      "summary_zh": "輝達執行長黃仁勳本週將首次出席美國國會公開聽證會，就中國獲取先進晶片一事接受質詢。他已聘請包含親民主黨律師在內的菁英律師團隊備戰，這場聽證會也可能觸及他與川普的私交及出口管制等議題。",
+      "why_it_matters": "黃仁勳首次出席國會聽證會備受關注，其結果可能影響輝達的晶片出口政策與未來營運走向。",
+      "original_title": "華郵：黃仁勳聘菁英律師團隊備戰國會聽證 與川普私交可能搬上檯面",
+      "published_at": "2026-11-29T20:38:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CYjBHdkJpX3h3c1FOTEc2eVZqM3dMc0NYU2pjamxDNi1lMGlBRURQSDVaSTFqSGROd092Qkxxc0x4NHZaNzIzekxBRV94dlp0em9sRmtVX2pHZHBOWUYw?oc=5",
+          "published_at": "2026-11-29T20:38:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300004.aspx",
+          "published_at": "2026-11-29T20:38:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261129-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%91%A8%E4%BA%8C%E8%B5%B7%E5%B0%B1%E4%B8%AD%E5%9C%8B%E7%8D%B2%E5%8F%96%E8%8B%B1%E5%81%89%E9%81%94%E5%85%88%E9%80%B2%E8%8A%AF%E7%89%87%E6%8E%A5%E5%8F%97%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%B3%AA%E8%A9%A2",
+          "published_at": "2026-11-29T22:34:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300009.aspx",
+          "published_at": "2026-11-29T23:58:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "菲律賓前總統杜特蒂因禁毒戰爭於海牙受審，面臨國際刑事法院起訴",
+      "summary_zh": "81歲的菲律賓前總統杜特蒂因發動血腥禁毒戰爭，導致數千人喪生，在海牙國際刑事法院接受審判。他是首位被國際刑事法院起訴的亞洲領導人，若罪名成立將成為首名被該法院定罪的前國家元首或政府首腦。",
+      "why_it_matters": "此案是國際刑事法院首次審判亞洲領導人，為禁毒戰爭數千名受害者提供問責機制，對國際人權與前元首責任追究具指標意義。",
+      "original_title": "菲律賓前總統杜特爾特為何在海牙受審？",
+      "published_at": "2026-11-30T00:42:50Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T00:42:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T00:43:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQejBCRlV3Ymt6VmNfOGVxTWZVYWhWQnN4ZGVPc1ZCOE54XzR3bUdsRWdEY1g0cmZFeTFUYjVTNmNCOXlyTlpvZUpJS0IwNzVyTFRtVWpCWktDYlpuSm5XNGM5QmlEQ0xLVUxOUFVyTE05VDhlMUtVMlZIWm1TdzduQVExRlNmdzVDNHV1LTdxWnVoM0NaYVZCRWRON05yNVZEWHd0VF9vdUQtN0o0RTBsQzRKaldIeFVuMU9wbnBtNzVSSElzRVFoanZFNkktNGYwVTZUVFlGbzV6ek80R1lRdXFwdWtRcG9QY21wWVpJSjBENmZ0RHQ5NGw0R2c2dXlHaTlPMU9lUVBzc0VIR01zOGY0ZFJ6SXJudTl2OUxwTQ?oc=5",
+          "published_at": "2026-11-30T01:00:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T02:00:50Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "選後台股早盤大漲逾1300點，重返4萬點大關",
+      "summary_zh": "九合一選後台股今天開盤強勢大漲，在美股期貨及日韓股市帶動下，加權指數盤中大漲逾1300點，一舉收復年線並重返4萬點大關。權值股台積電早盤最高達到2230元，上漲50元。",
+      "why_it_matters": "台股選後大漲並重返4萬點大關，反映市場情緒與亞股走勢，對國內投資人與整體資本市場信心有顯著提振作用。",
+      "original_title": "台股早盤勁揚逾1300點重返4萬點 台積電漲50元",
+      "published_at": "2026-11-30T01:00:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6675080",
+          "published_at": "2026-11-30T01:00:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6675084",
+          "published_at": "2026-11-30T01:02:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611300016.aspx",
+          "published_at": "2026-11-30T01:02:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9909996",
+          "published_at": "2026-11-30T01:12:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611300018.aspx",
+          "published_at": "2026-11-30T01:14:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9910005",
+          "published_at": "2026-11-30T01:21:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6675152",
+          "published_at": "2026-11-30T01:30:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6675290",
+          "published_at": "2026-11-30T03:24:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "北韓官媒宣布金正恩將訪問中國，南韓青瓦台表示密切溝通",
+      "summary_zh": "北韓官媒正式宣布領導人金正恩將對中國進行國是訪問，南韓青瓦台表示將與中國政府保持緊密溝通。外界研判金正恩可能近期搭乘列車前往中國訪問。",
+      "why_it_matters": "北韓領導人金正恩訪問中國牽動北韓半島局勢及區域地緣政治，南韓密切關注並與中方溝通。",
+      "original_title": "北韓官媒宣布金正恩將訪中國 青瓦台：與中方密切溝通",
+      "published_at": "2026-11-30T01:50:50Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300021.aspx",
+          "published_at": "2026-11-30T01:50:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300030.aspx",
+          "published_at": "2026-11-30T02:42:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910227",
+          "published_at": "2026-11-30T02:54:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "published_at": "2026-11-30T03:30:44Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T03:37:32Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "西班牙大選保守派人民黨獲勝，預料將與極右派民聲黨聯合執政",
+      "summary_zh": "西班牙中間偏右的人民黨在國會大選中獲勝，預料將與斬獲51席、善用移民議題的極右派民聲黨組成聯合政府。這將是獨裁者佛朗哥統治結束以來，極右派首度進入西班牙中央政府。",
+      "why_it_matters": "極右派首度進入西班牙中央政府執政，象徵歐洲政治版圖進一步右傾，移民政策與政局發展備受關注。",
+      "original_title": "西班牙人民黨贏得大選 預料與極右派民聲黨聯合執政",
+      "published_at": "2026-11-29T21:12:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AD%B0%E6%9C%83%E9%81%B8%E8%88%89%E5%88%9D%E6%AD%A5%E8%A8%88%E7%A5%A8%E9%A1%AF%E7%A4%BA-%E4%BA%BA%E6%B0%91%E9%BB%A8%E8%88%87%E6%A5%B5%E5%8F%B3%E7%BF%BC%E5%91%BC%E8%81%B2%E9%BB%A8%E5%90%88%E8%A8%88%E6%9C%89%E6%9C%9B%E9%81%8E%E5%8D%8A-%E6%8A%95%E7%A5%A8%E7%8E%87%E5%89%B5%E9%80%BE40%E5%B9%B4%E6%96%B0%E9%AB%98",
+          "published_at": "2026-11-29T21:12:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "published_at": "2026-11-29T22:19:43Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+          "published_at": "2026-11-29T22:23:49Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "published_at": "2026-11-29T22:26:45Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NEo0eFI1aHRQQ19ndWJINlFpTWkxNHliT1VXN2p2Z3ZZSXBrX2F2UVdRY2ZscXlCUzZTSVlHOHplbWczNW51M3c5MXNWc08zQmlpNmxuUm16YUMtQjFn?oc=5",
+          "published_at": "2026-11-29T22:58:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300007.aspx",
+          "published_at": "2026-11-29T22:58:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E8%AE%8A%E5%A4%A9%E4%BA%86-%E5%8F%B3%E7%BF%BC%E6%88%96%E8%88%87%E6%A5%B5%E5%8F%B3%E7%BF%BC%E8%81%AF%E5%90%88%E5%9F%B7%E6%94%BF",
+          "published_at": "2026-11-29T22:58:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+          "published_at": "2026-11-29T23:47:35Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+          "published_at": "2026-11-30T00:00:22Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300012.aspx",
+          "published_at": "2026-11-30T00:29:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300026.aspx",
+          "published_at": "2026-11-30T02:24:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910161",
+          "published_at": "2026-11-30T02:31:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300029.aspx",
+          "published_at": "2026-11-30T02:39:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T02:40:09Z",
+          "language": "en"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910203",
+          "published_at": "2026-11-30T02:45:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+          "published_at": "2026-11-30T03:44:41Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "烏克蘭總統澤倫斯基表示願沿當前接觸線停火，但絕不承認領土併吞",
+      "summary_zh": "烏克蘭總統澤倫斯基表示，烏方願與俄羅斯在前線沿當前接觸線停火並轉入談判，但絕不承認俄方對烏克蘭領土的併吞。這是烏方針對停火條件的新表態。",
+      "why_it_matters": "烏克蘭釋出願沿接觸線停火的意願，為俄烏戰事走向談判帶來新變數，牽動國際地緣政治格局。",
+      "original_title": "澤倫斯基鬆口願沿接觸線停火 拒認俄併吞占領區[影]",
+      "published_at": "2026-11-30T02:23:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300025.aspx",
+          "published_at": "2026-11-30T02:23:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910159",
+          "published_at": "2026-11-30T02:31:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "OPEC+未能敲定2027年產量政策，伊拉克質疑產能評估",
+      "summary_zh": "OPEC+今天舉行會議，但由於伊拉克阻撓產能評估，導致各方未能就關鍵議題達成共識，使該組織對2027年產量政策仍缺乏明確方向。伊朗戰爭及華府施壓也加深了OPEC+內部分歧。",
+      "why_it_matters": "OPEC+未能敲定2027年產量政策且內部分歧加深，可能對全球原油供應與國際油價走勢造成不確定性。",
+      "original_title": "OPEC+未能敲定2027年產量政策 伊拉克質疑產能評估",
+      "published_at": "2026-11-30T02:21:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611300023.aspx",
+          "published_at": "2026-11-30T02:21:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910155",
+          "published_at": "2026-11-30T02:30:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "瑞士公投通過放寬軍售限制，允許向36個夥伴國家出口武器",
+      "summary_zh": "傳統中立國瑞士進行全民公投，以超過半數同意票通過放寬武器出口監管規定。未來即使美國、日本及歐盟等36個夥伴國家捲入武裝衝突，瑞士仍可在符合中立原則下向其出口武器，同時放寬武器再出口限制。",
+      "why_it_matters": "瑞士放寬軍售限制打破傳統中立政策，引發國內反對派擔憂損害中立地位，並對國際軍火市場與地緣政治產生影響。",
+      "original_title": "中立國瑞士公投放寬軍售限制！36國參戰仍可買武器 亞洲唯1國入列",
+      "published_at": "2026-11-29T16:04:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261129-%E7%91%9E%E5%A3%AB%E5%85%A8%E6%B0%91%E5%85%AC%E6%8A%95-%E8%B6%85%E5%8D%8A%E6%95%B8%E9%81%B8%E6%B0%91%E6%94%AF%E6%8C%81%E6%94%BE%E5%AF%AC%E6%AD%A6%E5%99%A8%E5%87%BA%E5%8F%A3%E7%9B%A3%E7%AE%A1%EF%BC%8C%E9%95%B7%E6%9C%9F%E4%B8%AD%E7%AB%8B%E6%94%BF%E7%AD%96%E9%81%AD%E8%80%83%E9%A9%97",
+          "published_at": "2026-11-29T16:04:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ORURuWVJ4c3hRZ01VejBNLTFsUW5VeG9UQlJEWnRkb1o2eGFCS0p4NkdGRElac19rclhkZ2FXeXBmaHBnYWNhSmpaajJLUDNo0gFWQVVfeXFMTnNBWHlqNVRGQlBUQkpwaTZRMzIyQXdwd3pMNE5nc1F2MHNTY0JRNXV0TFM5cTh1TG1OQjJvMU9XZzBVNko3dkdkQ2JraklLX3dxNENITFE?oc=5",
+          "published_at": "2026-11-30T01:23:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9910007",
+          "published_at": "2026-11-30T01:23:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國11月製造業PMI為49.4% 連續2個月處於收縮區間",
+      "summary_zh": "中國國家統計局公布11月份製造業採購經理指數為49.4%，較前一個月微升0.1個百分點。這是中國製造業PMI連續2個月處於景氣收縮區間。",
+      "why_it_matters": "中國製造業PMI持續處於收縮區間，顯示當地工廠活動與國內需求仍然疲弱，牽動全球經濟表現。",
+      "original_title": "中國11月PMI49.4% 連續2個月處景氣收縮區間",
+      "published_at": "2026-11-30T02:22:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202611300024.aspx",
+          "published_at": "2026-11-30T02:22:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6675226",
+          "published_at": "2026-11-30T02:30:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+          "published_at": "2026-11-30T02:47:28Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本央行指出2027年每月核心通膨率可能超過3%",
+      "summary_zh": "日本央行指出，受到人工智慧相關需求、高油價以及日圓貶值影響，日本生產者物價指數維持在約7%的高檔，預估2027年月平均核心通膨率可能超過3%。",
+      "why_it_matters": "日本通膨率預期攀升，牽動日本央行未來貨幣政策走向及亞洲金融市場。",
+      "original_title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "published_at": "2026-11-30T03:26:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+          "published_at": "2026-11-30T03:26:34Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "行政院說明特別條例普發現金與副署爭議",
+      "summary_zh": "針對國民黨日前強行三讀通過「全民共享經濟成果及穩定民生特別條例」欲普發2萬元，行政院秘書長張淳涵在立法院受訪時說明副署及相關法案爭議。行政院對該法案的後續處置引發關注。",
+      "why_it_matters": null,
+      "original_title": "不副署藍白毀憲亂政法案 卓揆至今沒領到被凍薪水",
+      "published_at": "2026-11-30T02:46:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658021",
+          "published_at": "2026-11-30T02:46:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "學者分析2026九合一選舉民進黨版圖擴大",
+      "summary_zh": "2026年九合一地方公職人員選舉結果揭曉，全台22個縣市中，民進黨執政版圖成長至10個縣市。民進黨除守住台南市、高雄市、嘉義縣及屏東縣外，也翻轉了台中市、新竹縣、彰化縣、雲林縣等地。",
+      "why_it_matters": "九合一選舉結果使執政黨地方版圖擴大，對台灣國內政治格局及各政黨未來佈局有重大影響。",
+      "original_title": "從台中一路綠到屏東！吳嘉隆喊別只看雙北：「他」是這次選舉的大贏家",
+      "published_at": "2026-11-30T02:28:15Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657969",
+          "published_at": "2026-11-30T02:28:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林縣長與斗六市長選舉驗票 預計12月7日開始",
+      "summary_zh": "雲林縣長選舉因票數接近，國民黨候選人張嘉郡向法院聲請驗票，雲林地院於29日完成638個票匭查封。雲林地院表示，預計從12月7日起在原查封處所展開密集驗票。",
+      "why_it_matters": null,
+      "original_title": "雲林縣長、斗六市長選舉驗票 預計12/7開始",
+      "published_at": "2026-11-30T10:36:00+08:00",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261130/3280783.htm",
+          "published_at": "2026-11-30T10:36:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611300033.aspx",
+          "published_at": "2026-11-30T02:54:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658067",
+          "published_at": "2026-11-30T03:39:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "高雄戒治所傳受戒治人攀牆脫逃 5人全數遭緝獲",
+      "summary_zh": "高雄戒治所5名受戒治人因不滿強制戒治裁定，於29日晚間破壞防爆窗並以撕毀床單攀牆逃逸。其中2人翻牆時遭刀網刺傷並被警方查獲，另3人則因受困窗台由消防人員協助帶回。",
+      "why_it_matters": null,
+      "original_title": "高雄戒治所5人上演越獄記！「撕床單攀牆」全被緝獲",
+      "published_at": "2026-11-29T19:25:48Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E6%88%92%E6%B2%BB%E6%89%805%E4%BA%BA%E4%B8%8A%E6%BC%94%E8%B6%8A%E7%8D%84%E8%A8%98-%E6%92%95%E5%BA%8A%E5%96%AE%E6%94%80%E7%89%86-%E5%85%A8%E8%A2%AB%E7%B7%9D%E7%8D%B2-032548130.html",
+          "published_at": "2026-11-29T19:25:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202611300015.aspx",
+          "published_at": "2026-11-30T00:54:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658063",
+          "published_at": "2026-11-30T03:25:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林驗票出現名冊與選票遺失 游盈隆直覺應非大問題",
+      "summary_zh": "雲林地方法院進行選票查封作業時，一度發現有選舉人名冊與選票遺失，後續部分尋獲但名冊仍未找到。中選會主委游盈隆表示，選務人員可能忙中有錯，直覺認為這應該不是大問題。",
+      "why_it_matters": null,
+      "original_title": "雲林驗票一度找不到2千票 游盈隆：選務忙中有錯、直覺非大問題",
+      "published_at": "2026-11-29T13:09:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UmtTU1BDb3JYdGRGb2FLQTR1S3RCdmR5WlhpU3NYRUN5M2VQb05kZFJyTXFzQ2FyNFJ0X2FTNXZDNUxCUHAxLWJXTkFMU0F1aktSN1RNZ3JuLTNINmNz?oc=5",
+          "published_at": "2026-11-29T13:09:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-11-30/1074518",
+          "published_at": "2026-11-30T00:20:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-11-30/1074531",
+          "published_at": "2026-11-30T01:26:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261130/3280761.htm",
+          "published_at": "2026-11-30T10:13:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Enterprise Esports在VCT EMEA資格賽擊敗GIANTX",
+      "summary_zh": "Enterprise Esports在VCT EMEA資格賽中以2比1擊敗GIANTX，成功淘汰對手，並晉級下一輪賽事。",
+      "why_it_matters": null,
+      "original_title": "Enterprise Esports eliminate GIANTX 2-1, set up Mandatory decider in VCT EMEA qualifier",
+      "published_at": "2026-11-29T14:28:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWk1Q3E3aWJfZFBLbl9NMlpCTEtSaUVTakpfUU1rbGplcm11YzQ4Z3RLZnVCMkUtQTRSclZxUDQ4NlR3VGFwOFVGZkh0TU1OSV9UVXZlWld0OVFxUnJnVURFaUhUbWRtTGRvQmpYeEdkdG5ZY0FPckNaOFRWUXJ2MmVxTFI?oc=5",
+          "published_at": "2026-11-29T14:28:00Z",
+          "language": "en"
+        },
+        {
+          "name": "The Daily Scrum News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSW9SdV9iNWtsZ095NS1SY21TOGt6TUlWaUlnbXBHeVVCbERRVklROEVscS0yd0syTG5GUy1XRkhzY0hKRnlBM0ZiYllHZW5wajlEZUptaHQ4cTJ2TGdYaTZrQ04ybjZGWFBFN1kxeWdtZmdGUFdlM0RwdDdYcWNwRXAzQXNiVnNBVGRZd2s1UUtGSVZOVkg0d2ZFYUcyeE5yOFV5SW42a24zX1huVHEtWkZsMGptTC1BcUlSTUpxYldlbnRJZUln?oc=5",
+          "published_at": "2026-11-29T16:04:37Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker與楓之谷設計師合作，投入AI開發蓋T1大樓遊戲",
+      "summary_zh": "T1選手Faker與《楓之谷》設計師合作，投入AI開發並製作一款建造T1大樓的遊戲。",
+      "why_it_matters": null,
+      "original_title": "Faker聯手《楓之谷》設計師！每天研究AI 開發「蓋T1大樓」遊戲",
+      "published_at": "2026-11-30T02:16:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "NOWnews今日新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NQl95eEZkVjJGc1FNWXp1S0ZRYWUyQ3lrSTAtejNIdWN6cE9MZmpMRExkbVFJck9Oc3pYeWJqWlptdlUtOHZCNXgzbDRxSUlRLUHSAVJBVV95cUxPTUJfeXhGZFYyRnNRTVl6dUtGUWFlMkN5a0kwLXozSHVjenBPTGZqTERMZG1RSXJPTnN6WHlialpabXZVLTh2QjV4M2w0cUlJUS1B?oc=5",
+          "published_at": "2026-11-30T02:16:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "other",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "亞洲電子競技公開賽新北登場，台灣隊伍雙項奪冠",
+      "summary_zh": "亞洲電子競技公開賽在新北市登場，台灣隊伍在賽事中拿下雙項冠軍。",
+      "why_it_matters": null,
+      "original_title": "亞洲電子競技公開賽新北登場 台灣隊伍雙項奪冠",
+      "published_at": "2026-11-29T15:45:01Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "引新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVE1tTnprUC1zWTJNQThGcFcta2Y2aU9fb2pZSU1LSkVNWWFnREs3LWtMRkNOMGE2aUNxNlJ3b2VsZFlhSXdoS3dCQnZDVXA5RTAta3JaSzJGSFBWaUxIOHhSWkJuMlVINDFaY01pOVhxQUpEMzlkbE12cmVoWUl0X3lDaWFsZm1EX2xoaTJFTDk4dHhQVVFkbjJkMmZIUEVMUXltZ2I1eWtLbXZ4eVdKaFZRUExLcURYUVFSZjVTcFZtbzhVWmtLT1dPcElxWURPekV3WGtRRjB0anNMSnVkSnB2THowYWxqOXRCb0I4VU91N3dQOFhnbmx3bWZCN2VUQ2l0SFBTb0VTdHV1em1GQkZNSThoRVQwZVlHRFpka3hrb2dueTNWWjlTNTMxTnpwUnBhODk4dHFPSnZxTGs4Z1RSOA?oc=5",
+          "published_at": "2026-11-29T15:45:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL 星加坡 Major 2026 第二階段第二天：G2 與 FUT 晉級，Imperial 與 Lynn Vision 出局",
+      "summary_zh": "PGL新加坡Major 2026第二階段第二天賽事中，G2與FUT成功晉級，而Imperial與Lynn Vision則遭到淘汰。",
+      "why_it_matters": null,
+      "original_title": "PGL Major Singapore 2026 Stage 2 Day 2: G2 and FUT Advance, Imperial and Lynn Vision Out",
+      "published_at": "2026-11-29T14:28:35Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGRVWlBhMm9tTmJVSlk1cFVSUTduQmg4dUFpUW5GWFRWREg4RE1TQUdvb0t5dTl2Q3VoQ0R5TUpnN1JDQlFOaU5XZXk5ME1GblFjdWhzQU9xakxXMEtVSmdQWV8tZ29WOWF5M0dfUWszckZoWjgya051NUVYbEQ2bQ?oc=5",
+          "published_at": "2026-11-29T14:28:35Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUZTX29ad3EyUHdyS183cktONWxJNHBJVUZBbW1KZ3JydXhyQUZ1b2VjT2xTRV8tZWd5V3FKb3NobC1BUGctZjdaTHZpYkYzWXNCak1VMlpLdmpUVWZXTklrTF9KT3ZBeVRLMGlBclY2QmpXUVhjdXBVdk44d0xrTnZYR3E3bXNXalJHWEJoQ1FoWWF5Mjd3SlVDZmNmc1Bud1BEM1FpNUJnYi1QaWVJ?oc=5",
+          "published_at": "2026-11-29T15:05:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2026 LCK年度寫真展將於12月1日在Rolpark開幕",
+      "summary_zh": "2026 LCK年度寫真展將於12月1日在Rolpark開幕，展期至25日止，供大眾免費入場回顧整年賽事。",
+      "why_it_matters": null,
+      "original_title": "2026 LCK 사진전, 12월 1일 롤파크 개막…25일까지 한 해 돌아본다",
+      "published_at": "2026-11-30T00:57:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "게임인（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlak40ZHdLYlJRYWtNVG52TVdQTkdPeUJCbFZoZWk3c0pNb0lxRjBVSUctX01NeEQ1OUd4LWotR0NTWjlxbkVkUm01WHgzelUwOTlQNDlZZ1VtLW4tMFZvVFF3RmZXSzUtUEHSAW5BVV95cUxPUEpiOHBHcTViSUtnZHhVWWtKeW5PNlJzRG45LThJaWNKQ0FpMmVYaHlsckQ3c0xaZFM5VThZRzROS19vWDloU1phS1BtWktWcEpYVmdnb2k3QTRkcHRIckZNdEd5NGsxSC1UZlJVZw?oc=5",
+          "published_at": "2026-11-30T00:57:08Z",
+          "language": "ko"
+        },
+        {
+          "name": "이투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VNjZYd2F0N1lJQ01NVlRQbXJlcWF0OUFUSXh4UWdYN0JiSUZYNVhXaEpsUDFKOWxZVm1Hc3lZMkpuMTBtcnlPRll4QkZncktGbExZYQ?oc=5",
+          "published_at": "2026-11-30T01:03:00Z",
+          "language": "ko"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53297,
+    "output_tokens": 23858,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 53297,
+        "output_tokens": 23858
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
