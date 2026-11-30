@@ -110,7 +110,7 @@ class NotifySettings(_Strict):
     site_url: str  # 網站網址，訊息裡的連結用，結尾要有 /
     line_token_env: str = "LINE_CHANNEL_ACCESS_TOKEN"
     line_to_env: str = "LINE_USER_ID"
-    max_headlines: int = 5  # 訊息裡列幾則焦點標題
+    max_headlines: int = 5  # 卡片裡列幾則焦點標題
 
 
 class Settings(_Strict):

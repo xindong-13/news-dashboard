@@ -105,7 +105,7 @@ GitHub 的排程實測會晚 6～10 小時，所以準時出刊要再做「3-2. 
 
 ## 3-1. 出刊推播到 LINE（選用）
 
-每次出刊、網站部署完後，用 LINE 傳「導讀＋網站連結」給自己。用的是 LINE 官方帳號的 Messaging API，免費方案每月 200 則，一天兩刊約 62 則，夠用。（LINE Notify 已在 2025 年停止服務，不能用了。）
+每次出刊、網站部署完後，用 LINE 傳一張焦點卡片給自己（點標題直接跳到網站上那一則）。用的是 LINE 官方帳號的 Messaging API，免費方案每月 200 則，一天兩刊約 62 則，夠用。（LINE Notify 已在 2025 年停止服務，不能用了。）
 
 1. 到 [LINE Official Account Manager](https://manager.line.biz/) 用自己的 LINE 登入，建立一個官方帳號（名稱隨意，例如「每日新聞」），方案選免費的。
 2. 在官方帳號的「設定 → Messaging API」按「啟用 Messaging API」，提供者（Provider）名稱隨便取。

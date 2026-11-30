@@ -24,7 +24,8 @@ const label = (name: string) => name.replace(/https?:\/\/(?:www\.)?([^/\s（]+)\
 const names = [...new Set(e.sources.map((s) => label(s.name)))];
 ---
 
-<article class:list={["card", { focus }]} data-imp={e.importance} data-eid={e.id}>
+{/* id 給 LINE 推播的連結用（pipeline/notify.py 的 event_url）：點標題直接跳到這一則 */}
+<article id={`e-${e.id}`} class:list={["card", { focus }]} data-imp={e.importance} data-eid={e.id}>
   <div class="card-top">
     {focus && <span class="focus-label">焦點</span>}
     {league && <span class="tag league">{league}</span>}

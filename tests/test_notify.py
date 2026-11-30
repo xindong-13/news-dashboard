@@ -36,18 +36,50 @@ def _edition(eid: str, briefing=(), headlines=()) -> Edition:
     )
 
 
-def test_message_uses_briefing_and_link():
-    text = build_message(_edition("2026-11-22-night", briefing=["第一點", "第二點"]), SETTINGS)
-    assert text.splitlines()[0] == "📰 11/22（日）晚報・3 則"
-    assert "・第一點" in text and "・第二點" in text
-    assert text.endswith("https://example.github.io/news/2026-11-22-night.html")
+def _texts(node) -> list[str]:
+    """把卡片裡所有文字依序收集起來。"""
+    if isinstance(node, dict):
+        out = [node["text"]] if node.get("type") == "text" else []
+        for v in node.values():
+            out += _texts(v)
+        return out
+    if isinstance(node, list):
+        return [t for v in node for t in _texts(v)]
+    return []
 
 
-def test_message_falls_back_to_headlines_without_briefing():
-    text = build_message(_edition("2026-11-23-noon", headlines=["evt_002", "evt_001"]), SETTINGS)
-    assert "11/23（一）午報" in text
-    assert text.index("標題2") < text.index("標題1")
-    assert "標題3" not in text
+def _uris(node) -> list[str]:
+    if isinstance(node, dict):
+        out = [node["uri"]] if "uri" in node else []
+        for v in node.values():
+            out += _uris(v)
+        return out
+    if isinstance(node, list):
+        return [u for v in node for u in _uris(v)]
+    return []
+
+
+def test_card_lists_headlines_with_deep_links_not_briefing():
+    ed = _edition("2026-11-22-night", briefing=["導讀不該出現"], headlines=["evt_002", "evt_001"])
+    msg = build_message(ed, SETTINGS)
+    assert msg["type"] == "flex"
+    texts = _texts(msg["contents"])
+    assert "📰 11/22（日）晚報" in texts
+    assert "3 則・約 1 分鐘看完" in texts
+    assert texts.index("標題2") < texts.index("標題1")
+    assert not any("導讀不該出現" in t for t in texts)
+    assert any("其他 1 則：台灣 1" in t for t in texts)  # 沒列出來的那則
+    base = "https://example.github.io/news/2026-11-22-night.html"
+    assert _uris(msg["contents"]) == [f"{base}#e-evt_002", f"{base}#e-evt_001", base]
+    assert msg["altText"] == "📰 11/22（日）晚報｜標題2／標題1"
+
+
+def test_card_without_headlines_uses_most_important():
+    ed = _edition("2026-11-23-noon")
+    ed.events[2].importance = 5
+    msg = build_message(ed, NotifySettings(site_url="https://x/", max_headlines=1))
+    assert msg["altText"] == "📰 11/23（一）午報｜標題3"
+    assert _uris(msg["contents"])[0] == "https://x/2026-11-23-noon.html#e-evt_003"
 
 
 def test_latest_edition_night_after_noon(tmp_path):
@@ -67,10 +99,10 @@ def test_send_line_request_and_errors():
         return httpx.Response(200, json={})
 
     with httpx.Client(transport=httpx.MockTransport(handler)) as c:
-        send_line("你好", "tok", "U123", client=c)
+        send_line({"type": "text", "text": "你好"}, "tok", "U123", client=c)
     assert seen["auth"] == "Bearer tok"
     assert seen["body"] == {"to": "U123", "messages": [{"type": "text", "text": "你好"}]}
 
     with httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(401))) as c:
         with pytest.raises(RuntimeError, match="401"):
-            send_line("你好", "bad", "U123", client=c)
+            send_line({"type": "text", "text": "你好"}, "bad", "U123", client=c)

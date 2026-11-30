@@ -693,6 +693,26 @@ a:hover {
   opacity: 0.55;
 }
 
+/* 從 LINE 推播點進來的那一則：閃一下外框 */
+.card:target {
+  animation: target-flash 2.4s ease-out;
+}
+
+@keyframes target-flash {
+  0%,
+  40% {
+    box-shadow: 0 0 0 2px var(--c), var(--shadow);
+  }
+  100% {
+    box-shadow: var(--shadow);
+  }
+}
+
+/* 跳轉列的數字：還沒讀的則數，讀完變勾勾 */
+.jump-link .count.done {
+  color: var(--ok);
+}
+
 .card.is-read::before {
   background: var(--text-3);
 }
