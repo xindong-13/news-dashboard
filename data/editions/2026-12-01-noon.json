@@ -1,0 +1,826 @@
+{
+  "edition_id": "2026-12-01-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-01T11:50:26.783325+08:00",
+  "window": {
+    "from": "2026-11-30T20:50:28.941793+08:00",
+    "to": "2026-12-01T11:50:26.783325+08:00"
+  },
+  "briefing": [
+    "受Alphabet與Anthropic股價勁揚激勵，台股盤中大漲逾900點並收復42000點大關。",
+    "新北市新莊區一處新建案工地發生磚牆倒塌意外，造成3名施工人員送醫後傷重不治。",
+    "北韓領導人金正恩應中國國家主席習近平之邀前往北京進行首次全規格國事訪問。",
+    "G2 Esports在PGL新加坡Major第二階段中取得三連勝晉級第三階段。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_004",
+    "evt_003",
+    "evt_011",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 41790.16,
+      "change": 670.61,
+      "change_pct": 1.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T03:52:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2305.0,
+      "change": 25.0,
+      "change_pct": 1.1,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T03:52:12Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50823.73,
+      "change": 48.79,
+      "change_pct": 0.1,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:04:21Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24479.208,
+      "change": 349.71,
+      "change_pct": 1.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9438.709,
+      "change": 252.0,
+      "change_pct": 2.74,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.925,
+      "change": -0.021,
+      "change_pct": -0.064,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-01T03:51:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.972,
+      "change": 0.035987,
+      "change_pct": 0.7291,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-01T03:51:08Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3630.79,
+      "change": 4.65,
+      "change_pct": 0.13,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T03:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 60505.05,
+      "change": 0.6,
+      "change_pct": 0.001,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-01T03:52:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "AI信心重振，台股反彈大漲逾900點收復42000點",
+      "summary_zh": "受 Alphabet 與 Anthropic 股價勁揚激勵，AI 市場信心重振，台股盤中大漲逾 900點並收復 42000 點大關。至 10 時 30 分，集中市場指數上漲 864.31 點，成交值約新台幣 5251 億元。",
+      "why_it_matters": "顯示台股受美股科技股帶動出現強彈，對整體台股指數與成交動能有顯著支撐。",
+      "original_title": "AI信心重振 台股續漲逾900點收復42000點",
+      "published_at": "2026-12-01T02:04:19Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6676636",
+          "published_at": "2026-12-01T02:04:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010046.aspx",
+          "published_at": "2026-12-01T02:41:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9912484",
+          "published_at": "2026-12-01T02:54:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "陳玉珍選後赴北京見宋濤 卓榮泰指事前未說明",
+      "summary_zh": "剛當選金門縣長的國民黨立委陳玉珍隨團赴北京會見國台辦主任宋濤，爭取開放陸客赴金門旅遊與特產銷中。行政院長卓榮泰對此表示事前未獲說明，並認為選後應以地方謝票行程為重。",
+      "why_it_matters": "反映地方選舉剛結束後，當選人赴中交流的時機與程序引發朝野關注與政壇討論。",
+      "original_title": "陳玉珍選後赴北京見宋濤 卓榮泰：事前沒有經過任何的說明",
+      "published_at": "2026-11-30T19:32:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%99%B3%E7%8E%89%E7%8F%8D%E9%81%B8%E5%BE%8C%E8%B5%B4%E5%8C%97%E4%BA%AC%E8%A6%8B%E5%AE%8B%E6%BF%A4-%E5%8D%93%E6%A6%AE%E6%B3%B0-%E4%BA%8B%E5%89%8D%E6%B2%92%E6%9C%89%E7%B6%93%E9%81%8E%E4%BB%BB%E4%BD%95%E7%9A%84%E8%AA%AA%E6%98%8E-033200433.html",
+          "published_at": "2026-11-30T19:32:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-01/1074694",
+          "published_at": "2026-12-01T01:15:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659020",
+          "published_at": "2026-12-01T01:33:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261201/3281352.htm",
+          "published_at": "2026-12-01T10:52:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視",
+      "summary_zh": "立法院日前三讀通過普發現金 2 萬元特別條例，行政院須在 12 月 5 日前決定是否提覆議或不副署。行政院長卓榮泰表示，必須在不舉債、不排擠政務正常運作、合法合憲等 3 條件同時存在下，審慎檢視 4700 億元經費來源。",
+      "why_it_matters": "牽動 4700 億元特別預算與普發 2 萬元政策是否能順利執行，影響政府財政與後續政局。",
+      "original_title": "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視",
+      "published_at": "2026-12-01T01:22:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-01/1074696",
+          "published_at": "2026-12-01T01:22:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010031.aspx",
+          "published_at": "2026-12-01T01:56:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659062",
+          "published_at": "2026-12-01T02:14:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5melQ3QnNWbjFicExNWFVvaTBuNUstdFJ4ZkRoMWV1WHVsenE1VkFQeWZob0VMYk1QWEMxTU1oNUN2MjczZ3dPejlXOHZnYmxSa3NMY2RSNzFKRUwyZXRZVDh4dlRsR1U0MlHSAW9BVV95cUxQT3l3TUh3TUkxTGtjWFduY0UwV3hBODZPZmxjTTRzOXI4ZlNSM3kydWRSSmVSNXdvUElKd1J2OGQxblliNDlFM0hXa3ZVdXVwV2ZBalFJcTZUbHI2eWo5NU5XUTh5S1VuU0tySnlPdlU?oc=5",
+          "published_at": "2026-12-01T02:14:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261201/3281340.htm",
+          "published_at": "2026-12-01T10:44:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "新莊工地磚牆倒塌釀3死 勞檢處勒令停工",
+      "summary_zh": "新北市新莊區一處新建案工地發生磚牆倒塌意外，造成 3 名施工人員遭活埋送醫後傷重不治。新北市勞檢處已勒令現場停工，業者須提交復工計畫書審核通過後才能復工，並將檢視肇事廠商其他建案。",
+      "why_it_matters": "工安事故造成 3 人死亡，促使地方政府全面檢視肇事廠商建案與落實停工管制。",
+      "original_title": "新莊工地磚牆倒塌釀3死 勞檢處：檢視肇事廠商其他建案",
+      "published_at": "2026-11-30T19:04:47Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E8%8E%8A%E5%BB%BA%E6%A1%88%E8%AD%A6%E5%81%B5%E8%A8%8A%E7%87%9F%E9%80%A0%E5%95%86%E9%9A%86%E8%B1%AA-%E9%80%A3%E7%BA%8C%E5%A3%81%E4%B8%8B%E5%8C%85-%E8%BE%AF%E5%B7%B2%E9%80%B2%E8%A1%8C%E5%8D%B1%E8%A1%8C%E9%98%B2%E8%AD%B7-030447410.html",
+          "published_at": "2026-11-30T19:04:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E8%8E%8A%E5%BB%BA%E6%A1%88%E7%A3%9A%E7%89%86%E7%AA%81%E5%80%92%E5%A1%8C-2%E5%B7%A5%E4%BA%BAohca-1%E4%BA%BA%E4%BB%8D%E5%8F%97%E5%9B%B0-085545201.html",
+          "published_at": "2026-11-30T19:21:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E8%8E%8A%E5%B7%A5%E5%9C%B0%E7%A3%9A%E7%89%86%E5%80%92%E5%A1%8C%E9%87%803%E6%AD%BB-%E5%8B%9E%E6%AA%A2%E8%99%95-%E6%AA%A2%E8%A6%96%E8%82%87%E4%BA%8B%E5%BB%A0%E5%95%86%E5%85%B6%E4%BB%96%E5%BB%BA%E6%A1%88-033255750.html",
+          "published_at": "2026-11-30T19:32:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/paper/1780545",
+          "published_at": "2026-11-30T21:30:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5659085",
+          "published_at": "2026-12-01T03:04:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5659157",
+          "published_at": "2026-12-01T03:32:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "法人指台股恐慌賣壓化解，本週聚焦黃仁勳國會質詢",
+      "summary_zh": "台股日前收復 4 萬點大關及年線，法人認為恐慌性賣壓已化解。市場本週緊盯輝達執行長黃仁勳面對美國國會質詢的結果，這將牽動台灣 AI 供應鏈後市。",
+      "why_it_matters": "黃仁勳面臨的國會質詢結果將直接牽動台灣 AI 供應鏈與台股後市走向。",
+      "original_title": "法人看台股恐慌賣壓化解 後市緊盯黃仁勳國會質詢",
+      "published_at": "2026-11-30T23:54:18Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010011.aspx",
+          "published_at": "2026-11-30T23:54:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010023.aspx",
+          "published_at": "2026-12-01T01:18:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "AI類股反彈回升，美股四大指數收高",
+      "summary_zh": "美國科技巨擘 Alphabet 股價大幅攀升，延續 AI 類股日前遭拋售後的復甦動能，帶動華爾街股市 4 大指數收盤走高。",
+      "why_it_matters": "美股四大指數走高有助於緩解全球科技股與 AI 族群的修正壓力。",
+      "original_title": "AI類股反彈回升 美國股市收漲",
+      "published_at": "2026-11-30T22:27:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010008.aspx",
+          "published_at": "2026-11-30T22:27:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "涉利比亞獻金案 法國巴黎上訴法院判處薩科齊五年監禁",
+      "summary_zh": "法國前總統薩科齊被控涉嫌利比亞獻金案，巴黎上訴法院判處其五年監禁，認定其犯下共謀罪並削弱了法國政體。薩科齊已當即向最高法院提起上訴。",
+      "why_it_matters": null,
+      "original_title": "巴黎上訴法院判處薩科齊五年監禁 前總統上訴最高法",
+      "published_at": "2026-11-30T22:52:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261130-%E5%B7%B4%E9%BB%8E%E4%B8%8A%E8%A8%B4%E6%B3%95%E9%99%A2%E5%88%A4%E8%99%95%E8%96%A9%E7%A7%91%E9%BD%8A%E4%BA%94%E5%B9%B4%E7%9B%A3%E7%A6%81-%E5%89%8D%E7%B8%BD%E7%B5%B1%E4%B8%8A%E8%A8%B4%E6%9C%80%E9%AB%98%E6%B3%95",
+          "published_at": "2026-11-30T22:52:33Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "上海市委書記陳吉寧落馬 胡春華撰文向習近平表忠",
+      "summary_zh": "中共政治局委員、上海市委書記陳吉寧落馬幾天後，全國政協副主席胡春華撰文向習近平表忠，強調始終忠誠核心與擁戴核心。外界對此有自保或寒蟬效應等不同分析。",
+      "why_it_matters": null,
+      "original_title": "陳吉寧驟然落馬 胡春華為何急於表忠",
+      "published_at": "2026-11-30T22:41:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261130-%E9%99%B3%E5%90%89%E5%AF%A7%E9%A9%9F%E7%84%B6%E8%90%BD%E9%A6%AC-%E8%83%A1%E6%98%A5%E8%8F%AF%E7%82%BA%E4%BD%95%E6%80%A5%E6%96%BC%E8%A1%A8%E5%BF%A0",
+          "published_at": "2026-11-30T22:41:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達執行長黃仁勳赴國會質詢前夕 調查安排突現變數",
+      "summary_zh": "輝達執行長黃仁勳本週赴國會接受質詢前夕，調查安排出現變數。眾議院情報委員會將不再參與原定的閉門訪談，使兩黨特定議員無法直接參與這場質詢。",
+      "why_it_matters": "美國國會質詢範圍與參與委員會的調整，影響外界對輝達相關調查的監督進度。",
+      "original_title": "民主黨準備國會拷問黃仁勳 共和黨突縮小質詢範圍 情報委員會遭排除",
+      "published_at": "2026-11-30T21:53:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261130-%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%BA%96%E5%82%99%E5%9C%8B%E6%9C%83%E6%8B%B7%E5%95%8F%E9%BB%83%E4%BB%81%E5%8B%B3-%E5%85%B1%E5%92%8C%E9%BB%A8%E7%AA%81%E7%B8%AE%E5%B0%8F%E8%B3%AA%E8%A9%A2%E7%AF%84%E5%9C%8D-%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E9%81%AD%E6%8E%92%E9%99%A4",
+          "published_at": "2026-11-30T21:53:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國管制人形與帶腿機器人出口 強化科技戰略佈局",
+      "summary_zh": "中國宣布將對具潛在軍事用途的人形及其他帶腿式機器人出口實施管制，新規預計於年底正式生效。此舉顯示北京正尋求建立對關鍵尖端科技的掌控優勢。",
+      "why_it_matters": "中國對具軍事潛力機器人實施出口管制，將影響全球相關科技供應鏈與戰略佈局。",
+      "original_title": "中國管制人形、帶腿機器人出口 強化科技戰略布局",
+      "published_at": "2026-12-01T01:27:48Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010024.aspx",
+          "published_at": "2026-12-01T01:27:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "北韓領導人金正恩乘專列抵達中國 展開國事訪問會晤習近平",
+      "summary_zh": "北韓領導人金正恩應中國國家主席習近平之邀前往北京進行首次全規格國事訪問，專屬列車已於 1 日凌晨自北韓進入中國。雙方將就中朝關係及共同關心的問題交換意見。",
+      "why_it_matters": "金正恩密集訪問中國並會晤習近平，牽動東北亞地緣政治與區域外交情勢。",
+      "original_title": "金正恩列車據傳已進入中國 首次國是訪問將會習近平",
+      "published_at": "2026-11-30T16:29:44Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E8%A7%A3%E8%AA%AA/20261130-%E7%89%B9%E6%9C%97%E6%99%AE%E6%AC%B2%E6%B7%B1%E5%9C%B3%E6%9C%83%E6%99%A4%E9%87%91%E6%AD%A3%E6%81%A9%E8%90%BD%E7%A9%BA%E4%B8%8D%E8%B6%B3%E5%85%A9%E5%91%A8%EF%BC%8C%E9%87%91%E6%AD%A3%E6%81%A9%E8%B5%B4%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F",
+          "published_at": "2026-11-30T16:29:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010013.aspx",
+          "published_at": "2026-12-01T00:29:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "published_at": "2026-12-01T01:47:24Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "G2 在 PGL 新加坡 Major 以三連勝晉級第三階段",
+      "summary_zh": "G2 Esports 在 PGL 新加坡 Major 的第二階段中取得三連勝且未失一本地晉級第三階段，其中隊員 NertZ 共拿下 38 次擊殺。",
+      "why_it_matters": null,
+      "original_title": "G2 lock Stage 3 at PGL Major Singapore with a 3-0 sweep led by NertZ’s 38 kills",
+      "published_at": "2026-11-30T13:16:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xVF9jUmo3X0s5YkV4ejZQYk9CSE9jQVk2MGVJMjVSc0txa3htLUVHOXVZcXg2YTJ0Q1NPanBUM0pOQV9FVUpzSUNULXJPOWhFc3NVUzZBNWtmZXhaWU94Wm9uTS1NR1lSM3JndUZoNDN6ZG5XejAyWWFNc2g?oc=5",
+          "published_at": "2026-11-30T13:16:33Z",
+          "language": "en"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/counter-strike-2/g2-pgl-major-singapore-stage-2/",
+          "published_at": "2026-11-30T13:16:33Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達計畫在以色列大規模建置AI設施，將配置逾20萬顆GPU",
+      "summary_zh": "人工智慧晶片大廠輝達表示，正與合作夥伴在以色列大規模興建AI基礎設施。這些設施將配置超過20萬顆輝達圖形處理器，預計在2030年前陸續投入營運。",
+      "why_it_matters": "輝達在以色列大規模建置配置超過20萬顆GPU的AI設施，顯示全球AI基礎設施擴張速度持續加快，對相關硬體供應鏈具長期影響。",
+      "original_title": "輝達大規模布局以色列AI設施 計劃配置逾20萬顆GPU",
+      "published_at": "2026-11-30T20:37:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010004.aspx",
+          "published_at": "2026-11-30T20:37:57Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "歲末景氣凍！全台無薪假人數增至2620人，製造業最慘",
+      "summary_zh": "全台無薪假人數新增452人，達到2,620人，通報企業共186家，多數為50人以下中小企業。其中以製造業最為嚴重，佔比超過九成，台中市與桃園市居全台前兩名。",
+      "why_it_matters": "歲末製造業無薪假人數顯著增加，顯示部分中小企業面臨營運壓力，勞動部已啟動安定就業措施提供薪資補貼與訓練津貼。",
+      "original_title": "歲末景氣凍！無薪假人數新增452人衝上2620人 台中741人居全台之冠",
+      "published_at": "2026-12-01T03:36:26Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6676776",
+          "published_at": "2026-12-01T03:36:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "2026 世界賽 Bilibili Gaming 賽事回顧：實至名歸登頂巔峰",
+      "summary_zh": "2026世界賽Bilibili Gaming進行賽事回顧，實至名歸登頂巔峰。",
+      "why_it_matters": "紀錄Bilibili Gaming在2026世界賽奪冠的表現，對電競賽事與戰隊發展具有重要指標意義。",
+      "original_title": "Worlds 2026 Bilibili Gaming Review: Deservedly Ascending to the Top of the Mountain",
+      "published_at": "2026-11-30T19:11:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcnN3R2ZJT0Q1dHhJbVROTkNDQ24zbEtPUENyRFNhdEtjU2JSamtobS1EYloxZWIwbjd1ZDBCd3NEUEEySTBCYWFVVngzOFlBbjc3dlpVQlN4WVNrcW9ZUmllVVdNakJwWkFmckdTNy1jcFVpVTJXMEFUSWdBcC00eDJ1WGpoSGU5cXFGcVF2RzNjN2U3QlVtMnlGanp2ckg1VWZOMVdaTThpZnRxR2VmUTVWSUJ1Q2EySmhXZ29hTjE0bGdybDZ4Q2p4V0xPaENkb19JMEdBTFlXdVhRaDM2N1Nyanlmb1hkb1k1Z3dR?oc=5",
+          "published_at": "2026-11-30T19:11:23Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "2026 世界賽 T1 回顧：不敵 LPL 導致王朝神話破滅",
+      "summary_zh": "2026世界賽T1進行回顧，不敵LPL導致王朝神話破滅。",
+      "why_it_matters": "T1於2026世界賽失利象徵其過往的王朝神話破滅，反映出LPL與LCK兩大賽區的競爭版圖變化。",
+      "original_title": "Worlds 2026 T1 Review: Invincibility Against LPL Broken Sees Their Dynasty Crumble",
+      "published_at": "2026-11-30T17:15:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnVPejNYU2lsQ2Y0ekJWQ1Y0Z0ZzRVpSMnZYMzZYbnVoWVBDeV93bGo5d3pWWVlGcVZUUWhJWm54SHZVU1FST1RHSW1JVWpGLThLT0tabG1HTjl6Zkd3cG1QYzBPWHRqN0FjejdOcnBpdUZnS1dTUldvWkI2VE9vX0FOeDVROG9MdjlINVJLczhvN1pDSWFLTkppcnFCZ29RaXFwcm56VUpZM1FvY0I0R2RGRV90ZTEwQ0FpbkVVT3Y5WkNIUWs2NW1kOGh1c29OSXhDX3V4S0hqUHM0MDI5dlV0ZUs1Y05mVVdyVQ?oc=5",
+          "published_at": "2026-11-30T17:15:06Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "選後是否啟動內閣改組？卓榮泰：目前並無深入討論",
+      "summary_zh": "九合一選舉落幕後各界關注行政院是否改組，行政院長卓榮泰表示，依憲法規定任命院長及閣員屬於總統職權，目前並無任何深入討論。但他強調，未來將回應社會期待，並重視內閣與國會穩定及中央地方合作。",
+      "why_it_matters": null,
+      "original_title": "選後是否啟動內閣改組？卓榮泰：目前並無深入討論",
+      "published_at": "2026-11-30T19:21:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E4%B9%9D%E5%90%88-%E9%81%B8%E5%BE%8C%E6%98%AF%E5%90%A6%E5%95%9F%E5%8B%95%E5%85%A7%E9%96%A3%E6%94%B9%E7%B5%84-%E5%8D%93%E6%A6%AE%E6%B3%B0-%E7%9B%AE%E5%89%8D%E6%B2%92%E6%9C%89%E4%BB%BB%E4%BD%95%E6%B7%B1%E5%85%A5%E7%9A%84%E8%A8%8E%E8%AB%96-032100063.html",
+          "published_at": "2026-11-30T19:21:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010026.aspx",
+          "published_at": "2026-12-01T01:43:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659042",
+          "published_at": "2026-12-01T01:57:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659126",
+          "published_at": "2026-12-01T02:57:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳藍委醞釀倒鄭麗文 許宇甄呼籲黨內深自檢討",
+      "summary_zh": "國民黨在九合一選舉敗選後，傳出近30位藍委醞釀倒鄭並拱盧秀燕接掌黨中央。國民黨立委許宇甄表示未聽聞串聯傳言，但呼籲黨內深自檢討並認為黨中央應負起責任。",
+      "why_it_matters": null,
+      "original_title": "傳30藍委醞釀「倒鄭拱盧」 許宇甄：別再顧影自憐、應深自檢討",
+      "published_at": "2026-11-30T19:21:48Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%82%B330%E8%97%8D%E5%A7%94%E9%86%9E%E9%87%80-%E5%80%92%E9%84%AD%E6%8B%B1%E7%9B%A7-%E8%A8%B1%E5%AE%87%E7%94%84-%E5%88%A5%E5%86%8D%E9%A1%A7%E5%BD%B1%E8%87%AA%E6%86%90-%E6%87%89%E6%B7%B1%E8%87%AA%E6%AA%A2%E8%A8%8E-032148105.html",
+          "published_at": "2026-11-30T19:21:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%97%8D%E5%A7%94%E4%B8%B2%E8%81%AF-%E5%80%92%E9%84%AD%E9%BA%97%E6%96%87-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%9C%98-%E7%9B%AE%E5%89%8D%E6%B2%92%E7%9C%8B%E5%88%B0-%E4%BD%86%E5%A4%A7%E5%AE%B6%E6%93%94%E5%BF%83%E9%BB%A8%E4%B8%AD%E5%A4%AE%E6%B2%92%E8%B2%A0%E8%B2%AC-032500364.html",
+          "published_at": "2026-11-30T19:25:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261201/3281362.htm",
+          "published_at": "2026-12-01T11:06:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659166",
+          "published_at": "2026-12-01T03:21:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FalleN 確認將在 2027 年繼續參賽 CS2",
+      "summary_zh": "FalleN 確認將在 2027 年繼續參賽 CS2。",
+      "why_it_matters": null,
+      "original_title": "FalleN confirms he will continue playing CS2 in 2027",
+      "published_at": "2026-11-30T23:22:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclBBOUpPY212bWR1ZEc2c1l4RTcxUHBqN2V6NDA1WW53UWtTS1pHODZlbmd5aHN0UnRrR2Y3UkE2MDRlQmQxeGx0Um13QzhCVTNVeGxTYU05VDFGZGt1LVlEYkZoM1N3WU1nUG00NXlHcHlLX2NPWlNpbWxEVUtVWA?oc=5",
+          "published_at": "2026-11-30T23:22:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT EMEA 資格賽：歐洲最後八強爭奪兩個名額",
+      "summary_zh": "VCT EMEA 資格賽由歐洲最後八強爭奪兩個名額。",
+      "why_it_matters": null,
+      "original_title": "VCT EMEA Qualifiers: Europe's Final Eight Fighting For Two Spots",
+      "published_at": "2026-11-30T21:19:31Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CZmRpRS1zWFlGZDRsZjM2cFJaWk16dFE3bWdodXdxLUt2ZkN5SjN6R2l1QzZEa09uNFY2Vm5lR1JORXBFSkt2d1VSdm9wRFpENzBRbVpBbDJGQmctcFRadkVvdUh2ZXhLdkQzdmFVRmNaUFdRd2dmdzdGVENPSjA?oc=5",
+          "published_at": "2026-11-30T21:19:31Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 48949,
+    "output_tokens": 23797,
+    "calls": 12,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 12,
+        "input_tokens": 48949,
+        "output_tokens": 23797
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_lol_tw",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=(LCK%20OR%20LPL%20OR%20%E8%8B%B1%E9%9B%84%E8%81%AF%E7%9B%9F)%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
