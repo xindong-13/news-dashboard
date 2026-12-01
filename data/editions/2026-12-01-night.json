@@ -1,0 +1,789 @@
+{
+  "edition_id": "2026-12-01-night",
+  "edition_type": "night",
+  "published_at": "2026-12-01T20:50:26.746977+08:00",
+  "window": {
+    "from": "2026-12-01T11:50:26.783325+08:00",
+    "to": "2026-12-01T20:50:26.746977+08:00"
+  },
+  "briefing": [
+    "輝達宣布與台積電和美光等夥伴擴大美國AI製造，預估可創造30萬個就業機會。",
+    "國民黨提出的廢除非核家園公投獲得通過，行政院長卓榮泰表示將依程序提出因應作為。",
+    "金管會將預告TISA修法推動第2階段租稅優惠，目標於2027年上路並提供每人每年最高2.4萬元減稅。",
+    "英國人權律師指出台灣加入國際刑警組織對跨境執法有效合作至關重要，但台灣再度遭到排除。",
+    "北韓領導人金正恩抵達北京與中國國家主席習近平進行國事訪問與雙邊會談。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_006",
+    "evt_008",
+    "evt_009"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 41540.04,
+      "change": 420.49,
+      "change_pct": 1.02,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2280.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50823.73,
+      "change": 48.79,
+      "change_pct": 0.1,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:04:21Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24479.208,
+      "change": 349.71,
+      "change_pct": 1.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9438.709,
+      "change": 252.0,
+      "change_pct": 2.74,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-30T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.943,
+      "change": -0.003,
+      "change_pct": -0.009,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-01T08:00:37Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.004,
+      "change": 0.067987,
+      "change_pct": 1.3774,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-01T12:51:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3667.4785,
+      "change": 41.34,
+      "change_pct": 1.14,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T12:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 61311.62,
+      "change": 1479.49,
+      "change_pct": 2.473,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-01T12:52:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "輝達攜手台積電、鴻海與美光擴大美國AI製造 估創30萬工作機會",
+      "summary_zh": "人工智慧晶片龍頭輝達宣布，正與台積電、美光和緯創等供應鏈夥伴合作，擴大在美國的運算系統和零組件生產規模。這項計畫估計可望創造30萬個製造業就業機會。",
+      "why_it_matters": "此舉將擴大台積電等台灣供應鏈廠商在美國的生產佈局，對台灣半導體產業的海外產能與人力配置具有重大影響。",
+      "original_title": "輝達攜台積電、鴻海與美光擴大美AI製造 估創30萬就業機會",
+      "published_at": "2026-12-01T11:53:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010315.aspx",
+          "published_at": "2026-12-01T11:53:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9913906",
+          "published_at": "2026-12-01T12:00:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "TISA租稅優惠修法拚2027年上路 每人每年最高減稅2.4萬元",
+      "summary_zh": "金管會表示本週將預告證券投資信託及顧問法修法，推動TISA第2階段租稅優惠。目標於2027年1月1日上路，民眾自該日至2046年底開立2專戶者，每年可自綜合所得總額中最高減除2.4萬元。",
+      "why_it_matters": "這項租稅優惠將直接影響民眾的投資理財規劃與節稅空間，並牽動台股長期資金的動能。",
+      "original_title": "TISA租稅優惠修法拚2027年上路 所得總額最高減2.4萬",
+      "published_at": "2026-12-01T11:25:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010304.aspx",
+          "published_at": "2026-12-01T11:25:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9913855",
+          "published_at": "2026-12-01T11:36:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677350",
+          "published_at": "2026-12-01T12:15:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "外媒：新加坡公司Megaspeed涉133億美元輝達AI硬體合約",
+      "summary_zh": "路透社檢視內部文件發現，新加坡公司Megaspeed紀錄的輝達AI硬體合約總額達133億美元，交易多與阿里巴巴子公司有關。這些涉及Blackwell系統等硬體均屬美國對中出口管制範圍，兩家公司目前已被列入黑名單。",
+      "why_it_matters": "這反映出美國對中出口管制下的灰色地帶與查核漏洞，可能促使美國進一步收緊對AI硬體跨境流向的審查。",
+      "original_title": "路透：Megaspeed涉133億美元輝達AI硬體合約",
+      "published_at": "2026-12-01T09:11:42Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677016",
+          "published_at": "2026-12-01T09:11:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612010294.aspx",
+          "published_at": "2026-12-01T10:52:37Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月六都建物買賣移轉月減8.8% 房仲指央行決策牽動後市",
+      "summary_zh": "11月六都建物買賣移轉棟數合計為1萬6027棟，月減8.8%，六都全面下滑。房仲業者指出，11月股災對買氣的衝擊預計在12月顯現，而央行12月理監事會的決策將是牽動後市的關鍵。",
+      "why_it_matters": "數據顯示房市交易動能降溫，央行後續的利率與信用管制決策將直接牽動台灣房地產市場的走勢。",
+      "original_title": "11月六都買賣移轉月減8.8% 房仲：央行年底決策牽動後市",
+      "published_at": "2026-12-01T11:27:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677312",
+          "published_at": "2026-12-01T11:27:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612010314.aspx",
+          "published_at": "2026-12-01T11:52:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9913905",
+          "published_at": "2026-12-01T12:00:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "綜所稅免稅額與基本生活費調升 財政部估整體減稅利益233億元",
+      "summary_zh": "財政部公告今年度每人基本生活費調升7000元，加上免稅額與標準扣除額等已依消費者物價指數調升，整體減稅利益達233億元。全體申報戶705萬戶在明年報稅時皆可受惠。",
+      "why_it_matters": "這項調整將直接降低全台民眾的整體稅負負擔，影響範圍涵蓋所有綜合所得稅申報戶。",
+      "original_title": "綜所稅免稅額、基本生活費等調升 財部：減稅利益233億",
+      "published_at": "2026-12-01T11:18:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612010302.aspx",
+          "published_at": "2026-12-01T11:18:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9913842",
+          "published_at": "2026-12-01T11:31:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "英國人權律師：台灣加入國際刑警組織對執法合作至關重要",
+      "summary_zh": "第94屆國際刑警組織大會在香港舉行，台灣再度遭到排除。英國人權律師奇斯表示，台灣以會員身分加入INTERPOL，對跨境執法有效合作至關重要。",
+      "why_it_matters": "突顯台灣在國際打擊跨國犯罪上面臨的政治阻礙，以及國際法律界對台灣參與全球防衛合作的呼聲。",
+      "original_title": "英國人權律師：台灣入會INTERPOL對執法合作至關重要",
+      "published_at": "2026-12-01T11:17:52Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010301.aspx",
+          "published_at": "2026-12-01T11:17:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9913840",
+          "published_at": "2026-12-01T11:30:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列極端分子縱火焚燒約旦河西岸教堂引發眾怒",
+      "summary_zh": "以色列極端分子在約旦河西岸縱火焚燒教堂，造成兩座教堂受損，其中一座受損嚴重，攻擊者並在現場留下「聖戰」塗鴉。這起事件已引發外界眾怒。",
+      "why_it_matters": null,
+      "original_title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "published_at": "2026-12-01T11:36:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T11:36:02Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩國事訪問中國並與習近平會談",
+      "summary_zh": "北韓領導人金正恩抵達北京，與中國國家主席習近平進行國事訪問與雙邊會談。分析指出，這是四十多年來北韓領導人首次對中國進行國事訪問，意在向華盛頓展示中國的支持。",
+      "why_it_matters": "此舉牽動美中台及北韓半島的區域地緣政治局勢，影響各方在區域安全與外交上的互動。",
+      "original_title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+      "published_at": "2026-12-01T08:34:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E4%BA%AC%EF%BC%8C%E5%88%86%E6%9E%90%E6%8C%87%E5%B8%8C%E6%9C%9B%E7%A2%BA%E8%AA%8D%E8%8B%A5%E7%BE%8E%E6%9C%9D%E9%87%8D%E5%95%9F%E5%B0%8D%E8%A9%B1%E8%83%BD%E5%90%A6%E7%8D%B2%E5%8F%96%E5%8C%97%E4%BA%AC%E6%94%AF%E6%8C%81",
+          "published_at": "2026-12-01T08:34:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T11:51:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "黃仁勳涉中國間諜爭議，赴國會接受質詢",
+      "summary_zh": "輝達執行長黃仁勳因涉中國間諜爭議，將赴國會接受民主與共和兩黨議員的質詢。此風波也使美國總統川普面臨政治上的棘手局面。",
+      "why_it_matters": "這可能對輝達的營運管理以及美中科技戰的監管政策帶來政治變數。",
+      "original_title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
+      "published_at": "2026-12-01T09:41:38Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T09:41:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T12:13:15Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Nvidia如何成為市值數兆美元的AI巨頭",
+      "summary_zh": "遊戲晶片製造商輝達在短短幾年內快速崛起，發展成為全球最重要的科技公司之一。外媒對其成為市值數兆美元人工智慧巨頭的歷程進行了深入剖析。",
+      "why_it_matters": "突顯人工智慧產業近年爆發性成長的經濟規模，並對全球科技股市值與供應鏈佈局具指標意義。",
+      "original_title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+      "published_at": "2026-12-01T07:11:26Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T07:11:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T10:22:28Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "非核家園公投通過 卓榮泰：光電板與公投都是多餘的",
+      "summary_zh": "國民黨提出的「廢除非核家園」公投獲得743萬4677票而通過。行政院長卓榮泰在立法院回應，行政院會依照公投實際內容按程序提出因應作為，並直言光電板與該公投對他而言都是多餘的。",
+      "why_it_matters": "公投結果與行政首長的回應將直接影響台灣未來的能源政策走向與綠能發展。",
+      "original_title": "743萬人讓公投過了然後呢？ 卓揆：光電板跟公投對我來講都是多餘的| 政治",
+      "published_at": "2026-12-01T05:02:43Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Newtalk新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FVTE2U2VlYmVERy1FaTNFV3dJTUZiRUNwRjNKM3l4R0phTWJRRXUwUGZyT0FHUmZQZzczVDZIREVZZXAydmhRMTZHNFAyVzRFYTRTOVNFZGlKeXM?oc=5",
+          "published_at": "2026-12-01T05:02:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-01/1074776",
+          "published_at": "2026-12-01T05:03:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國防部：未見中共軍演徵候 掌握大埕灣民船演練",
+      "summary_zh": "國防部表示，目前未發現中共軍演的特殊徵候或異常，但持續掌握動態並與友盟國家密切聯繫。針對共軍在福建大埕灣運用民船演練搭建臨時浮橋，國軍已掌握相關狀況並納入戰備訓練參據。",
+      "why_it_matters": "有助於外界瞭解台海周邊最新的軍事動態與國軍的應處整備狀況。",
+      "original_title": "國防部：未見中共軍演徵候 掌握大埕灣民船演練",
+      "published_at": "2026-12-01T04:36:37Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612010102.aspx",
+          "published_at": "2026-12-01T04:36:37Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩赴中國訪問 習近平與其舉行會談",
+      "summary_zh": "中國國家主席習近平今天與到訪的北韓領導人金正恩舉行會談。法新社分析，中國可能成為北韓與美國之間的斡旋者。",
+      "why_it_matters": "金正恩首度赴中國進行國是訪問並與習近平會談，引發外界關注中國是否將成為北韓與美國之間的斡旋者。",
+      "original_title": "金正恩首度赴中國國是訪問 川習會前先與習近平會談",
+      "published_at": "2026-12-01T11:28:01Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612010305.aspx",
+          "published_at": "2026-12-01T11:28:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美方警示中國營商環境惡化，北京批抹黑",
+      "summary_zh": "美國多個部門於11月30日聯合發布《中國商務警示》，警告美國企業中國商業環境顯著惡化、經營風險上升。中國外交部於12月1日回應，批評美方無理指責並堅決反對抹黑。",
+      "why_it_matters": "美方罕見聯合發布警示提醒在中國的營商風險，遭到中國外交部駁斥，反映美中經貿與外交對立持續。",
+      "original_title": "美警示中國營商環境惡化 中國：反對「抹黑」",
+      "published_at": "2026-12-01T09:46:19Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E7%BE%8E%E5%9C%8B%E8%AD%A6%E5%91%8A%E5%9C%A8%E8%8F%AF%E7%B6%93%E7%87%9F%E9%A2%A8%E9%9A%AA%E4%B8%8A%E5%8D%87%E5%BE%8C%EF%BC%8C%E4%B8%AD%E5%9C%8B%E6%8C%87%E8%B2%AC-%E6%8A%B9%E9%BB%91%E4%B8%AD%E5%9C%8B%E7%87%9F%E5%95%86%E7%92%B0%E5%A2%83",
+          "published_at": "2026-12-01T09:46:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/美警示中國營商環境惡化-中國：反對「抹黑」/a-80103706?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-01T09:58:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國民黨地方選舉受挫後 國台辦主任宋濤會見代表團",
+      "summary_zh": "在台灣地方選舉於上週末結束且國民黨遭遇挫敗後，國台辦主任宋濤於11月30日在北京會見了到訪的國民黨代表團。",
+      "why_it_matters": "國民黨在地方選舉受挫後隨即由代表團會見國台辦主任宋濤，受到外界對兩岸互動的關注。",
+      "original_title": "國民黨地方選舉遇挫後，國台辦主任宋濤在京會見國民黨代表團",
+      "published_at": "2026-12-01T09:27:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%9C%B0%E6%96%B9%E9%81%B8%E8%88%89%E9%81%87%E6%8C%AB%E5%BE%8C%EF%BC%8C%E5%9C%8B%E5%8F%B0%E8%BE%A6%E4%B8%BB%E4%BB%BB%E5%AE%8B%E6%BF%A4%E5%9C%A8%E4%BA%AC%E6%9C%83%E8%A6%8B%E5%9C%8B%E6%B0%91%E9%BB%A8%E4%BB%A3%E8%A1%A8%E5%9C%98",
+          "published_at": "2026-12-01T09:27:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "100 Thieves以2比1擊敗FlyQuest晉級PGL新加坡Major第三階段",
+      "summary_zh": "100 Thieves在比賽中以2比1擊敗FlyQuest，成功晉級PGL新加坡Major第三階段。",
+      "why_it_matters": null,
+      "original_title": "100 Thieves Beat FlyQuest 2-1, Reach PGL Major Singapore Stage 3",
+      "published_at": "2026-12-01T11:21:40Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFZFd2tMZXJTTkx2VkhvR3pzUlZmNTJNUF9lY2NHU3RFR2JlREZoR2w0TXdrNDZhZ1E3TXZyVGM0NVpmLXNvQWRLSklWOEVFcUoxUUtIR2hXQ0dGdnZMYmJHVExYQnZKQlFhRzhKVHhaT0pRT0VIc2ZLN3BvOFc3NzJ3YTc1X2ZCNGZvdVZ2eGxxb3c1OE9scDNSOEZQVDE1TG1pMlpFZzc5dEJnS1hr?oc=5",
+          "published_at": "2026-12-01T11:21:40Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHRlTzhDaGJ3VGg1QzMxaEJWa3ZjM1hXNHowRzJicldZRmRrU2Q1QVNpNlRha1pDZUpCQmxBNVp2bTIxNTB1dW5OblRMay1aMGIwMjVNNXBDVEhfWW04NUZlbE1zX3NpUkdoSzBKQkwxWUlVSi0xVHdmaXVrQ2U1a0VSNFlVUW5XY0RmVTYwYmhzcGRLSGNjY3hLQXhXVjhWZktiRnJmaXNHZw?oc=5",
+          "published_at": "2026-12-01T11:55:55Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "100 Thieves助device打入2021年以來首個Major前16強",
+      "summary_zh": "100 Thieves的勝利助device打入自2021年以來的首個Major前16強。",
+      "why_it_matters": null,
+      "original_title": "100 Thieves take device to his first Major top 16 since 2021",
+      "published_at": "2026-12-01T11:11:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDJ5cFhlWHZrdmdBX1BlZndQOG1nNmlXUlctcDZqRFRTTWFfdjZkUXBDbmNCZ3J4WnVGbHVhOWM4aDNmN2wzRmhFYWdmYngwVkVqMWRKN1NoTHZweGFNdlFNYzJjVV9ZT3F4aElhZENjV1FHSmxIOUJ6Ym5BRXh5cW5EU1pfZ01l?oc=5",
+          "published_at": "2026-12-01T11:11:09Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL Major新加坡2026：第二階段第四天第五輪實況",
+      "summary_zh": "PGL Major新加坡2026展開第二階段第四天第五輪的賽事實況。",
+      "why_it_matters": null,
+      "original_title": "PGL Major Singapore 2026 live: Stage 2 day four, round 5",
+      "published_at": "2026-12-01T11:04:44Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KbW9WNUsycE42U3NJcDVhS1B5QkZDVDBRS0tMNHYyc2l0b29BcDIzNzBXTGZaR0NnQ0NGejA2ckZEcDgwRUtKaklpQWlMbGIwTXZpQTFXeHEyazRaaGpwUV9CSS1Rb05VVkF4NWRkQXplZw?oc=5",
+          "published_at": "2026-12-01T11:04:44Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Nemiga在Ancient地圖從4比10急起直追晉級第三階段",
+      "summary_zh": "Nemiga在Ancient地圖上從4比10落後的情況下急起直追，最終成功晉級第三階段。",
+      "why_it_matters": null,
+      "original_title": "Nemiga claw back from 4-10 on Ancient to make Stage 3",
+      "published_at": "2026-12-01T09:05:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EX2ZuNEQ4WmJYTzVhdEVsbHJWNHVrZXRnTjZ3S01yMmtGOEd5UGdaaUpxOWo5TFkxdnNwREVaaVpaRmstT09LOEpZeFoxcHE1ODhuVTNZSGV4cGtZYlYtU2NyYXA5b1hX?oc=5",
+          "published_at": "2026-12-01T09:05:06Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Revenant XSpark贏得VCT Pacific南亞資格賽並晉級LCQ",
+      "summary_zh": "Revenant XSpark贏得VCT Pacific南亞資格賽，與Kryon Esports一同晉級LCQ。",
+      "why_it_matters": null,
+      "original_title": "Revenant XSpark win VCT Pacific Kickoff South Asia Qualifier; qualify for LCQ alongside Kryon Esports",
+      "published_at": "2026-12-01T10:37:07Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "myKhel（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTdQdVFOZmF3R3Rqby1Jak9PU3F6YXVfRnROcVRuMlpBWkhnZHNDWlhGOHpmV0EySFlWZ05qeElWX3FUS21NeEFCQUQ1VGtWMWdUVXg4SnhZeTZKQVVDM1NaVEdtMXV1QXI0XzVGVHFCNXUtNll4bXpDbnc0U3lENWxtN0xqeC1ONVdaVTk1d3FaWDJSSS0yWEEweG1hREJnRkN5dTBvbTJXMVVvaFhiNGJjRTlZS1ll?oc=5",
+          "published_at": "2026-12-01T10:37:07Z",
+          "language": "en"
+        },
+        {
+          "name": "VALO2ASIA（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy10d19jYUZFV2drTzdnTm8wYVNPQTcwT3NJOVNhMnFYVnI1Tlh0NDB4Z1M4eThaTXExY1lBS3FBY0dhN0dTSjMtUW11b0Y2ZzE0cmxNaUYtbVpuN2JiaURxV2RfMTZRdS13UHQ2elJvbnhsMDRTT19wSTZyemg0NkpUemJpRDZJbWI3SmpaMDJrUW5uSHZWczAyS0pGVGotaW13cnJrZ0dnSl9uTHpvemVTOEIxeDZ3aE9lX0dXWFNsTHJzUlE?oc=5",
+          "published_at": "2026-12-01T12:23:13Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 51335,
+    "output_tokens": 22896,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 51335,
+        "output_tokens": 22896
+      }
+    ],
+    "errors": [
+      "分類第 5 批 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_business_tw",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_lpl_cn",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LPL%20when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_lck_ko",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LCK%20when:2d&hl=ko&gl=KR&ceid=KR:ko'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_lol_en",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=(LCK%20OR%20LPL)%20when:2d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
