@@ -1,0 +1,871 @@
+{
+  "edition_id": "2026-12-02-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-02T11:50:26.446997+08:00",
+  "window": {
+    "from": "2026-12-01T20:50:26.746977+08:00",
+    "to": "2026-12-02T11:50:26.446997+08:00"
+  },
+  "briefing": [
+    "美國波克夏海瑟威公司證實，傳奇投資人巴菲特辭世，享壽96歲。",
+    "輝達執行長黃仁勳在美國國會聽證會上否認洩密，表示未違規出售晶片。",
+    "台股早盤大漲逾千點站上42600點，台積電盤中來到2345元。",
+    "中國海警船頻繁侵擾台灣東部海域，美國國務院批評其為蓄意脅迫。"
+  ],
+  "headlines": [
+    "evt_005",
+    "evt_003",
+    "evt_001",
+    "evt_002",
+    "evt_007"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 41271.21,
+      "change": -268.83,
+      "change_pct": -0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T03:51:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2300.0,
+      "change": 20.0,
+      "change_pct": 0.88,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T03:51:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50935.33,
+      "change": 111.6,
+      "change_pct": 0.22,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:10:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7404.2,
+      "change": 59.47,
+      "change_pct": 0.81,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:04:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24800.047,
+      "change": 320.84,
+      "change_pct": 1.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9883.185,
+      "change": 444.48,
+      "change_pct": 4.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.97,
+      "change": 0.027,
+      "change_pct": 0.082,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-02T03:51:30Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.068,
+      "change": 0.00579,
+      "change_pct": 0.1144,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-02T03:51:11Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3584.09,
+      "change": -21.73,
+      "change_pct": -0.6,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T03:51:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 59808.01,
+      "change": -684.71,
+      "change_pct": -1.132,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-02T03:51:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤大漲逾千點站上42600點，台積電漲65元",
+      "summary_zh": "台股今天開高震盪走高，加權指數早盤最高來到42655.36點，上漲1115.32點。其中權王台積電上漲65元，來到2345元。",
+      "why_it_matters": "台股大漲逾千點並站上42600點關卡，反映科技股與權值股走強對大盤的強烈推升動能。",
+      "original_title": "台股早盤漲逾千點攻上42600點 台積電漲65元",
+      "published_at": "2026-12-02T01:04:36Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612020034.aspx",
+          "published_at": "2026-12-02T01:04:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9914651",
+          "published_at": "2026-12-02T01:12:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612020037.aspx",
+          "published_at": "2026-12-02T01:14:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9914669",
+          "published_at": "2026-12-02T01:21:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "波克夏海瑟威證實 股神巴菲特辭世享壽96歲",
+      "summary_zh": "美國波克夏海瑟威公司宣布，傳奇投資人暨前執行長巴菲特已辭世，享壽96歲。他生前承諾將大部分財富捐出，並以慈善與投資成就廣受推崇。",
+      "why_it_matters": "「股神」巴菲特的離世標誌著一個時代的結束，其長達數十年的投資哲學與慈善承諾對全球金融界影響深遠。",
+      "original_title": "巴菲特Warren Buffett辭世享壽96歲 波克夏海瑟威證實",
+      "published_at": "2026-12-01T23:20:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612025002.aspx",
+          "published_at": "2026-12-01T23:20:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmSnFkYzlRclprMkMxZm9hOEhZcGtmYjZjazFpTnRYQ2dZVjJ2UXNHMnNUOGhRcU5pM1pPakRZbU9RdlNvX0ZFeDdkWTlQcTlRLU9MY2JUX01RVDhtV1ZB?oc=5",
+          "published_at": "2026-12-01T23:22:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T03:34:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳奇投資人巴菲特辭世，享壽96歲",
+      "summary_zh": "美國企業家暨傳奇投資人巴菲特辭世，享壽96歲。波克夏海瑟威接班人阿貝爾發聲致哀，形容他是史上最偉大投資人。",
+      "why_it_matters": "巴菲特的離世不僅影響波克夏海瑟威未來的營運走向與接班佈局，也讓全球投資界失去一位精神領袖。",
+      "original_title": "巴菲特96歲辭世傳奇謝幕 回顧6大理財心法與人生哲學",
+      "published_at": "2026-12-01T23:51:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020017.aspx",
+          "published_at": "2026-12-01T23:51:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020027.aspx",
+          "published_at": "2026-12-02T00:36:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "published_at": "2026-12-02T01:10:27Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020039.aspx",
+          "published_at": "2026-12-02T01:27:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020043.aspx",
+          "published_at": "2026-12-02T01:44:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "股神巴菲特辭世享壽96歲 華爾街與科技界同聲哀悼",
+      "summary_zh": "波克夏海瑟威證實傳奇投資人巴菲特逝世，享壽96歲，個人財富逾1600億美元。華爾街與科技界紛紛發聲追憶，推崇其投資智慧與誠信原則。",
+      "why_it_matters": "巴菲特掌舵波克夏逾60年並打造兆美元帝國，其逝世引發全球金融與科技界對其投資準則與企業文化的深刻緬懷。",
+      "original_title": "哀悼「股神」巴菲特！華爾街推崇巴菲特投資智慧、科技界追憶其無價善意",
+      "published_at": "2026-12-02T02:45:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677922",
+          "published_at": "2026-12-02T02:45:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677934",
+          "published_at": "2026-12-02T03:25:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "黃仁勳在美國國會聽證會否認洩密 稱輝達未違規出售晶片",
+      "summary_zh": "輝達執行長黃仁勳在美國國會閉門聽證會上否認洩密，表示未曾向黃樂透露敏感資訊，輝達也未向受禁運限制的中國客戶出售晶片。黃仁勳在經歷近12小時談話後離開，並將於3日出席參議院公開聽證會。",
+      "why_it_matters": "黃仁勳赴國會作證釐清晶片出口與間諜指控，其動向牽動輝達在美中科技戰與出口管制的合規爭議。",
+      "original_title": "黃仁勳在美國國會否認泄密 稱英偉達未違規售芯片",
+      "published_at": "2026-12-01T21:10:26Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T21:10:26Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261201-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%A8%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E5%90%A6%E8%AA%8D%E6%B3%84%E5%AF%86-%E7%A8%B1%E8%8B%B1%E5%81%89%E9%81%94%E6%9C%AA%E9%81%95%E8%A6%8F%E5%94%AE%E8%8A%AF%E7%89%87",
+          "published_at": "2026-12-01T21:25:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261201-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E9%99%B3%E8%BF%B0-%E9%9D%9E%E5%B8%B8%E8%AA%A0%E6%87%87-%E9%AD%AF%E6%AF%94%E5%A5%A7%E7%A8%B1%E8%8A%AF%E7%89%87%E8%BD%89%E4%BE%9B%E5%95%8F%E9%A1%8C%E9%A0%88%E8%AA%BF%E6%9F%A5",
+          "published_at": "2026-12-01T21:30:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E7%BE%8E%E5%9C%8B%E5%85%A9%E9%BB%A8%E8%AD%B0%E5%93%A1%E9%97%9C%E6%B3%A8%E9%BB%83%E4%BB%81%E5%8B%B3%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83",
+          "published_at": "2026-12-01T21:35:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020016.aspx",
+          "published_at": "2026-12-01T23:43:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+          "published_at": "2026-12-02T01:35:43Z",
+          "language": "en"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660201",
+          "published_at": "2026-12-02T02:11:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020051.aspx",
+          "published_at": "2026-12-02T02:22:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9914845",
+          "published_at": "2026-12-02T02:30:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+          "published_at": "2026-12-02T03:32:08Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩首次對中國進行國事訪問 習近平重申堅定支持並深化經貿",
+      "summary_zh": "北韓領導人金正恩對中國展開上台以來的首次國事訪問。中國國家主席習近平在北京會見金正恩，重申堅定支持並呼籲加強中朝經貿往來。",
+      "why_it_matters": "金正恩首次訪中顯示中朝關係明顯回暖，有助北韓擺脫外交孤立，並牽動美中朝俄的區域地緣政治局勢。",
+      "original_title": "金正恩首次對華國事訪問 習近平重申堅定支持",
+      "published_at": "2026-12-01T21:22:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%B0%8D%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E7%BF%92%E8%BF%91%E5%B9%B3%E9%87%8D%E7%94%B3%E5%A0%85%E5%AE%9A%E6%94%AF%E6%8C%81",
+          "published_at": "2026-12-01T21:22:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E5%9C%A8%E5%8C%97%E4%BA%AC%E7%9A%84%E6%A6%AE%E8%80%80%E6%99%82%E5%88%BB",
+          "published_at": "2026-12-01T22:38:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E8%A8%AA%E8%8F%AF-%E6%9C%9D%E9%AE%AE%E6%AD%A3%E6%88%90%E5%8A%9F%E6%93%BA%E8%84%AB%E5%A4%96%E4%BA%A4%E5%AD%A4%E7%AB%8B%EF%BC%8C%E7%84%A1%E6%A0%B8%E5%8C%96%E7%9B%AE%E6%A8%99%E8%B6%8A%E4%BE%86%E8%B6%8A%E4%B8%8D%E7%8F%BE%E5%AF%A6",
+          "published_at": "2026-12-01T23:21:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫",
+      "summary_zh": "中國海警船頻繁侵擾台灣東部海域。美國國務院對此回應表示持續關切，並批評北京的行動是蓄意脅迫、破壞穩定且損及區域和平與安全。",
+      "why_it_matters": "美國官方公開批評中國海警在台海的灰色地帶脅迫行為，凸顯美方對台海安全與區域穩定的高度關切。",
+      "original_title": "中國海警侵擾台灣東部海域 美國務院批蓄意脅迫、破壞穩定",
+      "published_at": "2026-12-01T20:38:38Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
+          "published_at": "2026-12-01T20:38:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-02/1074905",
+          "published_at": "2026-12-02T01:58:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股費半大漲4.71%，法人：台股觀察量能與AI股輪動",
+      "summary_zh": "美股費城半導體指數大漲4.71%，台指期夜盤上漲743點。投顧指出台股反彈後續需觀察成交量與AI族群輪動表現。",
+      "why_it_matters": "美股科技股強彈帶動台指期夜盤大漲，為台股後續的反彈力道與族群輪動提供觀察指標。",
+      "original_title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+      "published_at": "2026-12-01T23:56:03Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612020019.aspx",
+          "published_at": "2026-12-01T23:56:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9914521",
+          "published_at": "2026-12-02T00:00:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股開高急拉逾1100點，台積電、台光電領軍上攻",
+      "summary_zh": "台股早盤在台積電及台光電等權值與科技股領軍下，一度大漲逾1100點直攻42600點關卡，隨後漲幅收斂。金融類股則為大盤帶來壓力。",
+      "why_it_matters": "台股在權值股帶動下盤中暴漲逾千點，顯示半導體與AI供應鏈表現仍是牽動大盤走勢的核心關鍵。",
+      "original_title": "台股開高急拉逾1,100點後漲幅急縮！台積電、台光電扮領頭羊 金控添壓",
+      "published_at": "2026-12-02T01:19:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dWZiQkRvX0FRQWZ2cEhobjB2SzdFN0xWMFRvdUEzdVlmSHRrNFpZUzRnOEJSNE9ETDdIWDQ2VDZUX2tqR2xndXpkbU5HaDF30gFWQVVfeXFMTmoyRHBDa0RaSTdCTFA1NTRfWk1GQUVBQ0FvYnFMYklQSzMxcnJNelp1cTNqTGMwYTdXVjkyaWoyR3J5d3VyZlJ1eGhDM1A4ZVFIZTNLTmc?oc=5",
+          "published_at": "2026-12-02T01:19:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9914664",
+          "published_at": "2026-12-02T01:19:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國務院恭賀台灣完成選舉 駁斥美介選指控非事實",
+      "summary_zh": "美國國務院恭賀台灣成功完成選舉，並駁斥有關美國幹預台灣選舉的指控並非事實。美方強調準備與選民選出的任何當選者合作。",
+      "why_it_matters": "美國國務院公開表態並澄清介選傳言，確立美台未來持續合作的基調。",
+      "original_title": "美國務院：恭賀台灣再度成功完成選舉 美介選指控非事實",
+      "published_at": "2026-12-01T19:00:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020007.aspx",
+          "published_at": "2026-12-01T19:00:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聯合國指控以色列與真主黨在黎巴嫩衝突中可能犯下戰爭罪",
+      "summary_zh": "聯合國人權辦公室指控以色列與真主黨在黎巴嫩衝突中可能犯下戰爭罪。以色列則反擊該報告有偏見，並稱其傳達了恐怖主義有好處的訊息。",
+      "why_it_matters": "聯合國針對中東衝突提出戰爭罪指控，加劇國際社會對該地區人權與國際法規範的究責爭論。",
+      "original_title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "published_at": "2026-12-01T17:47:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T17:47:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "強烈風暴侵襲南加州引發淹水與山洪 造成一人失蹤多人獲救",
+      "summary_zh": "受聖嬰現象助長的強烈風暴侵襲南加州，造成洛杉磯及周邊地區淹水與山洪爆發，超過1600萬人面臨暴洪警報。搜救人員忙於救援受困民眾，目前已知有1名72歲老翁失蹤。",
+      "why_it_matters": "南加州遭極端風暴與暴洪襲擊影響逾1600萬人，對當地交通、居民安全及基礎設施造成嚴重衝擊。",
+      "original_title": "One person missing and many others rescued as powerful storm hits southern California",
+      "published_at": "2026-12-02T00:22:12Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020023.aspx",
+          "published_at": "2026-12-02T00:22:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+          "published_at": "2026-12-02T01:21:48Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+          "published_at": "2026-12-02T03:19:35Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK 2026 賽程、戰果與積分榜",
+      "summary_zh": "LCK 2026 賽季提供相關的賽程、比賽結果與積分榜資訊。",
+      "why_it_matters": "有助於掌握英雄聯盟韓國賽區各戰隊的最新戰績與排名。",
+      "original_title": "LCK 2026 Schedule, Results & Standings",
+      "published_at": "2026-12-02T01:27:47Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "懂球帝（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aME9iUEJBUXR5dC1CN0NhMGd6VXhhZ1RYdmtoY2E5T3E1ZV8xN1ZjXy16SDUxaEFPZHN4X1hxbU94UkE1RUFDMmdIWjI5dTQ?oc=5",
+          "published_at": "2026-12-02T01:27:47Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "controversy",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL 新加坡 Major 13支戰隊敦促 Valve 重新考慮貼紙銷售與收益分潤",
+      "summary_zh": "PGL 新加坡 Major 的 13 支戰隊敦促 Valve 重新考慮貼紙銷售與收益分潤機制。",
+      "why_it_matters": "這可能影響參賽戰隊與賽事主辦方的財務收益與合作模式。",
+      "original_title": "13 teams at PGL Major Singapore 2026 urge Valve to rethink sticker sales and revenue sharing",
+      "published_at": "2026-12-01T21:40:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR3lLeFpDNHVnQWdIRzAyMTR3RG5EdkVKT25BWFZwUS02RGo0Uk05Z2ZJUGpJQjVtOURISUVnSE9EN2hMSEJCcmR2SmtkTmhPQkdFcnFrU0FEbXJmLS1IZXBiZEljVndZXzJXUWNoR0FHRDVmSnlqZ3dRaUpPMF9SaWxXVE1ySThlX1lkRXlGdFFmbXNiaGlUZ3hsREhJX3pGcGpYb245YXU5TDB0a0V4b0ZSRThhS0t0cDBXQjZ4OEp6S1hzYUNR?oc=5",
+          "published_at": "2026-12-01T21:40:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩訪北京會習近平 韓國促為半島和平作貢獻",
+      "summary_zh": "北韓領導人金正恩與中國國家主席習近平在北京會談，韓國外長助理鄭義慧與中國駐韓國大使戴兵會面，促請雙方為北韓半島和平作貢獻。",
+      "why_it_matters": null,
+      "original_title": "金正恩訪北京會習近平 首爾促兩人為朝鮮半島和平作貢獻",
+      "published_at": "2026-12-02T03:05:53Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612020069.aspx",
+          "published_at": "2026-12-02T03:05:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9915019",
+          "published_at": "2026-12-02T03:12:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國民黨敗選聲浪 王金平：不至於大敗但需大力檢討",
+      "summary_zh": "國民黨在九合一大選後面對敗選聲浪，立法院前院長王金平表示不至於到大敗程度，但坦承黨需要大力檢討並團結。",
+      "why_it_matters": null,
+      "original_title": "國民黨大敗？王金平稱「不至於」 籲團結「需要檢討的地方太多」",
+      "published_at": "2026-12-01T19:18:47Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%A4%A7%E6%95%97-%E7%8E%8B%E9%87%91%E5%B9%B3%E7%A8%B1-%E4%B8%8D%E8%87%B3%E6%96%BC-%E7%B1%B2%E5%9C%98%E7%B5%90-%E9%9C%80%E8%A6%81%E6%AA%A2%E8%A8%8E%E7%9A%84%E5%9C%B0%E6%96%B9%E5%A4%AA%E5%A4%9A-031847767.html",
+          "published_at": "2026-12-01T19:18:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660334",
+          "published_at": "2026-12-02T03:18:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國民黨九合一敗選 盧秀燕自責並呼籲大力改革路線",
+      "summary_zh": "國民黨在九合一選舉結果未盡人意，台中市長盧秀燕表示感到自責，並呼籲黨必須大力改革與調整路線。",
+      "why_it_matters": null,
+      "original_title": "國民黨敗選盧秀燕表示很自責 但也呼籲黨要大力改革及調整路線",
+      "published_at": "2026-12-01T19:12:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B0%91%E9%BB%A8%E6%95%97%E9%81%B8%E7%9B%A7%E7%A7%80%E7%87%95%E8%A1%A8%E7%A4%BA%E5%BE%88%E8%87%AA%E8%B2%AC-%E4%BD%86%E4%B9%9F%E5%91%BC%E7%B1%B2%E9%BB%A8%E8%A6%81%E5%A4%A7%E5%8A%9B%E6%94%B9%E9%9D%A9%E5%8F%8A%E8%AA%BF%E6%95%B4%E8%B7%AF%E7%B7%9A-031200226.html",
+          "published_at": "2026-12-01T19:12:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660358",
+          "published_at": "2026-12-02T03:12:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Revenant XSpark與Kyron Esports晉級VCT Pacific升降賽",
+      "summary_zh": "Revenant XSpark 與 Kyron Esports 成功晉級 VCT Pacific 升降賽。",
+      "why_it_matters": null,
+      "original_title": "Revenant XSpark, Kyron Esports qualify for VCT Pacific kick-off LCQ",
+      "published_at": "2026-12-01T15:44:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "DT Next（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2xySmlhVnBldXU5RWN6ZmZWekRtVUhxUEtMVFFTYWRpV2RaT05LeHY2X2FrTnRKR2VrY3BzQzU4S05oNklNcDR0M0VIaDRrdmkzN295NHE5WVZqRDFVM0U0S1NzR0d0dlJtWmtsQU8yVFRmMzdaZE9GSlZJWE5ybjFrRFdMUXI2UFBSQktWOFFmdjZna291eVJPUDAtd1YzMGRSRnBqV3JsLS1IMkI40gGvAUFVX3lxTE43bHJKaWFWcGV1dTlFY3pmZlZ6RG1VSHFQS0xUUVNhZGlXZFpPTkt4djZfYWtOdEpHZWtjcHNDNThLTmg2SU1wNHQzRUhoNGt2aTM3b3k0cTlZVmpEMVUzRTRLU3NHR3R2Um1aa2xBTzJUVGYzN1pkT0ZKVklYTnJuMWtEV0xRcjZQUFJCS1Y4UWZ2Nmdrb3V5Uk9QMC13VjMwZFJGcGpXcmwtLUgyQjg?oc=5",
+          "published_at": "2026-12-01T15:44:00Z",
+          "language": "en"
+        },
+        {
+          "name": "Passionate In Marketing（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQU9qZ2hqWU1ONl9RRlEtVDY2YlloWlMzVjJlMVAyWHBIT2pyVkxuaGhnNndrODIwZms0VThtNzc5SDNPZEFfYnJjNGl2ZHVnRkd2T2h2bzdQOEViRFlMU3NlbzhlRG9hbk41Y2dMRmlySE9RTnRkcmhHaGlxd2t3SEJtOU52VjlFTmZEUU0zZU1SZnAwOGVyTUlUejVweXBoZk9KNWVqMlVmSVJCU3ZJRlhZVWVHQ3VYOXc4SEJPdVFFUFo2VmNQZl9feVlZREU?oc=5",
+          "published_at": "2026-12-02T03:45:57Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2新加坡Major第三階段開打，頂尖戰隊爭奪八強門票",
+      "summary_zh": "CS2 新加坡 Major 第三階段正式開打，各頂尖戰隊將競爭八強季後賽門票。",
+      "why_it_matters": null,
+      "original_title": "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results",
+      "published_at": "2026-12-01T15:36:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/counter-strike-2/cs2-pgl-major-2026-singapore-stage-3-results/",
+          "published_at": "2026-12-01T15:36:30Z",
+          "language": "en"
+        },
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVXbmZkWjE3MVRHNUFXelJJVjF0bWhnODNVaUxjQUg4X2UtSmU2VG9HNW51VVE2ZG5uNXRubzVldnhsVm9rRThaYnVTM0tOTG54NldLSnIySnhOcDBZdzM2dXB4aVlsaVE2OUJwUjdwSVRJeDlHNzJIM0lwTm5hb3FqdTJlczBSbk9seENPcw?oc=5",
+          "published_at": "2026-12-01T15:44:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Riot Games 公布 2027 年特戰英豪首爾大師賽",
+      "summary_zh": "Riot Games 公布 2027 年特戰英豪首爾大師賽的相關資訊。",
+      "why_it_matters": null,
+      "original_title": "Riot Games Announces 2027 Valorant Masters Seoul",
+      "published_at": "2026-12-02T01:30:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2xMb0h1S20zREIydzJwNVNHU3NuUlVLV0R0M2xsLXB2Um1UenF1REZhcDFvUGdtV1o4elhMdWJXUFhGMmtYWVlmR1JfdV9yYXQxM2xSYXBZRU5GVzlvMXl3WEdzT0JfbXREZHNwMFVINXV3REhSbnBYRUF4eWw3N2ZHaHpPTFpNM2lMMjZ5b0lFUzZ1by1fRmtuenhDMUhBdGhPQk9OM0pTUQ?oc=5",
+          "published_at": "2026-12-02T01:30:57Z",
+          "language": "en"
+        },
+        {
+          "name": "조선일보（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0dJS1NsYWRQTzRlX2NNOFdtQ3AzVnJsRTh6Z0Frc1VHX25pd1V4TEk1bFlvMkJiSkxiWUVoaHBnQ2JaM19LOG91ekRvQ050WkhwM2Z0YVhPNE43dlJiTHZrMV9DeVZIUXJXQy1xbG05ZV9jSHV2LUs4c1RpcEpxYTdJbE1jUQ?oc=5",
+          "published_at": "2026-12-02T03:34:17Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 49358,
+    "output_tokens": 23468,
+    "calls": 12,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 12,
+        "input_tokens": 49358,
+        "output_tokens": 23468
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_business_tw",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx6TVdZU0JYcG9MVlJYR2dKVVZ5Z0FQAQ?hl=zh-TW&gl=TW&ceid=TW:zh-Hant'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
