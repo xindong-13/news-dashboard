@@ -1,0 +1,846 @@
+{
+  "edition_id": "2026-12-02-night",
+  "edition_type": "night",
+  "published_at": "2026-12-02T20:50:28.466142+08:00",
+  "window": {
+    "from": "2026-12-02T11:50:26.446997+08:00",
+    "to": "2026-12-02T20:50:28.466142+08:00"
+  },
+  "briefing": [
+    "享有奧馬哈先知之稱的股市傳奇人物沃倫巴菲特以96歲高齡辭世。",
+    "新北市永和區大新街今天下午發生下水道工程施工挖破瓦斯管線引發氣爆，造成5人受傷送醫。",
+    "總統賴清德呼籲立法院朝野黨團在明年1月20日前通過中央政府總預算案，盼農曆年前普發1萬元。",
+    "美國對俄羅斯星鏈衛星系統替代方案實施制裁，五角大廈指稱中國測試新型太空武器。",
+    "國民黨在九合一選舉中失利，黨主席鄭麗文為選舉結果鞠躬道歉並將全面調整黨部人事。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_005",
+    "evt_002",
+    "evt_003",
+    "evt_006"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 41252.01,
+      "change": -288.03,
+      "change_pct": -0.69,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2310.0,
+      "change": 30.0,
+      "change_pct": 1.32,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50935.33,
+      "change": 111.6,
+      "change_pct": 0.22,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:10:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7404.2,
+      "change": 59.47,
+      "change_pct": 0.81,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:04:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24800.047,
+      "change": 320.84,
+      "change_pct": 1.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9883.185,
+      "change": 444.48,
+      "change_pct": 4.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.991,
+      "change": 0.048,
+      "change_pct": 0.146,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-02T08:00:36Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.06,
+      "change": -0.00221,
+      "change_pct": -0.0437,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-02T12:52:22Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3641.26,
+      "change": 35.44,
+      "change_pct": 0.98,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T12:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 82.24,
+      "change": 0.82,
+      "change_pct": 1.0071,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-11-24T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 60046.41,
+      "change": -1223.12,
+      "change_pct": -1.996,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-02T12:52:17Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "奧馬哈先知巴菲特96歲辭世 享譽全球股市傳奇",
+      "summary_zh": "有「奧馬哈先知」之稱的股市傳奇人物沃倫·巴菲特以96歲高齡辭世。他是全球最成功的投資人之一，曾承諾將捐出大部分財產。",
+      "why_it_matters": "巴菲特的離世標誌著全球投資界一個時代的結束，這位傳奇投資人的動向長期牽動全球金融市場與投資人的目光。",
+      "original_title": "巴菲特96歲去世 有“奧馬哈先知”之稱",
+      "published_at": "2026-12-02T04:49:26Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T04:49:26Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T09:37:40Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "published_at": "2026-12-02T12:06:30Z",
+          "language": "en"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/巴菲特96岁去世-有-奥马哈先知-之称/a-80116972?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-02T12:20:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "新北永和施工疑挖斷管線引發氣爆 造成5人受傷送醫",
+      "summary_zh": "新北市永和區大新街今天下午疑似因下水道工程施工挖破瓦斯管線引發氣爆與大火，現場共造成5人受傷送醫，其中包括1名消防人員。",
+      "why_it_matters": "突發的氣爆意外凸顯了道路下方淺埋管線不易探查的安全隱患，也對當地居民生活與公共安全造成影響。",
+      "original_title": "新北永和疑施工挖斷管線氣爆起火 1消防員燒傷送醫",
+      "published_at": "2026-12-02T07:32:36Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612020199.aspx",
+          "published_at": "2026-12-02T07:32:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "東森新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94V3k0bkwyaGZHYmdTU0YtcG9hbWRDVm1qY3ZGcTlJamRWV0dIWHc5N1pxN1ozUXpSQ01yTDU1NVJrVkZVa2RtSkJoWGZWdXN4VEVUSl9R?oc=5",
+          "published_at": "2026-12-02T07:39:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5660752",
+          "published_at": "2026-12-02T07:58:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612020257.aspx",
+          "published_at": "2026-12-02T09:19:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612020293.aspx",
+          "published_at": "2026-12-02T11:06:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612020297.aspx",
+          "published_at": "2026-12-02T11:17:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美元強勢 新台幣貶破33元大關收32.991元",
+      "summary_zh": "市場對美國聯準會12月升息預期升溫，美元指數創近21個月高點，新台幣盤中一度貶破33元大關，終場在央行調節下收在32.991元，貶值4.8分。",
+      "why_it_matters": "新台幣貶破33元關卡顯示非美貨幣在美元強勢下持續承壓，牽動國內外匯市場與進出口成本。",
+      "original_title": "美元強勢 新台幣貶4.8分收32.991元",
+      "published_at": "2026-12-02T08:20:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6678212",
+          "published_at": "2026-12-02T08:20:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/12509/9916003",
+          "published_at": "2026-12-02T08:43:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612020271.aspx",
+          "published_at": "2026-12-02T10:03:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德籲朝野1月20日前通過總預算 盼農曆年前普發1萬",
+      "summary_zh": "總統賴清德今天呼籲立法院朝野黨團理性審議明年度中央政府總預算案，希望能在明年1月20日前通過，讓每人新台幣1萬元的AI紅利能在農曆過年前發放。",
+      "why_it_matters": "總預算的審議進度直接關係到政府政策紅利能否順利在農曆年前發放給民眾，攸關朝野互動與民生經濟。",
+      "original_title": "賴清德籲朝野明年1/20前通過總預算 農曆年前可普發1萬",
+      "published_at": "2026-12-02T07:28:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-02/1075036",
+          "published_at": "2026-12-02T07:28:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020204.aspx",
+          "published_at": "2026-12-02T07:48:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩會見習近平 雙方達成共識共同維護主權安全",
+      "summary_zh": "北韓領導人金正恩日前訪問北京與中國國家主席習近平會談，北韓官媒報導雙方就共同維護兩國主權及安全達成共識，金正恩並稱發展兩國關係是北韓的首要戰略任務。",
+      "why_it_matters": "朝中領導人的會晤牽動東北亞地緣政治局勢，影響區域安全與國際外交走向。",
+      "original_title": "金正恩訪北京會習近平 北韓官媒：共同維護主權安全",
+      "published_at": "2026-12-02T05:04:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T05:04:02Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+          "published_at": "2026-12-02T09:18:21Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612020258.aspx",
+          "published_at": "2026-12-02T09:19:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612020264.aspx",
+          "published_at": "2026-12-02T09:36:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "published_at": "2026-12-02T10:22:26Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020283.aspx",
+          "published_at": "2026-12-02T10:41:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9916235",
+          "published_at": "2026-12-02T10:54:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "紐時：輝達先進晶片伺服器流向中企 3家公司與黃樂有關",
+      "summary_zh": "紐約時報報導指出，儘管美國設有出口限制，仍有3家與黃樂有關聯的中國企業取得內含輝達部分最先進人工智慧晶片的伺服器。",
+      "why_it_matters": "先進AI晶片流向中國企業可能引發美國對出口管制漏洞的審查，並對輝達的合規監管造成壓力。",
+      "original_title": "紐時：輝達先進晶片伺服器流向中企 3家公司皆與黃樂有關",
+      "published_at": "2026-12-02T06:28:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhNFAxSXd5dGhSQTF6NW9JaHQ2SkN1RF84TEJTX0dWTGVXWkJNeHNCMEhQSGFkUWpyV19wRVJqRXhJRGVMckdVVjRrYjRsOWVHYVpkZC1NWlhMVHROeEpJ?oc=5",
+          "published_at": "2026-12-02T06:28:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020173.aspx",
+          "published_at": "2026-12-02T06:28:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "published_at": "2026-12-02T12:30:11Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "卓榮泰：關稅不疊加助產業安定 台灣仍具競爭力",
+      "summary_zh": "行政院長卓榮泰表示，美國關稅談判有較具體進展，在關稅15%不疊加的情況下，國內產業獲得安定，台灣仍具國家競爭力。",
+      "why_it_matters": "關稅政策的進展攸關台灣出口產業的成本與國際競爭力，對國內整體經濟穩定具有關鍵影響。",
+      "original_title": "卓榮泰：關稅不疊加助產業安定 台灣仍具競爭力",
+      "published_at": "2026-12-02T10:59:52Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020289.aspx",
+          "published_at": "2026-12-02T10:59:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英國將制裁俄羅斯的星鏈衛星系統替代方案",
+      "summary_zh": "英國將針對俄羅斯的星鏈衛星系統替代方案實施制裁。",
+      "why_it_matters": null,
+      "original_title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "published_at": "2026-12-02T11:20:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T11:20:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "五角大廈指稱中國測試新型太空武器",
+      "summary_zh": "美國國防部指出中國測試了新型太空武器，其中包含可利用飛彈或其他投射物擊中衛星的動能武器系統。",
+      "why_it_matters": "中國測試太空武器引發美國對國家安全受威脅的關切，可能加劇美中雙方在太空軍事領域的競爭與緊張局勢。",
+      "original_title": "China tested a new space-based weapon, Pentagon says",
+      "published_at": "2026-12-02T07:11:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T07:11:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T11:10:28Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "北市林森北路傳持刀殺人案 嫌犯落網遭檢方聲押禁見",
+      "summary_zh": "台北市邱姓男子疑因遊戲糾紛，1日晚間與顏姓男子相約林森北路談判並持刀攻擊對方，顏男送醫後傷後不治，檢方複訊後將邱男聲押禁見。",
+      "why_it_matters": null,
+      "original_title": "北市林森北路持刀殺人案 犯嫌落網北檢聲押禁見",
+      "published_at": "2026-12-02T11:02:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612020292.aspx",
+          "published_at": "2026-12-02T11:02:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣九合一選舉國民黨失利 鄭麗文鞠躬道歉未提辭職",
+      "summary_zh": "國民黨在九合一選舉中失利，黨主席鄭麗文今天為選舉結果鞠躬道歉，並表示已展開全台請益與通盤檢討之旅，中央與地方黨部人事也將全面調整。",
+      "why_it_matters": "國民黨選舉失利後的黨內人事調整與檢討方向，將影響該黨未來政治走向與國內政黨版圖。",
+      "original_title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+      "published_at": "2026-12-02T07:26:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020196.aspx",
+          "published_at": "2026-12-02T07:26:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T09:47:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國將對部分人形機器人實施出口管制",
+      "summary_zh": "中國商務部與海關總署發布聯合聲明，宣布將對部分人形機器人及相關物項納入軍民兩用物資清單並實施出口管制。",
+      "why_it_matters": "中國對人形機器人實施出口管制將影響相關供應鏈與全球高科技產業的零組件取得。",
+      "original_title": "中國對部分人形機器人出口將開始管制",
+      "published_at": "2026-12-02T11:25:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/中国对部分人形机器人出口将开始管制/a-80116474?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-02T11:25:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "受美方限制影響 騰訊、阿里與字節跳動轉向採購國產晶片方案",
+      "summary_zh": "受美國限制措施影響，騰訊、阿里巴巴和字節跳動正將2027年部分原定用於採購輝達產品的預算轉向國產替代方案。騰訊總裁劉熾平表示，新規讓中國所有人都倒退了，而產能不足預計將使中國雲服務商的AI投資放緩。",
+      "why_it_matters": "美國對中晶片限制升級，迫使中國科技巨頭轉向國產晶片，恐影響全球AI算力供應鏈與相關企業的發展佈局。",
+      "original_title": "騰訊、阿里和字節正將原定於採購英偉達產品的部分預算轉向國產方案",
+      "published_at": "2026-12-02T10:08:06Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261202-%E9%A8%B0%E8%A8%8A-%E9%98%BF%E9%87%8C%E5%92%8C%E5%AD%97%E7%AF%80%E6%AD%A3%E5%B0%87%E5%8E%9F%E5%AE%9A%E6%96%BC%E6%8E%A1%E8%B3%BC%E8%8B%B1%E5%81%89%E9%81%94%E7%94%A2%E5%93%81%E7%9A%84%E9%83%A8%E5%88%86%E9%A0%90%E7%AE%97%E8%BD%89%E5%90%91%E5%9C%8B%E7%94%A2%E6%96%B9%E6%A1%88",
+          "published_at": "2026-12-02T10:08:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/美国封堵海外算力-腾讯总裁称-让中国所有人都倒退了/a-80117054?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-02T12:31:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯招募外籍人士赴烏克蘭參戰 柬埔寨設法營救被騙公民",
+      "summary_zh": "柬埔寨政府表示，正設法營救被騙往烏克蘭參戰的本國公民。歐盟駐金邊代表團日前指出，俄羅斯已為這場戰爭招募至少4萬6000名外籍人士。",
+      "why_it_matters": "反映俄烏戰爭持續透過跨國招募外籍人士擴大兵源，並引發人口販運與受騙公民的救援問題。",
+      "original_title": "俄招募外籍人士赴烏克蘭參戰 柬埔寨：正設法營救被騙公民",
+      "published_at": "2026-12-02T10:34:32Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020280.aspx",
+          "published_at": "2026-12-02T10:34:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美議員指黃仁勳承認輝達晶片被轉運至中國",
+      "summary_zh": "美國聯邦眾議院外交事務委員會民主黨首席議員米克斯表示，輝達執行長黃仁勳承認，有部分輝達晶片被轉運至中國。國會議員批評輝達未能回答關鍵問題。",
+      "why_it_matters": "凸顯美國出口管制在防範高階晶片流入中國市場上面臨漏洞與挑戰，可能引發更嚴格的國會審查。",
+      "original_title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live",
+      "published_at": "2026-12-02T09:47:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612020266.aspx",
+          "published_at": "2026-12-02T09:47:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+          "published_at": "2026-12-02T12:32:20Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "T1 以 2 比 0 擊敗 Hanwha Life Esports",
+      "summary_zh": "在LCK 2026賽事中，T1以2比0擊敗Hanwha Life Esports。",
+      "why_it_matters": null,
+      "original_title": "T1 vs Hanwha Life Esports 2–0 | LCK 2026 Rounds 1-2 Week 1",
+      "published_at": "2026-12-02T09:58:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemo0N2MyVkZpSWNSelRtWVVVelVTdlV4Y1QzZS03dmFqUDY1SzVmSjBKdVREM3ExWHpKaThraXpna1AyWkxvbTVfdUoyZ21BRlB0OG5jRkdzb1RxZ21RVzVCdTdDdEFRWlkwUjR4TnFNY01rMGFYTmFNNXU5RDJiMWh5UTViSWZFV1ZDaTZialdjdlZHZW13dDFGLTFWSmdHd3c?oc=5",
+          "published_at": "2026-12-02T09:58:10Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Nongshim RedForce 逆轉擊敗對手晉級韓國資格賽",
+      "summary_zh": "Nongshim RedForce在先失一局後，連勝兩局逆轉擊敗Not Outdone Anywhere，晉級VCT韓國資格賽勝部決賽。",
+      "why_it_matters": null,
+      "original_title": "Nongshim RedForce recover from opening-map loss to beat Not Outdone Anywhere in Korea qualifier",
+      "published_at": "2026-12-02T07:25:01Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHdIeE5lTnZmN3dZUmlLZ3EyYTE1VV9LcVhkdEhUckQtbU1XNHQzZ1pZVUtGdGgyTThEQWhLVUxmSlR3cUNiMkZZMWFrU2hoOEY5aDZ5VzZLcC1PcHlKRWlqZWZEZVVmc1JGTm03RU1OTm54S0dwTWR2RzNxeW9kZEZUM2dUTVRYOC1leGt2U1NhVzE0ZG1jbkZYcnRkS0V1VWlYbm4xdFc1dHRpOVNjNmxoaWNpZw?oc=5",
+          "published_at": "2026-12-02T07:25:01Z",
+          "language": "en"
+        },
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YMXRKMExWQ3pXM0g4eHVnV0s1Z3JFWmZ3SDhmU3l2TTFlVjFZZWZDUVhsZlFqTDVoY0xsOHB0c29UQlJkcjhmc3dFa29qOGpma3ZtcE9fT0czeFExcklGSF84blcyY1pvT0Q0RTlvVFhiaDQ?oc=5",
+          "published_at": "2026-12-02T11:35:33Z",
+          "language": "en"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/valorant/nongshim-redforce-vct-korea-2-1/",
+          "published_at": "2026-12-02T11:35:33Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 新加坡 Major 第三階段賽果與戰況總覽",
+      "summary_zh": "CS2新加坡Major賽事進行，相關報導涵蓋第三階段的賽果、戰況與積分排名。",
+      "why_it_matters": null,
+      "original_title": "CS2 Major Stage 3: Results, Standings & Upsets (Singapore)",
+      "published_at": "2026-12-02T10:39:39Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN0tWOU4tTXpiYjdnbDh1Q1I4QnJkYnRNMVFaaEwycDdWeXpSVXEzME8xVFk0aEk4NFh5cWZNeU9KTm5DWkZBdGNGemRCbzJFWG9KX0tQajZFdlBWVjJrUHlYRmMzMDN5YVd4QzZNNVJ1djNPdUpGZ3UySmhpTEk?oc=5",
+          "published_at": "2026-12-02T10:39:39Z",
+          "language": "en"
+        },
+        {
+          "name": "Everything Edinburgh（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT2drMUlvSTBSU2FEQlU2LXYydGcyVTVfM0tmQWxhTS1HSEEzVkJCdnJINW5LSjdYdVBzNU1ZU01EUXhnMEgtY1ZsNnFOUUtGSDdJdXhGWjEtY3VBTGJtSC1MZGNFamd4YmtnM0dGektGTWpOUklDZkUzQnh2RS1lc0w3QmxCckhk?oc=5",
+          "published_at": "2026-12-02T11:29:46Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Leetify數據顯示CS2頂級對戰外掛大幅減少",
+      "summary_zh": "根據Leetify的數據顯示，隨著VACNet機制調整，CS2頂級對戰中的明顯外掛數量大幅減少。",
+      "why_it_matters": null,
+      "original_title": "Blatant CS2 cheaters almost gone from Premier, Leetify data shows",
+      "published_at": "2026-12-02T09:04:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzNHU1BIb2RSRWJfQWxJUzA0MXpERFJmZU1iVVBwYm5KVFFueUx3TXJRTE5mQ1JENDgyRzRVY1hVVkFTblhmTGVleFk1dlBIaFlqWlNrR1FfMFRPZ0JVUnltZXVkczlRckd6WlVKaGlQNGZmMFNOZnMxQlZmVjN5UjdHelltSUR6UHpULWdZdTl1dTA3?oc=5",
+          "published_at": "2026-12-02T09:04:28Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzdRZjRUQ1lESTFxYTlXY2RZQkZ1RUZ4T0ZYSGE3STFYeU5hel84SjRDby03Mm03dnBRRUphTjdwLXBVN0hrV25RLWJMRndwNnRNdFFKUVB3clRSdlFETFk4SFY0Nm10RURLT3hGblBMWW9nVnJPa3V3eEJ5WDg3TTItNm5IVTE4TUl3ZHItT3lRQUxH?oc=5",
+          "published_at": "2026-12-02T09:42:56Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL新加坡Major賽程公布",
+      "summary_zh": "PGL新加坡Major 2026賽程已在12月2日賽事開打前正式公布。",
+      "why_it_matters": null,
+      "original_title": "PGL Major Singapore 2026 Schedule Is Out Ahead of December 2 CS2 Start",
+      "published_at": "2026-12-02T05:30:03Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdE9peHNabmp4WUpoYl92My15dTdENndZb1puNEstTGlNamdFdjE1WkhsbmxmNHZsWmVGbzgtY0NSYWl1ZUIwR08xYTdLLUdnNHRjNFdPNWh6MHN4VWlWN2l0dmIteGd3VmNVUkM2RVlFTTY5enBjVjMtQTZwQXNZd0QzZW1ETjFoOFRxazVfd2Q?oc=5",
+          "published_at": "2026-12-02T05:30:03Z",
+          "language": "en"
+        },
+        {
+          "name": "Happy Gamer（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zWkVJR0VkQU5TLW4wNTlIQ0ZCYVZtV1duZHlFdWNuRUZHYXBzdndQcFRxcWVJY0RPR0FRQ1BRWE9yTjhWRWV5T0ZUbnBONl9VbjlYeklPQTY2VXRjRWllSno1T2l2VFNJWVNTOEZRcEpfdw?oc=5",
+          "published_at": "2026-12-02T07:19:44Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 51064,
+    "output_tokens": 22539,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 51064,
+        "output_tokens": 22539
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_lpl_cn",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LPL%20when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
