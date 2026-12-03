@@ -1,0 +1,827 @@
+{
+  "edition_id": "2026-12-03-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-03T11:50:26.811610+08:00",
+  "window": {
+    "from": "2026-12-02T20:50:28.466142+08:00",
+    "to": "2026-12-03T11:50:26.811610+08:00"
+  },
+  "briefing": [
+    "美國股神巴菲特辭世，享壽96歲，其生前最後一封公開信宣布交棒給接班人阿貝爾。",
+    "俄羅斯發動無人機與飛彈攻擊烏克蘭各地造成至少24人死亡，德國駐基輔大使館遭受波及。",
+    "美國國務院針對中國海警在台灣以東區域活動表達關切，外交部長林佳龍對此表達感謝。",
+    "聯發科與Ayar Labs宣布成功完成多款以台積電COUPE平台開發的光學引擎設計定案。",
+    "選手Faker公開回應退役影響，並展望挑戰S賽第七冠的目標。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_011",
+    "evt_008",
+    "evt_014",
+    "evt_010"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 41946.07,
+      "change": 694.06,
+      "change_pct": 1.68,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T03:46:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2320.0,
+      "change": 10.0,
+      "change_pct": 0.43,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T03:46:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 51257.32,
+      "change": 321.99,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:10:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7401.26,
+      "change": -2.94,
+      "change_pct": -0.04,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:04:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24689.012,
+      "change": -111.03,
+      "change_pct": -0.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9626.797,
+      "change": -256.39,
+      "change_pct": -2.59,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.971,
+      "change": -0.02,
+      "change_pct": -0.061,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-03T03:45:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.087,
+      "change": 0.00707,
+      "change_pct": 0.1392,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-03T03:45:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3669.3789,
+      "change": 9.56,
+      "change_pct": 0.26,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T03:46:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 59358.45,
+      "change": -420.61,
+      "change_pct": -0.704,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-03T03:46:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國股神巴菲特辭世 享壽96歲",
+      "summary_zh": "美國股神巴菲特辭世，享壽96歲。其生前最後一封公開信宣布交棒給接班人阿貝爾，並波克夏高達3,700億美元的現金用途與是否配息成為市場焦點。",
+      "why_it_matters": "巴菲特的離世象徵波克夏一個時代的結束，其巨額現金動向與未來是否打破近60年不配息慣例，將牽動全球投資市場與股東權益。",
+      "original_title": "股神巴菲特辭世 詹姆斯慟別亦師亦友忘年之交",
+      "published_at": "2026-12-02T17:13:11Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030005.aspx",
+          "published_at": "2026-12-02T17:13:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6678818",
+          "published_at": "2026-12-03T02:10:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6678770",
+          "published_at": "2026-12-03T02:40:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國11月小非農新增就業7.6萬人 略高於市場預期",
+      "summary_zh": "ADP公司公布報告顯示，美國11月民間企業新增就業職位7.6萬人，略高於市場預期。新增職位主要集中在醫療保健、餐旅業及少數其他產業。",
+      "why_it_matters": "小非農就業數據略高於預期，提供聯準會評估勞動市場熱度與未來利率決策的重要參考依據。",
+      "original_title": "美國11月小非農新增就業7.6萬人 略高於市場預期",
+      "published_at": "2026-12-03T02:42:11Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030056.aspx",
+          "published_at": "2026-12-03T02:42:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917340",
+          "published_at": "2026-12-03T02:54:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日圓貶破160關卡 日美財長擬線上會商匯率",
+      "summary_zh": "日圓兌美元匯率跌破160關卡，引發市場關注日本當局對日圓貶值的容忍度。日美財長擬進行線上會商匯率問題。",
+      "why_it_matters": "日圓大幅貶值將直接影響全球外匯市場波動及日本進口成本，並考驗日本當局是否會出手幹預匯市。",
+      "original_title": "日圓貶破161關卡 日美財長今擬線上會商匯率問題",
+      "published_at": "2026-12-03T02:04:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612030044.aspx",
+          "published_at": "2026-12-03T02:04:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917219",
+          "published_at": "2026-12-03T02:12:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤震盪翻紅 台積電走低",
+      "summary_zh": "台股早盤走勢震盪，盤中一度下跌逾200點，隨後買盤湧入由黑翻紅。台積電則走低。",
+      "why_it_matters": "美股主要指數漲跌互見，台股早盤震盪翻紅反映市場在權值股台積電走低之際，仍有其他買盤支撐大盤走勢。",
+      "original_title": "台股早盤震盪漲逾200點 台積電走低",
+      "published_at": "2026-12-03T01:23:21Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612030033.aspx",
+          "published_at": "2026-12-03T01:23:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9917089",
+          "published_at": "2026-12-03T01:30:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳俄專家助伊朗發展洲際彈道飛彈 射程恐及美歐",
+      "summary_zh": "西方官員指出，俄羅斯飛彈專家正在協助伊朗製造洲際彈道飛彈的關鍵零組件。這些飛彈未來的射程可能將美國與整個歐洲納入範圍。",
+      "why_it_matters": "俄羅斯與伊朗在飛彈技術上的合作可能改變中東與歐美的地緣政治及安全局勢，引發西方國家高度關切。",
+      "original_title": "俄專家助伊朗發展洲際彈道飛彈技術 未來射程恐及美歐",
+      "published_at": "2026-12-03T02:26:58Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030050.aspx",
+          "published_at": "2026-12-03T02:26:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917273",
+          "published_at": "2026-12-03T02:36:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美眾院閉門約談 議員指輝達高層對中國間諜行動無所悉",
+      "summary_zh": "美國國會閉門約談輝達法務長泰特，聯邦眾議院中國特別委員會主席穆勒納爾指出，泰特與執行長黃仁勳對中國間諜行動毫無頭緒。相關調查持續進行中。",
+      "why_it_matters": "美國國會針對輝達高層與中國相關議題進行調查，凸顯美中科技戰與國家安全審查對大型科技公司的潛在壓力。",
+      "original_title": "美眾院閉門約談 議員：輝達高層對中國間諜行動毫無頭緒",
+      "published_at": "2026-12-03T01:49:37Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030040.aspx",
+          "published_at": "2026-12-03T01:49:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917158",
+          "published_at": "2026-12-03T02:00:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美商務部長將赴國會作證 稱輝達晶片風波沒什麼好隱瞞",
+      "summary_zh": "美國商務部長盧特尼克表示將赴國會就輝達晶片風波作證，並強調自己沒什麼好隱瞞的。此舉起因於黃仁勳與疑似中國間諜有關的風波。",
+      "why_it_matters": "商務部長赴國會作證將使輝達相關晶片政策與地緣政治審查成為美國政壇焦點，牽動美中半導體供應鏈。",
+      "original_title": "美商務部長：沒什麼好隱瞞 將就輝達晶片風波赴國會作證",
+      "published_at": "2026-12-03T01:44:32Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030038.aspx",
+          "published_at": "2026-12-03T01:44:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917148",
+          "published_at": "2026-12-03T01:54:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "聯發科與Ayar Labs完成台積電COUPE平台光學引擎設計",
+      "summary_zh": "聯發科與Ayar Labs宣布，成功完成多款以台積電COUPE平台開發的光學引擎設計定案。這項合作為首批晶片送樣客戶評估的關鍵里程碑。",
+      "why_it_matters": "聯發科與台積電合作推進次世代光學引擎設計，有助於鞏固台灣在AI資料中心高速光學互連與客製化AI晶片的技術優勢。",
+      "original_title": "Ayar Labs 與聯發科攜手 完成多款 COUPE 平台光學引擎設計定案",
+      "published_at": "2026-12-03T01:43:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612030037.aspx",
+          "published_at": "2026-12-03T01:43:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9917147",
+          "published_at": "2026-12-03T01:54:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9917150",
+          "published_at": "2026-12-03T01:56:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6679016",
+          "published_at": "2026-12-03T02:50:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "retirement",
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker回應退役影響並展望挑戰S賽第七冠",
+      "summary_zh": "選手Faker公開回應退役影響，並展望挑戰S賽第七冠的目標。詳細內容未提供。",
+      "why_it_matters": "作為英雄聯盟最具代表性的選手，Faker的動向與對下一座冠軍的企圖心將直接影響電競賽事的觀賽熱潮與所屬戰隊的佈局。",
+      "original_title": "Faker回應退役影響，挑戰S賽第七冠",
+      "published_at": "2026-12-02T21:40:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pYlFjRkx4LTJMTC1jMnlXbER2NUNILXVhTGNqNGJheHAtTTdaNDJ0UUhJOTh1THlDcmFqbC1fdU5TbXdpZDgwZGxFSklTUUwyNjh1OWtXWkpjY0tfVGNydHp3ODA1UC1kZkRYQWtvc2huMEtKTE5jXzdSN1hLMGM?oc=5",
+          "published_at": "2026-12-02T21:40:56Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國關切中國海警侵擾台灣東部海域 外交部表達感謝",
+      "summary_zh": "美國國務院針對中國海警在台灣以東區域活動表達關切，批評北京行動蓄意脅迫並破壞穩定。外交部長林佳龍對此表達肯定與感謝。",
+      "why_it_matters": "美方公開關切中國海警侵擾台灣東部海域，凸顯台海周邊安全與航行自由持續受到國際社會的高度重視。",
+      "original_title": "美關切中國海警侵擾台灣東部海域 林佳龍致謝",
+      "published_at": "2026-12-03T03:05:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661555",
+          "published_at": "2026-12-03T03:05:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030067.aspx",
+          "published_at": "2026-12-03T03:11:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄軍無人機與飛彈襲烏釀24死 德國駐基輔大使館遭波及",
+      "summary_zh": "俄羅斯發動無人機與飛彈攻擊，造成烏克蘭各地至少24人死亡。其中德國駐基輔大使館也在攻擊中遭受波及，外牆受損但無人受傷。",
+      "why_it_matters": "俄軍空襲造成重大死傷並波及駐基輔外交機構，顯示烏克蘭戰事持續升溫，並對駐烏外交人員安全構成直接威脅。",
+      "original_title": "俄軍無人機與飛彈襲烏24死 德國駐基輔大使館遭波及",
+      "published_at": "2026-12-02T20:37:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261202-%E5%BE%B7%E5%9C%8B%E9%A7%90%E7%83%8F%E5%A4%A7%E4%BD%BF%E9%A4%A8%E5%A4%96%E7%89%86%E5%8F%97%E6%90%8D-%E7%84%A1%E4%BA%BA%E5%8F%97%E5%82%B7",
+          "published_at": "2026-12-02T20:37:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "published_at": "2026-12-02T23:48:51Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T00:15:42Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030029.aspx",
+          "published_at": "2026-12-03T00:58:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6678962",
+          "published_at": "2026-12-03T02:45:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "BLG晉級半決賽",
+      "summary_zh": "LPL賽事官方宣布BLG成功晉級半決賽。相關比賽細節與對陣隊伍未在材料中提及。",
+      "why_it_matters": "BLG晉級半決賽意味著其在當前賽事中保持競爭力，將進一步爭奪更高名次與冠軍資格。",
+      "original_title": "[流言板]LPL賽事官方：金騎定勝盤，碧浪開雄關！恭喜BLG晉級半決賽",
+      "published_at": "2026-12-02T13:18:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sbTEtTUdHZ2hjUDRKd1BRbzBCS093bWZpTUFsR3YwQzAwZWZ2Y3hHNWhtM0w4WWNITldLdzFndDdZZkFpTTZJVEYyOA?oc=5",
+          "published_at": "2026-12-02T13:18:08Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL新加坡Major第三階段：G2擊敗Vitality",
+      "summary_zh": "在PGL新加坡Major第三階段首日賽事中，G2成功擊敗Vitality。相關賽事結果與次日賽程隨之公布。",
+      "why_it_matters": "反映PGL新加坡Major賽事進展與頂尖隊伍的最新對戰態勢。",
+      "original_title": "PGL Singapore Major 2026 Stage 3 Results: G2 Stun Vitality on Day 1, Standings and Day 2 Schedule",
+      "published_at": "2026-12-03T00:00:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYjlOYzZwSlpna01DME1VRTBCN2RyMmJMRURFUVhtdnV6VGJKVVNtdDBXMFdHbFhZN0ZqZWdvT1J0MEdyM29vd1ZvY00yN1FxeTEyUmFUaWFaRUdwYzNrNHlwWFNDTjNUalZrdTBBbFVBWExySlFzc2x0YmFkMTJSNkQyZw?oc=5",
+          "published_at": "2026-12-03T00:00:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國國會追查輝達對中晶片交易 總法律顧問泰特接受閉門質詢",
+      "summary_zh": "輝達總法律顧問泰特於週三接受美國國會議員閉門質詢，成為先進人工智慧晶片涉嫌流入中國事件的調查焦點。美國國會議員指出，泰特的作證內容與執行長黃仁勳先前的說法有所不同。",
+      "why_it_matters": "涉及美國對中晶片出口管制與科技巨頭高層的合規責任，可能進一步影響美中科技戰的監管力道。",
+      "original_title": "美國國會追查英偉達對華芯片交易 總法律顧問泰特成調查焦點",
+      "published_at": "2026-12-02T20:37:42Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261202-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%BF%BD%E6%9F%A5%E8%8B%B1%E5%81%89%E9%81%94%E5%B0%8D%E8%8F%AF%E8%8A%AF%E7%89%87%E4%BA%A4%E6%98%93-%E7%B8%BD%E6%B3%95%E5%BE%8B%E9%A1%A7%E5%95%8F%E6%B3%B0%E7%89%B9%E6%88%90%E8%AA%BF%E6%9F%A5%E7%84%A6%E9%BB%9E",
+          "published_at": "2026-12-02T20:37:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261202-%E5%9C%8B%E6%9C%83%E8%AD%B0%E5%93%A1%E8%B3%AA%E8%A9%A2-%E8%8A%AF%E7%89%87%E8%B3%A3%E7%B5%A6%E8%AA%B0-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%A4%9A%E6%AC%A1%E5%9B%9E%E7%AD%94%E4%B8%8D%E7%9F%A5%E9%81%93",
+          "published_at": "2026-12-02T20:41:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+          "published_at": "2026-12-03T01:38:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "英雄聯盟 26.24 版本預定 12 月 9 日上線，更新時程與內容彙整",
+      "summary_zh": "《英雄聯盟》26.24版本更新預定於12月9日正式上線。官方公布了最新遊戲版本的推出時程與相關資訊。",
+      "why_it_matters": "攸關《英雄聯盟》玩家在該版本期間的遊戲體驗與版本改動內容。",
+      "original_title": "《英雄聯盟》26.24 版本更新預定於12 月 9 日正式登場上線，最新遊戲版本推出時程與相關資訊彙整一覽",
+      "published_at": "2026-12-02T13:29:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "games.gg（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbDRkT2RhUmhOU053clppQU9kRUZ1YXlpa1pORlBjOEZyVzZaNHRBNVh3RkJSbnJlblpJN2paYkJWYWZUWVlIVXYwR1EzSWgwaUV5WGpjY1RDMDB4ODNpaGdkZU9KeXZLTWNCdlFhNjFHWGY2TU9pNkVWQVBIZG1TOXFIT2c3UGxONXd5NEJQZTdheVFnaGxoNFBlczlXb1hlLU9DQW5lSTYtOVlWVUs4Mm43NXMxcXVlRHYwS05pd0lXTHZIT2g0WkgyRGFLRU5TMGdvaFNLbWtKY091R2p6a1RSMkVVX0Rydk5uNnoyTjg3c3RtTzZXZjhqSWNjWnl3WkhSMXg3bERxUQ?oc=5",
+          "published_at": "2026-12-02T13:29:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美媒：伊利諾州計畫在台設處 加速雙邊互動與投資",
+      "summary_zh": "根據美媒報導，伊利諾州計畫於今年內在台灣設立辦事處，成為美國中西部最新在台設處的州。駐芝加哥辦事處長類延峰表示，此舉將加快雙邊溝通速度，目前已有許多台灣企業評估赴伊州投資的可能。",
+      "why_it_matters": null,
+      "original_title": "美媒：伊利諾州將在台設處 加速互動與投資機會",
+      "published_at": "2026-12-03T03:30:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030083.aspx",
+          "published_at": "2026-12-03T03:30:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9917518",
+          "published_at": "2026-12-03T03:39:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "公視就普發5萬元報導有誤致歉並懲處相關人員",
+      "summary_zh": "公視因相關報導的標題及內文有誤，誤將議員要求盧秀燕市府發放5萬元的張與何欣純支持普發現金立場連結，導致外界誤解，公視為此道歉並將新聞下架，同時宣布已懲處相關人員。",
+      "why_it_matters": null,
+      "original_title": "報導何欣純當選「普發5萬」 公視道歉下架新聞：人員已受懲處",
+      "published_at": "2026-12-02T22:34:00+08:00",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261202/3282456.htm",
+          "published_at": "2026-12-02T22:34:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NOWnews今日新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxZzJfWGh0NnU1V3loNlVjMzM0SmJxYTNHMWtSTEx2NlpzTnl2ZjdIRUZYbDBnVi01bjFJeXBLR20xUUs5S052LWR6NFPSAVJBVV95cUxQR09tWlhoMHlrN1VOUzFqdUpIU2F2bDJTbFptLVY0bjU2U1pBazUtbUNLZzJrMjQ2VUIxVThFY0JrdHI4TnFHSzRMWERoWC1iWC1B?oc=5",
+          "published_at": "2026-12-02T22:34:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-03/1075108",
+          "published_at": "2026-12-03T00:03:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "陽明山協會爆發宗教詐財凌虐信徒致死案 警逮主嫌送辦",
+      "summary_zh": "台北市陽明山磁山協會於民國110年間發生命案，檢警重啟調查後發現林姓信徒疑遭虐死。士林分局於3日宣布偵破此起宗教詐財凌虐致死案，並將周姓負責人等嫌犯移送偵辦。",
+      "why_it_matters": null,
+      "original_title": "宗教疑詐財涉凌虐信徒致死 北市警逮周姓主嫌送辦",
+      "published_at": "2026-12-02T18:43:14Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%AE%97%E6%95%99%E7%96%91%E8%A9%90%E8%B2%A1%E6%B6%89%E5%87%8C%E8%99%90%E4%BF%A1%E5%BE%92%E8%87%B4%E6%AD%BB-%E5%8C%97%E5%B8%82%E8%AD%A6%E9%80%AE%E5%91%A8%E5%A7%93%E4%B8%BB%E5%AB%8C%E9%80%81%E8%BE%A6-024314312.html",
+          "published_at": "2026-12-02T18:43:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612030057.aspx",
+          "published_at": "2026-12-03T02:43:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "卓榮泰指示強化城鎮韌性演習 建立非單一備援應處",
+      "summary_zh": "行政院長卓榮泰於2日主持行政院動員會報時，提出盤點需求與務實檢討等4大工作重點。他並指示交通部未來應研議加強演練複雜度，例如關鍵基礎設施遭受破壞等情境，以建立非單一備援應處。",
+      "why_it_matters": null,
+      "original_title": "卓榮泰：城鎮韌性演習應加強複雜度 建立非單一備援",
+      "published_at": "2026-12-02T12:58:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612020321.aspx",
+          "published_at": "2026-12-02T12:58:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-02/1075107",
+          "published_at": "2026-12-02T15:53:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Riot Games 宣布將在聖保羅建立 VCT 與 CBLOL 全新比賽場館",
+      "summary_zh": "Riot Games宣布將在巴西聖保羅建立全新的比賽場館，用於舉辦VCT與CBLOL賽事。這是該公司在巴西開設的第二座競技場。",
+      "why_it_matters": null,
+      "original_title": "Riot Games announces new arena in São Paulo for VCT and CBLOL",
+      "published_at": "2026-12-02T19:11:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcl9mZTJUM3d5MFgwLUJCb2lXdXU1VkM0OFB1T3NWUHhOMWJpUGtrU3N2UUk2NGdmWlhxU0RSMTZ2LW1xaWZxRHFBdUltRnZwZ0VxdWFnemZxeFhXT09uZ0dlS2NEM1NNQWdDUjFpQ29wV0hNTFp2WEtmckJGYk12X2xvZHdhN2g2M2hIai1ZdC1idW03S09iM1Q5eTk5VzhLSmUwTVFEcmY?oc=5",
+          "published_at": "2026-12-02T19:11:33Z",
+          "language": "en"
+        },
+        {
+          "name": "Insider Gaming（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFNCUU9vcTVpS0E3MmVRN0ZLRmNpUHluelo5TjVIOVVhODR4NU14ckNrVVNXZEpWeGtONDAwaWxFaEdOalppdHMtWlBubGlCUExqRUdDbjFVVFRXUEp6bzdKRGdONmRMX1N6cXlXcG5SMVZkMm1pbWNuaVZ3QjhGWi1INERVNUlWcnY3eHFn?oc=5",
+          "published_at": "2026-12-02T21:48:40Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 48596,
+    "output_tokens": 21980,
+    "calls": 12,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 12,
+        "input_tokens": 48596,
+        "output_tokens": 21980
+      }
+    ],
+    "errors": [
+      "分類第 4 批 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_lck_ko",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LCK%20when:2d&hl=ko&gl=KR&ceid=KR:ko'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
