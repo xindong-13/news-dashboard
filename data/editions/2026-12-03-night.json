@@ -1,0 +1,773 @@
+{
+  "edition_id": "2026-12-03-night",
+  "edition_type": "night",
+  "published_at": "2026-12-03T20:50:30.229727+08:00",
+  "window": {
+    "from": "2026-12-03T11:50:26.811610+08:00",
+    "to": "2026-12-03T20:50:30.229727+08:00"
+  },
+  "briefing": [
+    "俄羅斯對烏克蘭多處發動無人機與飛彈攻擊造成25人死亡，並波及德國駐基輔大使館。",
+    "比特幣因市場對量子安全風險的擔憂而價格重挫，觸及兩年多來最低點。",
+    "行政院針對中國官媒介入大選研議修正反滲透法，並將外國人代理人登記制度納入範圍。",
+    "日本銀行預計於12月中旬研議將政策利率調升至1.5%創下31年來新高。",
+    "健保擴大癌症用藥給付，政府規劃明年透過公務預算再挹注60億元癌症新藥基金。"
+  ],
+  "headlines": [
+    "evt_003",
+    "evt_010",
+    "evt_013",
+    "evt_001",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 42043.09,
+      "change": 791.08,
+      "change_pct": 1.92,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2315.0,
+      "change": 5.0,
+      "change_pct": 0.22,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 51257.32,
+      "change": 321.99,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:10:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7401.26,
+      "change": -2.94,
+      "change_pct": -0.04,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:04:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24689.012,
+      "change": -111.03,
+      "change_pct": -0.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9626.797,
+      "change": -256.39,
+      "change_pct": -2.59,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-02T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.946,
+      "change": -0.045,
+      "change_pct": -0.136,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-03T08:00:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.01,
+      "change": -0.06993,
+      "change_pct": -1.3766,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-03T12:52:56Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3754.46,
+      "change": 94.64,
+      "change_pct": 2.59,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T12:53:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 51155.56,
+      "change": -8902.92,
+      "change_pct": -14.824,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-03T12:53:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日銀12月可能再升息1碼，利率1.5%將創31年新高",
+      "summary_zh": "日本銀行將於17、18日召開金融政策決策會議，預計研議將政策利率由1.25%調升至1.5%。若順利拍板，將是今年第3度升息，利率水準將創下1995年4月以來約31年新高。",
+      "why_it_matters": "日銀若持續升息，將影響全球資金流動與日圓匯率走勢。",
+      "original_title": "日銀12月可能再升息1碼 利率1.5%將創31年新高",
+      "published_at": "2026-12-03T10:55:01Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030270.aspx",
+          "published_at": "2026-12-03T10:55:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9918655",
+          "published_at": "2026-12-03T11:01:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "南亞科11月營收473億元，創歷史新高",
+      "summary_zh": "動態隨機存取記憶體廠南亞科公布自結11月營收新台幣473.28億元，再創歷史新高。月增1.83%，較去年同期增加365.43%。",
+      "why_it_matters": "營收暴增反映記憶體產業需求強勁，對相關台廠供應鏈表現具正面指標。",
+      "original_title": "南亞科11月營收473億元 創歷史新高",
+      "published_at": "2026-12-03T09:18:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612030242.aspx",
+          "published_at": "2026-12-03T09:18:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9918508",
+          "published_at": "2026-12-03T09:32:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄軍襲擊烏克蘭多處造成25死 德國使館受損",
+      "summary_zh": "俄羅斯對烏克蘭多處發動無人機與飛彈攻擊，造成25人死亡，並波及德國駐基輔大使館。烏克蘭總統澤倫斯基形容此為蓄意且卑劣的恐怖行徑。",
+      "why_it_matters": "戰事升級並波及外國使館，升高國際地緣政治緊張與外交衝突風險。",
+      "original_title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+      "published_at": "2026-12-03T04:56:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T04:56:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T05:11:47Z",
+          "language": "en"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZWx5cFQ2dVJFQXFmR1Rxbm5Ea1ZjWWRuWHpfSVEyV2dPdlVIZE5oNUhpWVY3REhCYWVld2EyS052MjJINHFrUVFoRlEwZWpXaldyV3UxUVlLRjRpUkNMZW9la3phU25iMkEtSWlQX19fQ2dHQW8yNktmbWw4SkRfYmN0a19Xck5vd0owZERLajU2Q2FSQUJGSEUtNmZyNXNQRndwSDczcmZLZDAtYS1vRXdqZXVXSGNzTGdUUVkzcno1NnBvWERiTXJkMkNMYWZwaFFubWM4b2hLSkdNYkZxMEhjV3NZY3Z5WERUZjYyNVhNVWNpN1o2V1lkb19rV2tUTDljeWVBcXdELXdrc2dhZ3pWLUJoWEJzenF2aWtBbHFuZ2hKX3J4OTVGQVdncWt4UUZLMTNvSEthdURuZTd5MVlxUUEyM2tLNnRkOU44NVU1UVFzNHBHcFkzQkQ4Tms?oc=5",
+          "published_at": "2026-12-03T05:13:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T12:24:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "宏碁遊戲受惠GTA6股價飆升，公布10月單月淨損500萬元",
+      "summary_zh": "宏碁遊戲受惠於《俠盜獵車手6》全球熱賣，帶動股價短線強漲逾三成。公司公布10月歸屬母公司業主淨損500萬元，單月每股虧損0.13元。",
+      "why_it_matters": "反映熱門遊戲題材帶動短線股價飆漲，但基本面獲利表現仍需觀察後續實質營收轉化。",
+      "original_title": "宏碁遊戲獲利／GTA6引爆股價飆逾三成 自結10月單月淨損500萬元",
+      "published_at": "2026-12-03T08:52:41Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kUGFIVHlVSlpwUW1lRTU5Smg2S2xFR2VNMGpxc1dPOHVxbnUxX0JFRnpSNlczRUcyWEpfcVlEWF9UVUs3Yjh2NkVGUks3NTVvM0YwZHpn0gFWQVVfeXFMTWRQYUhUeVVKWnBRbWVFNTlKaDZLbEVHZU0wanFzV084dXFudTFfQkVGelI2VzNFRzJYSl9xWURYX1RVSzdiOHY2RUZSSzc1NW8zRjBkemc?oc=5",
+          "published_at": "2026-12-03T08:52:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9918426",
+          "published_at": "2026-12-03T08:52:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "健保擴大癌症用藥給付 賴清德：明年再挹注60億元",
+      "summary_zh": "總統賴清德表示，多項健保用藥新制已於12月1日起上路，政府透過公務預算挹注癌症新藥基金，明年規劃再投入60億元。此舉旨在讓癌症新藥給付不排擠其他病友資源，並減輕家庭負擔。",
+      "why_it_matters": "政策加碼挹注癌症新藥基金，直接影響國內癌症患者的醫療資源分配與家庭經濟負擔。",
+      "original_title": "健保擴大癌症用藥給付 賴總統：明年再挹注60億元",
+      "published_at": "2026-12-03T10:07:26Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030254.aspx",
+          "published_at": "2026-12-03T10:07:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日圓一度貶破161關卡，日美財長會談引發協調幹預猜測",
+      "summary_zh": "日圓近期走貶，2日一度跌至1美元兌161日圓創約4個月新低，今天在160日圓後半區間震盪。日本財務大臣片山皋月將與美國財政部長貝森特舉行視訊會談，市場對日美聯手幹預匯市的警戒升高。",
+      "why_it_matters": "日圓匯率波動牽動亞幣走勢及外匯市場穩定，美日財長會談動向備受關注。",
+      "original_title": "日圓一度貶破161關卡 日美財長會談引發協調干預猜測",
+      "published_at": "2026-12-03T10:30:43Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030262.aspx",
+          "published_at": "2026-12-03T10:30:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "政院研議修反滲透法 納入外國人代理人登記制度",
+      "summary_zh": "行政院發言人李慧芝表示，針對九合一大選期間中國官媒操弄資訊介入大選，政府正研議修正反滲透法。修法方向包含遏阻民眾協助境外勢力，並將外國人代理人登記制度納入研議範圍。",
+      "why_it_matters": "修法若推進將影響國內對境外勢力影響力的防範規範及相關法制監管。",
+      "original_title": "政院：研議修反滲透法 納外國人代理人登記制度",
+      "published_at": "2026-12-03T06:33:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030158.aspx",
+          "published_at": "2026-12-03T06:33:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯攻擊烏克蘭基輔購物中心 釀4人死亡",
+      "summary_zh": "烏克蘭首都基輔一間購物中心遭到俄羅斯攻擊，導致4人死亡。俄烏戰火目前仍未見停歇跡象。",
+      "why_it_matters": "平民設施遭受攻擊導致死傷，凸顯烏克蘭境內安全情勢持續惡化。",
+      "original_title": "俄羅斯襲擊烏克蘭首都購物中心 造成4人喪命",
+      "published_at": "2026-12-03T09:36:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030247.aspx",
+          "published_at": "2026-12-03T09:36:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "世界氣象組織警告最強聖嬰現象將達高峰",
+      "summary_zh": "聯合國世界氣象組織警告，目前這波有紀錄以來最強聖嬰現象預計將於12月至明年1月達到高峰。該組織並形容世界成為行星級壓力鍋。",
+      "why_it_matters": "極端氣候風險加劇，可能對全球農業、氣象災害與經濟活動造成廣泛衝擊。",
+      "original_title": "最強聖嬰現象估12月至1月達高峰 聯合國：世界成行星級壓力鍋",
+      "published_at": "2026-12-03T08:16:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030203.aspx",
+          "published_at": "2026-12-03T08:16:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "crypto",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "量子安全擔憂升溫，比特幣價格暴跌13%",
+      "summary_zh": "多家美國科技企業聯合呼籲採用更強的密碼技術以應對量子安全風險，在加密產業引發廣泛焦慮。受此影響，加密貨幣價格重挫，比特幣一度觸及兩年多來最低點。",
+      "why_it_matters": "科技巨頭對量子安全風險的示警，直接衝擊加密貨幣市場信心與整體資產價格。",
+      "original_title": "Bitcoin plunges 13% as quantum security worries grow",
+      "published_at": "2026-12-03T11:15:16Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612030277.aspx",
+          "published_at": "2026-12-03T11:15:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9918682",
+          "published_at": "2026-12-03T11:22:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "published_at": "2026-12-03T12:17:50Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯敦促外國外交官撤離基輔，此前空襲波及外館",
+      "summary_zh": "在俄羅斯空襲波及德國大使館與英國使館官邸後，俄羅斯敦促外國外交官撤離基輔。烏克蘭則呼籲盟友加速提供防空支援。",
+      "why_it_matters": "外交人員安全受威脅與撤離呼籲，顯示基輔當地的外交與安全環境急遽惡化。",
+      "original_title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+      "published_at": "2026-12-03T12:13:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+          "published_at": "2026-12-03T12:13:24Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林虎尾住宅火警釀2死1傷 起火原因待查",
+      "summary_zh": "雲林縣虎尾鎮中興路一處民宅在中午發生火警，消防員在3樓發現3名傷患，其中2人OHCA、1人昏迷。起火原因目前仍有待消防局進一步釐清。",
+      "why_it_matters": null,
+      "original_title": "雲林虎尾住宅火警 2人OHCA、1人昏迷",
+      "published_at": "2026-12-03T06:25:48Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612030155.aspx",
+          "published_at": "2026-12-03T06:25:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達執行長黃仁勳將出席參議院委員會公開聽證會",
+      "summary_zh": "輝達執行長黃仁勳預計於週四出席美國參議院委員會的公開聽證會並接受網路直播質詢。此前他在週二已接受眾議院議員約12小時的閉門質詢。",
+      "why_it_matters": "黃仁勳就涉嫌與中國間諜相關事件接受美國國會公開質詢，其證詞與公司律師說法不一致，備受政商界關注。",
+      "original_title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+      "published_at": "2026-12-03T04:13:37Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T04:13:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:48:56Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "published_at": "2026-12-03T12:28:47Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳盧秀燕韓國瑜選立委補選 蔣萬安：黨務必改革極大化在野力量",
+      "summary_zh": "國民黨中常委建議徵召台中市長盧秀燕、立法院長韓國瑜等人投入立委補選，引發各界討論。台北市長蔣萬安對此表示，黨內有提名機制，並強調黨務務必改革以極大化在野力量。",
+      "why_it_matters": null,
+      "original_title": "韓國瑜、盧秀燕戰立委補選？蔣萬安：黨務必改革 在野力量極大化",
+      "published_at": "2026-12-03T04:15:31Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9F%93%E5%9C%8B%E7%91%9C-%E7%9B%A7%E7%A7%80%E7%87%95%E6%88%B0%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8-%E8%94%A3%E8%90%AC%E5%AE%89-%E9%BB%A8%E5%8B%99%E5%BF%85%E6%94%B9%E9%9D%A9-%E5%9C%A8%E9%87%8E%E5%8A%9B%E9%87%8F%E6%A5%B5%E5%A4%A7%E5%8C%96-121531261.html",
+          "published_at": "2026-12-03T04:15:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612030182.aspx",
+          "published_at": "2026-12-03T07:22:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261203/3283080.htm",
+          "published_at": "2026-12-03T19:26:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662243",
+          "published_at": "2026-12-03T12:15:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "竹北餐廳施工驚傳氣爆 1工人全身80%二度燒燙傷送醫",
+      "summary_zh": "新竹縣竹北市博愛街一處未營業的4層樓餐廳店面，於3日下午進行裝潢施工時發生氣爆。這起意外造成1名28歲的男施工人員意識清醒，但全身約80%面積受到二度燒燙傷，已送醫治療。",
+      "why_it_matters": null,
+      "original_title": "竹北餐廳施工突氣爆！ 1工人全身80%二度燒燙傷急送醫",
+      "published_at": "2026-12-03T04:06:25Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9C%80%E6%96%B0-%E5%8F%88%E6%B0%A3%E7%88%86-%E7%AB%B9%E5%8C%97%E9%A4%90%E5%BB%B3%E8%A3%9D%E6%BD%A2%E7%AA%81%E7%82%B8%E9%96%8B-28%E6%AD%B2%E5%B7%A5%E4%BA%BA%E5%85%A8%E8%BA%AB80-2%E5%BA%A6%E7%87%92%E7%87%99%E5%82%B7-084330868.html",
+          "published_at": "2026-12-03T04:06:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "udn（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Wkh6ajFrV2w2Ujg0MURmUi1Rb3IxdGgzZUdNaVhkQzdWaDUySlhZQl9jX2ZYdWctSkJUeXBSeTVmd2FLbmhMcnNkblhWdUoz0gFWQVVfeXFMUEUzTFYySEoxLUhjd1ZGTnZlZy1XQ1hYVThZRnk1WEdwOHZLTzkwaDJab012MzV0QUIzSGNlSHpWQ1BCbklWNTFfSGM1S1I4YlV0VUw2dGc?oc=5",
+          "published_at": "2026-12-03T08:25:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612030211.aspx",
+          "published_at": "2026-12-03T08:35:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5662044",
+          "published_at": "2026-12-03T08:36:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "2020世界賽冠軍選手Ghost宣布退役",
+      "summary_zh": "曾獲得2020年英雄聯盟世界賽冠軍的選手Ghost正式宣布退役。",
+      "why_it_matters": null,
+      "original_title": "Ghost, 2020 LoL Worlds Champion, announces retirement",
+      "published_at": "2026-12-03T11:22:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9ZTzllUmNMbFhBeWhQdU9jM3NLbWd6bV83U0xxNHRpQmNPSFNxNTZrc1NLa2k1bkpyVUI4NnRHZHNaNy1VcTI1clFyWU1kQjZXaTlweldOZTBLclJ4dDhyRkNWQzg1Vk9JRnZlcWVnQVVxZFZaNzRCYV8wSTd1YkFOY21fcF9fblhHNjZXUm16YXJvUlE?oc=5",
+          "published_at": "2026-12-03T11:22:55Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "T1攜手雷克勒斯參與Red Bull特邀賽對決歐洲勁旅",
+      "summary_zh": "T1戰隊將攜手選手雷克勒斯參與Red Bull特邀賽，與歐洲的強勁隊伍展開對決。",
+      "why_it_matters": null,
+      "original_title": "[LCK] 페이커 옆에 다시 선 레클레스…T1, 유럽 3대 강호와 격돌",
+      "published_at": "2026-12-03T09:41:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "www.asportstv.kr（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qX3F5US1vVXBRQVN0TUk0STg3SzVFeFRfLS1sQzlZanVmLUFUaWR6OHNGVFU5M0dRZ25VeV80aVJ3QUgweGExS2R3R1VsZVlnbllXdTBZTlVpN0VXZTRYYUJFZlh5MWN4?oc=5",
+          "published_at": "2026-12-03T09:41:13Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [],
+      "league": "lck",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "韓國電競名人堂公布《英雄聯盟》13人入圍名單",
+      "summary_zh": "韓國電競名人堂公布了英雄聯盟項目的13人入圍名單。",
+      "why_it_matters": null,
+      "original_title": "韓國自己選電競名人堂！《英雄聯盟》13人入圍 世界賽三連霸成員竟獨缺Oner",
+      "published_at": "2026-12-03T10:40:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPcEk3cVNCZ2lzQ3NHaEU2M1MyRUxHNnJUcm9KQ0RVTENqOFJ4cjRDM1JBLWJZTjR1ZEtKSHBrdFlHSWc5VkhuMHFzVmE0S1YtRG54eFR3MVY5YjJDanlCQTFkeHd4U2RIRmpzOE5MblNxYk8tc1VrV0tEaXFuZU1XeG9ia2N2bjRYS3dRbmp0Y0hXNGR4eW9LaF9FTldjUUFHaE96WVhtVlN5NGJmMU5rTHhpVTIxUlhWRWtCZ011MVlvalV0aVBReWJXOXdCSzVvSFQtM2JDd1VkUXY2UkpDQ2tIZFB5ZXBHWloybW5ZcndubHFJZUNTRmhkZ1VaaGo4dFhaZlZDNGt4TWszejF2bmxGUGJSVzFHZl9YLXJCSUdsaDFWU0phanlxOVhQamtVTDRYUHNWaDJ3bGRVZGwwTU4wZzJwX19fVkZRYjZvdERMNHBsMS03dHdHXzJ1c2xaanotZ0JjcTA0dUd4Rlh1VzgwQjZpaUZ4cGlMZk1qOE5HMWg2ZVBwYXYxQVJ2T25rV1ZrRG52X2lmYnNLZTUtX3YzR0tuRVpRWW9FUXY0cnlHU2V0dHpMMXl3Sk1nUWlPTU5aaElJRnFaREpnRHVvTw?oc=5",
+          "published_at": "2026-12-03T10:40:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪Game Changers選手參與VCT 2027公開資格賽",
+      "summary_zh": "特戰英豪Game Changers選手將參與VCT 2027公開資格賽以測試實力。",
+      "why_it_matters": null,
+      "original_title": "Game Changers players test themselves in VCT 2027 open qualifiers",
+      "published_at": "2026-12-03T12:18:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbm9mZkNocXVMVE1yQkRpMG00QnJBSzVOTlFiR21SYmFRX2JSZGdwc1QyTFlvd2R5dDF4dGhSbDAxZ051dDRBNEt3LVlxb1JtU24tVm9jSHhZX1RJTW5XSzVCVXNYNi1DM3A4Z3hjNzZPMTBIT3h5M2xMbGk3amt1Y2RtM2IwZWc?oc=5",
+          "published_at": "2026-12-03T12:18:59Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 賽事：Legacy 終結連敗、BB Team 吞下 0 比 2",
+      "summary_zh": "在CS2賽事中，選手ksloks終結了Legacy戰隊的連敗，並使BB Team吞下0比2的戰績。",
+      "why_it_matters": null,
+      "original_title": "Rookie ksloks ends Legacy’s losing run and leaves BB Team 0-2",
+      "published_at": "2026-12-03T10:30:42Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xYjFMT0F2VFVDTDhvaDJYOGN5VDV3V3pvNEhkNkJtNVd0R3RYLUhEZlpnVThReUZLRTdEb0JNdDZQQWdYQ19tX0dGbFMxNmZxWU56YzRMRnp0azJKVEZLcmNKa3I?oc=5",
+          "published_at": "2026-12-03T10:30:42Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 50530,
+    "output_tokens": 23424,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 50530,
+        "output_tokens": 23424
+      }
+    ],
+    "errors": [
+      "分類第 5 批 / gemini：gemini HTTP 503",
+      "摘要第 2 批 / gemini：gemini HTTP 503",
+      "導讀 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": []
+}
