@@ -1,0 +1,794 @@
+{
+  "edition_id": "2026-12-04-night",
+  "edition_type": "night",
+  "published_at": "2026-12-04T20:50:32.254467+08:00",
+  "window": {
+    "from": "2026-12-04T11:50:26.409526+08:00",
+    "to": "2026-12-04T20:50:32.254467+08:00"
+  },
+  "briefing": [
+    "全國性公投第22案廢除非核家園獲通過，行政院長卓榮泰表示將重啟核二、核三與SMR納入選項。",
+    "美國參議員華倫指控輝達執行長黃仁勳作證說謊，並研議將其涉嫌違規行為移送司法部。",
+    "香港名媛蔡天鳳命案經高等法院審理，犯案的3父子謀殺罪名成立並被判處終身監禁。",
+    "受台股11月震盪劇烈影響，單月外陸資淨匯出達82.78億美元，創下歷史單月新高紀錄。",
+    "經濟合作暨發展組織將2026年全球經濟成長率上修至3.2%，並將2027年上修至3.3%。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_005",
+    "evt_015",
+    "evt_003"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 40963.46,
+      "change": -1079.63,
+      "change_pct": -2.57,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2260.0,
+      "change": -55.0,
+      "change_pct": -2.38,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 51156.87,
+      "change": -100.45,
+      "change_pct": -0.2,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T21:10:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7405.98,
+      "change": 4.72,
+      "change_pct": 0.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T21:04:41Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24773.019,
+      "change": 84.01,
+      "change_pct": 0.34,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10002.294,
+      "change": 375.5,
+      "change_pct": 3.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.981,
+      "change": 0.035,
+      "change_pct": 0.106,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-04T08:00:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.076,
+      "change": -0.007986,
+      "change_pct": -0.1571,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-04T12:51:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3650.93,
+      "change": -80.43,
+      "change_pct": -2.16,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T12:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 52047.7,
+      "change": 689.65,
+      "change_pct": 1.343,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-04T12:52:33Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美參議員華倫指控黃仁勳作證說謊，擬向司法部提出刑事轉介",
+      "summary_zh": "美國參議員華倫指控輝達執行長黃仁勳在參院作證時說謊，並研議將其涉嫌出口管制違規、刑事詐欺及違反證券法等行為移送司法部。黃仁勳否認說謊，表示輝達已投入巨資確保合規，但也坦承確實有搭載輝達晶片的電腦被走私進中國。",
+      "why_it_matters": "此事件可能對輝達的法律合規成本及美國對中出口管制政策產生重大影響。",
+      "original_title": "參議員華倫指控黃仁勳說謊拒握手 擬啟動刑事轉介移送司法部",
+      "published_at": "2026-12-04T05:42:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rWC0yS2JIYm8tWDRObUoxSm9TTTNPVDhsTkZpV3dXQUhaNWdtaEhvd3ZRMmJTeVgtWmlOTlVRVV84ZjBtN0dIOFFvYW95SC1zV3BrQ29ldEx3Xzk5YktZ?oc=5",
+          "published_at": "2026-12-04T05:42:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680599",
+          "published_at": "2026-12-04T10:30:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "非核家園公投通過 卓榮泰：重啟核二核三與SMR納入選項",
+      "summary_zh": "全國性公投第22案「廢除非核家園」以743萬4,677張同意票獲得通過。行政院長卓榮泰表示，行政單位必須做出修法等因應措施，其中重啟核二與核三以及小型模組化反應爐（SMR）皆已納入選項。",
+      "why_it_matters": "公投通過將迫使台灣能源政策大幅轉彎，影響未來國內電力供應與核能廠去留。",
+      "original_title": "廢除非核公投過關 卓榮泰：核二核三再啟用與SMR納選項",
+      "published_at": "2026-12-04T04:48:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGM2M5ZW9Yb0dDZWp1Vk5QbjJQdkUzZm5oeHdlMW5oc2tpckdwZ2p6VWtISEVpek94T0l4OEkzRWRvSUdLU3hWUE4xcXRLVWJS0gFWQVVfeXFMT0xoVjRpOWRIRWFSYWtMVGdHYnlHQzY4UFVSU2VoSkEzVmI0cGI0V3pLUXFhdmVxNVJ3WC1rWUp1dFo3VUx4U0lKU2UxV2hrXy1NS0txN2c?oc=5",
+          "published_at": "2026-12-04T04:48:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261204/3283474.htm",
+          "published_at": "2026-12-04T15:03:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612040217.aspx",
+          "published_at": "2026-12-04T09:15:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "OECD上修今年全球經濟成長至3.2%",
+      "summary_zh": "經濟合作暨發展組織（OECD）表示，儘管面臨美國對伊朗發動戰爭帶來的能源衝擊，全球經濟表現超出預期，因此將2026年全球經濟成長率上修至3.2%，並將2027年上修至3.3%。不過OECD也警告，若股市修正且油價持續高檔，2027年成長率恐減少0.7個百分點。",
+      "why_it_matters": "顯示全球經濟短期內展現韌性，但地緣政治與高油價風險仍可能幹擾未來展望。",
+      "original_title": "美伊戰爭能源衝擊下 OECD仍上修今年全球經濟成長至3.2%",
+      "published_at": "2026-12-04T10:50:58Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612040252.aspx",
+          "published_at": "2026-12-04T10:50:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9920919",
+          "published_at": "2026-12-04T11:00:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680676",
+          "published_at": "2026-12-04T12:10:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月外陸資淨匯出82.78億美元，創單月歷史新高",
+      "summary_zh": "金管會指出，受台股11月震盪劇烈影響，單月外陸資淨匯出達82.78億美元，創下歷史單月新高紀錄。不過，今年截至11月底的累計淨匯入仍達到936.51億美元，創下近5年同期第1大累計淨匯入。",
+      "why_it_matters": "反映外資在11月台股波動期間出現大規模資金撤離。",
+      "original_title": "外陸資11月淨匯出82.78億美元 創單月新高",
+      "published_at": "2026-12-04T12:02:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612040274.aspx",
+          "published_at": "2026-12-04T12:02:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9920995",
+          "published_at": "2026-12-04T12:12:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "香港名媛蔡天鳳命案 兇手3父子謀殺罪成判處終身監禁",
+      "summary_zh": "香港名媛蔡天鳳遭殺害分屍案，香港高等法院陪審團裁定犯案的3父子謀殺罪名成立。法官依例判處3人終身監禁。",
+      "why_it_matters": null,
+      "original_title": "香港名媛蔡天鳳命案 凶手3父子謀殺罪成被判終身監禁",
+      "published_at": "2026-12-04T04:24:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:24:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:38:48Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612040191.aspx",
+          "published_at": "2026-12-04T08:33:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQb2Y5cE1lLS13S05ncTFjUEtOVmNmbnVTMmlZUnRfdG5XVklFLVJfblNtOXZUY2RCek5wYWtPZ1FNRF9wUVBvaE5YUzVxczM1eFdFYWNCWU50c2JWMVN2ZGNjSkJuOEx1ODZyTnlnNWthUjVXb09ia3lDRmp1MzdsbG1saWpqWVIwVnBLREZWMlhQSkZmOU1Kbmh5cmZmb0toU2owOWQzY0h6Vlg4VDNZZ0Nfek5Qenlva0pMb1cySzFfeEhXRnJPX0ctS1pUS2FuTzU0TzE3UU5zQ0hwd2NOdWtZTFRrQWxMR0hvWTZNVVRoY0Q5TGwzZnVNWWNnQzV5QU1mTkNhWUYtQVcyeFNla09USnZ6TnNCTGJRSml3TzZSSjBHRDBpSmh5a1d4Z2xfMk13R0lHU3pKa2IwWWdOZnZkbzJHZW5HampmQ254dHo0bWFwYzNVZXhnb21fQlVOeTBQNmNGZjJoU2x2RjFDc011dTR4ZTBTTW8xZGZTMmY3VTQ3c3lxeF84NkFuZw?oc=5",
+          "published_at": "2026-12-04T08:48:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "彰化縣長王惠美卸任前還清債務 結束32年舉債歷史",
+      "summary_zh": "執政8年的彰化縣長王惠美將於12月25日卸任，縣府在卸任前還清過去積欠的長短期債務，徹底結束長達32年的舉債歷史。縣庫目前財務邁向穩健並有剩餘資金。",
+      "why_it_matters": "象徵地方財政紀律改善，終結長達32年的舉債黑洞。",
+      "original_title": "終結32年財務「黑洞」！彰化縣長王惠美卸任前還清全部債務",
+      "published_at": "2026-12-04T04:11:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E7%B5%82%E7%B5%9032%E5%B9%B4%E8%B2%A1%E5%8B%99-%E9%BB%91%E6%B4%9E-%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%95%B7%E7%8E%8B%E6%83%A0%E7%BE%8E%E5%8D%B8%E4%BB%BB%E5%89%8D%E9%82%84%E6%B8%85%E5%85%A8%E9%83%A8%E5%82%B5%E5%8B%99-121110525.html",
+          "published_at": "2026-12-04T04:11:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663408",
+          "published_at": "2026-12-04T12:11:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國防部：偵獲共機19架次出海 15架次逾越海峽中線",
+      "summary_zh": "國防部表示，自今日下午2時17分起陸續偵獲中共各型軍機19架次出海，其中15架次逾越海峽中線，並配合共艦執行聯合戰備警巡。國軍已運用聯合情監偵手段嚴密掌握並持續應處。",
+      "why_it_matters": "顯示中共在選舉過後持續對台進行軍事施壓與灰色地帶襲擾。",
+      "original_title": "15架次共機越中線配合共艦擾台 國軍嚴密掌握應處",
+      "published_at": "2026-12-04T10:16:32Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663298",
+          "published_at": "2026-12-04T10:16:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612040245.aspx",
+          "published_at": "2026-12-04T10:21:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "新台幣收盤貶值3.5分，央行預期強勢美元將見頂",
+      "summary_zh": "受強勢美元壓境、台股下挫及外資匯出等多重利空影響，新台幣匯率今日收盤貶值3.5分，收在32.981元。央行外匯局局長蔡烱民認為，待未來美國聯準會升息且通膨受抑，強勢美元的局面將見頂。",
+      "why_it_matters": "反映新台幣面臨持續的匯率貶值壓力。",
+      "original_title": "新台幣貶值3.5分 央行：待美國升息強勢美元將見頂",
+      "published_at": "2026-12-04T10:45:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612040251.aspx",
+          "published_at": "2026-12-04T10:45:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月台灣外匯存底跌至5,896.38億美元，單月減少67.99億美元",
+      "summary_zh": "中央銀行今日公布11月底我國外匯存底金額為5,896.38億美元，較上月底減少67.99億美元，不僅連續3個月下滑，更創下去年5月以來最低水準。央行表示，外匯存底減少主因包含外匯存底投資運用收益、主要貨幣對美元匯率變動，以及央行為維持外匯市場秩序進場調節。",
+      "why_it_matters": "顯示央行為因應台股股災與外資匯出，加大進場調節力道以維持匯市秩序。",
+      "original_title": "115年11月底外匯存底",
+      "published_at": "2026-12-04T08:20:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-195283-18c6a-1.html",
+          "published_at": "2026-12-04T08:20:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612040244.aspx",
+          "published_at": "2026-12-04T10:20:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國海警船再度侵擾金門水域 海巡署全程監控",
+      "summary_zh": "有4艘中國海警船今日再度侵擾金門水域，海巡署巡防艇全程進行監控。海巡署表示將持續運用聯合情監偵手段，全天候掌握中國海警船動態以捍衛國家主權及海域安全。",
+      "why_it_matters": "中國海警船持續對金門限制水域進行常態化侵擾，升高台海周邊安全風險。",
+      "original_title": "中國海警船侵擾金門水域 海巡：全天候掌握動態捍衛國家主權",
+      "published_at": "2026-12-04T07:59:02Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612040171.aspx",
+          "published_at": "2026-12-04T07:59:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663141",
+          "published_at": "2026-12-04T08:35:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "涉跨境鎮壓在台日裔媒體人矢板明夫，香港施襲者遭重判4年半",
+      "summary_zh": "日裔資深媒體人矢板明夫今年7月在台中遭具有黑幫背景的港人廖港發襲擊，案件被檢方定性為跨境鎮壓。台中地方法院於昨（3日）一審宣判，依傷害等罪判處廖港發4年6個月徒刑。",
+      "why_it_matters": "台灣法院對跨境鎮壓案件做出重判，提高幕後主使者的犯罪成本並發出警示。",
+      "original_title": "涉跨境鎮壓在台日裔媒體人 香港施襲者遭重判入獄4年半",
+      "published_at": "2026-12-04T08:31:35Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261204-%E6%B6%89%E8%B7%A8%E5%A2%83%E9%8E%AE%E5%A3%93%E5%9C%A8%E5%8F%B0%E6%97%A5%E8%A3%94%E5%AA%92%E9%AB%94%E4%BA%BA-%E9%A6%99%E6%B8%AF%E6%96%BD%E8%A5%B2%E8%80%85%E9%81%AD%E9%87%8D%E5%88%A4%E5%85%A5%E7%8D%844%E5%B9%B4%E5%8D%8A",
+          "published_at": "2026-12-04T08:31:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663328",
+          "published_at": "2026-12-04T10:51:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "烏軍夜襲俄佔區赫松州釀4死8傷",
+      "summary_zh": "俄羅斯扶植的烏克蘭南部赫松州佔領區行政首長薩爾多表示，烏克蘭軍方於夜間對當地發動攻擊，造成4人死亡、8人受傷。",
+      "why_it_matters": null,
+      "original_title": "烏軍夜襲俄占區赫松州 釀4死8傷",
+      "published_at": "2026-12-04T09:27:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612040223.aspx",
+          "published_at": "2026-12-04T09:27:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本法院首度承認海外同性婚姻，平權之路有望邁進一步",
+      "summary_zh": "日本法院裁定承認一對同性伴侶在海外締結的婚姻，律師盛讚此為邁向婚姻平權的一大步。日本目前是七大工業國集團中唯一不承認同性伴侶關係的國家。",
+      "why_it_matters": "日本法院首度承認海外同性婚姻，為當地平權發展帶來指標性突破。",
+      "original_title": "日本法院首度承認海外同性婚姻 平權之路有望邁進一步",
+      "published_at": "2026-12-04T08:53:51Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612040194.aspx",
+          "published_at": "2026-12-04T08:53:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "尹錫悅無人機案二審減刑至23年，法院批危及國家安全",
+      "summary_zh": "南韓前總統尹錫悅因平壤無人機作戰案，一審被判處30年有期徒刑，二審宣判減刑至23年。法院指出檢方主張的一般利敵罪成立範圍過大，但仍批評其企圖誘使北韓發動挑釁、危及國家安全。",
+      "why_it_matters": "南韓前總統無人機案二審減刑至23年，凸顯法院對國家安全與挑釁行為的司法認定標準。",
+      "original_title": "尹錫悅無人機案二審減至23年 法院仍批危及韓國安全",
+      "published_at": "2026-12-04T08:22:22Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612040180.aspx",
+          "published_at": "2026-12-04T08:22:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "馬斯克批黃仁勳參院聽證會是作秀，稱政客只想製造話題",
+      "summary_zh": "輝達執行長黃仁勳日前出席美國聯邦參議院聽證會遭受兩黨參議員質詢，太空探索科技公司與特斯拉執行長馬斯克公開批評該聽證會只是一場為了製造媒體話題而上演的秀。",
+      "why_it_matters": "科技巨頭黃仁勳出席美國參院聽證會遭嚴厲質詢並引發政商界與輿論爭辯。",
+      "original_title": "馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題",
+      "published_at": "2026-12-04T07:51:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612040168.aspx",
+          "published_at": "2026-12-04T07:51:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+          "published_at": "2026-12-04T12:08:21Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/first-thing-leading-democrats-threaten-more-action-over-nvidia-after-contentious-huang-hearing",
+          "published_at": "2026-12-04T12:28:27Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+          "published_at": "2026-12-04T12:32:23Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL推出區域化賽制並給予業餘戰隊晉級機會",
+      "summary_zh": "LPL推出區域化賽制，並提供業餘戰隊晉級頂級賽事的機會。",
+      "why_it_matters": null,
+      "original_title": "LPL introduces a regionalized format and gives amateur teams a shot at the top",
+      "published_at": "2026-12-04T11:00:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdF9mNU5fZ1VUdjVvM0FPeUU1YmJUbTc0ZDZCVTVBSGI2cW1aM1ZCNmlWRDNjM01LYlJKTk50VlRvREZJbXBtRlRqMThhOGxKMWhQbDkyV0RkSW9VTUF4VXBKQTZ0MndoRVpPZ3RmZDdzRk5SbWYwNjNpb1duTkZ4azJROVQwZUpFR2Z1azdJRlpyTVRKNXgxaGN6Z2dhRWF6SVhzVWIzVjJ0R0dRRmxHcTAxRXBxN2RHOFI5ZHRKbw?oc=5",
+          "published_at": "2026-12-04T11:00:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Cloud9於VCT Americas Kickoff資格賽遭淘汰",
+      "summary_zh": "Cloud9在VCT Americas Kickoff資格賽中遭到淘汰。",
+      "why_it_matters": null,
+      "original_title": "Cloud9 knocked out of VCT Americas Kickoff qualifier",
+      "published_at": "2026-12-04T09:14:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXpidC1UeWFrTElaOVRlMHZCbG1GOFJRcWtOZDVHUF92TzJneGZfVXpScExhTW1NUWpmLWhMUGNVakh1dC1MR3pLcExqM0xwRWJXZkZOZGRPdGlMNGpERlBNQzNVVXpvaktwS2dTSm5IS2RxdVF1M2FLTkJkc2hrSklhQzQ?oc=5",
+          "published_at": "2026-12-04T09:14:10Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Shopify Rebellion Black在VCT北美資格賽以2比0擊敗Cloud9",
+      "summary_zh": "Shopify Rebellion Black在VCT北美資格賽中以2比0擊敗Cloud9。",
+      "why_it_matters": null,
+      "original_title": "Shopify Rebellion Black Sweep Cloud9 2-0 in VCT NA Qualifier",
+      "published_at": "2026-12-04T07:49:18Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "RG.org（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEJWc2VxeUZlZG8talVxUUtqdTd1OEtNNzdRd2NQMHdrdEU3REl6ajljVlZKOE5VcEdQRktWRERITUE2TjNucEJEcG4tZDlqZWVWWFVlQklra09RSnJoaTI2YUc5ek9rM1JFSnlFV1RKamFCbXpFZm10Q0cxSklfSWNQM2VsMTU0OVNyVnoweklpalVyeVJXdmcwNWxlZw?oc=5",
+          "published_at": "2026-12-04T07:49:18Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2020英雄聯盟世界賽冠軍Ghost宣布退役 盼轉任教練",
+      "summary_zh": "27歲的2020英雄聯盟世界賽冠軍Ghost宣布退役，並希望未來能轉任教練。",
+      "why_it_matters": null,
+      "original_title": "2020英雄聯盟世界賽冠軍Ghost宣布退役 27歲盼轉任教練",
+      "published_at": "2026-12-04T04:26:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "蕃新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nS1gwQk5tS3pKQXlCSkowam0xTHdPN0xRY2dlbHUzcEFjSm5WVTVYSlhjdHVNNjByekFEQlVfclE1dXJjYzFqNjk5bnB5c0NXY3c?oc=5",
+          "published_at": "2026-12-04T04:26:33Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "Riot Games提供K/DA火爆浪子組合包作為2026世界賽觀眾補償",
+      "summary_zh": "Riot Games提供K/DA火爆浪子組合包，作為2026世界賽觀眾的補償。",
+      "why_it_matters": null,
+      "original_title": "Riot Games offers K/DA FIRESTARTER Bundle to Worlds 2026 viewers as compensation",
+      "published_at": "2026-12-04T09:54:46Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/league-of-legends/worlds-2026-compensated-kda-firestarter-bundle/",
+          "published_at": "2026-12-04T09:54:46Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53271,
+    "output_tokens": 23992,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 53271,
+        "output_tokens": 23992
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "gnews_business_tw",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_lpl_cn",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LPL%20when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_lck_ko",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=LCK%20when:2d&hl=ko&gl=KR&ceid=KR:ko'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source_id": "gnews_cs2_en",
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=(%22Counter-Strike%202%22%20OR%20CS2)%20(HLTV%20OR%20Major%20OR%20esports)%20when:2d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}
