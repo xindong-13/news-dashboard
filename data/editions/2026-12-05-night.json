@@ -1,0 +1,844 @@
+{
+  "edition_id": "2026-12-05-night",
+  "edition_type": "night",
+  "published_at": "2026-12-05T20:50:25.523793+08:00",
+  "window": {
+    "from": "2026-12-05T11:50:28.372178+08:00",
+    "to": "2026-12-05T20:50:25.523793+08:00"
+  },
+  "briefing": [
+    "鴻海公布11月營收達1.26兆元創歷年同期新高，前11月累計營收更突破10兆元大關。",
+    "黃仁勳在公開的閉門問訊逐字稿中坦承，輝達晶片曾遭走私進中國並催生非法轉運市場。",
+    "行政院長卓榮泰表示，行政院已11次執行不副署權力阻止立法院違憲增加國家財政支出。",
+    "中國福建省瀋海高速公路吉坑隧道發生重型半掛貨車起火事故，造成26人遇難。",
+    "巴基斯坦俾路支省一處礦場遭到分離主義武裝分子襲擊，造成5死並有約24人遭到挾持。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_007",
+    "evt_003",
+    "evt_008"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 40963.46,
+      "change": -1079.63,
+      "change_pct": -2.57,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2260.0,
+      "change": -55.0,
+      "change_pct": -2.38,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:03:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change": -639.81,
+      "change_pct": -6.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.981,
+      "change": 0.035,
+      "change_pct": 0.106,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-04T08:00:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.016,
+      "change": -0.067986,
+      "change_pct": -1.3373,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-04T22:05:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3785.57,
+      "change": 54.21,
+      "change_pct": 1.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 41905.02,
+      "change": -10110.63,
+      "change_pct": -19.438,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-05T12:53:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "鴻海11月營收1.26兆元創同期新高 前11月突破10兆元",
+      "summary_zh": "鴻海公布2026年11月營收達1.26兆元，創歷年同期新高，累計前11月營收突破10兆元至10.23兆元，為台灣企業首次年營收達到10兆元以上。",
+      "why_it_matters": "代表台灣企業營收首次突破10兆元大關，創下歷史里程碑，顯示其雲端與消費智慧產品業務成長強勁。",
+      "original_title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+      "published_at": "2026-12-05T07:56:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681535",
+          "published_at": "2026-12-05T07:56:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9922222",
+          "published_at": "2026-12-05T07:57:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
+          "published_at": "2026-12-05T08:33:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922268",
+          "published_at": "2026-12-05T08:45:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "黃仁勳閉門問訊內容曝光 坦承輝達晶片曾遭走私至中國",
+      "summary_zh": "黃仁勳的閉門問訊逐字稿公開，他坦承輝達晶片曾遭走私進中國，並表示美國出口限制催生了非法轉運市場，另提及曾與川普協商對中晶片銷售抽成25%。",
+      "why_it_matters": "揭露了美國晶片出口管制的漏洞及私下協商內幕，牽動美中科技戰與監管政策走向。",
+      "original_title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+      "published_at": "2026-12-05T08:10:05Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681473",
+          "published_at": "2026-12-05T08:10:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電亞利桑那州廠動土 魏哲家幽默要客戶向設備商要產能",
+      "summary_zh": "台積電在美國亞利桑那州舉行擴廠動土典禮，董事長暨總裁魏哲家在典禮上幽默表示，若晶圓不夠應去找在場的生產設備製造商索取產能。",
+      "why_it_matters": "凸顯台積電在美國擴產的進展，以及半導體產業鏈上下游供需與設備商的緊密合作關係。",
+      "original_title": "台積電美擴廠動土 魏哲家幽默要客戶向在場設備製造商要產能",
+      "published_at": "2026-12-05T09:37:22Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
+          "published_at": "2026-12-05T09:37:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922325",
+          "published_at": "2026-12-05T09:45:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "輝達重查出貨 專家指對台積電影響有限、組裝廠防庫存",
+      "summary_zh": "針對輝達重新檢視部分受管制產品出貨，專家指出短期可能影響台廠出貨及營收認列，並使AI伺服器組裝廠面臨庫存與資金風險，但對台積電產能利用率影響有限。",
+      "why_it_matters": "反映出美國出口合規審查若趨嚴，將對台灣AI伺服器組裝廠的庫存與資金調度帶來潛在壓力。",
+      "original_title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
+      "published_at": "2026-12-05T09:57:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
+          "published_at": "2026-12-05T09:57:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922352",
+          "published_at": "2026-12-05T10:07:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美媒：輝達與蘋果仍高度仰賴台灣生產先進晶片",
+      "summary_zh": "美媒報導指出，儘管台積電持續擴大在美投資並舉辦亞利桑那州廠動土典禮，美國科技企業目前仍高度仰賴台灣生產先進晶片。",
+      "why_it_matters": "顯示短期內美國本土晶片廠仍無法完全取代台灣的先進製程產能，全球半導體供應鏈重組仍具侷限性。",
+      "original_title": "紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況",
+      "published_at": "2026-12-05T07:43:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx",
+          "published_at": "2026-12-05T07:43:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922217",
+          "published_at": "2026-12-05T07:54:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "金融業預期央行12月升息機率高 專家點出3大底氣",
+      "summary_zh": "金融業普遍預期台灣央行在第4季理監事會議將升息，專家指出基於經濟成長強勁及超額儲蓄創新高等因素，央行具備升息底氣以達到預防房市過熱的效果。",
+      "why_it_matters": "若央行實施升息，將直接影響國內房貸族與企業借貸成本，並牽動整體金融市場資金動向。",
+      "original_title": "金融業看央行12月升息機率高 專家點出3大底氣與挑戰",
+      "published_at": "2026-12-05T06:00:53Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050112.aspx",
+          "published_at": "2026-12-05T06:00:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922111",
+          "published_at": "2026-12-05T06:12:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "巴基斯坦俾路支省礦場遇襲 造成5死並有外籍人士遭挾持",
+      "summary_zh": "巴基斯坦西南部俾路支省一處礦場遭到分離主義武裝分子襲擊並引發交火，造成至少5死、14人受傷，另有約24人遭到挾持，包含數名外籍人士。",
+      "why_it_matters": "突顯巴基斯坦區域安全情勢不穩，並可能牽動當地外籍勞工安危及跨國投資項目的安全風險。",
+      "original_title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "published_at": "2026-12-05T04:27:55Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050086.aspx",
+          "published_at": "2026-12-05T04:27:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050131.aspx",
+          "published_at": "2026-12-05T07:07:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050151.aspx",
+          "published_at": "2026-12-05T08:32:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922267",
+          "published_at": "2026-12-05T08:45:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "published_at": "2026-12-05T10:43:08Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T11:46:11Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "卓榮泰：11次不副署阻止立院違憲支出 總預算審查通過後可領紅利",
+      "summary_zh": "行政院長卓榮泰表示，行政院已11次執行不副署權力，阻止立法院違憲增加1兆元國家財政支出，並強調若立法院在明年1月5日前完成總預算審查，民眾春節前可領取AI紅利1萬元。",
+      "why_it_matters": "攸關行政與立法部門的憲政權力爭議，並直接影響中央政府總預算審查進度及民眾的普發現金時程。",
+      "original_title": "卓榮泰：11度執行不副署權力 已阻止立院違憲支出1兆元",
+      "published_at": "2026-12-05T04:29:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050087.aspx",
+          "published_at": "2026-12-05T04:29:57Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國南方高速公路隧道發生火災 造成26人死亡",
+      "summary_zh": "中國福建省寧德市瀋海高速公路吉坑隧道內發生重型半掛貨車起火事故，導致隧道內車輛及大巴受困，目前已知造成26人遇難。",
+      "why_it_matters": null,
+      "original_title": "Highway tunnel fire in China kills 26, state media reports",
+      "published_at": "2026-12-05T06:05:38Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T06:05:38Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "published_at": "2026-12-05T11:24:02Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681630",
+          "published_at": "2026-12-05T11:26:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "福建高速公路隧道火燒車事故 國務院掛牌督辦",
+      "summary_zh": "中國福建省寧德市瀋海高速公路隧道發生貨車起火事故，造成26人遇難，中國國務院安委會已決定對此事故查處掛牌督辦。",
+      "why_it_matters": null,
+      "original_title": "福建高速公路隧道火燒車事故 中國國務院掛牌督辦",
+      "published_at": "2026-12-05T11:37:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612050201.aspx",
+          "published_at": "2026-12-05T11:37:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍F-16戰機失事 川普稱飛行員狀況良好",
+      "summary_zh": "美軍1架F-16戰機在荷姆茲海峽附近失事墜毀，飛行員彈射後獲救且狀況良好，美國官方正調查失事原因，伊朗媒體則宣稱該戰機遭其防空系統擊落。",
+      "why_it_matters": null,
+      "original_title": "美國F-16戰鬥機墜毀，特朗普說原因不明，伊朗說是被美國戰鬥機擊落的",
+      "published_at": "2026-12-05T07:24:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "published_at": "2026-12-05T07:24:13Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681539",
+          "published_at": "2026-12-05T09:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261205-%E7%BE%8E%E5%9C%8Bf-16%E6%88%B0%E9%AC%A5%E6%A9%9F%E5%A2%9C%E6%AF%80%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E8%AA%AA%E4%BA%8B%E5%AF%A6%E5%8E%9F%E5%9B%A0%E4%B8%8D%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%BC%8A%E6%9C%97%E8%AA%AA%E6%98%AF%E8%A2%AB%E7%BE%8E%E5%9C%8B%E6%88%B0%E9%AC%A5%E6%A9%9F%E6%93%8A%E8%90%BD%E7%9A%84",
+          "published_at": "2026-12-05T09:38:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T12:28:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普提名現任駐聯合國大使華茲擔任白宮發言人",
+      "summary_zh": "美國總統川普宣布，現任美國駐聯合國大使瓦爾茲將於明年1月1日接任白宮新聞秘書，瓦爾茲曾任聯邦眾議員及白宮國安顧問。",
+      "why_it_matters": null,
+      "original_title": "Trump names Michael Waltz as White House press secretary",
+      "published_at": "2026-12-05T06:00:51Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050111.aspx",
+          "published_at": "2026-12-05T06:00:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "published_at": "2026-12-05T06:57:50Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+          "published_at": "2026-12-05T12:01:15Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美商務部長談台積電擴廠與美台貿易協議",
+      "summary_zh": "美國總統川普與商務部長盧特尼克出席台積電在鳳凰城的擴廠動土典禮，台積電董事長魏哲家承諾打造最先進生態系。盧特尼克表示，此項由美台貿易協議推動的計畫將確保美國未來科技發展。",
+      "why_it_matters": "美台高層共同出席台積電擴廠並強調貿易協議對美科技發展的影響，牽動未來半導體供應鏈佈局與台美經貿關係。",
+      "original_title": "盧特尼克談台積電擴廠：過去的政治領袖睡著了 導致美國受制於台灣",
+      "published_at": "2026-12-05T09:28:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922313",
+          "published_at": "2026-12-05T09:28:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳盧秀燕設總統競選辦公室 藍委籲及早表態避免失先機",
+      "summary_zh": "傳出台中市長盧秀燕已在台北與台中設立總統競選辦公室，備戰2028年大選。國民黨立委王鴻薇表示，若要承擔責任應及早明確表態，否則曖昧不明將徒增焦慮並失掉先機。",
+      "why_it_matters": null,
+      "original_title": "傳盧秀燕北中設辦公室 藍委籲黨內太陽及早表態勿失先機",
+      "published_at": "2026-12-05T04:23:59Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%82%B3%E7%9B%A7%E7%A7%80%E7%87%95%E5%8C%97%E4%B8%AD%E8%A8%AD%E8%BE%A6%E5%85%AC%E5%AE%A4-%E7%8E%8B%E9%B4%BB%E8%96%87-%E8%8B%A5%E8%A6%81%E6%89%BF%E6%93%94%E6%87%89%E5%8F%8A%E6%97%A9%E6%98%8E%E7%A2%BA%E8%A1%A8%E6%85%8B-112312380.html",
+          "published_at": "2026-12-05T04:23:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664049",
+          "published_at": "2026-12-05T09:04:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261205/3284020.htm",
+          "published_at": "2026-12-05T18:22:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050208.aspx",
+          "published_at": "2026-12-05T12:05:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "盧秀燕出席陸官校友會 喊出捍衛中華民國與反台獨",
+      "summary_zh": "即將卸任的台中市長盧秀燕出席陸軍官校校友會活動，避談總統選舉動向，但批評有人想借殼上市搞台獨。她強調捍衛中華民國與反台獨是她一生中最重要的工作與職志。",
+      "why_it_matters": null,
+      "original_title": "盧秀燕出席陸官校友會活動 喊捍衛中華民國、反台獨",
+      "published_at": "2026-12-05T04:02:04Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%89%B9-%E6%9C%89%E4%BA%BA%E6%83%B3%E5%80%9F%E6%AE%BC%E4%B8%8A%E5%B8%82-%E7%9B%A7%E7%A7%80%E7%87%95%E5%96%8A%E5%8F%8D%E5%8F%B0%E7%8D%A8%E6%98%AF-%E7%94%9F%E8%81%B7%E5%BF%97-120204405.html",
+          "published_at": "2026-12-05T04:02:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "udn（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ia1J4Rmk0WjVvRmF5eXR2cURjbFYtbS16OUtreEFmRmprTXJScEFJN3M0NmxFb0lrSGpCZGEtOEoyY0tra1J4eVpBWmppZENt0gFWQVVfeXFMT1RVTXozVkgwUzZQUENQRllVRXQzb3REX0NYX09tNW1IVHBlRm5yekJXV2VMUjBZRVBLcWZaZzNzRHBfWk9UOTM0UFpvSFFFVjBpZ0thVWc?oc=5",
+          "published_at": "2026-12-05T07:45:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050156.aspx",
+          "published_at": "2026-12-05T08:49:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664208",
+          "published_at": "2026-12-05T12:02:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "THE ONE在賽事中擊敗MOUZ成功晉級季後賽",
+      "summary_zh": "THE ONE在賽事中擊敗MOUZ，成功取得季後賽門票。",
+      "why_it_matters": null,
+      "original_title": "THE ONE spring their mousetrap and take MOUZ’s playoff seat",
+      "published_at": "2026-12-05T11:04:38Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tYk1ZamYzbXNsVEhLeGdnem1saXVlYXdzNzBlWjVDVG1sS2ZkWHdCOEJaTTVJamdCc2IydVBwV2NPSGd6TnV6N1VuTjFOTnVqYWF3dHNqME9ZejRWTVl0QnV2TzVWTlFtWXlKZw?oc=5",
+          "published_at": "2026-12-05T11:04:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "NAVI化解BB Team的反撲，在賽事中取得2勝2敗戰績",
+      "summary_zh": "NAVI成功化解BB Team的反撲，在賽事中將戰績改寫為2勝2敗。",
+      "why_it_matters": null,
+      "original_title": "NAVI hold off BB Team’s Ancient comeback to go 2-2",
+      "published_at": "2026-12-05T10:37:39Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMjh6Um0ybzRHR0hvakRKaWpmYjhXRHJuUDhrZTVpUXJ6RE4tNEI2dDJqdFZZYVVDNElCU1lpeVZ5cW9JMDRkajc0ZzNZVU1HZDdYN1FuajY0aEhDV1ZFUHI4eTVmS201WEpNYlg1WQ?oc=5",
+          "published_at": "2026-12-05T10:37:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Legacy擊敗Nemiga晉級Major",
+      "summary_zh": "Legacy擊敗Nemiga，成功取得晉級Major的資格。",
+      "why_it_matters": null,
+      "original_title": "Legacy avenge Bucharest and put Nemiga out of the Major",
+      "published_at": "2026-12-05T08:08:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16cVFCZUhtV3o5ZjBhVjZ0X3JReW1IWVdidjc2eGNrRXJZR3lFUWdPOGZmZ0F4b1lwQmR4dEd0X3NiN1d5QzZVSk96Tjc5cXdPYUJZODhfU2kxaGpVd2hMT0RmQWY?oc=5",
+          "published_at": "2026-12-05T08:08:49Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Vitality以2比0擊敗NiP晉級PGL Major新加坡站季後賽",
+      "summary_zh": "Vitality以2比0擊敗NiP，順利晉級PGL Major新加坡站季後賽。",
+      "why_it_matters": null,
+      "original_title": "Vitality Beat NiP 2:0, Advance to PGL Major Singapore 2026 Playoffs",
+      "published_at": "2026-12-05T07:47:49Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGY1BDUklZX0JxclQ4bG5ZZE9MZm9DT0NGa3paMGxnUXo4X3VXLVYySEZYeVprbXFSeDh1RGdfX3p2amt5R1ZZdnYyOTZsRmdUQlVMV0NVNTRXUVo0dnZ6anlFZnBXSTg?oc=5",
+          "published_at": "2026-12-05T07:47:49Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDZPamIzN2lrdGt5cWlxN0RqVWNNNl9Kd2dhaDM3aHE1UXpQZTN2RzRwVk9kb1pkd3NRV2Y4OW4tNFdTNnlvUDh1TTZTdlFaUS1sc2R4Q0txZWx1X2VIWk1NZjNoWXhUS2xjdlVNaDZfajR6alFlRUZLOTBFNU1GMHBQMVFyWjBRTU1yUktjWkMzQ3JWaDZLMmw2OHhKRF9SZE5qWEhBaE5ncE9qdnIw?oc=5",
+          "published_at": "2026-12-05T07:54:46Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027年首爾大師賽門票即將開賣",
+      "summary_zh": "2027年首爾大師賽的門票即將開賣，賽程與相關資訊也陸續公布。",
+      "why_it_matters": null,
+      "original_title": "VALORANT Masters Seoul 2027: Grab Tickets!",
+      "published_at": "2026-12-05T10:46:52Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "TechnoSports Media Group（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91Z0d6a2hhbVdDTDVmS0JiSzJtV1FqeWtqTkNMOWNKOWxmNEw4UlVXa29MMjVJeDA2RTlPcFl0LXJuR0pmOUU0bFRxeGNhbnFTZDNxQWZyT0w5d2tvQXdYdDluckxhTjJMVTVUYU9YelRxMDN5X3lPQg?oc=5",
+          "published_at": "2026-12-05T10:46:52Z",
+          "language": "en"
+        },
+        {
+          "name": "TechnoSports Media Group（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1WEduRnB0QUZPSUtaQTRpTDNIX01pcVZjTVhXQ2Rsa2ROM0tIY1gzZnhQQ0xwN1VXZXRXRThyT1ZVZmhZdkdMeGhrSWI4dXRQNnFLMFJLWGJodERudEtvellKZUlUSjJNa1RsVGZNRWdRd19aTnhn?oc=5",
+          "published_at": "2026-12-05T10:47:55Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 51621,
+    "output_tokens": 21001,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 51621,
+        "output_tokens": 21001
+      }
+    ],
+    "errors": [
+      "跨批去重 / gemini：gemini HTTP 503",
+      "摘要第 2 批 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": []
+}
