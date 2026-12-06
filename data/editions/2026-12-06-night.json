@@ -1,0 +1,800 @@
+{
+  "edition_id": "2026-12-06-night",
+  "edition_type": "night",
+  "published_at": "2026-12-06T20:50:25.003966+08:00",
+  "window": {
+    "from": "2026-12-06T11:50:28.312615+08:00",
+    "to": "2026-12-06T20:50:25.003966+08:00"
+  },
+  "briefing": [
+    "陸委會指出中共總書記習近平若取得第四任期，對台將採取未統先治策略。",
+    "日本銀行擬於下週決策會議將政策利率調升1碼至1.5%。",
+    "華碩與仁寶皆發布重訊否認輝達要求暫停出貨AI伺服器的傳聞。",
+    "以色列軍方宣布在夜間對加薩的攻擊中擊斃哈瑪斯武裝部門首腦斯貝。",
+    "中國福建省瀋海高速公路隧道發生火燒車事故，造成26人死亡。"
+  ],
+  "headlines": [
+    "evt_006",
+    "evt_001",
+    "evt_003",
+    "evt_005",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.7742,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7405.98,
+      "change": 4.72,
+      "change_pct": 0.0638,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-03T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.3664,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.08,
+      "change": 0.01,
+      "change_pct": 0.1972,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-03T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "陸委會：習近平第四任期對台將採未統先治策略",
+      "summary_zh": "陸委會主委邱垂正表示，中共總書記習近平若在明年二十一大取得第四任期，對台策略將採取更具侵略性與挑釁性的「未統先治」策略，用單邊擴大作為逐步破壞台海現狀。",
+      "why_it_matters": "顯示台灣官方對中共未來政局與對台統戰升級的最新評估，影響我國整體國安與兩岸政策走向。",
+      "original_title": "陸委會：習近平第4任期 對台將採「未統先治」策略",
+      "published_at": "2026-12-06T07:27:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oemVabjFCdEVpdHZzaXl6TG1iV3RfanNoeUZxcW5vLW52ZnFVXzFBRklWM0lTSzhXdUROR1ptSUhQVG5fcEY2aktwTHdtd3pnNG9Yd1RWZlVwd1IweHc?oc=5",
+          "published_at": "2026-12-06T07:27:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612060112.aspx",
+          "published_at": "2026-12-06T07:27:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-06/1075653",
+          "published_at": "2026-12-06T09:57:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "輝達重新審查出貨影響供應鏈 法人估伺服器組裝受衝擊",
+      "summary_zh": "輝達延後提交季報並重新評估台灣特定受管制產品出貨情況，引發台廠供應鏈震動。產業人士與法人分析，此舉對伺服器組裝影響較直接，特殊應用晶片供應鏈則相對無礙。",
+      "why_it_matters": "輝達審查出貨直接牽動台灣AI伺服器組裝廠的短期出貨動能與供應鏈穩定度。",
+      "original_title": "輝達重查出貨震動供應鏈 法人估影響伺服器組裝、ASIC無礙",
+      "published_at": "2026-12-06T08:16:53Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060122.aspx",
+          "published_at": "2026-12-06T08:16:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9923430",
+          "published_at": "2026-12-06T08:30:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日媒：日本銀行告知政府下週決策會議擬升息1碼",
+      "summary_zh": "共同社報導指出，日本銀行已告知政府，擬於下週舉行的決策會議將政策利率從1.25%調升1碼至1.5%。若付諸實行，將是37年來首次在一年內三度升息。",
+      "why_it_matters": "日本若持續推進貨幣正常化並在一年內三度升息，將影響全球資金流向與日圓匯率表現。",
+      "original_title": "共同社：日銀告知政府下週決策會議擬升息1碼",
+      "published_at": "2026-12-06T08:22:32Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9923423",
+          "published_at": "2026-12-06T08:22:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060175.aspx",
+          "published_at": "2026-12-06T12:19:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9923685",
+          "published_at": "2026-12-06T12:30:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達爭議升溫 恐考驗川普對中休戰路線",
+      "summary_zh": "華爾街日報報導指出，輝達執行長黃仁勳近日赴美國國會閉門約談，引發美國會對中鷹派聲勢壯大，並使民主黨人態度轉趨硬。這項發展顯示國安議題重新回到美中關係的核心。",
+      "why_it_matters": "輝達爭議升溫可能打破總統川普原先對北京採取的休戰路線，牽動美中科技戰與地緣政治格局。",
+      "original_title": "輝達醜聞壯大美國會對中鷹派聲勢 考驗川普休戰路線",
+      "published_at": "2026-12-06T10:51:28Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060165.aspx",
+          "published_at": "2026-12-06T10:51:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9923567",
+          "published_at": "2026-12-06T11:00:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以軍夜襲加薩 宣布哈瑪斯武裝部門首腦遭擊斃",
+      "summary_zh": "以色列軍方表示，以軍在夜間對加薩發動的攻擊中，已擊斃巴勒斯坦組織哈瑪斯武裝部門首腦斯貝。軍方稱此舉是為了消除其構成的威脅。",
+      "why_it_matters": "哈瑪斯高層遭擊斃可能進一步改變中東戰局與加薩地區的衝突態勢。",
+      "original_title": "以軍夜襲加薩 宣布哈瑪斯武裝部門首腦遭擊斃",
+      "published_at": "2026-12-06T09:13:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060141.aspx",
+          "published_at": "2026-12-06T09:13:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9923486",
+          "published_at": "2026-12-06T09:22:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T12:17:02Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "輝達加強出口審查 仁寶與華碩否認暫停出貨",
+      "summary_zh": "針對外媒報導指輝達要求華碩與仁寶暫停出貨搭載先進晶片的AI伺服器，華碩與仁寶兩家公司皆發布重訊否認。雙方強調並無暫停出貨情事，目前伺服器業務營運一切正常。",
+      "why_it_matters": "釐清檯灣主要AI伺服器代工廠的出貨狀況，有助於安撫市場對輝達出口審查風波的疑慮。",
+      "original_title": "輝達加強出口審查 仁寶華碩否認暫停出貨",
+      "published_at": "2026-12-06T04:43:42Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060063.aspx",
+          "published_at": "2026-12-06T04:43:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9923151",
+          "published_at": "2026-12-06T04:54:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9923251",
+          "published_at": "2026-12-06T05:56:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNZUs3elRNZjBsczR2Z1BtcUJmejk1M2hUS2JwX05ydW5hSXB5ZHhtMnVhckxkNXJvTUdxOUw1aFpma2xiQVNqdzdscjZ0NnZ0UHJ1TDV2YVVWR0c0YjhBaTlNNDhtM29RemFqa1BaUmV0enBiekM3bnR4TXh4Q1B5cmRKV00tRnNJaWJ0M3kzOHhHdUVkTlUtN3JVRVFzSDJEYTRGaF9ELUhIUkZEcGZnVE5RRkZNMEpOTUZHU1RUQmE4LWYwZTlWS1JDb2pEeEY2X1FneUFNelo4UnZvNGpmUm5fcEs3Vm50MFNGLVRLc1lnZUZXYkE2U0Rlbk9lWld1MEltcDBLWWh1MWxwRVI1SHJlRV94aXJkS1dHbXNUaWdXWXRuU0ZqTGxPNlB5cGpva2lSWlhIdTZGVEU0elFldWRPZWhhVmdkTnlkOXF6dUlQZnlLa1R5NkZBWTVBbFZQbG9wUmI3VkptWDg3ajBzX0xoWmpzTmUwQ3g4dGhB?oc=5",
+          "published_at": "2026-12-06T10:25:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "晶片業者依賴輝達惹議 SK海力士與台積電面臨營收集中風險",
+      "summary_zh": "輝達近期的風波與調查，凸顯出晶片供應商SK海力士與台積電過度依賴單一客戶、營收高度集中所面臨的風險。這也引發市場對於晶片業者尋求降低對輝達依賴的討論。",
+      "why_it_matters": "凸顯高度集中單一客戶的營運風險，對台積電等全球半導體龍頭的客戶結構與風險管理帶來警示。",
+      "original_title": "晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險",
+      "published_at": "2026-12-06T06:51:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx",
+          "published_at": "2026-12-06T06:51:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "政院不副署普發2萬元特別條例 蔣萬安稱凌駕立法權",
+      "summary_zh": "針對立法院近期通過普發新台幣2萬元特別條例，行政院長卓榮泰表態不副署。台北市長蔣萬安對此表示，行政權已經凌駕了立法權。",
+      "why_it_matters": null,
+      "original_title": "政院不副署普發2萬元特別條例 蔣萬安：凌駕立法權",
+      "published_at": "2026-12-06T04:06:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612060055.aspx",
+          "published_at": "2026-12-06T04:06:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普力挺化石能源 但美國再生能源裝機量逆勢創新高",
+      "summary_zh": "儘管美國總統川普大力扶持化石燃料並削減對風能和太陽能的支持，美國今年新增發電裝機中仍有約93%來自可再生能源。稅收抵免到期前的搶建潮與AI數據中心用電需求推高了這股熱潮。",
+      "why_it_matters": "反映在政策逆風下，市場需求與資料中心用電仍強力驅動美國再生能源裝機增長。",
+      "original_title": "川普力挺化石能源 美國綠色電力卻逆勢大漲",
+      "published_at": "2026-12-06T07:59:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/特朗普力挺化石能源-美国绿色电力却逆势大涨/a-80120709?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-06T07:59:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國東南地區交通隧道發生火警 造成26人死亡",
+      "summary_zh": "中國瀋海高速公路福建寧德市路段一處隧道5日發生火燒車，造成26人死亡。中共福建省委書記趙龍表示教訓慘痛，並下令全省開展安全隱患大排查。",
+      "why_it_matters": null,
+      "original_title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "published_at": "2026-12-06T04:59:51Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612060067.aspx",
+          "published_at": "2026-12-06T04:59:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "published_at": "2026-12-06T09:20:25Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "加拿大礦企巴里克暫停巴基斯坦採礦作業 武裝分子殺害8名人質",
+      "summary_zh": "加拿大礦業公司巴里克在巴基斯坦的銅金礦專案遭到武裝分子攻擊，造成8名人質遇害，死者包含外國人。巴里克隨後已暫停該處的採礦作業。",
+      "why_it_matters": null,
+      "original_title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "published_at": "2026-12-06T04:21:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T04:21:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "published_at": "2026-12-06T08:53:14Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "華碩重訊駁斥輝達暫停AI伺服器出貨傳聞 強調營運正常",
+      "summary_zh": "華碩發布重訊駁斥外媒指輝達要求台廠暫停AI伺服器出貨的傳聞，強調伺服器營運與出貨正常，已核准客戶專案未遞延。華碩並看好明年伺服器營收將有雙位數以上成長。",
+      "why_it_matters": null,
+      "original_title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
+      "published_at": "2026-12-06T06:25:58Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681922",
+          "published_at": "2026-12-06T06:25:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681925",
+          "published_at": "2026-12-06T06:39:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "檢察官建議政府盡速修反滲透法以防範跨國鎮壓",
+      "summary_zh": "檢察官林達建議政府盡速推動「反滲透法」修法以因應中國跨國鎮壓。台灣香港協會理事長桑普則建議台灣參考美英澳等國經驗，從7大面向建構防線並增訂「跨國迫害罪」。",
+      "why_it_matters": null,
+      "original_title": "防範跨國鎮壓 檢察官林達：政府應盡速修反滲透法",
+      "published_at": "2026-12-06T09:58:53Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612060149.aspx",
+          "published_at": "2026-12-06T09:58:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-06/1075656",
+          "published_at": "2026-12-06T10:31:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "談陸配亞亞案 檢察官林達：居留申請應嚴格審查",
+      "summary_zh": "檢察官林達表示，台灣人民的言論自由應受保障，但申請來台居留者與我國人民受憲法保障不同。針對陸配亞亞申請來台居留一事，他認為應進行嚴格審查。",
+      "why_it_matters": null,
+      "original_title": "談陸配亞亞案 檢察官林達：應嚴格審查",
+      "published_at": "2026-12-06T06:52:11Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612060103.aspx",
+          "published_at": "2026-12-06T06:52:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664811",
+          "published_at": "2026-12-06T09:59:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "桃園竹圍福海宮主委遭槍擊身亡 檢方聲押嫌犯",
+      "summary_zh": "桃園竹圍福海宮陳姓主委5日遭呂姓嫌犯槍擊身亡，檢方完成相驗後，認呂嫌涉犯殺人及違反槍砲彈藥刀械管制條例，已向法院聲請羈押禁見。廟方則發布聲明表示案件與廟務無關。",
+      "why_it_matters": null,
+      "original_title": "桃園市竹圍福海宮主委遭槍擊身亡 檢聲押呂姓嫌犯",
+      "published_at": "2026-12-06T08:44:56Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664636",
+          "published_at": "2026-12-06T08:44:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612060142.aspx",
+          "published_at": "2026-12-06T09:14:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612060146.aspx",
+          "published_at": "2026-12-06T09:45:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664902",
+          "published_at": "2026-12-06T12:01:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "NAVI在Major賽事中擊敗Aurora晉級",
+      "summary_zh": "在Major賽事中，NAVI在下半場拿下16個回合中的15個回合，擊敗Aurora並將其淘汰出局。",
+      "why_it_matters": null,
+      "original_title": "NAVI win 15 of 16 second-half rounds and knock Aurora out of the Major",
+      "published_at": "2026-12-06T12:02:35Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GdXNyS0tUMUxFQzZZMHRhVGRWNFN6LTNwd0Zma05oUFhGZzM4WVlUMVgwN3o3MTgzdTRQQm1DRHRPOXRuSzlhQ2VGX0dtUHRoZkxWU1VEU052QnNOekNqeUNnV1ZzSUNzQWFZWA?oc=5",
+          "published_at": "2026-12-06T12:02:35Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL新加坡Major 2026第三階段第五輪賽況",
+      "summary_zh": "PGL新加坡Major 2026進行第三階段第五輪賽事，由三場三戰兩勝制（Bo3）比賽決定最後的季後賽名額。",
+      "why_it_matters": null,
+      "original_title": "PGL Major Singapore 2026 live: Stage 3 round five, three Bo3s for the last playoff places",
+      "published_at": "2026-12-06T11:13:14Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZWdNcDJRalI3VDRkQXVNRkROLUZTQWktbFZoYjlyN2dFM3U2X1VZcE5yZy1yWHpaYXVFR1ZJcTJXaXJ1WmRveHMxWGtqd2hDcm5TemhBQnQyTllQZUwxVHU2T3c1UHBaNXoyUzcyc0JWdw?oc=5",
+          "published_at": "2026-12-06T11:13:14Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "NiP經歷三延長賽擊敗Legacy，晉級新加坡Major季後賽",
+      "summary_zh": "NiP在經過三次延長賽後擊敗Legacy，成功晉級新加坡Major的季後賽與八強。",
+      "why_it_matters": null,
+      "original_title": "NiP Survive Triple Overtime vs Legacy, Advance to Singapore Major Playoffs",
+      "published_at": "2026-12-06T09:37:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVaXRYdXpfejU0WGhQQkc0N1hrUVBWbVNZNTRsMVNMbXVzalFaYmNSajU0czMwVmVHU2dnMzZpSy10ZnZmRTJ6SnA3SWZEVFdSNGg0ZU44WkEtYjJudDYxMl9jQlVCai1Cd19KVGdMVmtfMDRk?oc=5",
+          "published_at": "2026-12-06T09:37:34Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVl2dHllSHpuNEpUSHh0MVk0ZlZiUTZMcV9wdlhuQm5wdm11RWJRTktodFhpVGh0U0hwajJxX2FrNDZPbVFKaWFqdU5VNEZqZ3ljLWk2b1IyYm1YX05sb0xhdzRGN0lsSHVDR1lubDRzWFo1RmtaYzA5aWJBMldPcWl1WHRjTzhUdUNwUHFPYmpPWTRtdVlxU3Rkb0lUWFg0bXRIeUpvbWhLTUc1RF80?oc=5",
+          "published_at": "2026-12-06T10:11:47Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "新加坡CS2 Major第三階段開打，賽程與對戰組合總覽",
+      "summary_zh": "新加坡CS2 Major第三階段賽事正式開打，相關賽事串流、對戰組合與賽程結果陸續出爐。",
+      "why_it_matters": null,
+      "original_title": "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results",
+      "published_at": "2026-12-06T07:56:35Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVXbmZkWjE3MVRHNUFXelJJVjF0bWhnODNVaUxjQUg4X2UtSmU2VG9HNW51VVE2ZG5uNXRubzVldnhsVm9rRThaYnVTM0tOTG54NldLSnIySnhOcDBZdzM2dXB4aVlsaVE2OUJwUjdwSVRJeDlHNzJIM0lwTm5hb3FqdTJlczBSbk9seENPcw?oc=5",
+          "published_at": "2026-12-06T07:56:35Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Barça eSports與Mandatory取得VCT EMEA Kickoff 2027資格",
+      "summary_zh": "Barça eSports與Mandatory兩支隊伍成功取得VCT EMEA Kickoff 2027的參賽資格。",
+      "why_it_matters": null,
+      "original_title": "Barça eSports and Mandatory qualify for VCT EMEA Kickoff 2027",
+      "published_at": "2026-12-06T10:38:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDNwVEF0NGRNMWdubFJYU2xWb1hfSWZ4bFdBMU5XbUdPMVl0VHVkcTdObFRRYm90V19ub0xSYU1VZ3kxVUhNN0RaUi1kV2ljQWYxUzlYNDFGUWhISm00X2h1M1FMUFJzV3NOMy1RaEhSTHNLU0o2aWI4ekV3Y3UyYlZB?oc=5",
+          "published_at": "2026-12-06T10:38:57Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 51771,
+    "output_tokens": 23760,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 51771,
+        "output_tokens": 23760
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
