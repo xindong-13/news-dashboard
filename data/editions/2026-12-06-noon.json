@@ -1,0 +1,922 @@
+{
+  "edition_id": "2026-12-06-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-06T11:50:28.312615+08:00",
+  "window": {
+    "from": "2026-12-05T20:50:25.523793+08:00",
+    "to": "2026-12-06T11:50:28.312615+08:00"
+  },
+  "briefing": [
+    "鴻海公布前11月累計營收達10.23兆元，成為台灣企業史上首次年營收達到10兆元以上的公司。",
+    "美國總統川普在台積電亞利桑那州廠動工典禮上，將投資金額加碼喊價到3,650億美元。",
+    "美國陸軍以槍決方式處決胡德堡軍事基地槍擊案兇手，為美軍65年來首度執行死刑。",
+    "PGL 新加坡 Major 第三階段第四日賽事中，Falcons 遭到淘汰，G2 與 Vitality 成功晉級。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_007",
+    "evt_009",
+    "evt_012"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 40963.46,
+      "change": -1079.63,
+      "change_pct": -2.57,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2260.0,
+      "change": -55.0,
+      "change_pct": -2.38,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:03:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change": -639.81,
+      "change_pct": -6.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.981,
+      "change": 0.035,
+      "change_pct": 0.106,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-04T08:00:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.016,
+      "change": -0.067986,
+      "change_pct": -1.3373,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-04T22:05:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3785.57,
+      "change": 54.21,
+      "change_pct": 1.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 44182.53,
+      "change": 21.15,
+      "change_pct": 0.048,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-06T03:52:27Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電美國廠動工 川普喊話將投資金額加碼至3650億美元",
+      "summary_zh": "台積電亞利桑那州廠於美國時間4日舉行動工典禮，董事長魏哲家致詞表示累計投資金額上看2,650億美元。出席典禮的美國總統川普則在現場將投資金額加碼喊價到3,650億美元，甚至稱不如湊整數到4,000億美元。",
+      "why_it_matters": "反映美國政府對台積電在美設廠的極高期待與政治施壓，牽動台積電全球產能佈局與龐大資本支出。",
+      "original_title": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
+      "published_at": "2026-12-05T18:05:46Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922571",
+          "published_at": "2026-12-05T18:05:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922573",
+          "published_at": "2026-12-05T18:38:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "鴻海前11月營收突破10兆元 創台灣企業歷史新高紀錄",
+      "summary_zh": "鴻海公布11月營收為1.26兆元，今年前11月累計營收達10.23兆元，年增41.44%。這使鴻海成為台灣企業史上首次年營收達到10兆元以上的公司。",
+      "why_it_matters": "創下台灣企業史無前例的營收里程碑，反映出其在電子代工與AI伺服器等相關業務的強勁需求。",
+      "original_title": "台灣企業第一家！鴻海前11月營收站上10兆 本季有望寫季增、年增佳績",
+      "published_at": "2026-12-05T16:46:32Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922637",
+          "published_at": "2026-12-05T16:46:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普警告未赴美設廠企業 恐面臨最高300%關稅",
+      "summary_zh": "美國總統川普在雷根總統圖書館發表演說時重申，除非企業在美國設廠，否則將對其課徵最高達300%的關稅。",
+      "why_it_matters": "川普的極高關稅威脅將迫使全球製造業加速評估赴美設廠的必要性，對跨國企業的供應鏈策略產生重大衝擊。",
+      "original_title": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅",
+      "published_at": "2026-12-05T18:22:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSW83ZXpJOWc5dWFGYS1kZk03UmplZ05jR3hQVXJCM1dJX1FXdWhWbTdUVzhfSWFZRjNTYzBLdTFGT0p5SEs5SW9lOV9uVWlMWlhYcjNOMlNBMlJFRE1J?oc=5",
+          "published_at": "2026-12-05T18:22:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060004.aspx",
+          "published_at": "2026-12-05T18:22:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%A8%AD%E5%BB%A0%E4%BC%81%E6%A5%AD%E6%81%90%E9%9D%A2%E8%87%A8300-%E7%9A%84%E9%97%9C%E7%A8%85",
+          "published_at": "2026-12-05T20:49:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股延長交易7日上路 每日23小時全天候交易重點一次看",
+      "summary_zh": "美股交易時間將迎來近百年最大變革，那斯達克及紐約證交所旗下NYSE Arca將進入每日23小時、每週交易5天的近全天候交易模式。新制將於美東時間12月6日晚間9時正式上路。",
+      "why_it_matters": "改變台灣投資人參與美股交易的時間彈性與風險管理方式，為全球金融市場帶來全天候交易的新常態。",
+      "original_title": "美股延長交易7日上路 對台股、台灣投資人影響為何？重點一次看",
+      "published_at": "2026-12-06T01:39:04Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+          "published_at": "2026-12-06T01:39:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9922842",
+          "published_at": "2026-12-06T01:45:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOYW10UG5fcnNubXJuWF9kMWZrT2pzd1YybmFpU0NZc3JoYVJSOHkyc0lsVTVUbEVodlR1YklhYTc4OEZVSjJ0ZE1BaTVGLXVOWlBBMnJkM2g3U3ZoWHBQbk9XRklZdE5UdEhpM2lYWTN4Ul9NM0tZOEtGeUlXM2RwSTBXckFHdEpTdUQ0TEV1anAyM0pHbEM5NWxxdy1oQXdCcGJXYkZRSTBlNHRwQXp4cVRPWlRiUENkbHFYb21reHRwS184QzRSVFEybXdJWUdOd1RmOWlCeTF4Z2tPVFhlam45WGpHWXVsWS1KeWl1MzVOMWRSTDBfaEdVbEgtVDZPREZLdDlubmdoblBhWUZhY3JqZGQ0SFRjMi03TzZZT0lqOVpRaVhjdHFDTTVxZ3Z6WTM1LUw4c1VIOFM2TjdJMWF0U29nci02WHdtTGhGX3FYbW9FX2VURFU5QWh6OHlRVGwyNnFfOFFkSjZtTzhCNDlZVUt5SHBH?oc=5",
+          "published_at": "2026-12-06T02:05:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍印太司令：中國測試太空武器 揭開太空戰面紗",
+      "summary_zh": "美軍印太司令部司令帕帕羅表示，中國首度測試由軌道衛星發射武器以攔截地面飛彈，揭開了太空戰的面紗。他坦言對中國公然採取這項行動感到意外，並警告美國正面臨新的軍事挑戰。",
+      "why_it_matters": "突顯中美在太空軍事領域的競賽白熱化，對印太地區的安全防衛與美中戰略對抗產生深遠影響。",
+      "original_title": "美軍印太司令：中國公然測試太空武器 揭開太空戰面紗",
+      "published_at": "2026-12-06T00:59:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GakdOeWk5MkVHUFQ2V1BUNkpVZjhGazMydHVDVnBVaUlVVmVIYUN3MWxJclhvNGRnbVNWWmhyaUs3SVpOamlpb1N4Mkl5bEFI0gFWQVVfeXFMTUYyWVl0OHIwdllKdzdEb0Z6QXdxNUUtNzJrNzFtSHk1NGgyUGhvU2tWeUViVWhPNGtjT2FpVWRoT2d1Y2x0bXlQYUFCN2VSZTVYdS1wekE?oc=5",
+          "published_at": "2026-12-06T00:59:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922796",
+          "published_at": "2026-12-06T00:59:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060017.aspx",
+          "published_at": "2026-12-06T01:36:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922840",
+          "published_at": "2026-12-06T01:45:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英軍情六處首長示警AI威脅 籲西方與中國建立熱線",
+      "summary_zh": "英國軍情六處首長梅特維利呼籲西方與中國建立危機熱線，以因應人工智慧快速發展帶來的威脅。她同時指出俄羅斯已有超過60萬名軍人陣亡，並警告俄國投入鉅資結合AI散播不實資訊將帶來挑戰。",
+      "why_it_matters": "點出AI技術在國際地緣政治與假訊息戰中的潛在危機，促使西方國家重新審視與主要大國的溝通機制。",
+      "original_title": "英軍情六處首長示警AI威脅升高 籲西方與中國建立危機熱線",
+      "published_at": "2026-12-05T17:32:21Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060003.aspx",
+          "published_at": "2026-12-05T17:32:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sMEJLSnZkSGVYTndCblVMN3lJSzhRQW1DVWJYUzBZU01tYXUxZUdtd0lrbHNrMmk4WUxHMFY1Y0FHWlJELUpXM014VC1EZWRPWENjSWF0djJsSnpsT0xfY0thQ1lWZ9IBa0FVX3lxTE9IeHl4Zm1XbHBUMUowYWFzQTRXUzBZNjVCVDNpU1U5MnVTSG81S241YnEzZmhGSzBaNFNIR1M4MzFBTVlEcDlrc24tQ3V2bEw1T1RIekhaZXplRXJYUENyYUlsc1RhWjJ6TWVv?oc=5",
+          "published_at": "2026-12-05T23:58:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060020.aspx",
+          "published_at": "2026-12-06T01:49:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922853",
+          "published_at": "2026-12-06T02:00:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍65年來首度執行死刑 胡德堡槍擊案兇手遭槍決",
+      "summary_zh": "美國陸軍以槍決方式處決2009年德州胡德堡軍事基地槍擊案兇手哈山，造成13人死亡的兇嫌最終伏法。這是美國軍方65年來首度對軍人執行死刑，也是二戰結束後首度執行槍決。",
+      "why_it_matters": "創下美軍數十年來罕見的死刑執行案例，引發美國社會對軍法與死刑存廢的廣泛討論。",
+      "original_title": "美軍65年來首度處決軍人！胡德堡13死凶手伏法 美記者曝光行刑過程",
+      "published_at": "2026-12-05T20:16:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612060005.aspx",
+          "published_at": "2026-12-05T20:16:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922698",
+          "published_at": "2026-12-05T20:30:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%A7%8D%E6%93%8A%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E6%96%BC12%E6%9C%885%E6%97%A5%E8%A2%AB%E5%9F%B7%E8%A1%8C%E6%AD%BB%E5%88%91",
+          "published_at": "2026-12-05T20:53:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "published_at": "2026-12-05T21:03:56Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+          "published_at": "2026-12-05T21:33:46Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T21:48:29Z",
+          "language": "en"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyWjJiX3JfY0RDbTkzY2xUeEI5ODhEMUpQWkpZaVdXNENzbEMta0lLN2l1czZkSlk5bWlGT3RydTF5TnpuVWtoZFF6d1JFREJY?oc=5",
+          "published_at": "2026-12-05T23:51:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922769",
+          "published_at": "2026-12-05T23:51:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9922994",
+          "published_at": "2026-12-06T03:21:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "輝達重新審查在台受管制產品出貨是否符合美法規",
+      "summary_zh": "輝達表示正在重新評估其在台灣的部分產品出貨是否符合美國法律規定。此前該公司因最先進的人工智慧晶片在美方出口限制下仍流入中國而面臨審查，預估將牽動台廠約303億美元營收。",
+      "why_it_matters": "美國出口管制的嚴格審查可能調整輝達與台灣供應鏈的出貨模式，影響近兆元台幣的相關產值與營收。",
+      "original_title": "英偉達重查在台受管制產品部分出貨是否符合美國法規",
+      "published_at": "2026-12-05T15:28:43Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261205-%E8%8B%B1%E5%81%89%E9%81%94%E9%87%8D%E6%9F%A5%E5%9C%A8%E5%8F%B0%E5%8F%97%E7%AE%A1%E5%88%B6%E7%94%A2%E5%93%81%E9%83%A8%E5%88%86%E5%87%BA%E8%B2%A8%E6%98%AF%E5%90%A6%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9C%8B%E6%B3%95%E8%A6%8F",
+          "published_at": "2026-12-05T15:28:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922634",
+          "published_at": "2026-12-05T16:52:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "巴基斯坦俾路支省礦場遭武裝攻擊 釀8死",
+      "summary_zh": "巴基斯坦西南部俾路支省的採礦項目場地遭遇武裝攻擊與人質脅持事件，造成3名外籍人士與5名巴基斯坦人喪生。分離主義組織「俾路支解放陣線」已承認責任。",
+      "why_it_matters": null,
+      "original_title": "Watch: What we know about attack on Pakistan mine",
+      "published_at": "2026-12-05T17:25:18Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261205-%E5%B7%B4%E6%94%BF%E5%BA%9C%E7%A8%B1%E4%BF%BE%E8%B7%AF%E6%94%AF%E7%9C%81%E6%8E%A1%E7%A4%A6%E9%A0%85%E7%9B%AE%E9%81%87%E8%A5%B2%E4%BA%8B%E4%BB%B6%E5%B7%B2%E8%87%B48%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC3%E5%90%8D%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB",
+          "published_at": "2026-12-05T17:25:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261205-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%90%91%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9E%E5%92%8C%E5%8D%97%E9%9D%9E%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC",
+          "published_at": "2026-12-05T20:46:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "published_at": "2026-12-05T21:27:32Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T22:59:01Z",
+          "language": "en"
+        },
+        {
+          "name": "AP News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
+          "published_at": "2026-12-05T23:48:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "高盛點名2028 AI半導體方向 台積電先進封裝成新戰場",
+      "summary_zh": "高盛指出在AI需求持續升溫下，半導體重心正轉向系統級最佳化，並看好台積電的N2、A16與先進封裝優勢。高盛預料2028年後投資將聚焦晶圓代工、ASIC、先進封裝、設備與記憶體。",
+      "why_it_matters": "指明未來數年AI半導體的技術發展與資金流向，鞏固台積電在先進製程與封裝領域的核心地位。",
+      "original_title": "高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場",
+      "published_at": "2026-12-06T02:00:05Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6681596",
+          "published_at": "2026-12-06T02:00:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國防部澄清明年教召維持14天 召集梯次與人數將增加",
+      "summary_zh": "針對網路傳出明年教召可能延長至20天，國防部澄清明年教召仍維持14天，並無延長規劃。不過，國防部證實召集梯次與人數確實將增加，年度召集查詢系統預計12月9日起開放。",
+      "why_it_matters": "釐清後備軍人對教召天數的疑慮，並顯示國防部持續擴大後備動員規模以強化戰力。",
+      "original_title": "因應「戴維斯窗口」 國防部證實2027將擴大教召",
+      "published_at": "2026-12-06T06:50:00+08:00",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261206/3284103.htm",
+          "published_at": "2026-12-06T06:50:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL 新加坡 Major 第三階段第四日：Falcons 遭淘汰，G2 與 Vitality 晉級",
+      "summary_zh": "在 PGL 新加坡 Major 第三階段第四日的賽事中，Falcons 遭到淘汰，而 G2 與 Vitality 成功晉級。",
+      "why_it_matters": null,
+      "original_title": "Singapore Major Stage 3 Day 4: Falcons Out, G2 and Vitality Qualify",
+      "published_at": "2026-12-05T14:46:24Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "GosuGamers（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVdKTElJVVhwOF8zVlFGWGJsWWQ0NVQzVmRmeEl1TTAta0lhOUliTXZGOXpOMkxmOUwwa1hlZklfZW5manozQ1RlMzIxZGdMcWR5dnFuM0Q0b1Q5WnVqUW1sZVJhUGlOYW56bDI1TThfVEZYVkZUY0hmOXU3d0NESW1Md0lVRWhnSC1yTkF4SWZ2NFZELS1lSXZWSEZ2WE9KLUx3Y3BNYjBCS01JT2hXRFJkSDNaLWd5OUxGZy1SUGpxTGstamk0OFU0WlY4UQ?oc=5",
+          "published_at": "2026-12-05T14:46:24Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckFsVnhXQUo3X25fMnN3Z3F1MFdzXzhiNjRWaW5HaEFvZmJ2Z29LWGZOLXlpbVVzNEpSNlZEd0hUMUxMWU1CTk5rVjBKUE9LdGhJV1RsU1ZRZlFlN1BWQ0RwamFIbDJzS1k3dFBaN25DaWVqcjc3MG9lSDFjcUVJNw?oc=5",
+          "published_at": "2026-12-05T15:31:12Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUw4SzhzcmkzNWtGWVBvYnVMVTZQaVA4MnJMQVNDZ0pmSmNBdjVoTEczRnR3enVXVTRnS3N1bTN6RDl3UVR1bG1nWHgxMFdMVFJ2R181T3pkczNtVV8yQXFmSVpScFE2Q2ZqVmVCMkxTUlJyWmlqUF94R3ZwM3lnRTZjeEFlZTBMVllMM3VYSHZEMDBXLXc?oc=5",
+          "published_at": "2026-12-05T15:46:49Z",
+          "language": "en"
+        },
+        {
+          "name": "懂球帝（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wcG1wSndjMzZUZzR6YnpvX2FKb25xRUtsejA5bkM0bTVBOFR1eTF6UVh1ZVcwZU83VHZscmRkeGZSeHBuOW5EaXFGZ29kM2s?oc=5",
+          "published_at": "2026-12-05T16:05:00Z",
+          "language": "en"
+        },
+        {
+          "name": "Wisevoter（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXNHUjNPSlRpcFdYWHlTckdENVlpdHU0eWJsWlBkMXMtZ0FkTnplTl95aEhrS05ZdVFiel82Zkpzb1Zqc3B0WDV6ZmxYNEN6eHlkY3pQWVUzYjM0dkZVdXRvV2Q0ZlhNcXFveFQxUnA5TG1HWk5oMnFaOHlPQWgzZmNhalNpRHNQTE50VTFHOHhtaFU?oc=5",
+          "published_at": "2026-12-05T16:49:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "數發部研擬網路爬蟲治理參考原則 預計明年上半年公布",
+      "summary_zh": "數發部正研擬「網路爬蟲治理參考文件」，規劃3層檢核法協助內容業者釐清資料類型與AI訓練授權，目前已有2家電子書業者試用。數發部目標在明年上半年公布此項參考原則。",
+      "why_it_matters": null,
+      "original_title": "數發部訂定網路爬蟲治理參考原則 拚明年上半年公布",
+      "published_at": "2026-12-06T01:56:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612060021.aspx",
+          "published_at": "2026-12-06T01:56:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9922871",
+          "published_at": "2026-12-06T02:06:57Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "李四川稱立法院可廢掉 郭國文指在野黨侵犯預算權",
+      "summary_zh": "行政院長卓榮泰日前宣布不副署普發現金兩萬元特別條例，引發新北市長當選人李四川批評立法院乾脆廢掉。民進黨立委郭國文則回應，主因是由於在野黨提案屢次侵犯行政院預算權。",
+      "why_it_matters": null,
+      "original_title": "李四川嗆「立法院可以廢掉了」 郭國文：在野黨屢次侵犯預算權",
+      "published_at": "2026-12-05T19:11:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%97%86-%E7%AB%8B%E6%B3%95%E9%99%A2%E5%8F%AF%E4%BB%A5%E5%BB%A2%E6%8E%89%E4%BA%86-%E9%83%AD%E5%9C%8B%E6%96%87-%E5%9C%A8%E9%87%8E%E9%BB%A8%E5%B1%A2%E6%AC%A1%E4%BE%B5%E7%8A%AF%E9%A0%90%E7%AE%97%E6%AC%8A-031100987.html",
+          "published_at": "2026-12-05T19:11:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuQTZLREtBWjdOTXdBYUpWZUZqM0h2MGI5WE9YNGEwVTl2TWFjT193eWxhRUpLM0huNUZwN1A2d0wtWWVKckN6eDZOemFFWUhn0gFWQVVfeXFMTnBkY2pObDBDQmMwY3VLWnFhM3J0eElrbGhIaDRzZDg1RkRmb2ZyN1BUNVkyaXNaUnpzRVhXbkRmUGlOUkFRbU85UTlfSFdBR0pZM01iRkE?oc=5",
+          "published_at": "2026-12-06T01:11:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664433",
+          "published_at": "2026-12-06T03:05:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK決賽門票將於28日開賣",
+      "summary_zh": "LCK決賽門票預定於28日開始售票。",
+      "why_it_matters": null,
+      "original_title": "LCK 결승 티켓 28일 예매 시작⋯가격",
+      "published_at": "2026-12-05T18:15:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "이투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43Vl9Ea1dkTGRxTHM2N2hSRnpRYXZ0NFVCeFkyM1ZQeDVRbFBTOURpUF9xQ1F1bjZjVmxEenNYd0FWLUlyRXE4ckN6eno1dzNvSERFeGdjallOVzNJZDNMcHhydVNnNlhi?oc=5",
+          "published_at": "2026-12-05T18:15:45Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL明年賽制大改動，銀龍盃與盲選回歸",
+      "summary_zh": "LPL明年賽制將進行大幅改動，銀龍盃與盲選機制將重新回歸。",
+      "why_it_matters": null,
+      "original_title": "LPL明年大改，優勝者“退休”，銀龍杯和盲選一起回來了|城市英雄爭霸賽|英雄聯盟|JDG|ig|蘇州市_新浪新聞",
+      "published_at": "2026-12-05T15:28:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "新浪财经_金融信息服务商（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LbTE3NklYcHhVX0hseVZ4Vk91Y1B1QnMzSERySUxyQTREdDJCckFmelVTY2ZlY3FWbHRnbjlHM1hudDQyV21sTHk3Q1RHM2xYUEZGVjRlUWM3V2cwYkF5NlRYSVphNmd0Ym12UC1CdW43VHZGdWRUbndKWW1ZQQ?oc=5",
+          "published_at": "2026-12-05T15:28:45Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "內定基隆兒少處長引發爭議 林廷翰宣布婉拒謝國樑邀請",
+      "summary_zh": "國民黨基隆市長謝國樑日前內定民眾黨落選人林廷翰出任基隆市兒童及少年事務處處長引發外界質疑。林廷翰已宣布婉拒邀請，民眾黨主席黃國昌則表示林廷翰將回去完成學位論文。",
+      "why_it_matters": null,
+      "original_title": "內定基隆兒少處長被罵翻 民眾黨林廷翰：婉拒謝國樑邀請",
+      "published_at": "2026-12-05T18:58:07Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%BB%B7%E7%BF%B0%E5%A9%89%E6%8B%92%E6%8E%A5%E4%BB%BB%E5%9F%BA%E9%9A%86%E5%85%92%E5%B0%91%E8%99%95%E9%95%B7-%E5%9C%96-025807886.html",
+          "published_at": "2026-12-05T18:58:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%BB%B7%E7%BF%B0%E5%A9%89%E6%8B%92%E8%AC%9D%E5%9C%8B%E6%A8%91%E9%82%80%E8%AB%8B%E5%85%A5%E5%BA%9C-%E9%BB%83%E5%9C%8B%E6%98%8C%E5%97%86-%E6%B0%91%E9%80%B2%E9%BB%A8%E6%89%93%E6%93%8A%E5%B9%B4%E8%BC%95%E4%BA%BA-031727037.html",
+          "published_at": "2026-12-05T19:17:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664412",
+          "published_at": "2026-12-06T02:32:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPd0JSRC1ZZmlFTkc1QkdEV0EzcWhkUE9OVXJVb0o1d2RPWHJQOE9SYWlxeXpxd2kwalAwMEZGckZkbzY1ZGxaaE8zX2hLS0hXQlVaOU1MOUJJWVl4UmdjU1EyN21pNGpuXzc1WGJWdUdLWlJXd252T3V5d1k0VWZSUTM1X1ZBTE5XVS1xQV9TLXA4Ny1nVW1SN3h1ZzBQN0xVQ3ZjcE1TdGN4YktGcUViSFhXRUxNQlZKY0R1OHNGVEZ6cmcxUEtQeXp2NEpneVZMLXlZRTJ6Q1JLSnFKd2daZkIwZVEzOGx2V2ZiOXg2c2ZuMEc1VEg5ZjBrYnhXQUJjaTFXcnJ4a0M2SVo1M2xTbkljejNiTFFBWmtJUV81Sjh5RzN4WTBGaDNSaE5wWTE4cGt4dGM3NWI2NGdyeXNZYnBnMkI1TDJMZkYtUWY5TGJ3ZWIxcVZmY1lUQkpRX0JIaGZPZ1Y3TkJ5Y1NEUkRnRzF3LVNWQkNIM01jZXRlTEdHTUU5bnFZOEdHQUN4VHVxOHB6UGd0REE5RGtX?oc=5",
+          "published_at": "2026-12-06T02:45:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664445",
+          "published_at": "2026-12-06T03:17:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台北大安區選舉票袋流落林口 區公所稱屬備用袋將釐清原因",
+      "summary_zh": "有民眾在新北市林口區撿到台北市大安區裡長選舉的有效票袋，引發外界質疑。台北市選委會初步認為該票袋為未使用的備用品，台北市長蔣萬安已要求區公所釐清原因並檢討。",
+      "why_it_matters": null,
+      "original_title": "台北有效票袋流浪到林口！大安區公所稱備用袋 外流原因仍是謎",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261206/3284078.htm",
+          "published_at": "2026-12-06T00:01:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-06/1075573",
+          "published_at": "2026-12-05T23:51:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664368",
+          "published_at": "2026-12-06T01:50:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664382",
+          "published_at": "2026-12-06T01:51:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664479",
+          "published_at": "2026-12-06T03:42:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "英雄聯盟滅亡賽第二季總決賽 GGEN.G直落三橫掃奪冠",
+      "summary_zh": "《英雄聯盟》滅亡戰第二季總決賽由 GGEN.G 對戰 Who Am I，最終 GGEN.G 以直落三的成績擊敗對手奪得冠軍。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》滅亡戰 Season 2 總決賽 GGEN.G 直落三橫掃 Who Am I 奪冠",
+      "published_at": "2026-12-05T13:07:04Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324258",
+          "published_at": "2026-12-05T13:07:04Z",
+          "language": "ko"
+        },
+        {
+          "name": "Ludens Media（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jUk5OZDBPaXRuSHFaV0k0SjFybm5LeDlHZ3ByYTd0Q2U0RFgwY2h4SzJXQU5YT3BPaUFSa1FDcWRWM2JtRjB3X3BNNWhuMTZ5d2luU3VUQlRuTUFZWS1rZGhNM2F3bEppYTRQSDc2ZjFWUDViVjVFMXZkT1c?oc=5",
+          "published_at": "2026-12-06T01:50:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪冠軍賽歷屆冠軍與2027年賽事資訊",
+      "summary_zh": "相關報導公布了特戰英豪冠軍賽的歷屆冠軍、2026年賽事結果以及2027年在奧斯汀舉辦的賽事資訊。",
+      "why_it_matters": null,
+      "original_title": "Valorant Champions: Every Winner, 2026 Results and Austin 2027",
+      "published_at": "2026-12-06T01:26:15Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "games.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDB6Qlg1S1F3ODZnUFhqSldrcXVpd245RjN1Q25aYmJwS2dURHBHdFA1MzgwN1hsa0RJV3B0ZzBZc1ZHZUFOb3VkWTRoazhmQU1pNmJGWWNLMkVyNkdvaUFUSjVpRWtxcFY4NmdxdlQ5UmdZVzhQY25DQW5YemRiNjd4LWR6c3FHQThzYXBR?oc=5",
+          "published_at": "2026-12-06T01:26:15Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 50445,
+    "output_tokens": 22765,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 50445,
+        "output_tokens": 22765
+      }
+    ],
+    "errors": [
+      "跨批去重 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": []
+}
