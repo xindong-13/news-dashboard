@@ -1,0 +1,872 @@
+{
+  "edition_id": "2026-12-07-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-07T11:50:26.185615+08:00",
+  "window": {
+    "from": "2026-12-06T20:50:25.003966+08:00",
+    "to": "2026-12-07T11:50:26.185615+08:00"
+  },
+  "briefing": [
+    "受美股期指翻黑等因素影響，台股早盤重挫逾2000點並摜破4萬點大關。",
+    "陸委會主委邱垂正預判中共總書記習近平在第四任期將強化對台施壓破壞現狀。",
+    "行政院人事行政總處宣布軍公教人員待遇自116年1月1日起通案調增4%。",
+    "以色列反對派領袖艾森科特宣布成功籌組新政府並已通知總統赫爾佐格。",
+    "NiP、NAVI與Team Spirit成功晉級CS2新加坡Major季後賽。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_004",
+    "evt_006",
+    "evt_015"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 39413.11,
+      "change": -1550.35,
+      "change_pct": -3.78,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T03:52:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2185.0,
+      "change": -75.0,
+      "change_pct": -3.32,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T03:52:12Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:03:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change": -639.81,
+      "change_pct": -6.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.005,
+      "change": 0.024,
+      "change_pct": 0.073,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-07T03:52:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.036,
+      "change": 0.019796,
+      "change_pct": 0.3946,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-07T03:51:46Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3766.465,
+      "change": -23.59,
+      "change_pct": -0.62,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T03:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47197.82,
+      "change": 3017.21,
+      "change_pct": 6.829,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-07T03:52:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤重挫逾2000點摜破4萬點 台積電跌逾4%",
+      "summary_zh": "受日韓股市拉回、美股期指翻黑影響，台股今天開低走低，早盤最低跌至38905.65點，跌逾2000點並摜破4萬點大關，台積電早盤則跌逾4%。",
+      "why_it_matters": "台股單日重挫逾2000點並失守4萬點大關，顯示市場對高估值與國際政經變數高度敏感，加劇短線盤勢震盪。",
+      "original_title": "台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4%",
+      "published_at": "2026-12-07T01:04:33Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612070018.aspx",
+          "published_at": "2026-12-07T01:04:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9924257",
+          "published_at": "2026-12-07T01:12:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9924263",
+          "published_at": "2026-12-07T01:17:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612070022.aspx",
+          "published_at": "2026-12-07T01:22:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9924286",
+          "published_at": "2026-12-07T01:30:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682485",
+          "published_at": "2026-12-07T02:01:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682459",
+          "published_at": "2026-12-07T02:27:33Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股盤中重挫逾1600點 跌幅超過4%",
+      "summary_zh": "台股盤中指數持續下探，集中市場加權指數一度下跌1647.61點至39315.85點，跌幅達到4.02%。",
+      "why_it_matters": "台股盤中跌幅擴大至超過4%，反映出電子與權值族群賣壓沉重，市場投資信心疲弱。",
+      "original_title": "盤中速報 - 集中市場加權指數下跌-1647.61點至39315.85點，跌幅4.02%",
+      "published_at": "2026-12-07T01:00:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682284",
+          "published_at": "2026-12-07T01:00:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682291",
+          "published_at": "2026-12-07T01:02:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682347",
+          "published_at": "2026-12-07T01:07:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股盤中重挫失守四萬點 聚焦聯準會利率決策與CPI",
+      "summary_zh": "台股盤中跌破4萬點大關，法人指出短線震盪加劇，市場正聚焦聯準會利率決策與11月消費者物價指數（CPI）兩大變數。",
+      "why_it_matters": "聯準會利率決策與通膨數據將左右國際資金動向，成為牽動台股能否止跌回穩的關鍵指標。",
+      "original_title": "台股失守4萬點後看兩大變數！Fed 利率決策、11月 CPI 接力登場",
+      "published_at": "2026-12-07T03:31:58Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9924621",
+          "published_at": "2026-12-07T03:31:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列反對派領袖艾森科特宣布籌組少數政府",
+      "summary_zh": "以色列反對派領袖艾森科特在期限前宣布成功籌組新政府，並已通知總統赫爾佐格，國會預計在7天內舉行信任投票。",
+      "why_it_matters": "若信任投票通過，將替換現任總理尼坦雅胡，為以色列政局帶來重大轉折。",
+      "original_title": "以色列政局轉折 艾森科特宣布籌組少數政府",
+      "published_at": "2026-12-06T19:11:16Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261206-%E4%BB%A5%E8%89%B2%E5%88%97%E7%B5%84%E9%96%A3%E6%9C%9F%E9%99%90%E5%B0%87%E8%87%B3-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E9%80%B2%E5%85%A5%E5%80%92%E6%95%B8%E8%A1%9D%E5%88%BA",
+          "published_at": "2026-12-06T19:11:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sRkVmVk0waVdLNXp3eVpGQXhHcU1LVndSNVdkeV91MnYwaVRsZzFHUGlTbnFxdng2NjZJRndPaUJCb0lHWE1vMXVLOXp1dGxBUllIdnc2N1JMM1JrRk1Z?oc=5",
+          "published_at": "2026-12-06T20:44:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612070007.aspx",
+          "published_at": "2026-12-06T20:44:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+          "published_at": "2026-12-06T22:49:07Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T22:51:59Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "published_at": "2026-12-06T23:04:10Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682221",
+          "published_at": "2026-12-07T01:00:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T01:32:32Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美股23/5新制上路 台美市場全天候掛鉤",
+      "summary_zh": "美國股市今天起實施每週5天、每天23小時的交易新制，同時台股零股交易也同步調整，使台美市場實現全天候掛鉤。",
+      "why_it_matters": "美股延長交易與台股零股新制上路，將使夜間國際新聞與資訊更即時反映在股價上，改變投資人的資金動向與交易模式。",
+      "original_title": "美股23/5新制將起跑 台美市場全天候掛鉤",
+      "published_at": "2026-12-06T22:08:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3WktoTHcyMFVRb3NBMWhRQU91T0lTVE9BLURjUHZfYkZ4ZDV2VEpKUGdIZkllVHc4cUlLRFRYYk5QSzZPSkk4R2hVaUFwYlhmZU95VU1zSGZ0dk9PdFE?oc=5",
+          "published_at": "2026-12-06T22:08:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612070008.aspx",
+          "published_at": "2026-12-06T22:08:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682560",
+          "published_at": "2026-12-07T03:39:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍F-16戰機荷莫茲海峽墜毀 疑遭另一美軍飛機誤擊",
+      "summary_zh": "美國軍方表示，一架F-16戰鬥機4日在荷莫茲海峽附近墜毀，初步評估是遭到另一架美軍飛機「錯誤鎖定」所引起的友軍誤擊事件。",
+      "why_it_matters": "美軍戰機在荷莫茲海峽因誤擊墜毀，突顯該地區軍事對峙的高度風險與戰術協調問題。",
+      "original_title": "F-16墜荷莫茲海峽附近 美國軍方：另一美軍飛機「錯誤鎖定」",
+      "published_at": "2026-12-06T22:57:10Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612070009.aspx",
+          "published_at": "2026-12-06T22:57:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "published_at": "2026-12-06T23:12:36Z",
+          "language": "en"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTQk1rWmR4Mk9Ja0ExckUwQlhCLXRnSTkyaGZIRU5hZ19vQ2NIMDNJbFRtTTRSaEpjRVAyak5RaU4wem9BNXFoV1U2eGRDUWl1VlBj?oc=5",
+          "published_at": "2026-12-06T23:23:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T00:45:21Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "邱垂正：預判習近平第四任期將強化對台施壓破壞現狀",
+      "summary_zh": "陸委會主委邱垂正指出，預判中共總書記習近平在第四任期將透過「兩個形塑、兩個藉由」強化對台施壓並破壞現狀，台灣將落實和平四大支柱行動方案應對。",
+      "why_it_matters": "官方公開預判中共未來對台戰略與施壓手法，牽動兩岸關係發展及台灣的國安與防衛部署。",
+      "original_title": "習近平第四任期施壓將升級！邱垂正揭「兩個形塑、兩個藉由」來破壞現狀",
+      "published_at": "2026-12-06T19:25:00Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E7%BF%92%E8%BF%91%E5%B9%B3%E7%AC%AC%E5%9B%9B%E4%BB%BB%E6%9C%9F%E6%96%BD%E5%A3%93%E5%B0%87%E5%8D%87%E7%B4%9A-%E9%82%B1%E5%9E%82%E6%AD%A3%E6%8F%AD-%E5%85%A9%E5%80%8B%E5%BD%A2%E5%A1%91-%E5%85%A9%E5%80%8B%E8%97%89%E7%94%B1-%E4%BE%86%E7%A0%B4%E5%A3%9E%E7%8F%BE%E7%8B%80-032500623.html",
+          "published_at": "2026-12-06T19:25:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-07/1075712",
+          "published_at": "2026-12-07T02:33:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "人事總處：116年軍公教通案調薪4% 越基層調幅越高",
+      "summary_zh": "行政院人事行政總處宣布，軍公教人員待遇預計自116年1月1日起通案調增4%，且職位愈基層調幅越高。",
+      "why_it_matters": "軍公教通案調薪與針對基層加碼的政策，將影響國內整體薪資水準與公部門人事預算。",
+      "original_title": "人事總處：116年軍公教通案調薪4% 愈基層調愈高",
+      "published_at": "2026-12-07T02:10:04Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070032.aspx",
+          "published_at": "2026-12-07T02:10:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "黃仁勳遭美國參議院嚴厲質詢 科技巨頭面臨政治新局考驗",
+      "summary_zh": "科技巨頭輝達執行長黃仁勳近期遭到美國參議院嚴厲質詢，顯示美國科技大廠正面臨政治新局的考驗。",
+      "why_it_matters": "隨著國會政治版圖變動，美國科技巨頭未來恐將面臨更頻繁的國會調查與法規限制。",
+      "original_title": "黃仁勳遭參議院嚴厲質詢 美國科技巨頭的考驗或才剛開始",
+      "published_at": "2026-12-07T00:24:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T00:24:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍攔截嘗試突破荷莫茲海峽封鎖的油輪",
+      "summary_zh": "美軍表示已攔截並使一艘嘗試突破伊朗港口封鎖的商業油輪失去動力，當時海灣調解方正努力重啟停滯的和平談判。",
+      "why_it_matters": "美軍對試圖突破封鎖油輪採取行動，顯示中東荷莫茲海峽一帶的航運與地緣政治緊張情勢持續升高。",
+      "original_title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "published_at": "2026-12-07T02:47:29Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+          "published_at": "2026-12-07T02:47:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林縣長選舉票數差距過近 今起展開重新計票",
+      "summary_zh": "因雲林縣長選舉票數差距僅173票，雲林地方法院自今天起展開重新計票，出動13組法官與超過160名警力戒備。",
+      "why_it_matters": "重新計票結果將直接決定雲林縣長選舉的最終勝負，備受地方政壇與社會關注。",
+      "original_title": "雲林縣長選舉173票之差今起驗票 13名法官逐張檢視逾160名警力戒備",
+      "published_at": "2026-12-07T01:55:51Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665114",
+          "published_at": "2026-12-07T01:55:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳美國國安局擬對AI密碼學研究實施嚴格管控",
+      "summary_zh": "媒體報導美國國家安全局（NSA）正考慮對人工智慧密碼學研究實施嚴格管控，要求相關人員取得政府安全許可，Google與Anthropic已暫停相關研究。",
+      "why_it_matters": "美國國安局對AI密碼學研究祭出嚴格管控，將對全球人工智慧與加密技術的研發發展帶來重大限制。",
+      "original_title": "路透：美國國家安全局緊急出手 Google、Anthropic已暫停密碼學研究",
+      "published_at": "2026-12-07T02:03:21Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682426",
+          "published_at": "2026-12-07T02:03:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQ0tQcTNreHFSZUdmMlp2azk2UHBqWUpfanBIc05sMjF0SDRyZ1VIcmhYQ2kyZldtNVItc2sxMGlUTjJ2Vy1JUzE2WHNCRmM?oc=5",
+          "published_at": "2026-12-07T02:03:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "櫃買市場盤中下跌逾13點 跌幅超過4%",
+      "summary_zh": "櫃買市場加權指數盤中下跌，跌幅一度達到4.38%，指數跌至303.97點。盤中也曾出現跌幅3.15%與2.31%的紀錄。",
+      "why_it_matters": "櫃買市場指數盤中跌幅超過4%，反映櫃買市場賣壓沉重，可能影響投資人對中小型股的信心。",
+      "original_title": "盤中速報 - 櫃買市場加權指數下跌-13.93點至303.97點，跌幅4.38%",
+      "published_at": "2026-12-07T01:00:54Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682283",
+          "published_at": "2026-12-07T01:00:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682289",
+          "published_at": "2026-12-07T01:02:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682299",
+          "published_at": "2026-12-07T01:05:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL 新加坡 Major 2026 第 3 階段第 5 天戰況與季後賽賽程",
+      "summary_zh": "PGL 新加坡 Major 2026 進行第 3 階段第 5 天賽事，並公布了季後賽賽程與晉級隊伍名單。",
+      "why_it_matters": "決定了 PGL 新加坡 Major 2026 季後賽的對戰組合與最終參賽隊伍，備受社群關注。",
+      "original_title": "PGL Singapore Major 2026 Stage 3 Day 5: Live Standings and Playoffs Schedule",
+      "published_at": "2026-12-06T17:03:42Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakE1MVBjTXh5cVZYdU15ZlQxUlZ5cV91RDhINEx5V2NhaEQ2ME1vQW16aTgwSDZzVUFvQjBXa1AzazVMYmJuQjA0a21KaHZKdEp5SVZ0ZkxGenp3OUJIanA4eXFCSjVmZ2ZDT1ROc1phMkZTR2NZM0xUd3I5TC1vX1Vvei1ob1pCcURGM2lKcS10bEZiVlE?oc=5",
+          "published_at": "2026-12-06T17:03:42Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeHV4b0JzYjFCLXowNkxPbDVJWmtnV3lReHNnb3NoMk5WUzk0NFVNNG13LXhhbVBGT0RfcjhacEljemE3UVo4bWtMLWVZVGNjMm9ORlZxSHJ5dXp6NkJ4YS1sN3drdUNoQWFUZUtBTl8tWk5rSnc?oc=5",
+          "published_at": "2026-12-06T17:49:10Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "NiP、NAVI 與 Team Spirit 晉級 CS2 新加坡 Major 季後賽",
+      "summary_zh": "NiP、NAVI 與 Team Spirit 成功晉級 CS2 新加坡 Major 季後賽。其中 NiP 在經歷三次延長賽擊敗 Legacy 後晉級，NAVI 則是擊敗 Aurora 取得資格。",
+      "why_it_matters": "這三支隊伍順利取得 CS2 新加坡 Major 季後賽資格，代表賽事進入最後的高張力爭冠階段。",
+      "original_title": "NiP, NAVI, and Team Spirit are the final teams to qualify for the CS2 Singapore Major Playoffs",
+      "published_at": "2026-12-06T13:14:40Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTMxTWp0MzU3UWU4SkdKWUtWOXJsR1pVbUZaekgwbGRZb0JsSUZCOHdxQk5YMkJOWVVxOXNXSUZ5MHZ1NVZEUWRnaS1jdFdHREpxSGhHaUh2LUdiTnRXOHVyM0dYeEpGcDBvRmdsV3Q2clZydl90OGhXWlptVUVFWlJLNjNRbDRJcFJKVW1QUWVRYWJxUGJBZTh0T2FBSURhbGZwTURKVTVBeld4Rk0w?oc=5",
+          "published_at": "2026-12-06T13:14:40Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUk5BRkJtMlFSaHN2X2FNdFREeGZCbW5pLU5uWTVWbmR6RUxmREU0dDlsSXZWRlhFd2ZBWUoyWEtmei1HUjMxUW95OHpsNUFKamNLMVJ2SXcwWUlxaDJ6SEdRWUVxTnpTQzZpVzcySEZTN3B5bXYzUWR2eVJmSXd2ZHMwbHM4Zi0xZUJlZy05bzRUVFk?oc=5",
+          "published_at": "2026-12-06T13:45:41Z",
+          "language": "en"
+        },
+        {
+          "name": "GosuGamers（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2txVWxINFRNX1pwWDhvMFVQbmJUd09GTlFrUzd5ZFpzYVRaSV9FYld3SVBoeWQ4NVE2OEpDY1A5dWZkazZ1ZkNLU2tPaXhhV2ZnV0Q4OWVCd19ZT2c0OU5FYnY1UENfTVZseUxaUnBzQVQyYlJLS1RRYm0tYlBRQk9vRUdLbFdCUlhuNWF2VnlEeVZGU3NlXzFtZllTSUpwVVpBT1FSYmgyR1pRbDFCdGhJWTdwQlV3NE5mUFZmRFRCNThiTmlrd2xLb1dpT1psUWJoSWFmcTllYTVX?oc=5",
+          "published_at": "2026-12-06T15:27:34Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "前T1教練Tom談LPL合約糾紛與轉任教練經歷",
+      "summary_zh": "前 T1 教練 Tom 表示，自己在 LPL 期間合約遭到卡住，因 3 年內無法打職業比賽才被迫轉任教練。",
+      "why_it_matters": null,
+      "original_title": "前T1監督TOM：在LPL期間被卡合同，3年不能打職業才被迫轉教練",
+      "published_at": "2026-12-07T00:44:45Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "ZhiBo8（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yLXo4QlpQbDJvWTNoRFhHR0pkSDNDdlBQamlfTW1pUzc2VkdHcGtUbWZDa2R0SDZUOVRSWS02SjdSaDEtMElpMkVzdm5JNUk1U3JqQlpFTm1MeENqOGFOV1FCblJNYi1pS1FGOFRSNEQ?oc=5",
+          "published_at": "2026-12-07T00:44:45Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台中市長選舉13處投開票所票數相同 藍綠要求說明",
+      "summary_zh": "台中市長選舉中出現13處投開票所票數相同的情況，國民黨立委江啟臣要求中選會說明，民進黨台中市長當選人何欣純則呼籲中市選委會回應。中市選委會表示，藍綠雙方都有監票員，票開出來就是如此。",
+      "why_it_matters": null,
+      "original_title": "台中市長選舉13處投開票所票數相同 江啟臣、何欣純都要求說明",
+      "published_at": "2026-12-06T14:11:57Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOSUF1VC0wM3R5TnJjWi1QMUZ4Q0JQcWQtTFZDY0JOY3lxQ0tleE9hSVQwV2RCbnNkNVFkekI2SDNJMi1KUzlWZFNvQXMtcnotQTFCaFdMYjYwZ05qVXA2YVJCUHBfSmFUWWNxcHBiT29RUmRlaDZuclZ4Q2tOcWVFQXQ3ZC1XazFIUTZEdDJmcTBCVTFTUU1iUERON2dLM1dGZ3dRdWR6MldkTlRtTEY1ZV9FU3dwUHBPUjVoeGRQRy1VRFU3MGo3UGd5Y0V6R0NRRzNpcldVUWZoVGZKMWppbDNIaFB5Ql91dVIxakZfbnR0UnJXdDdsMC1zRWJ3a0k0bGViMHFtRkZldnYzLXVhSGczb1ZtRHpST2V4NWJud2QwU2prQUdzT1R1dWJ5dlhZazZoZUJMc3REelF1YmVIM01yNHIzVTM5eG5BTHkxQmJrTnZJeF9KelF0WmVvb05IVTI5UkF4YUduMHRBTHc?oc=5",
+          "published_at": "2026-12-06T14:11:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612060191.aspx",
+          "published_at": "2026-12-06T14:43:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665155",
+          "published_at": "2026-12-07T03:00:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民眾黨團擬提案成立調查委員會 追查曠世智慧案",
+      "summary_zh": "民眾黨主席黃國昌宣布，民眾黨立法院黨團本週將提案成立「立法院曠世智慧公帑投資失當、管理失職暨利益衝突調查委員會」，並提議逕付二讀。",
+      "why_it_matters": null,
+      "original_title": "民眾黨團擬提案成立調查委員會 追查曠世智能案",
+      "published_at": "2026-12-07T02:50:23Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070041.aspx",
+          "published_at": "2026-12-07T02:50:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665189",
+          "published_at": "2026-12-07T02:50:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Fnatic贏得上海電競大師賽冠軍",
+      "summary_zh": "Fnatic 在上海電競大師賽中奪得冠軍，這是該隊新陣容參加的第一場賽事。",
+      "why_it_matters": null,
+      "original_title": "Fnatic win Shanghai Esports Masters 2026 in new roster's first event",
+      "published_at": "2026-12-06T19:56:05Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcThvMVF5V0tKMHNjSEpQOGUyaFZFQ0cta1RDc1V3VHZaQWg2MU5PTHA2NDRUbmRseFRYV0JIQUtlSzZaOXo0UkEwMG1uWWhCOWhqTjJkWU1wUHVZanhnejExNXEtdmlyWW1yWHphX3diamw3WjdLNTdRZ1phU09HNHl4TTltWG9aZEFtVWVoSFIxUlg3dnlQUF9LajEwb1RONWlLLWRIbEJJYk1BaVQtbU93?oc=5",
+          "published_at": "2026-12-06T19:56:05Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHNOVXRxTUd0aXVIZTN1SFRobG1zQWNKeS1YaUJNZE5oUHVCZEFmWlI1Y2FJVi1uenBySnItX3duS0tKanpZd1g0N3czdFNjTnY4YjdoeVVkanFkZTJaVEVRMnVaM1pVVEFLbVBFOTl3c240S09Wb2dOLWZFeXNNbXpma1czTUk5cUxUUG9FQm1pdw?oc=5",
+          "published_at": "2026-12-06T20:40:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VARREL贏得韓國資格賽晉級VCT轉折賽",
+      "summary_zh": "VARREL 在韓國資格賽中獲得勝利，成功晉級 VCT 轉折賽。",
+      "why_it_matters": null,
+      "original_title": "VARREL Qualifies for VCT Kickoff with Korea Qualifier Victory",
+      "published_at": "2026-12-07T01:21:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWpzNzExV1NRZWsxdXlRazBPTmJjaVc1OUwxY1R5M2hjRktPSDNobUtyMDVGZ0h6OUE0Q3hXc092MjNNbzZvbU1jc1FQbU04TS1femp0dklueFZ2WWxCdEpnZUdwckhKaWx1X0FCSGhqWkw1cTBCZDU0TzhpNHk1QWM5NjNSU0pxSkFybkRURW8wdG8tLXo4R09sdmN3RVYxaldXS3FlRQ?oc=5",
+          "published_at": "2026-12-07T01:21:09Z",
+          "language": "en"
+        },
+        {
+          "name": "게임메카（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13cUM4YUI0d1NzN090SnNjNkZEWVBma01fVzRmLVgtMUxPZXJJTzNTcWt0dUlBQU9yeW1aX000ZzlOak1iNXMwZFB0MzUyLXAtSllmcERxWW5ZYm9L?oc=5",
+          "published_at": "2026-12-07T02:07:57Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 49848,
+    "output_tokens": 22159,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 49848,
+        "output_tokens": 22159
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
