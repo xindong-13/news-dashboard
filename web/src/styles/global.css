@@ -548,6 +548,12 @@ a:hover {
   line-height: 1.7;
 }
 
+.tag.follow-up {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
 .tag.league {
   background: color-mix(in srgb, var(--c) 14%, transparent);
   color: var(--c);

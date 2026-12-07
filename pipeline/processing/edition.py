@@ -125,6 +125,27 @@ def recent_source_urls(
     return urls
 
 
+def previous_titles(
+    editions_dir: Path, exclude_id: str, now: datetime, limit: int = 2
+) -> list[str]:
+    """前幾刊（在 now 之前出的、最多 limit 刊，預設剛好一整天）登過的標題，
+    給最後檢查判斷「這件事登過了沒」。"""
+    eds: list[Edition] = []
+    for p in reversed(list_edition_files(editions_dir)):
+        if p.stem == exclude_id:
+            continue
+        try:
+            ed = load_edition(p)
+        except Exception:  # noqa: BLE001
+            continue
+        if ed.window.to <= now:
+            eds.append(ed)
+        if len(eds) >= limit + 1:  # 檔名排序時同一天 night 在 noon 前面，多讀一刊再依時間挑
+            break
+    eds = sorted(eds, key=lambda e: e.window.to)[-limit:]
+    return [ev.title_zh for ed in eds for ev in ed.events]
+
+
 def write_edition(edition: Edition, data_dir: Path) -> Path:
     """寫出刊別 JSON（同一刊重跑會覆蓋）並更新 index.json。"""
     editions_dir = data_dir / "editions"

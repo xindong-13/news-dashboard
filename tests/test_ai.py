@@ -6,7 +6,13 @@ from datetime import date
 from pipeline.config import OffseasonPeriod, load_settings
 from pipeline.fetchers import FetchResult
 from pipeline.llm.base import FatalProviderError, LLMError
-from pipeline.llm.schemas import BRIEFING_SCHEMA, CLASSIFY_SCHEMA, DEDUPE_SCHEMA, SUMMARY_SCHEMA
+from pipeline.llm.schemas import (
+    BRIEFING_SCHEMA,
+    CLASSIFY_SCHEMA,
+    DEDUPE_SCHEMA,
+    EDITION_CHECK_SCHEMA,
+    SUMMARY_SCHEMA,
+)
 from pipeline.main import build_edition
 from pipeline.processing.ai import in_offseason, process_with_llm
 from pipeline.processing.cluster import Cluster
@@ -23,7 +29,11 @@ def _payload(user: str) -> list[dict]:
 
 
 def scripted_llm(
-    classify_fn, summary_fn=None, briefing=("導讀一", "導讀二", "導讀三"), dedupe_fn=None
+    classify_fn,
+    summary_fn=None,
+    briefing=("導讀一", "導讀二", "導讀三"),
+    dedupe_fn=None,
+    check_fn=None,
 ):
     """依 schema 判斷是哪個步驟，回傳對應的假結果。"""
 
@@ -32,6 +42,9 @@ def scripted_llm(
             return {"items": [classify_fn(x) for x in _payload(user)]}
         if schema is DEDUPE_SCHEMA:
             return {"groups": dedupe_fn(_payload(user)) if dedupe_fn else []}
+        if schema is EDITION_CHECK_SCHEMA:
+            empty = {"groups": [], "repeats": [], "follow_ups": [], "stale": []}
+            return empty | (check_fn(json.loads(user)) if check_fn else {})
         if schema is SUMMARY_SCHEMA:
             fn = summary_fn or (
                 lambda x: {
@@ -375,3 +388,141 @@ def test_merge_by_team_alias():
     res = process_with_llm(clusters, router, load_settings(), NOW, "noon")
     assert len(res.events) == 1
     assert {s.name for s in res.events[0].sources} == {"Ludens Media", "진일보"}
+
+
+def _small_edition_settings(size):
+    settings = load_settings()
+    proc = settings.processing.model_copy(
+        update={
+            "edition_size": size,
+            "edition_max_per_category": None,
+            "edition_min_per_subcategory": {},
+        }
+    )
+    return settings.model_copy(update={"processing": proc})
+
+
+CHECK_TITLES = {
+    "c1": ("台股早盤重挫逾2000點", 5),
+    "c2": ("加權指數失守四萬點 跌幅超過4%", 5),  # 和 c1 同一件事（換個說法，標題相似度抓不到）
+    "c3": ("巴菲特辭世 華爾街同聲哀悼", 4),  # 前一刊登過、沒有新進展
+    "c4": ("T1 以 2 比 0 擊敗 HLE", 4),  # 舊的比賽結果頁
+    "c5": ("新莊工地倒塌 市府勒令停工", 3),  # 前一刊登過、有新進展
+    "c6": ("新聞六", 3),
+    "c7": ("新聞七", 2),  # 候補：拿掉幾則之後才補得進來
+}
+
+
+def _check_clusters():
+    specs = [
+        (t, f"https://x/{i}", f"媒體{i}", {}) for i, (t, _) in enumerate(CHECK_TITLES.values())
+    ]
+    specs[3] = (
+        "T1 vs Hanwha Life Esports 2–0 | LCK 2026 Week 1",
+        "https://x/3",
+        "媒體3",
+        {"language": "en"},
+    )
+    return _clusters(*specs)
+
+
+def _check_classify(x):
+    title, imp = CHECK_TITLES[x["id"]]
+    return cls(x, importance=imp, title_zh=title)
+
+
+def test_edition_check_merges_drops_and_marks_follow_up():
+    seen = {}
+
+    def check_fn(payload):
+        seen.update(payload)
+        return {
+            "groups": [{"keep": "c1", "duplicates": ["c2"]}],
+            "repeats": ["c3"],
+            "stale": ["c4"],
+            "follow_ups": ["c5"],
+        }
+
+    previous = [
+        "股神巴菲特辭世",
+        "新莊工地倒塌 3人受困",
+    ]
+    router, _ = make_router(
+        FakeProvider("gemini", scripted_llm(_check_classify, check_fn=check_fn))
+    )
+    res = process_with_llm(
+        _check_clusters(), router, _small_edition_settings(3), NOW, "noon", previous
+    )
+
+    # 候選是兩刊份（6 則），c7 排在外面；前一刊的標題和原文標題都有給 LLM
+    assert [c["id"] for c in seen["candidates"]] == ["c1", "c2", "c3", "c4", "c5", "c6"]
+    assert "orig" not in seen["candidates"][0]  # 中文來源不重複附原標題（省 token）
+    assert seen["candidates"][3]["orig"] == "T1 vs Hanwha Life Esports 2–0 | LCK 2026 Week 1"
+    assert seen["previous"] == previous
+
+    by_title = {e.title_zh: e for e in res.events}
+    assert list(by_title) == ["台股早盤重挫逾2000點", "新莊工地倒塌 市府勒令停工", "新聞六"]
+    assert {s.name for s in by_title["台股早盤重挫逾2000點"].sources} == {"媒體0", "媒體1"}
+    assert by_title["新莊工地倒塌 市府勒令停工"].follow_up is True
+    assert by_title["新聞六"].follow_up is False
+
+
+def test_edition_check_backfills_from_reserves():
+    def check_fn(payload):
+        return {"stale": ["c4"], "repeats": ["c3"]}
+
+    router, _ = make_router(
+        FakeProvider("gemini", scripted_llm(_check_classify, check_fn=check_fn))
+    )
+    prev = ["巴菲特辭世"]
+    res = process_with_llm(_check_clusters(), router, _small_edition_settings(5), NOW, "noon", prev)
+    titles = [e.title_zh for e in res.events]
+    assert "T1 以 2 比 0 擊敗 HLE" not in titles and "巴菲特辭世 華爾街同聲哀悼" not in titles
+    assert titles[-1] == "新聞七"  # 拿掉兩則，候補遞補上來
+
+
+def test_edition_check_ignores_repeats_without_previous_and_too_many_drops():
+    # 沒有前幾刊可比對時，LLM 說「登過了」不採用
+    router, _ = make_router(
+        FakeProvider(
+            "gemini",
+            scripted_llm(
+                _check_classify, check_fn=lambda p: {"repeats": ["c3"], "follow_ups": ["c5"]}
+            ),
+        )
+    )
+    res = process_with_llm(_check_clusters(), router, _small_edition_settings(7), NOW, "noon")
+    assert len(res.events) == 7 and not any(e.follow_up for e in res.events)
+
+    # 一次要拿掉超過一半，視為判斷失常
+    router, _ = make_router(
+        FakeProvider(
+            "gemini",
+            scripted_llm(_check_classify, check_fn=lambda p: {"stale": ["c1", "c2", "c3", "c4"]}),
+        )
+    )
+    res = process_with_llm(_check_clusters(), router, _small_edition_settings(7), NOW, "noon")
+    assert len(res.events) == 7
+
+
+def test_edition_check_failure_keeps_edition():
+    def check_fn(payload):
+        raise LLMError("503")
+
+    router, _ = make_router(
+        FakeProvider("gemini", scripted_llm(_check_classify, check_fn=check_fn))
+    )
+    res = process_with_llm(
+        _check_clusters(),
+        router,
+        _small_edition_settings(3),
+        NOW,
+        "noon",
+        ["前一刊的標題"],
+    )
+    assert [e.title_zh for e in res.events] == [
+        "台股早盤重挫逾2000點",
+        "加權指數失守四萬點 跌幅超過4%",
+        "巴菲特辭世 華爾街同聲哀悼",
+    ]
+    assert res.briefing == ["導讀一", "導讀二", "導讀三"]  # 後面的步驟照常

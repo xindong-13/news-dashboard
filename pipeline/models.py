@@ -60,6 +60,7 @@ class SourceConfig(BaseModel):
     max_items: int = 40
     keywords: list[str] | None = None  # 只收標題含任一關鍵字的項目（不分大小寫）
     exclude_keywords: list[str] | None = None  # 標題含任一關鍵字就丟掉
+    exclude_patterns: list[str] | None = None  # 標題符合任一正規表示式就丟掉（不分大小寫）
     ignore_robots: bool = False  # 只給官方公開訂閱的 RSS 用，理由見 DECISIONS.md
     date_tz: str | None = (
         None  # 來源標的時區縮寫不可信時，改用此 IANA 時區解讀（例如 Asia/Shanghai）
@@ -116,6 +117,7 @@ class Event(BaseModel):
     original_title: str | None = None
     published_at: AwareDatetime | None = None  # 事件中最早的來源時間
     ai_processed: bool = False  # 這則有沒有經過 LLM 分類與翻譯
+    follow_up: bool = False  # 前幾刊登過的事件、這次有新進展（網站標「後續」）
     sources: list[SourceRef]
 
 

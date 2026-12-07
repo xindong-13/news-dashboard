@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
 
@@ -18,6 +19,10 @@ def _keep(item: RawItem, source: SourceConfig) -> bool:
     if source.keywords and not any(k.lower() in title for k in source.keywords):
         return False
     if source.exclude_keywords and any(k.lower() in title for k in source.exclude_keywords):
+        return False
+    if source.exclude_patterns and any(
+        re.search(p, item.title, re.IGNORECASE) for p in source.exclude_patterns
+    ):
         return False
     return True
 

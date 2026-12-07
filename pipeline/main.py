@@ -37,6 +37,7 @@ from pipeline.processing.edition import (
     EditionPlan,
     due_edition_id,
     plan_edition,
+    previous_titles,
     recent_source_urls,
     write_edition,
 )
@@ -111,7 +112,8 @@ def build_edition(
     if use_llm and router is None:
         router = LLMRouter.from_settings(settings.llm)
     if use_llm and router is not None and router.providers:
-        ai = process_with_llm(clusters, router, settings, plan.now, plan.edition_type)
+        previous = previous_titles(data_dir / "editions", plan.edition_id, plan.now)
+        ai = process_with_llm(clusters, router, settings, plan.now, plan.edition_type, previous)
         events, headlines, briefing = ai.events, ai.headlines, ai.briefing
         usage = router.usage()
     else:

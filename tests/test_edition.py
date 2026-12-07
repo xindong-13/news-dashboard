@@ -4,11 +4,12 @@ from datetime import UTC, timedelta
 import pytest
 
 from pipeline.config import EditionSettings
-from pipeline.models import Edition, TimeWindow
+from pipeline.models import Edition, Event, TimeWindow
 from pipeline.processing.edition import (
     detect_edition_type,
     due_edition_id,
     plan_edition,
+    previous_titles,
     update_index,
     write_edition,
 )
@@ -153,3 +154,30 @@ def test_index_sorted_newest_first(tmp_path):
         "2026-11-14-night",
         "2026-11-14-noon",
     ]
+
+
+def test_previous_titles_from_recent_editions(tmp_path):
+    def save(eid, etype, to, titles):
+        ed = Edition(
+            edition_id=eid,
+            edition_type=etype,
+            published_at=tpe(to),
+            window=TimeWindow(from_=tpe(to), to=tpe(to)),
+            events=[
+                Event(id=f"evt_{i}", category="taiwan", importance=3, title_zh=t, sources=[])
+                for i, t in enumerate(titles)
+            ],
+        )
+        write_edition(ed, tmp_path)
+
+    save("2026-11-13-night", "night", "2026-11-13 20:50", ["太舊"])
+    save("2026-11-14-noon", "noon", "2026-11-14 11:50", ["甲"])
+    save("2026-11-14-night", "night", "2026-11-14 20:50", ["乙"])
+    save("2026-11-15-noon", "noon", "2026-11-15 11:50", ["丙", "丁"])
+    save("2026-11-15-night", "night", "2026-11-15 20:50", ["還沒出"])  # 在 now 之後
+    out = previous_titles(tmp_path / "editions", "2026-11-15-night", tpe("2026-11-15 20:00"))
+    assert out == ["乙", "丙", "丁"]  # 前兩刊，舊的在前
+    out = previous_titles(
+        tmp_path / "editions", "2026-11-15-night", tpe("2026-11-15 20:00"), limit=3
+    )
+    assert out == ["甲", "乙", "丙", "丁"]

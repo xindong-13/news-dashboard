@@ -56,3 +56,15 @@ def test_roc_date():
     assert (d.year, d.month, d.day) == (2026, 11, 13)
     assert d.utcoffset() == timezone(timedelta(hours=8)).utcoffset(None)
     assert _roc_date("bad") is None
+
+
+def test_exclude_patterns_drop_match_result_pages():
+    from pipeline.config import load_sources
+    from pipeline.fetchers import _keep
+    from tests.helpers import item
+
+    src = next(s for s in load_sources() if s.id == "gnews_lol_en")
+    old_page = "T1 vs Hanwha Life Esports 2–0 | LCK 2026 Rounds 1-2 Week 1 - Sheep Esports"
+    news = "T1 beat Hanwha Life 3-2 to reach the final"
+    assert not _keep(item(old_page, "https://a/1"), src)
+    assert _keep(item(news, "https://a/2"), src)

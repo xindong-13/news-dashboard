@@ -28,6 +28,7 @@ const names = [...new Set(e.sources.map((s) => label(s.name)))];
 <article id={`e-${e.id}`} class:list={["card", { focus }]} data-imp={e.importance} data-eid={e.id}>
   <div class="card-top">
     {focus && <span class="focus-label">焦點</span>}
+    {e.follow_up && <span class="tag follow-up" title="前幾刊登過，這次有新進展">後續</span>}
     {league && <span class="tag league">{league}</span>}
     {sub && !league && <span class="tag">{sub}</span>}
     {tags.map((t) => <span class="tag">{t}</span>)}

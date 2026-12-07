@@ -39,7 +39,7 @@ cd web && npm install && npm run build               # 建置網站（讀 ../dat
 
 - `pipeline/llm/`：`base.py` 定義 `LLMProvider` 介面與錯誤類型（`RateLimited`／`InvalidOutput`／`FatalProviderError`），各 provider 把 HTTP 錯誤轉成這些類型；`router.py` 的 `LLMRouter.run()` 依錯誤類型決定等待、重試、換下一家或停用該家。新增 provider 時要照這個錯誤分類。
 - `pipeline/llm/schemas.py`：每個步驟的 pydantic 模型＋手寫的嚴格 JSON schema，**兩邊要一起改**。
-- `pipeline/processing/ai.py`：分類 → 三層去重（`duplicate_of`、標題相似、跨批 LLM 去重）→ 摘要 → 今日重點 → 導讀。任何一步失敗都只降級那一部分。
+- `pipeline/processing/ai.py`：分類 → 三層去重（`duplicate_of`、標題相似、跨批 LLM 去重）→ 最後檢查（`check_edition`：兩刊份候選＋前 2 刊標題，再合併重複、拿掉登過的與舊聞、標「後續」）→ 選 20 則 → 摘要 → 今日重點 → 導讀。任何一步失敗都只降級那一部分。最後檢查的資料量要壓在 Groq 每分鐘 8000 tokens 以內。
 - Prompt 在 `pipeline/prompts/*.md`，用 `{{key}}` 佔位（`load_prompt` 替換）。
 - **所有 LLM 輸出都要經過 `taiwan_terms.to_taiwan()`**。不要改用 OpenCC `s2twp`：它會把「支持」改成「支援」。
 - 測試用 `tests/fakes.py` 的 `FakeProvider`／`make_router`，不打真的 API。

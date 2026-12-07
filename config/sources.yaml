@@ -11,7 +11,8 @@
 #   weight      0～3，可信度／重要度權重，預設 1
 #   enabled     false 就不抓
 #   選填：subcategory、game（lol/valorant/cs2）、league（lck/lpl/international/other）、
-#         max_items（預設 40）、keywords、exclude_keywords、ignore_robots、note
+#         max_items（預設 40）、keywords、exclude_keywords、exclude_patterns（正規表示式）、
+#         ignore_robots、note
 #
 # 新增來源後，跑 `uv run python scripts/check_sources.py --id 新的id` 確認抓得到。
 # 實測結果與換掉的來源見 DECISIONS.md。
@@ -375,6 +376,9 @@ sources:
     language: zh-CN
     weight: 1.2
     ignore_robots: true
+    # 比賽結果頁（「T1 vs Hanwha Life Esports 2–0 | LCK 2026 Rounds 1-2 Week 1」）會被 Google 新聞
+    # 當成當天的新文章，2026-12 休賽期還刊出春季賽的比分。這種頁面不是新聞，一律不收
+    exclude_patterns: &match_page ['\bvs\.?\s.+\s\d+\s*[–-]\s*\d+\s*\|']
   - id: gnews_lck_ko
     name: Google 뉴스
     url: https://news.google.com/rss/search?q=LCK%20when:2d&hl=ko&gl=KR&ceid=KR:ko
@@ -386,6 +390,7 @@ sources:
     language: ko
     weight: 1.2
     ignore_robots: true
+    exclude_patterns: *match_page
   - id: gnews_lol_tw
     name: Google 新聞
     url: https://news.google.com/rss/search?q=(LCK%20OR%20LPL%20OR%20%E8%8B%B1%E9%9B%84%E8%81%AF%E7%9B%9F)%20when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
@@ -395,6 +400,7 @@ sources:
     game: lol
     language: zh-TW
     ignore_robots: true
+    exclude_patterns: *match_page
   - id: gnews_lol_en
     name: Google News
     url: https://news.google.com/rss/search?q=(LCK%20OR%20LPL)%20when:2d&hl=en-US&gl=US&ceid=US:en
@@ -404,6 +410,7 @@ sources:
     game: lol
     language: en
     ignore_robots: true
+    exclude_patterns: *match_page
   - id: vlr_news
     name: VLR.gg
     url: https://www.vlr.gg/rss
@@ -433,6 +440,7 @@ sources:
     language: en
     max_items: 25
     ignore_robots: true
+    exclude_patterns: *match_page
     exclude_keywords: [Live Score, Viewership, Prize Pool]
     note: 2026-11-22 新增：電競 5 則要保留 Valorant 名額，但 VLR.gg 更新慢、Dexerto 的 Valorant feed 已停更
   - id: hltv_news
@@ -456,6 +464,7 @@ sources:
     language: en
     max_items: 25
     ignore_robots: true
+    exclude_patterns: *match_page
     note: 2026-11-21 新增，補 HLTV 停用後的 CS2 新聞
   - id: dexerto_cs2
     name: Dexerto

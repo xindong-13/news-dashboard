@@ -104,7 +104,7 @@ def _event_row(ed: Edition, ev: Event, settings: NotifySettings) -> dict[str, An
                 "contents": [
                     {
                         "type": "text",
-                        "text": label,
+                        "text": f"{label}・後續" if ev.follow_up else label,
                         "size": "xxs",
                         "weight": "bold",
                         "color": color,

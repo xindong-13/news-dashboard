@@ -25,11 +25,13 @@ from pipeline.llm.schemas import (
     BRIEFING_SCHEMA,
     CLASSIFY_SCHEMA,
     DEDUPE_SCHEMA,
+    EDITION_CHECK_SCHEMA,
     SUMMARY_SCHEMA,
     BriefingOutput,
     ClassifiedItem,
     ClassifyOutput,
     DedupeOutput,
+    EditionCheckOutput,
     SummaryOutput,
 )
 from pipeline.models import SUBCATEGORIES, EditionType, Event
@@ -92,6 +94,8 @@ class _Work:
     summary: str = ""
     why: str | None = None
     extra: list[Cluster] = field(default_factory=list)  # LLM 判定重複而併進來的
+    dropped: str | None = None  # 最後檢查拿掉的原因（repeat：前幾刊登過；stale：舊聞）
+    follow_up: bool = False  # 前幾刊登過、這次有新進展
 
     @property
     def items(self):
@@ -386,6 +390,108 @@ def dedupe_with_llm(work: dict[str, _Work], router: LLMRouter) -> int:
     return merged
 
 
+CHECK_MAX_DROP_RATIO = 0.5  # 最後檢查一次拿掉超過候選的一半，視為 LLM 判斷失常，不採用
+
+
+def _first_seen(w: _Work) -> str | None:
+    times = [i.published_at for i in w.items if i.published_at]
+    return min(times).astimezone(TAIPEI).strftime("%m-%d %H:%M") if times else None
+
+
+def check_edition(
+    pool: list[str],
+    work: dict[str, _Work],
+    router: LLMRouter,
+    previous: list[str],
+    today: date,
+) -> int:
+    """出刊前的最後檢查：本刊候選（約兩刊份）連同前幾刊的標題一次交給 LLM。
+
+    前面的去重是在 150 則裡找，同一件事換個說法常常漏掉（2026-12-07 午報財經 5 則有 3 則都是
+    「台股重挫」）；候選縮小到幾十則再看一次準很多。同時拿掉前幾刊登過、沒有新進展的，
+    和明顯是舊聞的（Google 新聞會把幾個月前的比賽結果頁當成新文章）。
+    失敗就跳過，回傳有變動的則數。
+    """
+    alive = [t for t in pool if work[t].cls and not work[t].merged_into and not work[t].dropped]
+    if len(alive) < 2 or not router.available:
+        return 0
+    # 盡量精簡：Groq 免費版「輸入＋輸出上限」每分鐘只有 8000 tokens（2026-12-07 實測完整版 8188，超過）
+    candidates = []
+    for t in alive:
+        w = work[t]
+        c = {"id": t, "cat": w.cls.category, "title": w.cls.title_zh}
+        if not w.cluster.primary.language.startswith("zh"):  # 中文的原標題跟翻好的差不多
+            c["orig"] = w.cluster.primary.title
+        c["seen"] = _first_seen(w)
+        candidates.append(c)
+    payload = {"candidates": candidates, "previous": previous}
+    try:
+        out = router.run(
+            "最後檢查",
+            load_prompt("edition_check", today=today.isoformat()),
+            json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+            EditionCheckOutput,
+            EDITION_CHECK_SCHEMA,
+            max_output_tokens=2048,
+        )
+    except AllProvidersFailed:
+        log.warning("最後檢查失敗，略過")
+        return 0
+
+    allowed = set(alive)
+
+    def ok(tid: str) -> bool:
+        return tid in allowed and not work[tid].merged_into and not work[tid].dropped
+
+    def title(tid: str) -> str:
+        return work[tid].cls.title_zh
+
+    merged = 0
+    for g in out.groups:
+        if not ok(g.keep):
+            continue
+        for dup in g.duplicates:
+            if dup == g.keep or not ok(dup):
+                continue
+            k, d = work[g.keep], work[dup]
+            if d.cls.importance > k.cls.importance:
+                k.cls = k.cls.model_copy(update={"importance": d.cls.importance})
+            if len(k.items) + len(d.items) > MAX_CLUSTER_SIZE * 2:
+                d.merged_into = g.keep  # 來源太多就不併來源，只拿掉這則
+            else:
+                _absorb(work, dup, g.keep)
+            merged += 1
+            log.info("最後檢查・合併：%s ← %s", title(g.keep), title(dup))
+
+    stale = [t for t in dict.fromkeys(out.stale) if ok(t)]
+    repeats = (
+        [t for t in dict.fromkeys(out.repeats) if ok(t) and t not in stale] if previous else []
+    )
+    if len(stale) + len(repeats) > len(alive) * CHECK_MAX_DROP_RATIO:
+        log.warning(
+            "最後檢查要拿掉 %d／%d 則，太多了，不採用", len(stale) + len(repeats), len(alive)
+        )
+        stale, repeats = [], []
+    for t in stale:
+        work[t].dropped = "stale"
+        log.info("最後檢查・舊聞：%s（%s）", title(t), work[t].cluster.primary.title)
+    for t in repeats:
+        work[t].dropped = "repeat"
+        log.info("最後檢查・前幾刊登過：%s", title(t))
+    follow_ups = [t for t in dict.fromkeys(out.follow_ups) if ok(t)] if previous else []
+    for t in follow_ups:
+        work[t].follow_up = True
+        log.info("最後檢查・後續：%s", title(t))
+    log.info(
+        "最後檢查：合併 %d、前幾刊登過 %d、舊聞 %d、後續 %d",
+        merged,
+        len(repeats),
+        len(stale),
+        len(follow_ups),
+    )
+    return merged + len(stale) + len(repeats) + len(follow_ups)
+
+
 def _event_from(tid: str, w: _Work) -> Event:
     c = w.cls
     assert c is not None
@@ -408,6 +514,7 @@ def _event_from(tid: str, w: _Work) -> Event:
         original_title=w.cluster.primary.title,
         published_at=min(times) if times else None,
         ai_processed=True,
+        follow_up=w.follow_up,
         sources=sources_of(merged),
     )
 
@@ -506,13 +613,39 @@ def write_briefing(
     return [to_taiwan(b.strip()) for b in out.briefing if b.strip()][:5]
 
 
+def _drafts(
+    work: dict[str, _Work], settings: Settings, quiet: bool = False
+) -> list[tuple[str, Event]]:
+    """組成事件：有分類的用 AI 版，沒有的用降級版；依重要度排序，去掉不要的電競。"""
+    order = {tid: i for i, tid in enumerate(work)}
+    drafts: list[tuple[str, Event]] = []
+    for tid, w in work.items():
+        if w.merged_into or w.dropped:
+            continue
+        ev = _event_from(tid, w) if w.cls else degraded_event(Cluster(items=w.items), tid)
+        drafts.append((tid, ev))
+    drafts.sort(key=lambda d: (-d[1].importance, order[d[0]]))
+    es = settings.esports
+    wanted = {
+        e.id
+        for e in drop_unwanted_esports(
+            [ev for _, ev in drafts], es.games, es.transfer_tags, es.transfer_min_importance
+        )
+    }
+    if len(wanted) < len(drafts) and not quiet:
+        log.info("電競去掉 %d 則（其他遊戲、不重要的轉會）", len(drafts) - len(wanted))
+    return [d for d in drafts if d[1].id in wanted]
+
+
 def process_with_llm(
     clusters: list[Cluster],
     router: LLMRouter,
     settings: Settings,
     now: datetime,
     edition_type: EditionType,
+    previous: list[str] | None = None,
 ) -> AIResult:
+    """previous：前幾刊登過的標題，給最後檢查比對用。"""
     today = now.astimezone(TAIPEI).date()
     work = {f"c{i}": _Work(cluster=c) for i, c in enumerate(clusters, start=1)}
 
@@ -532,27 +665,20 @@ def process_with_llm(
         names,
     )
 
-    # 組成事件：有分類的用 AI 版，沒有的用降級版；依重要度排序後重新編號
-    order = {tid: i for i, tid in enumerate(work)}
-    drafts: list[tuple[str, Event]] = []
-    for tid, w in work.items():
-        if w.merged_into:
-            continue
-        ev = _event_from(tid, w) if w.cls else degraded_event(Cluster(items=w.items), tid)
-        drafts.append((tid, ev))
-    drafts.sort(key=lambda d: (-d[1].importance, order[d[0]]))
-    es = settings.esports
-    wanted = {
-        e.id
-        for e in drop_unwanted_esports(
-            [ev for _, ev in drafts], es.games, es.transfer_tags, es.transfer_min_importance
-        )
-    }
-    if len(wanted) < len(drafts):
-        log.info("電競去掉 %d 則（其他遊戲、不重要的轉會）", len(drafts) - len(wanted))
-    drafts = [d for d in drafts if d[1].id in wanted]
-    # 分類、去重都做完後才篩到每刊的則數，只替留下來的寫摘要
+    drafts = _drafts(work, settings)
+    # 最後檢查只看「可能刊出」的候選：照選稿規則挑兩刊份，拿掉的位置才有候補可以遞補
     proc = settings.processing
+    per_cat = proc.edition_max_per_category
+    pool = select_for_edition(
+        [ev for _, ev in drafts],
+        proc.edition_size * 2,
+        per_cat * 2 if per_cat else None,
+        proc.edition_min_per_subcategory,
+    )
+    if check_edition([e.id for e in pool], work, router, previous or [], today):
+        drafts = _drafts(work, settings, quiet=True)
+
+    # 分類、去重都做完後才篩到每刊的則數，只替留下來的寫摘要
     kept = {
         e.id
         for e in select_for_edition(

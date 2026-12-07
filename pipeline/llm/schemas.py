@@ -147,3 +147,27 @@ class BriefingOutput(BaseModel):
 
 
 BRIEFING_SCHEMA: dict[str, Any] = _obj({"briefing": {"type": "array", "items": {"type": "string"}}})
+
+
+# ---------------------------------------------------------------------------
+# 出刊前的最後檢查：本刊候選裡的重複、前幾刊登過的、舊聞
+# ---------------------------------------------------------------------------
+
+
+class EditionCheckOutput(BaseModel):
+    groups: list[DuplicateGroup] = []
+    repeats: list[str] = []  # 前幾刊登過、沒有新進展
+    follow_ups: list[str] = []  # 前幾刊登過、有新進展
+    stale: list[str] = []  # 明顯是過去的事
+
+
+_IDS = {"type": "array", "items": {"type": "string"}}
+
+EDITION_CHECK_SCHEMA: dict[str, Any] = _obj(
+    {
+        "groups": DEDUPE_SCHEMA["properties"]["groups"],
+        "repeats": _IDS,
+        "follow_ups": _IDS,
+        "stale": _IDS,
+    }
+)

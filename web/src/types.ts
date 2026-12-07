@@ -34,6 +34,7 @@ export interface NewsEvent {
   original_title: string | null;
   published_at: string | null;
   ai_processed: boolean;
+  follow_up?: boolean; // 前幾刊登過、這次有新進展（舊的刊沒有這個欄位）
   sources: SourceRef[];
 }
 
