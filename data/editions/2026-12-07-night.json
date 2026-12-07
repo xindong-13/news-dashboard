@@ -1,0 +1,831 @@
+{
+  "edition_id": "2026-12-07-night",
+  "edition_type": "night",
+  "published_at": "2026-12-07T20:50:26.986528+08:00",
+  "window": {
+    "from": "2026-12-07T11:50:26.185615+08:00",
+    "to": "2026-12-07T20:50:26.986528+08:00"
+  },
+  "briefing": [
+    "台灣研擬加強晶片出口管制，引發台北股市大跌逾百分之五並失守四萬點。",
+    "民眾黨主席黃國昌提議藍白兩黨推人選比民調決定正副總統，國民黨表示任何合作皆可討論。",
+    "美軍印太司令指中國於十月首度測試低軌道武器攔截地面發射的飛彈。",
+    "中國國務院副總理張國清兼任上海市委書記，接替因接受調查的陳吉寧。",
+    "美國與菲律賓譴責中國海警在菲國西北部外海對菲海警船使用水炮。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_003",
+    "evt_005",
+    "evt_007"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38886.28,
+      "change": -2077.18,
+      "change_pct": -5.07,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2140.0,
+      "change": -120.0,
+      "change_pct": -5.31,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:03:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24186.779,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change": -639.81,
+      "change_pct": -6.4,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-04T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.955,
+      "change": -0.026,
+      "change_pct": -0.079,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-07T08:00:49Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.008,
+      "change": -0.008204,
+      "change_pct": -0.1635,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-07T12:56:46Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3757.0294,
+      "change": -33.02,
+      "change_pct": -0.87,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T12:56:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46913.86,
+      "change": 204.04,
+      "change_pct": 0.437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-07T12:56:45Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣研擬加強晶片出口管控，台北股市週一大跌逾5%",
+      "summary_zh": "台灣當局因輝達先進晶片疑似違反美國禁令流入中國，考慮加強晶片出口管制，消息公布後台北股市跌超5%。",
+      "why_it_matters": "出口管制升級可能影響台灣半導體產業與股市走勢。",
+      "original_title": "台灣正與美國展開合作調查擬加強先進芯片出口管控，周一台北股市大跌超5%",
+      "published_at": "2026-12-07T09:14:03Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261207-%E5%8F%B0%E7%81%A3%E6%AD%A3%E8%88%87%E7%BE%8E%E5%9C%8B%E5%B1%95%E9%96%8B%E5%90%88%E4%BD%9C%E8%AA%BF%E6%9F%A5%E6%93%AC%E5%8A%A0%E5%BC%B7%E5%85%88%E9%80%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E6%8E%A7%EF%BC%8C%E5%91%A8%E4%B8%80%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82%E5%A4%A7%E8%B7%8C%E8%B6%855",
+          "published_at": "2026-12-07T09:14:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國首度測試太空攔截飛彈，美軍印太司令指明目張膽",
+      "summary_zh": "美軍印太司令稱中國於10月測試低軌道武器攔截地面發射的飛彈，成敗未明，並指中國試圖掩飾測試。",
+      "why_it_matters": "太空武器測試提升區域安全風險，牽動美國及其盟友防務策略。",
+      "original_title": "中國首度測試從太空攔截飛彈！美軍印太司令：「明目張膽」到令人意外",
+      "published_at": "2026-12-07T11:08:31Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+          "published_at": "2026-12-07T11:08:31Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683455",
+          "published_at": "2026-12-07T12:47:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "全球央行年末迎利率決策大考，市場聚焦聯準會動向",
+      "summary_zh": "多國央行年底利率決策受關注，聯準會預計12/8-9升息25基點至4.00%-4.25%，歐洲央行與英格蘭銀行升息機率高，日銀升息機率87%，澳洲央行可能維持不變。",
+      "why_it_matters": "全球利率走向將影響資金流向與台灣金融市場。",
+      "original_title": "全球央行年末貨幣政策大考：通膨黏性與鷹派基調下的利率決策",
+      "published_at": "2026-12-07T12:00:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682950",
+          "published_at": "2026-12-07T12:00:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國國務院副總理張國清兼任上海市委書記",
+      "summary_zh": "中國國務院副總理張國清被任命兼任上海市委書記，接替因接受調查的陳吉寧。",
+      "why_it_matters": null,
+      "original_title": "陳吉寧落馬 中國副總理張國清兼任上海市委書記",
+      "published_at": "2026-12-07T10:11:34Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rUnQxR2FUQmdYZk1vUFluMW50enVLTmpRVnc3UDdLeFI4eVpoM2Vqd0NwQVJYVERrcFlSSVB4UjVTOHlYNG43cEo1N1plVGFS0gFWQVVfeXFMUFhYNEpjMXctbWxHanhoaTA2MTRLeVRzRWhHTmpJcW9mRk9aQ1lhSHhEVlRIMUxHS1dMT1JCUkx2TlVUOUR4ZllfUGZsM0pDaGYyRlh3ZXc?oc=5",
+          "published_at": "2026-12-07T10:11:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612070246.aspx",
+          "published_at": "2026-12-07T10:40:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261207-%E5%89%AF%E7%B8%BD%E7%90%86%E5%BC%B5%E5%9C%8B%E6%B8%85%E6%8E%A5%E6%9B%BF%E8%90%BD%E9%A6%AC%E7%9A%84%E9%99%B3%E5%90%89%E5%AF%A7%EF%BC%8C%E5%85%BC%E4%BB%BB%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%A7%94%E6%9B%B8%E8%A8%98",
+          "published_at": "2026-12-07T11:45:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黃國昌拋總統大選比民調 國民黨指任何合作皆可討論",
+      "summary_zh": "民眾黨主席黃國昌提議藍白兩黨各推最強人選比民調，贏者當總統、輸者當副總統，國民黨表示任何合作形式都可討論。",
+      "why_it_matters": "提案可能改變2028總統選舉格局，影響藍白合作前景。",
+      "original_title": "黃國昌拋總統人選比民調 藍：任何合作形式都可討論",
+      "published_at": "2026-12-07T07:26:16Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070149.aspx",
+          "published_at": "2026-12-07T07:26:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070153.aspx",
+          "published_at": "2026-12-07T07:32:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQSE5DZ3d3QUpWXzR3MVBjSDdpS0JYOG16XzRnUjhFQ0NEZFltT1lUTjJaeWNuWFNzNXFUWjR0aUY2NTdfNlUxcXB3cGpHVVFSNGpjc2JVR204TEthX1ZBN0dIeW5PWjhEN2d2Q2xuS0JCZGI3QU9IZlpRVk5YVjBmMVZncThmZmRMRFVJR285YU1rck5VdFBidi1MRzZaUzhPenVvRmxGcms1OGMxa0Y0QS1ObV9IVDctelZWZE95UFRxQ240WHVob01VYURsN2E0NUZyTDlmYXlVd2RJNVREWVUwRG1lVFY2NUpxM3Bya2hPWmJnSW8yTGZUdTZ0aUFTM3Jid09WMUFhMDdUazJvTEZmMDFHdVVlTWpiQl9NMUhVZVJic3IxM05iZjBDd2ZGM3lMQzdORXdwM2xFMDlfZTZlS0dkUWtsX3piMDRmVHh6c3FzdTRKR2dpMUt2QQ?oc=5",
+          "published_at": "2026-12-07T09:33:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665781",
+          "published_at": "2026-12-07T10:13:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5665626",
+          "published_at": "2026-12-07T10:48:41Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股跌破4萬點大跌2077點，外資大舉調節主動式ETF",
+      "summary_zh": "台股跌破4萬點大跌2077點，外資賣超107.07億元並大幅調節主動式ETF，僅聯電獲外資買超逾萬張。",
+      "why_it_matters": "外資大幅賣超加劇台股波動，影響投資人信心與資金流向。",
+      "original_title": "外資賣超107億調節主動ETF 台指期淨空單跌破10萬口",
+      "published_at": "2026-12-07T10:04:09Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612070229.aspx",
+          "published_at": "2026-12-07T10:04:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9925538",
+          "published_at": "2026-12-07T10:12:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雲林縣長選舉首日驗票傳票匭溢領 雙方得票數均下修",
+      "summary_zh": "雲林縣長選舉驗票首日發現3個票匭有溢領票，最多17張，雙方票數均下修但差距不大。",
+      "why_it_matters": null,
+      "original_title": "雲林首日驗票抓包3票匭選票溢領！雙方得票數均下修",
+      "published_at": "2026-12-07T03:57:30Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E9%A9%97%E7%A5%A8%E9%A6%96%E6%97%A5-%E8%97%8D%E6%8C%873%E7%A5%A8%E5%8C%AD%E6%9C%89%E6%BA%A2%E9%A0%98%E7%A5%A8-%E7%B6%A0%E4%B8%8D%E8%87%86%E6%B8%AC-115730691.html",
+          "published_at": "2026-12-07T03:57:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E9%A6%96%E6%97%A5%E9%A9%97%E7%A5%A8%E6%8A%93%E5%8C%853%E7%A5%A8%E5%8C%AD%E9%81%B8%E7%A5%A8%E6%BA%A2%E9%A0%98-%E9%9B%99%E6%96%B9%E5%BE%97%E7%A5%A8%E6%95%B8%E5%9D%87%E4%B8%8B%E4%BF%AE-114217114.html",
+          "published_at": "2026-12-07T04:04:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcWVacnJ0bG5qbHh6NU1sRE85ckZyRXcyOF9oSXM2YTRYV3lpdk1GOWRUUXhudlRRYU8wampRczVHd0dJR3hBU1g3Qk9TanBNczZXSHlpNlI5MmhLbWZwdWVmQl9DZ1U0cm9MaDF5SGpVclAzdmNoTmZ3LW5wcXotTUVmMUR5N2s5MnhzV3BfMWNxNVJIbkk0OHRiVnRROEQxckxRSktpQ0dfOXM5RWpkXzAtR2ItM0dxTzZmOG1aR0Y5bmQyUkhqWFJ4bUFLZ1RlMU1KRnZnZEJKMnZpZGdSVlpKWTRwWWZmRlNGWmg3eldsQkpwQTc3cFJkdXBSRlhMWm1lV2dWV0JzMXAxM0NhUE5FdUR4ZVdpalU3aC0xZG1pT2k3V1BRREZjUmJaaFA5YzVHR01NRmE2SlYwREVGUDBHTzRDX3J4R3V6MGtsSXItSS1vMGdtbXZzRVg1eE1qMVlUc1o1bldZTzRPTVNCc0FTX2lmb0RUV3Z3OHNsVzRBZUE?oc=5",
+          "published_at": "2026-12-07T11:01:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612070266.aspx",
+          "published_at": "2026-12-07T11:57:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特斯拉與SpaceX終止合併談判，特斯拉盤前大跌",
+      "summary_zh": "特斯拉與SpaceX因估值分歧終止合併談判，特斯拉盤前股價一度跌逾9%。",
+      "why_it_matters": "合併失敗影響特斯拉股價與未來投資佈局。",
+      "original_title": "特斯拉與 SpaceX 終止合併談判 特斯拉盤前大跌",
+      "published_at": "2026-12-07T11:53:17Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9925667",
+          "published_at": "2026-12-07T11:53:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683413",
+          "published_at": "2026-12-07T12:06:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+          "published_at": "2026-12-07T12:14:14Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683469",
+          "published_at": "2026-12-07T12:30:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "published_at": "2026-12-07T12:47:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "行政院公布安居緝毒成果 查獲各級毒品近2869公斤",
+      "summary_zh": "行政院安居緝毒專案查獲2124名嫌犯與2869公斤毒品，其中包括216人與49處工廠的依託咪酯類新興毒品。",
+      "why_it_matters": null,
+      "original_title": "全國安居緝毒專案 共查獲2124嫌、毒品2869公斤",
+      "published_at": "2026-12-07T08:42:35Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612070186.aspx",
+          "published_at": "2026-12-07T08:42:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股重摔2077點，新台幣逆勢小升收32.955元",
+      "summary_zh": "台股重跌2077.18點失守4萬點關卡，新台幣收盤升至32.955元，升值2.6分，外匯成交金額降至2個半月最低。",
+      "why_it_matters": "股市大跌與匯率升值同時出現，顯示資金流向與市場情緒變化。",
+      "original_title": "台股重摔2077點 新台幣逆勢小升收32.955元",
+      "published_at": "2026-12-07T09:57:07Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612070228.aspx",
+          "published_at": "2026-12-07T09:57:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中選會臨時延期頒發雲林縣長當選證書 劉建國感到錯愕",
+      "summary_zh": "中選會原訂頒發雲林縣長當選證書給劉建國，臨時延期，劉建國感到錯愕，擔憂影響交接與就職安排。",
+      "why_it_matters": null,
+      "original_title": "中選會頒發當選證書臨時延期 劉建國競辦錯愕",
+      "published_at": "2026-12-07T06:41:39Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070132.aspx",
+          "published_at": "2026-12-07T06:41:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美菲譴責中國海警對菲國船隻射水炮，中方批美製造分裂",
+      "summary_zh": "美國與菲律賓譴責中國海警在菲國西北部外海對菲海警船使用水炮並採取危險操作，中方回應稱美國製造分裂。",
+      "why_it_matters": null,
+      "original_title": "美菲譴責中國海警向菲海警船發射水炮，中方回應“美國選邊站隊、製造分裂”",
+      "published_at": "2026-12-07T08:30:21Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261207-%E7%BE%8E%E8%8F%B2%E8%AD%B4%E8%B2%AC%E4%B8%AD%E5%9C%8B%E6%B5%B7%E8%AD%A6%E5%90%91%E8%8F%B2%E6%B5%B7%E8%AD%A6%E8%88%B9%E7%99%BC%E5%B0%84%E6%B0%B4%E7%82%AE%EF%BC%8C%E4%B8%AD%E6%96%B9%E5%9B%9E%E6%87%89-%E7%BE%8E%E5%9C%8B%E9%81%B8%E9%82%8A%E7%AB%99%E9%9A%8A-%E8%A3%BD%E9%80%A0%E5%88%86%E8%A3%82",
+          "published_at": "2026-12-07T08:30:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中情局長認為普丁難以在這個冬天結束烏克蘭戰爭",
+      "summary_zh": "美國中情局局長約翰雷特克利夫表示，預期烏克蘭能挺過另一個冬天，且根據美方情報，前線局勢到春季前不會有太大變化。烏克蘭總統澤倫斯基則敦促美國重新評估。",
+      "why_it_matters": "顯示美國情報部門評估烏俄戰局短期內難有重大突破，影響美方對烏克蘭援助政策的走向。",
+      "original_title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+      "published_at": "2026-12-07T09:54:25Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+          "published_at": "2026-12-07T09:54:25Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "艾森科特稱已獲足夠支持組閣，參院多數黨領袖舒默將不尋求連任",
+      "summary_zh": "艾森科特表示他已獲得足夠支持以組建執政聯盟並排擠班傑明納坦雅胡。另外，參議院多數黨領袖舒默在確保該職位後，宣布將在2028年退休。",
+      "why_it_matters": "以色列政局可能面臨領導層更替，同時美國參議院多數黨領袖舒默宣布2028年退休，將牽動美國國會政壇的未來權力佈局。",
+      "original_title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "published_at": "2026-12-07T12:09:08Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "published_at": "2026-12-07T12:09:08Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民眾黨團擬查曠世智慧案 蘇巧慧：有問題就去提告",
+      "summary_zh": "民眾黨團擬提案成立調查委員會，追查曠世智慧案是否涉及利益衝突。民進黨立委蘇巧慧對此回應，曠世智慧的經營權掌握在劉姓負責人及家族手上，若有問題請民眾黨直接去法院提告。",
+      "why_it_matters": null,
+      "original_title": "民眾黨團擬成立曠世智能調查委員會 蘇巧慧：有問題就去告",
+      "published_at": "2026-12-07T04:21:25Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-07/1075749",
+          "published_at": "2026-12-07T04:21:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261207/3284684.htm",
+          "published_at": "2026-12-07T12:44:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612070093.aspx",
+          "published_at": "2026-12-07T04:46:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "韓媒分析Faker與Caps兩位傳單選手同隊帶來的效應",
+      "summary_zh": "韓媒分析了Faker與Caps兩位選手同隊所帶來的效應。",
+      "why_it_matters": null,
+      "original_title": "[LCK] 적이었던 두 전설이 한 팀에… 페이커·캡스가 보여준 흥행 공식",
+      "published_at": "2026-12-07T05:29:13Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "https://www.asportstv.kr/（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83ajhXWVR6Y2ZlcmV0Z3VIRFNRUzlfRjdGNGNaSEhwNGVReGd4QUVkYjJOcWg0cUZJTUpadVR3QmZFYnBua3ZGc3MtLVJrazBwOFdLd1VHNmJ6ZGRzM0cxWHRxR1hGbGV1?oc=5",
+          "published_at": "2026-12-07T05:29:13Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "ShowMaker面對觀眾質疑霸氣發聲力挺Doran",
+      "summary_zh": "ShowMaker在直播中面對觀眾質疑時力挺隊友Doran。",
+      "why_it_matters": null,
+      "original_title": "LOL／不准動我隊友！ShowMaker面對觀眾質疑霸氣護航Doran",
+      "published_at": "2026-12-07T08:47:51Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "udn遊戲角落（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaR29JRWw2dFFjUUlseW1IZG4wSzJRYU1GWHM2NnlMRkViSmxyUjlDVV81YmhQZjhxM2JJZVotTnpzeVdUdm56VS02cUswNS1COEFuWUdNeTlPYjZvcG1j0gFfQVVfeXFMUFpHb0lFbDZ0UWNRSWx5bUhkbjBLMlFhTUZYczY2eUxGRWJKbHJSOUNVXzViaFBmOHEzYkllWi1OenN5V1R2bnpVLTZxSzA1LUI4QW5ZR015OU9iNm9wbWM?oc=5",
+          "published_at": "2026-12-07T08:47:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "COOL-STYLE 潮流生活網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPODZnd1BnLWVhdXN6NVp5LXV3SDhBNmNWa18xOUhuYS1tVEItakt4dnFjZmdTeDd3S0pVOWd3N05vbzdad0JBRFJpU3I0c0NhVEVETFdaYXVSUG4zdU9zT1ZQakVpNGc2WUUwdWtUWlJ0d2JxTWp4dnlOSndEdWpWS25JWDBYN3pvaFNJeXk2LVI4TnNwekpPU0ttMXF6V19pdFNDTUh4b2J1Y1VQWTVaRkxqT2FIbk9lU1I4R0NKR2lMdWM5eXVYVGZyUnpWdmNlVXNUbEtxTXdmcVlLMUs5emZPR0pTM2tlUzB0Q0tJMFNxN0puNWhxR0FpWFRtQ0VpQU1PMlNEc0J4dXdua3dIc3A0cnJjaTQ5WnNYTG9JekZEc0t4bUFkd3lKSVlzVXY4TTlrUGt3dGNQZ2V4QWdrRHVJYWtMUUpSV1llVVdMTkhCbnZPdm1HZGo5X1ZEQmctbXhkONIB6gJBVV95cUxQNG9fQm1BTVZaS0wyOVAzYkZXbzNkc2d6czZ5SURiM0NzYy1RMFhDUE4wbnpFSzlaNmFKb1BQQlBjVzdxX2RYMVhoeGV1WG9rR0VlOUFjV3hLNFVJcTZtZXZORWg3SHpVQVlMR28wcVhYLUhmSjJYMnFsTl9IOG14QkNmZFVQdzVEWTJld3h2dWk1UVJRZ0dJU014TVlMZVVxTFlHR1VsanZhWWdtLXhRWGZPR2twZG5LbGZyYUpYcFBaV01GS0h6RDhLY2FDVkFrcjFwc002SFg2bnlnOF8wOGIwS2MzX185NU1KNWp5S3k3Qnk3U3VXRDhPTmdLcElJeUdLVFhnMlgyNTZOc3NQLW5CcUo4d2lfdGlzOHkxNFZCZHJuR0FwN0dfU1ViTTB0TjdoZzAwbGlQYzlSSm9NRGlyTDE5OWFhMUNjOFhOTEhZWXA3YXdFQ1VuTk1peXZwQlRnZzJFSTJ5QQ?oc=5",
+          "published_at": "2026-12-07T09:22:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VARREL擊敗Nongshim RedForce取得VCT太平洋區資格",
+      "summary_zh": "VARREL以3比1擊敗Nongshim RedForce，取得VCT太平洋區的參賽資格。",
+      "why_it_matters": null,
+      "original_title": "VARREL Beat Nongshim RedForce 3-1 for a VCT Pacific Kickoff Spot",
+      "published_at": "2026-12-07T07:20:46Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHp0Uk51UGtpdFRJRk1DSFhhckYxY1cyNm9HTzdyU001aVROMW1oVGxSUV8wbkpRSjJWOWRNTm9xeEc2dV9zYnpWLThFdFByMktDOVN1U1RpUkxGN1dLdWRYZ0ZlZUsyRDA1WnNwTVBEMFBCaXNxdExiZTVKSDNpYmZFS2xQYXBpODJfZXhtZDdmbTB4OVB4aWc3UlNpT001NGZnbUZteGd6bzhDclJkMW01c09PR0p5N0N5S1FBMldWcDNO?oc=5",
+          "published_at": "2026-12-07T07:20:46Z",
+          "language": "en"
+        },
+        {
+          "name": "theloadout.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWpwUlgtdk1aTGl0eGR2bmZpN2w2S0Ytb3JMemNReGhVbjZYX0J3cUdIOU5Ddndub0paTXk2anpERmVVRjVpVHVLUDVOSi0xOUN2Ni1Ddl8wQmVxMnZaWkFRRy1Uejc5Y0VVTkg3TXhkZ01aeHBQa3dOenRHYndDcHNuajNGdGVmcmFVS3lYSVA?oc=5",
+          "published_at": "2026-12-07T10:49:11Z",
+          "language": "en"
+        },
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQnJGbmc5MHdxSUlLZU44eVRXVld2WlRGdFdoQXA3VTNqZExJUjZWM3BSQThjOEhxaDZ3WUhNM21pTHU3a0gtMk1QM3pQdzFvVlNJTXFCbEp2NkE0QmFIV1RwUllmMVktWWhDdnZhYTdyb1NJV3FPQjMya2t1bkJ0MWtueVMtZWZSWFd3ZjF3?oc=5",
+          "published_at": "2026-12-07T11:52:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2026年VCT頒獎典禮：erde榮獲三項大獎",
+      "summary_zh": "在2026年VCT頒獎典禮中，erde奪下了三個獎項。",
+      "why_it_matters": null,
+      "original_title": "VCT Awards 2026: erde tops the winners with three awards",
+      "published_at": "2026-12-07T09:13:27Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlZ3dXAzVU5kV0ZKMkNxMW5lcGpsb3AwUk9jMjdlNXVZdHQ2SkEtQTRSbG5SMHhOWld1ZnMtTzY2d2VmN3RCaGJsT1JHeVlsRVRSOFZiQVNvSDhSaHR2Q2pQTXVrTDBnYjNXQVdDS1g2MzUzR1prX1ZiTVR6ekFXZlkxc1NyeDFR?oc=5",
+          "published_at": "2026-12-07T09:13:27Z",
+          "language": "en"
+        },
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YWF9qdGt0VmZQNkN6THFzV1lKMXFiNzhSMS1nczF4dTVFRG9HTldvSGdoTVhLQWxodnZYQTk1V0NtUHE4WVcwLVhhbFpJcFRtNmlya2J2ZEkxUTFwUkhzLWZNdWk?oc=5",
+          "published_at": "2026-12-07T10:35:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL將於2027年10月重返新加坡舉辦百萬美元CS2賽事",
+      "summary_zh": "PGL宣布將於2027年10月重返新加坡舉辦總獎金100萬美元的CS2賽事。",
+      "why_it_matters": null,
+      "original_title": "PGL Is Bringing CS2 Back to Singapore in October 2027 With $1 Million in Winnings and No Open Qualifier",
+      "published_at": "2026-12-07T09:38:03Z",
+      "ai_processed": true,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZjVMTm9XN0twSGhpaGdwZ3NfV0drd3B0MkoySk9Pem1UcUFmMlUzUktTSk01b1VMUzlOU1o1SFdWaWlHRnZPeDZ5azhwQnJyNlZubktqaE8tMzA?oc=5",
+          "published_at": "2026-12-07T09:38:03Z",
+          "language": "en"
+        },
+        {
+          "name": "GosuGamers（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFl2WTlVVW9vLXU0WmZOWlJyT1dtQVZBanF1dzk1bEduSjFjaHBDaVRobW9mb3NlY1ZiZktaSGxlRXkyZHpBb2NSNlE5V3hlakFUOWs4WFZxcjR6RXJ3eVZlN3kxeEo2TmlSNndRT1BPU2hmS0FfTXhGQklWRElobFNSQ1JxeC1tcnlmZkV1R0tXMG1aT1QxUEZQbHlzbnFCWldzTVQtN1BrVlE?oc=5",
+          "published_at": "2026-12-07T10:00:20Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFdIT3MzTW9ZN1FWZnlBSHJkUnIzdzE5cXRLUDFRTjRYdUNEa1dsbU40UkFVMXptdXBuSTZ6VXFRaFI3UEszSV9IWXJoSUtFOURUN29TUFJ1WjVnUzlWNjhZd2NtQVEzdE9jSkVUbk5ac2pPVVo5S3NiSVd0WUFoLUVjZGpqR2phb0tV?oc=5",
+          "published_at": "2026-12-07T10:54:59Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 47917,
+    "output_tokens": 19926,
+    "calls": 12,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 10,
+        "input_tokens": 37478,
+        "output_tokens": 16273
+      },
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "calls": 2,
+        "input_tokens": 10439,
+        "output_tokens": 3653
+      }
+    ],
+    "errors": [
+      "分類第 3 批 / gemini：gemini HTTP 503",
+      "分類第 4 批 / gemini：gemini HTTP 503",
+      "分類第 4 批 / gemini：gemini HTTP 503",
+      "分類第 6 批 / gemini：gemini HTTP 503",
+      "分類第 6 批 / gemini：gemini HTTP 503",
+      "分類第 6 批 / groq：groq 400：{\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/items/4/subcategory' does not validate",
+      "分類第 6 批 / groq：groq 429（第 1 次）",
+      "分類第 6 批 / groq：groq 429（第 2 次）",
+      "分類第 6 批 / groq：groq 400：{\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/items/4/subcategory' does not validate",
+      "摘要第 1 批 / gemini：gemini HTTP 503",
+      "摘要第 1 批 / gemini：gemini HTTP 503"
+    ]
+  },
+  "source_errors": []
+}
