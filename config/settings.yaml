@@ -9,8 +9,12 @@ http:
   per_domain_delay_seconds: 1.0
   domain_delays:
     lol.fandom.com: 2.0
-    news.google.com: 1.5
+    news.google.com: 3.0           # 2026-12-07：1.5 秒時常回 429，一刊最多掉 4 個來源
   respect_robots_txt: true
+  # 429（太頻繁）／503 時等一下再重試，並把這個網站剩下的請求放慢；
+  # 同一個網站重試完仍失敗兩次，之後就不再重試（避免一直等）
+  retry_backoff_seconds: [15, 45]
+  retry_max_wait_seconds: 60
 
 edition:
   noon_cutoff: "16:30"       # 早於這個時間執行算午報，否則算晚報
@@ -69,6 +73,9 @@ llm:
   request_timeout_seconds: 90
   retry_backoff_seconds: 20
   max_retry_wait_seconds: 65         # 429 時最多等多久再重試
+  # Gemini 常回 503（忙線），尤其台灣晚上（美國白天）。2026-12-07 實測同一個模型等一下再試多半會成功，
+  # 換其他輕量的 Gemini 模型也一樣忙；改用 Groq 又慢又常格式錯誤。所以同一家多試幾次再換
+  overload_backoff_seconds: [10, 20, 40]
 
 markets:
   # 行情卡。主要來源：鉅亨網報價 API；fred 是備援（每日資料，會晚幾天）。

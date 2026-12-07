@@ -37,7 +37,7 @@ cd web && npm install && npm run build               # 建置網站（讀 ../dat
 
 ### LLM 層
 
-- `pipeline/llm/`：`base.py` 定義 `LLMProvider` 介面與錯誤類型（`RateLimited`／`InvalidOutput`／`FatalProviderError`），各 provider 把 HTTP 錯誤轉成這些類型；`router.py` 的 `LLMRouter.run()` 依錯誤類型決定等待、重試、換下一家或停用該家。新增 provider 時要照這個錯誤分類。
+- `pipeline/llm/`：`base.py` 定義 `LLMProvider` 介面與錯誤類型（`RateLimited`／`Overloaded`／`InvalidOutput`／`FatalProviderError`；5xx 忙線要丟 `Overloaded`，router 會多等幾次再換下一家），各 provider 把 HTTP 錯誤轉成這些類型；`router.py` 的 `LLMRouter.run()` 依錯誤類型決定等待、重試、換下一家或停用該家。新增 provider 時要照這個錯誤分類。
 - `pipeline/llm/schemas.py`：每個步驟的 pydantic 模型＋手寫的嚴格 JSON schema，**兩邊要一起改**。
 - `pipeline/processing/ai.py`：分類 → 三層去重（`duplicate_of`、標題相似、跨批 LLM 去重）→ 最後檢查（`check_edition`：兩刊份候選＋前 2 刊標題，再合併重複、拿掉登過的與舊聞、標「後續」）→ 選 20 則 → 摘要 → 今日重點 → 導讀。任何一步失敗都只降級那一部分。最後檢查的資料量要壓在 Groq 每分鐘 8000 tokens 以內。
 - Prompt 在 `pipeline/prompts/*.md`，用 `{{key}}` 佔位（`load_prompt` 替換）。
@@ -65,7 +65,7 @@ cd web && npm install && npm run build               # 建置網站（讀 ../dat
 
 - **`pipeline/models.py`** 是資料格式的唯一來源。`Edition` 序列化要用 `Edition.to_json()`，因為 `TimeWindow.from_` 要輸出成 `"from"` 欄位。前端的 TS 型別要跟這裡同步。
 - **設定模型一律 `extra="forbid"`**：`sources.yaml`、`settings.yaml` 有打錯的欄位會直接報錯。新增設定欄位時，要同時改 `config.py`（或 `models.py` 的 `SourceConfig`）和 yaml。
-- **`pipeline/http.py` 的 `PoliteClient`**：所有對外 HTTP 都走它，它處理 User-Agent、每網域限速（`settings.http.domain_delays`）和 robots.txt。不要另外開 httpx client。
+- **`pipeline/http.py` 的 `PoliteClient`**：所有對外 HTTP 都走它，它處理 User-Agent、每網域限速（`settings.http.domain_delays`）、robots.txt，以及 429／503 的退避重試。不要另外開 httpx client。
 - **抓取分派**（`pipeline/fetchers/__init__.py`）：`type: rss` 走 `rss.py`；`type: api` 依 `parser` 欄位查 `apis.py` 的 `PARSERS` 表。新增一般 RSS 來源只要改 yaml；新增 API 來源要在 `apis.py` 寫一個 parser 並註冊進 `PARSERS`。`fetch_all` 永遠不拋例外，單一來源的失敗會收集成 `SourceError`，最後寫進每刊的 `source_errors`。
 - **`RawItem` 只存標題、連結、時間、短摘要**（`truncate` 到 300 字），不抓也不存全文，這是版權考量。
 

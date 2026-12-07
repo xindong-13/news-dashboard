@@ -9,10 +9,12 @@ from typing import Any
 import httpx
 
 from pipeline.llm.base import (
+    OVERLOADED_STATUS,
     Completion,
     FatalProviderError,
     InvalidOutput,
     LLMError,
+    Overloaded,
     RateLimited,
     RequestTooLarge,
 )
@@ -88,6 +90,8 @@ class GroqProvider:
         if r.status_code == 400:
             # 400 也可能是「輸出不符合 schema」，這種重試可能會好
             raise InvalidOutput(f"groq 400：{r.text[:200]}")
+        if r.status_code in OVERLOADED_STATUS:
+            raise Overloaded(f"groq HTTP {r.status_code}")
         if r.status_code != 200:
             raise LLMError(f"groq HTTP {r.status_code}")
 

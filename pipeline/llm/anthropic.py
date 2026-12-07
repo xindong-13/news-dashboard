@@ -7,7 +7,15 @@ from typing import Any
 
 import anthropic
 
-from pipeline.llm.base import Completion, FatalProviderError, InvalidOutput, LLMError, RateLimited
+from pipeline.llm.base import (
+    OVERLOADED_STATUS,
+    Completion,
+    FatalProviderError,
+    InvalidOutput,
+    LLMError,
+    Overloaded,
+    RateLimited,
+)
 
 
 class AnthropicProvider:
@@ -58,6 +66,8 @@ class AnthropicProvider:
         except anthropic.BadRequestError as e:
             raise InvalidOutput(f"anthropic 400：{e.message}") from e
         except anthropic.APIStatusError as e:
+            if e.status_code in OVERLOADED_STATUS or e.status_code == 529:
+                raise Overloaded(f"anthropic HTTP {e.status_code}") from e
             raise LLMError(f"anthropic HTTP {e.status_code}") from e
         except anthropic.APIConnectionError as e:
             raise LLMError(f"anthropic 連線失敗：{type(e).__name__}") from e

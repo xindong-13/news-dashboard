@@ -8,7 +8,15 @@ from typing import Any
 
 import httpx
 
-from pipeline.llm.base import Completion, FatalProviderError, InvalidOutput, LLMError, RateLimited
+from pipeline.llm.base import (
+    OVERLOADED_STATUS,
+    Completion,
+    FatalProviderError,
+    InvalidOutput,
+    LLMError,
+    Overloaded,
+    RateLimited,
+)
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -74,6 +82,8 @@ class GeminiProvider:
         if r.status_code in (400, 401, 403, 404):
             msg = payload.get("error", {}).get("message", r.text[:200])
             raise FatalProviderError(f"gemini {r.status_code}：{msg}")
+        if r.status_code in OVERLOADED_STATUS:
+            raise Overloaded(f"gemini HTTP {r.status_code}")
         if r.status_code != 200:
             raise LLMError(f"gemini HTTP {r.status_code}")
 

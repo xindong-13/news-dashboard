@@ -28,6 +28,9 @@ class HttpSettings(_Strict):
     per_domain_delay_seconds: float = 1.0
     domain_delays: dict[str, float] = {}
     respect_robots_txt: bool = True
+    # 429／503 時依序等這幾秒再重試（對方有給 Retry-After 就照它，但最多 retry_max_wait_seconds）
+    retry_backoff_seconds: list[float] = [15, 45]
+    retry_max_wait_seconds: float = 60
 
 
 class EditionSettings(_Strict):
@@ -88,6 +91,8 @@ class LLMSettings(_Strict):
     request_timeout_seconds: float = 120
     retry_backoff_seconds: float = 20
     max_retry_wait_seconds: float = 90
+    # 伺服器忙線（503 等）時，同一家依序等這幾秒再重試，都失敗才換下一家
+    overload_backoff_seconds: list[float] = [10, 20, 40]
 
 
 class MarketItem(_Strict):

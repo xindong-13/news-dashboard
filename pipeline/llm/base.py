@@ -5,6 +5,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any, Protocol
 
+OVERLOADED_STATUS = frozenset({500, 502, 503, 504})
+
 
 class LLMError(Exception):
     """provider 呼叫失敗（網路、5xx、壞掉的回應等）。"""
@@ -16,6 +18,10 @@ class RateLimited(LLMError):
     def __init__(self, message: str, retry_after: float | None = None):
         super().__init__(message)
         self.retry_after = retry_after
+
+
+class Overloaded(LLMError):
+    """伺服器忙線（500／502／503／504）：通常等一下就好，同一家多試幾次再換下一家。"""
 
 
 class InvalidOutput(LLMError):

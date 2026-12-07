@@ -17,6 +17,7 @@ from pipeline.llm.base import (
     InvalidOutput,
     LLMError,
     LLMProvider,
+    Overloaded,
     RateLimited,
     RequestTooLarge,
 )
@@ -74,6 +75,7 @@ class LLMRouter:
     providers: list[LLMProvider]
     retry_backoff_seconds: float = 20
     max_retry_wait_seconds: float = 90
+    overload_backoff_seconds: tuple[float, ...] = (10, 20, 40)
     sleep: Callable[[float], None] = time.sleep
     clock: Callable[[], float] = time.monotonic
     errors: list[str] = field(default_factory=list)
@@ -96,6 +98,7 @@ class LLMRouter:
             providers=providers,
             retry_backoff_seconds=settings.retry_backoff_seconds,
             max_retry_wait_seconds=settings.max_retry_wait_seconds,
+            overload_backoff_seconds=tuple(settings.overload_backoff_seconds),
         )
 
     # -- 狀態 ----------------------------------------------------------------
@@ -148,7 +151,8 @@ class LLMRouter:
         """依序嘗試各 provider，回傳驗證過的結果；全部失敗丟 AllProvidersFailed。
 
         每個 provider：
-        - 回應不合格式、暫時性錯誤（5xx、逾時）：退避後重試一次，再失敗換下一家
+        - 伺服器忙線（503 等）：依 overload_backoff_seconds 等待後重試，全部失敗才換下一家
+        - 回應不合格式、其他暫時性錯誤（逾時、連線失敗）：退避後重試一次，再失敗換下一家
         - 429：依對方建議等待後重試（最多 3 輪）；要等太久（每日額度用完）就停用這家
         - 請求太大（413）：換下一家，不重試
         - key 錯誤、模型不存在：停用這家
@@ -158,7 +162,7 @@ class LLMRouter:
             if idx in self._dead:
                 continue
             out_tokens = min(max_output_tokens, p.max_output_tokens or max_output_tokens)
-            failures = rate_waits = 0
+            failures = rate_waits = overloads = 0
             while True:
                 self._pace(idx, p)
                 wait = 0.0
@@ -196,6 +200,13 @@ class LLMRouter:
                     else:
                         self.sleep(e.retry_after or self.retry_backoff_seconds)
                         continue
+                except Overloaded as e:
+                    overloads += 1
+                    self._note(task, p, f"{e}（第 {overloads} 次）")
+                    if overloads <= len(self.overload_backoff_seconds):
+                        self.sleep(self.overload_backoff_seconds[overloads - 1])
+                        continue
+                    failures = MAX_ATTEMPTS
                 except FatalProviderError as e:
                     self._note(task, p, str(e))
                     self._disable(idx, p, "設定錯誤")

@@ -5,7 +5,7 @@ import json
 import httpx
 import pytest
 
-from pipeline.llm.base import FatalProviderError, InvalidOutput, RateLimited
+from pipeline.llm.base import FatalProviderError, InvalidOutput, LLMError, Overloaded, RateLimited
 from pipeline.llm.gemini import GeminiProvider
 from pipeline.llm.groq import GroqProvider, _parse_reset
 
@@ -103,3 +103,19 @@ def test_groq_reset_format():
     assert _parse_reset("5.497s") == pytest.approx(5.497)
     assert _parse_reset("7") == 7
     assert _parse_reset(None) is None
+
+
+@pytest.mark.parametrize("status", [500, 503, 504])
+def test_server_busy_is_overloaded(status):
+    with pytest.raises(Overloaded):
+        _gemini(status, {}).complete_json("s", "u", {}, max_output_tokens=10)
+    with pytest.raises(Overloaded):
+        GroqProvider("k", "m", client=_client(status, {})).complete_json(
+            "s", "u", {}, max_output_tokens=10
+        )
+
+
+def test_other_server_error_is_plain_llm_error():
+    with pytest.raises(LLMError) as e:
+        _gemini(418, {}).complete_json("s", "u", {}, max_output_tokens=10)
+    assert not isinstance(e.value, Overloaded)

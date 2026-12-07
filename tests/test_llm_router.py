@@ -8,6 +8,7 @@ from pipeline.llm.base import (
     FatalProviderError,
     InvalidOutput,
     LLMError,
+    Overloaded,
     RateLimited,
     RequestTooLarge,
 )
@@ -170,3 +171,24 @@ def test_build_provider_skips_missing_key(monkeypatch):
     assert build_provider(cfg, timeout=10).name == "gemini"
     disabled = cfg.model_copy(update={"enabled": False})
     assert build_provider(disabled, timeout=10) is None
+
+
+def test_overloaded_waits_longer_and_retries_same_provider():
+    """Gemini 503（忙線）：同一家等 10、20 秒多試幾次，通常就會成功，不用換 Groq。"""
+    g = FakeProvider("gemini", [Overloaded("503"), Overloaded("503"), OK])
+    q = FakeProvider("groq", [OK])
+    router, sleeps = make_router(g, q)
+    assert run(router).answer == 42
+    assert (g.calls, q.calls) == (3, 0)
+    assert sleeps == [10, 20]
+
+
+def test_overloaded_too_long_switches_to_next_provider():
+    g = FakeProvider("gemini", [Overloaded("503")] * 4 + [OK])
+    q = FakeProvider("groq", [OK])
+    router, sleeps = make_router(g, q)
+    assert run(router).answer == 42
+    assert (g.calls, q.calls) == (4, 1)
+    assert sleeps == [10, 20, 40]
+    assert run(router).answer == 42  # 一次忙線不停用，下一批又回到 Gemini
+    assert g.calls == 5
