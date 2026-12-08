@@ -1,0 +1,795 @@
+{
+  "edition_id": "2026-12-08-night",
+  "edition_type": "night",
+  "published_at": "2026-12-08T20:50:30.284309+08:00",
+  "window": {
+    "from": "2026-12-08T11:50:27.404947+08:00",
+    "to": "2026-12-08T20:50:30.284309+08:00"
+  },
+  "briefing": [
+    "陸委會同意上海副市長盧山率團訪台，預計於12月中下旬舉辦第17屆台北上海雙城論壇。",
+    "11月CPI年增2.53%，連續7個月突破2%通膨警戒線，外食費與機票漲幅顯著。",
+    "中國海警連續四天兩次闖入金門限制水域，海巡署全程監控並進行強勢驅離。",
+    "美國國會聽證會文件顯示，輝達為收購案曾接受中國提出的非公開條件。",
+    "美國里根研究所民調顯示多數民眾視中國為敵並重視保台，但直接參戰意願下降。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_008",
+    "evt_013",
+    "evt_002",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38976.81,
+      "change": 90.53,
+      "change_pct": 0.23,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2130.0,
+      "change": -10.0,
+      "change_pct": -0.47,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50420.61,
+      "change": -340.18,
+      "change_pct": -0.67,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:03:30Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23826.036,
+      "change": -360.74,
+      "change_pct": -1.49,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8991.846,
+      "change": -370.64,
+      "change_pct": -3.96,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 32.979,
+      "change": 0.024,
+      "change_pct": 0.073,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-08T08:00:29Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.012,
+      "change": 0.013951,
+      "change_pct": 0.2791,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-08T13:05:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3772.6,
+      "change": -4.57,
+      "change_pct": -0.12,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T13:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47545.22,
+      "change": 648.86,
+      "change_pct": 1.384,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-08T13:06:29Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雙城論壇：陸委會同意上海副市長盧山率團訪台",
+      "summary_zh": "陸委會同意上海副市長盧山率約百人團訪台，預計於12月中下旬舉行第17屆台北上海雙城論壇。",
+      "why_it_matters": "首次高層官員交流，影響兩岸關係與台北市相關活動。",
+      "original_title": "雙城論壇 陸委會：同意上海副市長盧山率團訪台",
+      "published_at": "2026-12-08T10:44:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DOUNvcmhkaFFlOFU2OTNjcEc5RVRRMjZVUTlDY2lwVExVX01kdEVGOHdla1hxQzI0WjVyeUhHWWRpVGthNFVFWlpxLUJOTWx3?oc=5",
+          "published_at": "2026-12-08T10:44:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOMmhiTjNMYUxqcFM0clhfbWRjcUFjNzh4QXdWcGF3Yldkb3Nlci1TbThJanUxdlpoQjB5d0F3ZEtOUEU5S1VMemppY21wdjdTbHFiazI5dFd4czhGelJOVFRqZ3lhMVk2NVR0VkVuaUhNbWgxWEpKWnd1bFJNMDNfMjNIaHBRY2d3N0dRNk9QeXVydW5WNHdVbDNlU2NLaDNGazVvNl9oOGVFQVRFaGdSRGZmV2VRQjhlMVJweTQzdmdWV2RoM0szLVlaR2VVVXRTT2M2UzhpbkFEZ2xDSWpsLUxqV21nU0xNcFFZdTg1R3ZxUkxrTlRUUTNyd2ZHRjdiOWVUYlJuT1hTZ1dsWXRKWFV2Vy00dGUySFltRnhSdV82S3luZVhNc2Fsb2J6VnJlUTh1NEY0THd3Q2RqN0RSRUlpTDdQVktPLTBueTBJOFNfTXk4SHBqcHdLQWJXUE9kakZ6X25vVjlxTUVFaFJQQVN3blU3dVo4VjhzR1BHQmk?oc=5",
+          "published_at": "2026-12-08T10:54:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612080281.aspx",
+          "published_at": "2026-12-08T11:07:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-08/1075981",
+          "published_at": "2026-12-08T11:51:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "極右翼政黨首次在德國邦級選舉取得執政權",
+      "summary_zh": "德國薩克森-安哈特州選舉產生極右翼黨AfD首次執政的地方政府。",
+      "why_it_matters": "極右首次掌握州政，可能改變德國政策走向。",
+      "original_title": "Far right takes power in German state for first time since World War Two",
+      "published_at": "2026-12-08T12:47:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T12:47:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "若美國政府關門 五角大廈準備撤出歐洲駐軍並暫停對烏援助",
+      "summary_zh": "若美國政府關門，五角大廈計畫撤出歐洲駐軍並暫停對烏克蘭援助，以迫使兩黨在12月11日前達成預算協議。",
+      "why_it_matters": "牽動歐洲安全與烏克蘭支援，影響美國外交與軍事政策。",
+      "original_title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "published_at": "2026-12-08T12:18:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T12:18:11Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月CPI年增2.53% 連續7個月突破通膨警戒線",
+      "summary_zh": "11月CPI年增2.53%，連續7個月突破2%警戒線，機票漲幅為5年最大，外食費連續6個月漲幅超過3%。",
+      "why_it_matters": "通膨持續上升，影響民眾生活成本與央行利率決策。",
+      "original_title": "11月CPI年增2.53%機票漲勢5年最大 短線外食漲幅居高",
+      "published_at": "2026-12-08T09:59:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080251.aspx",
+          "published_at": "2026-12-08T09:59:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "市調預估2027年全球AI晶片出貨量成長 產業將邁入埃米世代",
+      "summary_zh": "集邦科技預估2027年全球AI晶片出貨量將成長兩位數，A14製程進入試產，產業進入埃米世代。",
+      "why_it_matters": "AI晶片需求增長，關係台灣半導體產業未來發展。",
+      "original_title": "市調估AI晶片2027年出貨增2位數 產業邁入埃米世代",
+      "published_at": "2026-12-08T09:54:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080249.aspx",
+          "published_at": "2026-12-08T09:54:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外交部稱9個友邦與多國支持台參與國際刑警大會",
+      "summary_zh": "外交部表示，9個友邦及包括歐盟、澳洲、美國等多國以多元方式支持台灣參與國際刑警組織大會。",
+      "why_it_matters": "提升台灣國際參與與外交空間。",
+      "original_title": "外交部：9友邦、歐美澳多國 挺台參與國際刑警組織大會",
+      "published_at": "2026-12-08T04:22:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080092.aspx",
+          "published_at": "2026-12-08T04:22:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美民調顯示多數民眾視中國為敵並重視保台，但直接參戰意願下降",
+      "summary_zh": "美國里根研究所民調顯示74%受訪者將中國視為敵人，70%認為美軍保衛台灣重要，但支持直接派兵參戰的比例降至44%，僅11%願以開戰代價出兵。",
+      "why_it_matters": "反映美國民意對台海安全與軍事介入的支持程度。",
+      "original_title": "民調：74%美國人視中國為敵，七成重視保台",
+      "published_at": "2026-12-08T11:10:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/民调：74-美国人视中国为敌，七成重视保台/a-80167130?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-08T11:10:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聽證會文件披露輝達為收購曾接受中方非公開條件",
+      "summary_zh": "美國國會聽證會文件顯示，輝達為獲中國監管批准收購以色列公司，同意接受中國提出的「非公開」條件，黃仁勳仍受議員質疑。",
+      "why_it_matters": "涉及美中科技交易審查與國會監督，影響半導體產業併購環境。",
+      "original_title": "聽證會文件披露：英偉達曾同意接受中方“非公開條件”以推進收購交易",
+      "published_at": "2026-12-08T10:17:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T10:17:17Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261208-%E8%81%BD%E8%AD%89%E6%9C%83%E6%96%87%E4%BB%B6%E6%8A%AB%E9%9C%B2-%E8%8B%B1%E5%81%89%E9%81%94%E6%9B%BE%E5%90%8C%E6%84%8F%E6%8E%A5%E5%8F%97%E4%B8%AD%E6%96%B9-%E9%9D%9E%E5%85%AC%E9%96%8B%E6%A2%9D%E4%BB%B6-%E4%BB%A5%E6%8E%A8%E9%80%B2%E6%94%B6%E8%B3%BC%E4%BA%A4%E6%98%93",
+          "published_at": "2026-12-08T12:12:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍航艦部署期間自殺率上升 引發關注",
+      "summary_zh": "美國海軍報告自伊朗戰爭開始以來，航空母艦部署期間自殺人數達14人，超過敵火死亡人數。",
+      "why_it_matters": "揭示美軍部署期間的心理健康問題，可能影響作戰人力。",
+      "original_title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "published_at": "2026-12-08T12:33:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+          "published_at": "2026-12-08T12:33:16Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國海警連續侵擾金門水域 海巡全程監控驅離",
+      "summary_zh": "中國海警連續四天兩次闖入金門限制水域，海巡全程監控並強勢驅離。",
+      "why_it_matters": "加劇台海海上緊張，影響金門及周邊海域安全。",
+      "original_title": "4天兩犯！中國海警再闖金門水域破壞區域和平 海巡全程監控、強勢驅離",
+      "published_at": "2026-12-08T11:31:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666952",
+          "published_at": "2026-12-08T11:31:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "調查顯示 12 月升息或非終點 聯準會明年初或再加碼",
+      "summary_zh": "Fed調查顯示受訪者預期12月升息1碼，約三分之二認為明年初或3月再升息，通膨仍是主要威脅。",
+      "why_it_matters": "預示美國利率走向，影響全球金融市場。",
+      "original_title": "12月升息恐非終點！調查：Fed明年初再出手",
+      "published_at": "2026-12-08T12:40:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6685111",
+          "published_at": "2026-12-08T12:40:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣 AI 伺服器產能佔全球 90% 龔明鑫說將協助產業訓練專屬模型",
+      "summary_zh": "龔明鑫稱台灣AI伺服器產能佔全球90%，將協助產業訓練專屬模型，並指出美方未對台廠展開大規模調查。",
+      "why_it_matters": "凸顯台灣在AI硬體領域的全球領導地位，影響產業發展與國際合作。",
+      "original_title": "台灣佔全球AI伺服器9成產能！龔明鑫曝經部「下一步」：助攻製造實力訓練專屬模型",
+      "published_at": "2026-12-08T11:57:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6685049",
+          "published_at": "2026-12-08T11:57:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外媒分析台積電為2027年極具潛力股",
+      "summary_zh": "外媒分析認為台積電是華爾街低估的2027年最大潛力股。建議投資人不應只關注輝達。",
+      "why_it_matters": "台積電被外媒點名為潛力股，可能影響市場對其未來成長性與半導體類股的資金動向。",
+      "original_title": "別再只盯輝達！台積電才是華爾街低估「2027年最大潛力股」 外媒全說了",
+      "published_at": "2026-12-08T07:28:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RazQtcWtPVk15TEdGNmJ4Mjdmb3VJZ1BmMUQ0Mm1mWDhxbHZaSHVsclhqUVJSRTVld3pWVjUxbENnVTJrRFNJU1U4Q3RSUlhiS29VRFdXMjB2RFg3R2RlV2p3LXfSAWRBVV95cUxPUWs0LXFrT1ZNeUxHRjZieDI3Zm91SWdQZjFENDJtZlg4cWx2Wkh1bHJYalFSUkU1ZXd6VlY1MWxDZ1Uya0RTSVNVOEN0UlJYYktvVURXVzIwdkRYN0dkZVdqdy13?oc=5",
+          "published_at": "2026-12-08T07:28:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pYTFMOW94MkZvZWxfd0VINGhLalY3OHViX1p6ako1amRWUnh0eDBlT1U4cHJfb1NUV0h1eHVkaWUtdElDbHhveHoycFRyMDlTX0h2aTdCcGVHZFp3MWpR0gFkQVVfeXFMT1FrNC1xa09WTXlMR0Y2YngyN2ZvdUlnUGYxRDQybWZYOHFsdlpIdWxyWGpRUlJFNWV3elZWNTFsQ2dVMmtEU0lTVThDdFJSWGJLb1VEV1cyMHZEWDdHZGVXanctdw?oc=5",
+          "published_at": "2026-12-08T07:28:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "「洋流」引發造神爭議：選民與學者如何看待政治狂熱",
+      "summary_zh": "沈伯洋落敗後，「洋流」引發的造神爭議持續延燒。BBC中文訪問選民與學者，探討台灣政治人物擁戴與失望的循環現象。",
+      "why_it_matters": null,
+      "original_title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "published_at": "2026-12-08T06:22:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T06:22:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tUzZHZFBMdmtPenBuZmw1WkI3U2o1c2Fqa0hVcjY3RzdDOHBVZWFSLTRTUFRVcDVPcjZvQkU2eEgxb1A5cmNISlp1UmFXRkdLb25Ed2JBZzhtbnhoNFBZT3VVdmxoTDjSAWxBVV95cUxPbnRleTJBTXBkckdMZ2xNekRHSVRuRlFoQTBwSVQ4RWtmQlFZbmpEYXpUeDdUT0sybWZBMlQ5TElUcnVBcHZjbHBiN2lULWpxNUs5M1NtdjJqZXZuTWtYYWdHbGdFS1dVaGJiSlQ?oc=5",
+          "published_at": "2026-12-08T07:58:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "15歲少年無照駕車釀3死2傷案 二審改判4年4月",
+      "summary_zh": "曾姓少年於113年間無照駕車衝撞台北市東湖市場小吃店，釀成3死2傷。一審原判4年6月，二審考量少年已與2名傷者和解並賠償完畢，改判4年4月徒刑，全案可上訴。",
+      "why_it_matters": null,
+      "original_title": "15歲少年無照駕車釀3死2傷 二審改判4年4月",
+      "published_at": "2026-12-08T04:42:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612080104.aspx",
+          "published_at": "2026-12-08T04:42:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666443",
+          "published_at": "2026-12-08T06:10:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "Riot兩款Roblox新作12月9日免費上線",
+      "summary_zh": "Riot宣布將於12月9日在Roblox推出兩款免費新作，包含《英雄聯盟：主堡大亂鬥》與《聯盟戰棋：鍋鏟大對決》。這兩款作品將提供簡化版的遊戲體驗。",
+      "why_it_matters": null,
+      "original_title": "Riot 兩款 Roblox 新作 12 月 9 日免費上線 《英雄聯盟》12 名英雄單一路線開打",
+      "published_at": "2026-12-08T04:34:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "GNN 新聞網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KVE5MT05YNl9hR3NfMlUtQ28tZ1V4V3lQb3N4WlhVQUR4emZxUjdfRy10MzFodXdlSkNIdF9HcU1oSTYxcE5jTDBlcGkzSjdaOXZOY2JTb1I?oc=5",
+          "published_at": "2026-12-08T04:34:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/league-of-legends/riot-games-league-tft-roblox/",
+          "published_at": "2026-12-08T06:39:57Z",
+          "language": "en"
+        },
+        {
+          "name": "Ludens Media（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04ZHJrQXNyWHJOMzJfZkhMOGVHNE8tOW95eGlCMElPQkk2Q2ptQ3h4aHJOV2ZTWU4wUnVIaU0waWU0LWlweXJCRWZCSEhtbzktdW1YWDRKWlZ5RkZrdkVfa2llUVM3bWxKOW9VMEtaZE5YcWg2TXJKM3EyVnI?oc=5",
+          "published_at": "2026-12-08T07:44:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "上報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WaGlRRjNQMTBRRmJJY0xyTC0wNzloOWZ1R3gtbTRfSVZLc0dfM1RTMzQtV24xdlpCSVhrazMtWmhxSXdIWXhsd1FWQUFCOW43M0ZkZ0s5MHA?oc=5",
+          "published_at": "2026-12-08T09:00:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "donk談論Spirit戰隊的隊內溝通狀況",
+      "summary_zh": "選手donk近日談論了Spirit戰隊在比賽中的隊內溝通狀況。",
+      "why_it_matters": null,
+      "original_title": "“It’s like we’re not playing together”: donk on Spirit’s comms",
+      "published_at": "2026-12-08T10:38:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR29KTW4zWDVhdE5oTURWTzUtV1E0bnVDdTBGX2pYYjVaYXFBclYxV2gyU0tvMm93YzhqMjBxcjg3RTNmR2VQNk1OVkVTQk5wQmtMdWFMeVpEVm5DRVctaFBZV2E3U3dWU2xtYllxZjE5RzVwVTh5MGtCY3o3a1FPSjRYOA?oc=5",
+          "published_at": "2026-12-08T10:38:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FUT戰隊新秀在Major季後賽登場表現",
+      "summary_zh": "FUT戰隊的新秀在Major季後賽中首次登場，展現了初次參賽者的表現。",
+      "why_it_matters": null,
+      "original_title": "FUT’s playoff debutants lead the Major’s first-timers",
+      "published_at": "2026-12-08T09:52:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QT2szS3M0b0YwTXphRXFzd3BUNEdoMEo1bEh6cVZfSHlnZERhMFo4djhCbkhlc2h3d1dpUGhNVWZ4SU9iZjJPWVpwZ3VHYXhsZU0wanpfVXdFdTVFVkpIa2RDMkxJSXVtNVgyU1VHNVNYcjBsZm1XSmZvRXo?oc=5",
+          "published_at": "2026-12-08T09:52:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "《英雄聯盟》推出簡化版兒童模式 引發網友討論",
+      "summary_zh": "《英雄聯盟》推出了玩法大幅簡化的版本，引發網友熱烈討論與笑稱。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》突然推出「兒童版」？玩法大幅簡化 網笑：10年後的世界冠軍要在這誕生了",
+      "published_at": "2026-12-08T05:30:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPZ2FLXzM1UG96NkdKVndLOWE3Y3NIWHNRazRJR05wWUoyMzlndUJ4UWJReEY3WEh0S21WRlBDVDROVFcyTGJRYWJLZzdNcERCV01MT2FUOER4M2ZsenlTZ19WRXBsVDBPNnVEV29DZG5tbDRSOEFfS1JwSElaRGVLeDQ2dEpaVXdVNGNkaHRTbDBUai1WWDFnRFJZRW1oZENGMGk3cWhWQlNiNDhjZDB1a1V5eGRtVUIwLUFMcUpGelhHWGF4eXZkVU5adlNyQ2xWM1g5NGZFdWs2UXEzQzFyTzNiVjh0MkFuZjNadEtTZFBjemhpeS1KRlA4QXJiRVVqNWYzaHkxbGJ3ZWVEZExzOFNxT2hRS045SHYzVjl1RW82X2lVZUxiN0U5WXZPUkZPek1pcWFtVm5EOEJuMmpzTGttSW5uUzJhNU1WT0paaHVfb3BqT3JWcUhXcUNNVTFhbGVNeGE5U1J0Ni1nLWgxUjY2TTI0VVJhZnJGekRUVlZ1WWQ5S1dXeGloUDEzRENtUXV0SVA0TGphNkQ3MFRENWh2UDFlUmRyOUtJYnZhdFhkNWc5Rlc0Mm1oU0ZJV2tWeHVieFd1bDBsRk05cTFxQ1dsZFIwbEpvQUtna3pPVExIRlJvcFlkdTdNUldWWVdqMF9DTmtvRzlWMGxrNHlTOG1IMzVsVkJ2U1dIWVNYQU92cHN5RVBIUVpkX0pSZ3c?oc=5",
+          "published_at": "2026-12-08T05:30:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "前VALORANT職業選手SicK分享武器照片，暗示可能面臨法律行動",
+      "summary_zh": "前VALORANT職業選手SicK分享了武器照片，此前Kyedae曾暗示可能面臨法律行動。",
+      "why_it_matters": null,
+      "original_title": "Former VALORANT Pro SicK Shares Ominous Weapon Photo After Kyedae Hints at Possible Legal Action",
+      "published_at": "2026-12-08T06:46:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "GameRiv（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81WnlZWlk1TVUxRmx3eTk5TklDMHBoR2NHV2V3SmIyMWJnamdKb1N3QjBsaVRicGxrX0lFZW54U2R0X0VIbVlPMUIxSlF4a3VmbWQwaDZsTHN5RGUzUElmQjh0M1pUUQ?oc=5",
+          "published_at": "2026-12-08T06:46:58Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 50615,
+    "output_tokens": 21486,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 9,
+        "input_tokens": 31614,
+        "output_tokens": 12027
+      },
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "calls": 4,
+        "input_tokens": 19001,
+        "output_tokens": 9459
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 5 批 / groq：groq 400：{\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/items/6/subcategory' does not validate",
+      "分類第 5 批 / groq：groq 429（第 1 次）",
+      "分類第 5 批 / groq：groq 429（第 2 次）",
+      "分類第 5 批 / groq：groq 400：{\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/items/6/subcategory' does not validate",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 9 批 / gemini：gemini 連線失敗：ReadTimeout",
+      "分類第 9 批 / gemini：gemini 連線失敗：ReadTimeout",
+      "最後檢查 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 3 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 4 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
