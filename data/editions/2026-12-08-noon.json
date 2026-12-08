@@ -1,0 +1,873 @@
+{
+  "edition_id": "2026-12-08-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-08T11:50:27.404947+08:00",
+  "window": {
+    "from": "2026-12-07T20:50:26.986528+08:00",
+    "to": "2026-12-08T11:50:27.404947+08:00"
+  },
+  "briefing": [
+    "行政院長卓榮泰表示若朝野談妥並徵詢政院意見，行政院對擴大國安基金規模沒有不副署條件。",
+    "受美股與費城半導體指數大跌影響，台股早盤大跌逾600點後跌勢收斂且國安基金強調沒有縮手。",
+    "特斯拉與SpaceX的合併談判因無共識破局，使特斯拉的自駕與機器人計畫面臨考驗。",
+    "英國政府宣布針對16歲以下兒童使用社群媒體的禁令，將於2027年5月26日起正式上路。",
+    "美國國會議員研議通過3項法案，進一步限制中國取得先進半導體。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_004",
+    "evt_002",
+    "evt_006",
+    "evt_007"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38868.95,
+      "change": -17.33,
+      "change_pct": -0.04,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T03:58:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2125.0,
+      "change": -15.0,
+      "change_pct": -0.7,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T03:58:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50420.61,
+      "change": -340.18,
+      "change_pct": -0.67,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:03:30Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23826.036,
+      "change": -360.74,
+      "change_pct": -1.49,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8991.846,
+      "change": -370.64,
+      "change_pct": -3.96,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-07T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.003,
+      "change": 0.048,
+      "change_pct": 0.146,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-08T03:58:34Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.987,
+      "change": -0.011049,
+      "change_pct": -0.2211,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-08T03:57:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3785.75,
+      "change": 8.58,
+      "change_pct": 0.23,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T03:58:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47040.41,
+      "change": -155.64,
+      "change_pct": -0.33,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-08T03:58:29Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "擴大國安基金規模 卓榮泰：朝野談妥就沒不副署條件",
+      "summary_zh": "行政院長卓榮泰表示，國立金融安定基金設置及管理條例修正草案中，國立基金規模要增加到什麼程度，只要朝野黨團談妥並徵詢過政院意見形成共識，行政院就沒有不副署的條件。針對國民黨立委翁曉玲告發其瀆職，卓榮泰回應若立法院通過違憲法案，行政部門不能將錯就錯。",
+      "why_it_matters": "影響朝野對於國安基金規模擴大與法案副署權的政治僵局及後續互動。",
+      "original_title": "擴大國安基金規模 卓榮泰：朝野談妥就沒不副署條件",
+      "published_at": "2026-12-08T01:48:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080034.aspx",
+          "published_at": "2026-12-08T01:48:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666124",
+          "published_at": "2026-12-08T01:49:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080039.aspx",
+          "published_at": "2026-12-08T02:29:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666206",
+          "published_at": "2026-12-08T02:53:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666229",
+          "published_at": "2026-12-08T03:05:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特斯拉與SpaceX併購破局 自駕與機器人計畫面臨考驗",
+      "summary_zh": "特斯拉與SpaceX的合併談判因價格與條款無共識而破局，特別委員會已經解散。這使特斯拉麵臨沉重壓力，必須證明對自駕計程車與人形機器人等高成本技術的投資能有所回報。",
+      "why_it_matters": "突顯特斯拉高成本AI轉型計畫面臨市場與資金的嚴格檢視，影響其股價與未來發展走向。",
+      "original_title": "SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗",
+      "published_at": "2026-12-08T00:56:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080021.aspx",
+          "published_at": "2026-12-08T00:56:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9926343",
+          "published_at": "2026-12-08T01:06:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683972",
+          "published_at": "2026-12-08T03:20:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國安基金：全力維持台股穩定 沒有縮手情形",
+      "summary_zh": "受到美股持續重挫影響，台股受到波及，國安基金對此表示將全力維持股市穩定，並無媒體報導的縮手情形。",
+      "why_it_matters": "安定投資人信心，避免台股在美股下跌波及下出現恐慌性拋售。",
+      "original_title": "國安基金：全力維持台股穩定 沒有縮手情形",
+      "published_at": "2026-12-08T01:41:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080032.aspx",
+          "published_at": "2026-12-08T01:41:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9926434",
+          "published_at": "2026-12-08T01:54:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤大跌逾600點後跌勢收斂 買盤進場承接",
+      "summary_zh": "受美股與費城半導體指數大跌影響，台股早盤最低下跌642點至38243點，隨後在買盤進場承接下，跌勢收斂至平盤附近。",
+      "why_it_matters": "反映台股受美股科技股重挫連動，但下方仍有一定承接買盤。",
+      "original_title": "台股早盤跌642點滑落至38243點 買盤進場跌勢收歛",
+      "published_at": "2026-12-08T01:03:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080023.aspx",
+          "published_at": "2026-12-08T01:03:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9926352",
+          "published_at": "2026-12-08T01:12:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080025.aspx",
+          "published_at": "2026-12-08T01:20:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9926379",
+          "published_at": "2026-12-08T01:30:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683955",
+          "published_at": "2026-12-08T01:40:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "AI族群承壓 法人：台股關注輝達事件後續發展",
+      "summary_zh": "輝達遞延提交季報且執行長黃仁勳將接受美國國會詢問，加上美股全面收跌，使AI族群承壓。法人指出輝達事件後續發展是市場關注重點。",
+      "why_it_matters": "牽動台灣AI供應鏈及相關類股後續走勢與市場投資情緒。",
+      "original_title": "AI族群承壓 法人：台股關注輝達事件後續發展",
+      "published_at": "2026-12-07T23:50:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612080013.aspx",
+          "published_at": "2026-12-07T23:50:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9926224",
+          "published_at": "2026-12-08T00:00:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英國擬2027年起禁止16歲以下使用臉書與IG",
+      "summary_zh": "英國政府宣布針對16歲以下兒童使用社群媒體的禁令，將於2027年5月26日起正式上路，違規業者將面臨高額罰款。",
+      "why_it_matters": "規範青少年網路行為，並對科技巨頭在兒童保護政策上的合規成本帶來重大壓力。",
+      "original_title": "英祭重罰護兒少 2027年起擬禁16歲以下使用臉書和IG",
+      "published_at": "2026-12-07T23:34:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+          "published_at": "2026-12-07T23:34:29Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080041.aspx",
+          "published_at": "2026-12-08T02:33:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9926572",
+          "published_at": "2026-12-08T02:45:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國會研議3項法案 加嚴對中國晶片管制",
+      "summary_zh": "在輝達醜聞與間諜疑雲推波助瀾下，美國國會議員研議通過3項法案，進一步限制中國取得先進半導體。",
+      "why_it_matters": "可能再度引發美中貿易摩擦，並對全球半導體供應鏈佈局造成變數。",
+      "original_title": "輝達醜聞延燒 美國會擬推3法案加嚴對中晶片管制",
+      "published_at": "2026-12-07T21:14:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261207-%E8%8B%B1%E5%81%89%E9%81%94%E9%A2%A8%E6%B3%A2%E7%99%BC%E9%85%B5-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E6%93%AC%E6%94%B6%E7%B7%8A%E5%B0%8D%E8%8F%AF%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+          "published_at": "2026-12-07T21:14:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080029.aspx",
+          "published_at": "2026-12-08T01:37:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9926420",
+          "published_at": "2026-12-08T01:45:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達法務長作證說法 與黃仁勳先前證詞出現矛盾",
+      "summary_zh": "輝達法務長泰特上週赴國會作證時，對於執行長黃仁勳何時得知公司停止向Megaspeed銷售晶片一事，說法與黃仁勳先前證詞出現矛盾。此外，眾議院委員會公布的逐字稿顯示，泰特曾稱不知黃仁勳將個人裝置帶到中國時在想什麼。",
+      "why_it_matters": "加深外界對輝達高層證詞一致性與合規問題的質疑，連帶影響公司聲譽與監管調查。",
+      "original_title": "輝達法務長與黃仁勳說法矛盾 泰特國會作證重點一次看",
+      "published_at": "2026-12-07T22:22:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080009.aspx",
+          "published_at": "2026-12-07T22:22:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080024.aspx",
+          "published_at": "2026-12-08T01:05:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9926353",
+          "published_at": "2026-12-08T01:12:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普：若政府停擺 恐被迫從亞洲等地撤走美軍",
+      "summary_zh": "美國總統川普表示，若國會未能避免聯邦政府在耶誕節期間停擺，將被迫撤走駐紮於亞洲和歐洲等地區的美軍。",
+      "why_it_matters": "若成真將對全球地緣政治與亞歐盟國防務佈局造成重大衝擊。",
+      "original_title": "川普稱美國政府若停擺 恐被迫從亞洲等地撤走美軍",
+      "published_at": "2026-12-07T21:15:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OTRMTXg2NzZUTWFFdlc1NnoyOUVEbjBTTVdzTFZacEh6LXo4emlaZVVhUHdwQXc5YUltOTRzSFhUWG1nU2xUWFY0anNPbFY2aV9kbGhqdFpIRzBnWXJr?oc=5",
+          "published_at": "2026-12-07T21:15:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612080007.aspx",
+          "published_at": "2026-12-07T21:15:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261207-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%84%85%E5%A6%82%E6%9E%9C%E6%94%BF%E5%BA%9C%E5%81%9C%E6%93%BA%E5%B0%87%E5%BE%9E%E6%AD%90%E4%BA%9E%E6%92%A4%E8%BB%8D%E4%B8%A6%E9%80%B2%E4%B8%80%E6%AD%A5%E5%89%8A%E6%B8%9B%E5%B0%8D%E7%83%8F%E6%8F%B4%E5%8A%A9",
+          "published_at": "2026-12-07T21:26:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "南非線上海關申報表錯列中國台灣 外交部表達抗議要求更正",
+      "summary_zh": "南非線上海關申報新制將台灣錯列為中國台灣。外交部表示已指示駐處向斐方表達抗議並要求儘速更正，絕不接受矮化台灣主權的作法。",
+      "why_it_matters": "延續南非對台施壓爭議，牽動台灣在非外交與主權權益。",
+      "original_title": "南非線上海關申報表錯列中國台灣 外交部抗議、要求更正【獨家】",
+      "published_at": "2026-12-08T01:37:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080031.aspx",
+          "published_at": "2026-12-08T01:37:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國防部：偵獲7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "summary_zh": "國防部統計自7日上午6時起至8日上午6時止，偵獲7艘共艦、3艘公務船及1架共機侵擾北部空域，國軍運用任務機艦及岸置飛彈系統嚴密監控與應處。",
+      "why_it_matters": null,
+      "original_title": "7艘共艦3艘公務船擾台 國軍嚴密監控",
+      "published_at": "2026-12-08T01:27:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
+          "published_at": "2026-12-08T01:27:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "習近平將邁入第4任期 邱垂正：對台更具侵略性且未統先治",
+      "summary_zh": "陸委會主委邱垂正表示，習近平權力非常穩固並將邁入第4任期，對台將更具侵略性且呈現未統先治的現象。",
+      "why_it_matters": null,
+      "original_title": "習近平將邁入第4任期！邱垂正：對台更具侵略性「未統先治」",
+      "published_at": "2026-12-08T03:17:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666234",
+          "published_at": "2026-12-08T03:17:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "卓榮泰強調不副署具憲法依據 總預算若過關普發1萬可望年前發放",
+      "summary_zh": "行政院長卓榮泰表示，依據憲法第37條，若法律違反憲政體制或破壞國家財政，行政院長有權不予副署。他同時指出，若總預算於1月5日過關，普發1萬元的現金可望在農曆年前發放。",
+      "why_it_matters": "關係到中央政府總預算審查進度以及民眾能否在農曆年前領到普發一萬元現金。",
+      "original_title": "不副署是憲法權力！卓揆：若總預算1/5過關「普發1萬」可望年前發",
+      "published_at": "2026-12-08T02:03:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666130",
+          "published_at": "2026-12-08T02:03:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GQ0plWDM5RGlPdlVuN05KemwzT2M5M3FTUVI1alJ2NnVKTXdWQW1ESUxJSVgwbDR3X1lkd0Y1Q19temFKQXhKUXlLUlVzV2lhdXdWVmZiU2dLbmMzakNaTlRDVjBNTEUyaVHSAW9BVV95cUxONlktcHJyZVNOWm9LWTJJV0JIck1SNmRhRmRNamZjRUNSd3dWRDNkVS00ZVdBb2p4T1N6UmdaRVJ3WkpOcnJwaGNqb0xVcGQ0V0NsZEFyeGNlZ19OUzBLN0xaMWl5Unh2aWRsa2FSbTg?oc=5",
+          "published_at": "2026-12-08T02:03:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "葉門什葉派青年運動武裝襲擊利雅德大樓及沙烏地度假島電廠",
+      "summary_zh": "葉門什葉派青年運動武裝組織發動襲擊，目標包括利雅德的地標大樓以及沙烏地度假島上的發電廠。在此次攻擊前一天，葉門才剛發生沙烏地空襲造成九人死亡的事件。",
+      "why_it_matters": "葉門武裝組織襲擊沙烏地首都地標與度假島電廠，顯示中東區域安全情勢持續緊張。",
+      "original_title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "published_at": "2026-12-08T02:59:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published_at": "2026-12-08T02:59:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "參議院多數黨領袖舒默勾勒民主黨下屆國會優先法案",
+      "summary_zh": "美國參議院即將上任的多數黨領袖舒默在參議院樓面公布下屆國會的優先法案計畫。這些優先推動項目包含重寫稅法、結束伊朗戰爭以及對人工智慧進行監管。",
+      "why_it_matters": "新任參議院多數黨領袖公布的立法優先順序，將主導美國新國會未來在稅制、外交與AI監管等重大政策的走向。",
+      "original_title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "published_at": "2026-12-07T23:36:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "published_at": "2026-12-07T23:36:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "英雄聯盟與聯盟戰棋推出 Roblox 平台新遊戲",
+      "summary_zh": "拳頭遊戲與Roblox開發者合作，推出兩款受《英雄聯盟》與《聯盟戰棋》啟發的新遊戲。這兩款遊戲將從9日起在PC、行動裝置與主機平台上免費推出。",
+      "why_it_matters": null,
+      "original_title": "LoL·TFT를 로블록스에서...라이엇 게임즈, 신작 2종 9일 출시",
+      "published_at": "2026-12-07T21:56:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Riot Games（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqVWMxNWhybVc2ejVXak51a2lrdmpWaXg3VUVLRW8tcXdBcTBObnZPYTZ3TUMya3Y0eERlMk5Cdi1SbklRN0J4dTc1NE9fOXZ3Y3hQMFd3S0V4c1dsZFNDQjFjQlpVNzhuS2lFM2llVlNXY1IwX0tfOWhB?oc=5",
+          "published_at": "2026-12-07T21:56:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Roblox（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkpadGs2NW13Y0xnaF9kVmlMSlRCSjlNYVU2ZHF2WWZITlp3M2JmTkFFYVREbU1EWTk1NzVkMXRFU1ZpTHR6RnBJRHVHQTRkS0owM2NWaldiZHhPYWMwcWVXek1zWEJvaHROelpNUkc1WlpkVHZTdVN1MEhYa1FrbUdIOHJ4UURESnZ5SVVsaEw2Qjg4M2tFdnNIdw?oc=5",
+          "published_at": "2026-12-07T23:53:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324313",
+          "published_at": "2026-12-08T01:37:34Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 新加坡 Major 進入季後賽階段",
+      "summary_zh": "CS2新加坡Major賽事目前已進入季後賽階段，僅剩八支頂尖隊伍留在主賽事中競逐獎盃。各隊在極限競技場中的對決，也打亂了許多人的預測排名。",
+      "why_it_matters": null,
+      "original_title": "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches",
+      "published_at": "2026-12-07T19:12:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/",
+          "published_at": "2026-12-07T19:12:11Z",
+          "language": "en"
+        },
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHhya3lzRjBKeUZObF9aQXF1OGp3V09wU29ndnU2TnRNYndzckdJUS1hak9Fb0g1ZXZtLWROM0N6VE84V2pybFRXWDU3eHNSV0FiMFpwVTBCc0pHZ1NFeWp1VzVENzhQeE1MRzladG1rdmhyaXJIUlFHTUV6MnUwc19idGxfY3E2dHRn?oc=5",
+          "published_at": "2026-12-07T19:17:27Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "官方公布 2027 年 VCT 賽季完整賽制",
+      "summary_zh": "VALORANT Esports官方公布了2027年VCT賽季的完整賽制與冠軍積分系統規則。相關報導指出，此賽制調整了積分的分配方式、規則以及資格取得條件。",
+      "why_it_matters": null,
+      "original_title": "The Full 2027 VCT Season Format",
+      "published_at": "2026-12-07T22:12:37Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGFQVGJMY0ZDVi04R0tBMVRRdWRXLThvcE1nZHZyZk51MmR1NjFpeWxaXzFRMnNiWnEzSUxNWEVwSGs5dTU1SkQ2Zk90ZkxpSDhUcm9aTzltUW0xdUZJS3V1TTkyNXFsQVZuTWYxVklqQ2FrUG1oU0RVSFVfNUo3WGRXSTlrUEZ6dy1fSGZWcEk0dUdPUVd3ZjB2WjNaTDBxbUE5bjNhM2dFdw?oc=5",
+          "published_at": "2026-12-07T22:12:37Z",
+          "language": "en"
+        },
+        {
+          "name": "VALORANT Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41TFRaOFh3aVlSbUl0WV9IRC01aDQ2VlJEWlh3VU1oa1ltYWhLZUV4YlJqNjNTaTJCM2V6V2h1ZWp6UzJfNElqelRTb0huSWl5a0dOMlZfVXlEb0tFeGRTZS1WTE95OHRpbmtXaWhmMy01Zw?oc=5",
+          "published_at": "2026-12-08T00:02:24Z",
+          "language": "en"
+        },
+        {
+          "name": "GameRiv（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4eDdMQlUyZENkN3FOYkRvM25uNjZyeFNvcnNTTV9aNHU4YzkzM0xZUHV2dlRyU19sa3NnZW9XcXdpWlpnc0kxR2lWQjV0SU5aUmRQamVMRkhJZWhSMFlyYnRRelBaVlE?oc=5",
+          "published_at": "2026-12-08T01:59:55Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "ShowMaker 直播護航新隊友 Doran：要罵就罵我",
+      "summary_zh": "DK戰隊的選手ShowMaker在直播中面對酸民對新隊友Doran的質疑，公開發言護航並表示要罵就罵他自己。他呼籲外界不要攻擊他的隊友。",
+      "why_it_matters": null,
+      "original_title": "LOL／DK 戰隊「許哥」ShowMaker 直播遇酸民質疑新隊友多蘭！他霸氣護航表示：要罵就罵我，別碰我的隊友！",
+      "published_at": "2026-12-07T19:55:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "台灣達人秀TTshow（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGLW8yVGZSVE1PYXp1ci1zdmtqeDVqQkFGdnF1azJHZ2xMQWRiNnNqbEVOdkNTSDhkeXR5M01YVksxbURQT1hfY0xxNEw?oc=5",
+          "published_at": "2026-12-07T19:55:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT 2027 將冠軍積分機制擴展至賽事各個級別",
+      "summary_zh": "VALORANT賽事官方宣布，2027年賽季將把冠軍積分機制擴展至賽事電路的各個級別與所有隊伍。此舉將全面影響各層級戰隊的積分與晉級佈局。",
+      "why_it_matters": null,
+      "original_title": "VCT 2027 expands Championship Points to every level of the circuit",
+      "published_at": "2026-12-07T17:25:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRURpc2tuNzVFWWpJZEo0ZzlrWWhPRnFfbHRDTkN3WGJicUlvVzZZLVhHU3FYWGRrTDBuWE8ySGJyYU8tUFpWVGxOWXdFX3dsczNZVVp2Uy1hUVNQbWtxQ0dUWDhYa2tIby1DNlBmQ3FNSFI1VGwzRGxhSTJ1WjhxVVVNeUdNZ3R4bW8xXzJWX1ZYU2hscThZ?oc=5",
+          "published_at": "2026-12-07T17:25:54Z",
+          "language": "en"
+        },
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NSVJ4YnBzMjNnZ180WmlMbmpCRTdQcEQtZTJTZmpzOVM4dnRtbE1GYXBxV0pJbzN2ZERLVjhoU3VaOFJmaHhFVzVRLTNvZUY0SGJGSGhxQmV5TmRvblhtQS1VVEN6c3dSZ0FfMzhGa2VIVmRSQnc?oc=5",
+          "published_at": "2026-12-07T21:09:57Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52628,
+    "output_tokens": 23875,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52628,
+        "output_tokens": 23875
+      }
+    ],
+    "errors": [
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 3 次）"
+    ]
+  },
+  "source_errors": []
+}
