@@ -1,0 +1,841 @@
+{
+  "edition_id": "2026-12-09-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-09T11:50:25.458338+08:00",
+  "window": {
+    "from": "2026-12-08T20:50:30.284309+08:00",
+    "to": "2026-12-09T11:50:25.458338+08:00"
+  },
+  "briefing": [
+    "行政院表示若總預算在1月5日前三讀通過，AI紅利普發1萬元可在春節前發放。",
+    "標普全球將輝達列入負面觀察，指出管理層與治理風險上升且面臨降評風險。",
+    "美國司法部指控中國籍商人涉嫌違法將搭載輝達晶片的伺服器轉運至中國。",
+    "台北上海城市論壇預計12月16日登場，上海市台辦正副主任遭到禁止入境。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_003",
+    "evt_009",
+    "evt_010"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38619.15,
+      "change": -357.66,
+      "change_pct": -0.92,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T03:52:30Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2115.0,
+      "change": -15.0,
+      "change_pct": -0.7,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T03:52:28Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50738.8,
+      "change": 318.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7257.08,
+      "change": 34.54,
+      "change_pct": 0.48,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:04:54Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24026.105,
+      "change": 200.07,
+      "change_pct": 0.84,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8933.823,
+      "change": -58.02,
+      "change_pct": -0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.038,
+      "change": 0.059,
+      "change_pct": 0.179,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-09T03:51:49Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.995,
+      "change": -0.025214,
+      "change_pct": -0.5027,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-09T03:51:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3774.1,
+      "change": 17.05,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T03:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47231.95,
+      "change": 191.3,
+      "change_pct": 0.407,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-09T03:52:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "行政院：總預算若1月5日前三讀 普發1萬元春節前發放",
+      "summary_zh": "行政院長卓榮泰因違憲與破壞財政紀律等考量，對普發現金2萬元特別條例行使不副署權。行政院發言人李慧芝表示，若明年度中央政府總預算能在明年1月5日前三讀通過，AI紅利普發1萬元就能在農曆春節前發放。",
+      "why_it_matters": "決定了全民春節前能否領到普發1萬元現金，並牽動立法院與行政院針對總預算審查的時程角力。",
+      "original_title": "政院：總預算若明年1/5前三讀 普發1萬春節前發放",
+      "published_at": "2026-12-08T19:18:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC%E5%85%A9%E8%90%AC%E9%81%95%E6%86%B2%E6%8B%92%E5%89%AF%E7%BD%B2-%E6%94%BF%E9%99%A2-%E7%B8%BD%E9%A0%90%E7%AE%97%E8%8B%A5%E6%98%8E%E5%B9%B41-5%E5%89%8D%E4%B8%89%E8%AE%80-%E6%99%AE%E7%99%BC1%E8%90%AC%E6%98%A5%E7%AF%80%E5%89%8D%E7%99%BC%E6%94%BE-031800886.html",
+          "published_at": "2026-12-08T19:18:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQSjVlV1k5eXY3SkRNUHhrd05EVGZLaW5rYjdnOEFpTHhwQUozZGVHSnNKdndta01KRDluNEdxR0ExanAyTVhyWlpwLUJidjZreHVFNWZkQ3JldHNGcFA5SkxJUzRZZ0hTU1VFRUdhblRFOGNEdlp5RzJhaWpyaUo5MVNwREJVcFNCQm1PcTh0V3V6Z0hXck9SVmlaQ2hSdzNXQmxSeHZwRG9ZMXJpQklYY1FqVW1tWW05RldjejE5M3NoU3ZuM3hfNUJlY1pGd3hPUTJqYW1mWjNSUGZZUEhDWkJaTk1TOFBkbnpQZW5xZ3ZGLTdvWjZXMl9tOFdrRjRzMmw3OW0zRE5fU1NuMFVwbWlOQTlXVjRtTGtNVmR0bGJqUktfOHgzMDBYWTNYWDdDcUI4Q3hrQkRoRHRUem5xXzNkaEhqT1BEZUpQVG9YLUhpRk5LTTdTbTdTR2xDb2tlcnF6bEFFdnhMLWZTY1BCbTd4blk3OUl0U1MzdjFyVXVHT3c2?oc=5",
+          "published_at": "2026-12-08T21:40:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-09/1076001",
+          "published_at": "2026-12-09T00:24:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612090053.aspx",
+          "published_at": "2026-12-09T02:52:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "標普將輝達列入負面觀察 評級面臨調降風險",
+      "summary_zh": "標普全球將輝達的AA級發行人與無擔保債列入負面觀察，指出管理層與治理風險上升，最快可能在90天內遭到降評。輝達因內部控制有重大缺陷，延遲提交10-Q財報。",
+      "why_it_matters": "可能動搖輝達在AI產業的信用地位，並進一步牽動整體資本市場對AI類股的投資信心與融資成本。",
+      "original_title": "輝達恐遭信用降級！「AI央行」地位動搖 AI產業恐迎新風暴",
+      "published_at": "2026-12-08T22:56:25Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+          "published_at": "2026-12-08T22:56:25Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6685349",
+          "published_at": "2026-12-09T03:00:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6685501",
+          "published_at": "2026-12-09T03:30:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "加拿大槍擊案槍手數秒突破ChatGPT防護 OpenAI遭控未報警",
+      "summary_zh": "加拿大今年2月發生成校園槍擊案，根據法院訴訟公開的細節，槍手在數秒內突破ChatGPT的安全防護。原告同時指控OpenAI不顧內部建議，未向警方通報。",
+      "why_it_matters": null,
+      "original_title": "加拿大槍手數秒突破ChatGPT防護 OpenAI遭控未報警",
+      "published_at": "2026-12-09T00:37:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+          "published_at": "2026-12-09T00:37:21Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+          "published_at": "2026-12-09T00:43:18Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090060.aspx",
+          "published_at": "2026-12-09T03:08:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9929104",
+          "published_at": "2026-12-09T03:21:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美政府停擺倒數 國會兩黨為軍費與伊朗動武限制角力",
+      "summary_zh": "美國國會議員正加緊協商，試圖避免政府在耶誕節期間關門。同時，總統川普揚言若國會無法達成協議，將撤回海外美軍並切斷對烏克蘭援助。",
+      "why_it_matters": null,
+      "original_title": "美政府停擺倒數 國會兩黨為軍費與伊朗動武限制角力",
+      "published_at": "2026-12-09T02:33:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090048.aspx",
+          "published_at": "2026-12-09T02:33:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9928991",
+          "published_at": "2026-12-09T02:45:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聯準會公布利率決策前夕 川普喊話：美國應支付全球最低利率",
+      "summary_zh": "美國聯邦準備理事會將於美東時間9日公布利率決策，總統川普在決策公布前夕發文表示，美國應該支付全世界最低的利率。",
+      "why_it_matters": null,
+      "original_title": "聯準會公布利率決策前夕 川普喊話：美國應支付全球最低利率",
+      "published_at": "2026-12-09T01:33:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090032.aspx",
+          "published_at": "2026-12-09T01:33:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9928768",
+          "published_at": "2026-12-09T01:45:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雙城論壇上海台辦正副主任遭禁入境 市府表示遺憾",
+      "summary_zh": "台北上海城市論壇確定將於12月16日登場，內政部聯審會同意上海市副市長盧山率團來台，但上海市台辦主任及副主任均遭到禁止入境。台北市副市長林奕華對此表示遺憾。",
+      "why_it_matters": null,
+      "original_title": "雙城論壇上海台辦主任副主任禁入境 林奕華稱首度皆不允許、遺憾",
+      "published_at": "2026-12-08T19:17:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87%E4%B8%8A%E6%B5%B7%E5%8F%B0%E8%BE%A6%E4%B8%BB%E4%BB%BB%E5%89%AF%E4%B8%BB%E4%BB%BB%E7%A6%81%E5%85%A5%E5%A2%83-%E6%9E%97%E5%A5%95%E8%8F%AF%E7%A8%B1%E9%A6%96%E5%BA%A6%E7%9A%86%E4%B8%8D%E5%85%81%E8%A8%B1-%E9%81%BA%E6%86%BE-031743144.html",
+          "published_at": "2026-12-08T19:17:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667397",
+          "published_at": "2026-12-09T03:17:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667416",
+          "published_at": "2026-12-09T03:26:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "林佳龍：立陶宛欲改善對中關係 不應犧牲台灣利益",
+      "summary_zh": "外交部長林佳龍表示，沒有所謂立陶宛召見台灣駐立陶宛代表或要求離境等情事，目前也不會更改台灣代表處名稱。他指出，立陶宛新政府想與中國改善關係，但不應該犧牲台灣利益。",
+      "why_it_matters": null,
+      "original_title": "林佳龍：立陶宛欲改善對中關係 不應犧牲台灣利益",
+      "published_at": "2026-12-09T02:45:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612090051.aspx",
+          "published_at": "2026-12-09T02:45:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美參議員致函內閣 促G20峰會前推進對台軍售及撥款計畫",
+      "summary_zh": "跨黨派美國聯邦參議員致函戰爭部長赫格塞斯及國務卿盧比歐，要求在G20峰會前盡速就對外軍事融資及台灣安全合作倡議計畫撥款，並說明140億美元對台軍售案進度。",
+      "why_it_matters": null,
+      "original_title": "美參議員致函戰爭部長及國務卿 G20峰會前推進對台撥款計畫",
+      "published_at": "2026-12-08T23:36:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612090014.aspx",
+          "published_at": "2026-12-08T23:36:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "紐約地鐵發生廚師遇害案 三名青少年被控謀殺",
+      "summary_zh": "中國移民廚師梁傑財日前在紐約地鐵站遭攻擊死亡，三名青少年被控謀殺等罪名。美國總統川普公開批評被控謀殺的青少年，美國國會眾議院也為此舉行默哀儀式。",
+      "why_it_matters": null,
+      "original_title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "published_at": "2026-12-08T19:14:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T19:14:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090012.aspx",
+          "published_at": "2026-12-08T22:17:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T23:10:52Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6685587",
+          "published_at": "2026-12-09T03:32:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國起訴超速國際關聯人士 涉嫌對中國轉運巨額輝達晶片",
+      "summary_zh": "美國司法部指控一名中國籍商人，與新加坡雲端服務業者Megaspeed合作，違反美國出口管制法規，將搭載輝達晶片的伺服器轉運至中國。",
+      "why_it_matters": null,
+      "original_title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
+      "published_at": "2026-12-08T18:58:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T18:58:15Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090007.aspx",
+          "published_at": "2026-12-08T20:08:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+          "published_at": "2026-12-09T03:22:14Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T03:40:19Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "三星砸145億美元收購Modexus 搶進資料中心冷卻市場",
+      "summary_zh": "韓國三星電子宣布將以約145億美元現金，收購美國冷卻系統製造商Modexus Solutions。三星藉此擴大其在人工智慧資料中心冷卻市場的版圖。",
+      "why_it_matters": null,
+      "original_title": "三星豪擲145億美元收購Modexus 拚資料中心冷卻市場",
+      "published_at": "2026-12-09T00:31:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090022.aspx",
+          "published_at": "2026-12-09T00:31:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+          "published_at": "2026-12-09T00:45:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤跌近400點 台積電最低2105元",
+      "summary_zh": "受到投資人等待聯準會利率決策以及輝達股價下跌影響，台股早盤開低走低，下跌超過399點，最低觸及38577.17點。電子及金融類股跌幅超過1%，資金則轉進塑膠類股。",
+      "why_it_matters": null,
+      "original_title": "台股早盤跌近400點 台積電最低2105元",
+      "published_at": "2026-12-09T01:03:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090027.aspx",
+          "published_at": "2026-12-09T01:03:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090029.aspx",
+          "published_at": "2026-12-09T01:14:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國台辦：雙城論壇16日台北舉行 將簽署合作備忘錄",
+      "summary_zh": "中國大陸國台辦發言人朱鳳蓮宣布，2026上海台北城市論壇將於16日在台北舉行，主題聚焦城市治理、人才培育及健康照護等議題。上海市與台北市屆時將簽署交流合作備忘錄。",
+      "why_it_matters": "雙城論壇作為台北與上海兩市的官方交流平台，其舉辦與簽署的合作備忘錄將牽動兩岸城市交流的實質進展。",
+      "original_title": "國台辦：雙城論壇12/16日台北舉行 將簽署合作備忘錄",
+      "published_at": "2026-12-09T01:28:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667249",
+          "published_at": "2026-12-09T01:28:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612090046.aspx",
+          "published_at": "2026-12-09T02:27:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "沙烏地阿拉伯首都利雅德傳出爆炸聲 目擊者見飛彈劃過天際",
+      "summary_zh": "沙烏地阿拉伯首都利雅德傳出巨大爆炸聲，目擊者看到一枚飛彈飛向市中心地標大樓區域。這起攻擊造成13人受傷，也是當地一週內發生的第三起摩天大樓攻擊事件。",
+      "why_it_matters": "中東重要產油國首都再度遭受攻擊且造成人員受傷，可能影響區域地緣政治穩定與國際油價波動。",
+      "original_title": "沙烏地利雅德傳爆炸聲 青年運動曾揚言攻擊地標",
+      "published_at": "2026-12-09T00:19:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090019.aspx",
+          "published_at": "2026-12-09T00:19:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published_at": "2026-12-09T03:08:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美民主黨眾議員AOC佈局2028參議員 白宮之戰先缺席",
+      "summary_zh": "美國左派代表人物歐加修－寇蒂茲宣布將參選2028年紐約州聯邦參議員，爭取接替即將退休的民主黨參議院領袖舒默。她確認將不投入白宮選戰。",
+      "why_it_matters": "美國民主黨內重要左派政治人物動向底定，放棄總統大選轉戰國會參院，將牽動美國國會權力結構與民主黨內世代交替。",
+      "original_title": "美民主黨眾議員AOC布局2028參議員 白宮之戰先缺席",
+      "published_at": "2026-12-09T00:11:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090018.aspx",
+          "published_at": "2026-12-09T00:11:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T02:54:35Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+          "published_at": "2026-12-09T03:03:32Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL 2027 賽季賽制：引入盲選 BO1",
+      "summary_zh": "LPL公布2027年賽季賽制，確認將引入盲選BO1。相關細節與調整預計將影響未來中國大陸賽區的戰局與戰術環境。",
+      "why_it_matters": "作為英雄聯盟主要賽區之一，LPL賽制大幅更動將直接影響選手戰術適應與職業聯賽的觀賽生態。",
+      "original_title": "LPL 2027 format: Welcome blind pick BO1!",
+      "published_at": "2026-12-08T14:09:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "WIN.GG（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9rWnUxSkI5QUZES3RoaHloVkdnLTVtdDNVXzdWQWNxT0lldnJKYWpkZkwteUpxSjNFVm5kTWpwWHlHbFl1bmc?oc=5",
+          "published_at": "2026-12-08T14:09:08Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英雄聯盟 S17 推出雙生暗影等新裝備",
+      "summary_zh": "《英雄聯盟》S17賽季將推出多款新裝備，包含雙生暗影加入刺客裝、全新法師吸血裝備以及物防版智慧末刃。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》S17 新裝備來啦！雙生暗影加入刺客裝、全新法師吸血裝備、物防版智慧末刃加入峽谷",
+      "published_at": "2026-12-09T02:43:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Paradaily（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CSmh4N2l4N2M0RVhoYmJMbjY2VXhTYkpNZzVYZHNvODFxeEVxNzNHLTdEaXpYLTd5THY5RTBKSnZmei05SUxsUDgzcnpWeEkwZWZqQ1ZpTzZ2dU1wWFlCTTZ6X2xMQ1pHSkVvaVFn?oc=5",
+          "published_at": "2026-12-09T02:43:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英雄聯盟 26.24 版本更新公告",
+      "summary_zh": "《英雄聯盟》官方發布26.24版本更新公告，調整遊戲內容。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》26.24版本更新公告",
+      "published_at": "2026-12-08T19:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "League of Legends（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3RXV3dBT0JCemNhRmQyNWM0WldKSW5mbUxGRTR4RVZGT0FMc3Y4T1pCOTc0elRPVWpSd3FMbHZsMVlHZUFtTnlPX3lrZkFuUzBTRTMwN3FBbi1yT1NYMWlqRDhBV2ZyLXhVVzI4YTV6QWp4V3lwZHR0Szk5NS1QcjNLYVl0QUZHcThUczNnOU45LWVHRkE?oc=5",
+          "published_at": "2026-12-08T19:00:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Leviatán 在 Radiant 邀請賽小組賽取得 5 勝 0 敗，將於準決賽對陣 Trace",
+      "summary_zh": "Leviatán 在 Radiant 邀請賽小組賽取得 5 勝 0 敗的戰績，接下來將於準決賽對陣 Trace。",
+      "why_it_matters": null,
+      "original_title": "Leviatán finish Radiant Invitational groups 5-0, face Trace in semis",
+      "published_at": "2026-12-08T18:10:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejl5M2tnNVVKWWxteHRZTS13RTFZZzBRY2lNUy03cGM4UmxtdURSUnV4WGlSaVJtMG9sc3FvZDYydzNWWGRqSmZYU3Z3Smo0LTZ3ME5LRXZaZ2VIa0M3YmNWYTJVRlVoM0N3Nm5sdW80WUVJVkRxakVGNEpNOGw3MVFfWWdhUmpmeThaN1BlVVAyXy1wVzkxQTlIbDFLWGl1UVhxV1lPSHhuMHNPS2Z2SXRn?oc=5",
+          "published_at": "2026-12-08T18:10:10Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMl80UlA2dzRKLTM0THZFYWpBcENkUmppaU1IMUU5ekoyWU1mT3JKdFM4OVVycEdRXzFycy1DMjc2VzBZeHp1TFFZNk1sMm5BNXZGTTBobUJmTEZjbXM5VzZwSDNJQThCaXZsbll1VUFuWFVLZXlmaEg3UkhYNlI0cUFCWXRURlNlODNvdDVnVHBCdnh0UEVXTQ?oc=5",
+          "published_at": "2026-12-08T19:24:15Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "公開紀錄顯示 IEM 美國 2027 賽事將移師匹茲堡並獲補助",
+      "summary_zh": "公開紀錄顯示，IEM 美國 2027 賽事將移師匹茲堡舉辦，且已獲得 75,000 美元的城市補助。",
+      "why_it_matters": null,
+      "original_title": "IEM USA 2027 Is Heading to Pittsburgh, Public Records Show, With a $75,000 City Grant Already Approved",
+      "published_at": "2026-12-09T03:02:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajJkWDZidEN3STkxamI0eElHa2NxU0ViamVIaTlEUkJfcUdWb3BwbzBULUM2UzBEV2JBNk9YX3RwZFpfeE85M09xNnVaWUR6UDFhYWVXVFdJcklIeEVtVHBGNTRSVDI3WDUwSzJiMEVBQ3FXTHl6THlLRUxWNDR3ckVOZ3kwbm5OcXln?oc=5",
+          "published_at": "2026-12-09T03:02:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52846,
+    "output_tokens": 22990,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52846,
+        "output_tokens": 22990
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
