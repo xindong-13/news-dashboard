@@ -1,0 +1,858 @@
+{
+  "edition_id": "2026-12-09-night",
+  "edition_type": "night",
+  "published_at": "2026-12-09T20:50:27.406812+08:00",
+  "window": {
+    "from": "2026-12-09T11:50:25.458338+08:00",
+    "to": "2026-12-09T20:50:27.406812+08:00"
+  },
+  "briefing": [
+    "台積電將於10日除息，預計影響台股開盤指數約55點。",
+    "北韓在金正恩訪問中國後向東部海域發射多枚短程彈道飛彈。",
+    "台北上海雙城論壇將於16日舉行，內政部批准上海市副市長盧山訪台。",
+    "德國薩克森—安哈特州選出極右翼州長，為二戰以來首次。",
+    "法務部為防範食用油哄抬價格已啟動跨部會聯合稽查。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_013",
+    "evt_014",
+    "evt_002",
+    "evt_003"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38633.29,
+      "change": -343.52,
+      "change_pct": -0.88,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": -10.0,
+      "change_pct": -0.47,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50738.8,
+      "change": 318.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7257.08,
+      "change": 34.54,
+      "change_pct": 0.48,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:04:54Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24026.105,
+      "change": 200.07,
+      "change_pct": 0.84,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8933.823,
+      "change": -58.02,
+      "change_pct": -0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.016,
+      "change": 0.037,
+      "change_pct": 0.112,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-09T08:00:44Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.981,
+      "change": -0.039214,
+      "change_pct": -0.7818,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-09T12:51:46Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3776.31,
+      "change": 19.26,
+      "change_pct": 0.51,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-09T12:53:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.72,
+      "change": 3.95,
+      "change_pct": 4.7723,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-01T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49544.5,
+      "change": 1802.82,
+      "change_pct": 3.776,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-09T12:52:56Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電明日除息 台股開盤預計蒸發逾55點",
+      "summary_zh": "台灣證券交易所公告，台積電與迅得將於10日除息。其中台積電每股配發現金股利7元，發行市值將減少約1,815億元，影響台股開盤指數約55.53點。",
+      "why_it_matters": "台積電為台股權值之王，其除息將直接導致台股開盤指數蒸發逾55點，牽動大盤表現。",
+      "original_title": "台積電明日除息 台股開盤預計蒸發逾55點",
+      "published_at": "2026-12-09T09:52:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6686263",
+          "published_at": "2026-12-09T09:52:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090278.aspx",
+          "published_at": "2026-12-09T10:20:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9930284",
+          "published_at": "2026-12-09T10:30:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9930476",
+          "published_at": "2026-12-09T12:14:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "保瑞馬裡蘭廠全面復產 前11月營收超越去年全年",
+      "summary_zh": "保瑞藥業受惠美國馬裡蘭州無菌充填廠於11月恢復全面生產，帶動11月營收達新台幣20.72億元，年增38.05%。累計前11月營收達203.96億元，已超越去年全年的190.14億元。",
+      "why_it_matters": "保瑞前11月營收已超越去年全年，顯示其美國廠全面復產後營運動能強勁。",
+      "original_title": "保瑞馬里蘭廠全面復產 前11月營收超越去年全年",
+      "published_at": "2026-12-09T09:54:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6645395",
+          "published_at": "2026-12-09T09:54:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090275.aspx",
+          "published_at": "2026-12-09T10:15:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9930270",
+          "published_at": "2026-12-09T10:22:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德：在野黨提普發2萬恐增財政負擔，盼盡速審議總預算發放AI紅利",
+      "summary_zh": "總統賴清德表示，在野黨提出的普發2萬元特別條例須額外舉債支應，恐將財政負擔轉嫁下一代。同時，他呼籲立法院盡速審議總預算案，讓每人1萬元的AI紅利如期發放。",
+      "why_it_matters": "涉及政府總預算審議與現金發放政策，牽動國家財政與民眾福利。",
+      "original_title": "賴清德：在野黨提普發2萬 恐將財政負擔轉嫁下一代",
+      "published_at": "2026-12-09T08:31:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612090212.aspx",
+          "published_at": "2026-12-09T08:31:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-09/1076179",
+          "published_at": "2026-12-09T08:39:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "陳吉寧落馬後由副總理張國清赴上海救火",
+      "summary_zh": "在陳吉寧落馬後，中國官方派副總理張國清赴上海處理相關事務。專家分析此安排具有政治動向指標意義。",
+      "why_it_matters": "高層官員人事異動與派駐安排牽動中國政局與高層權力佈局。",
+      "original_title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+      "published_at": "2026-12-09T08:03:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T08:03:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBETjNUTmVURi02MlhGbk5YcGtCdkVaOFZXcWpuS1VLY2hCNERSWm5sb2xsSzVUT3ZzQUxTR2tScHhSc21STUFlYTlzTUU0aFFyVVI5X19XdWdSZHk4dE1KX0FLNTFMMVXSAWxBVV95cUxQOEpuaXhoTmprclBKT2ZxbGpJWTN0aW1DenRoSVJyYzZ2STZUYTB6dXJDTzBBZFZDcUtGdDRkZllZYWJ2NFVsZjlLMEdPeE5zbXpUTFNmaU9TYncxV2kzQTBIVFV0SjM3YlNjdHI?oc=5",
+          "published_at": "2026-12-09T08:09:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "半導體設備銷售預期連續5年創新高 2028年將達2790億美元",
+      "summary_zh": "國際半導體產業協會預期，全球半導體設備銷售額將連續5年創下歷史新高。預估至2028年，整體規模將達到2790億美元。",
+      "why_it_matters": "反映全球半導體設備市場持續擴張，對台灣相關供應鏈具長遠參考價值。",
+      "original_title": "半導體設備銷售估連5年創新高 2028年衝2790億美元",
+      "published_at": "2026-12-09T11:25:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090301.aspx",
+          "published_at": "2026-12-09T11:25:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9930408",
+          "published_at": "2026-12-09T11:36:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "貨櫃三雄力甩淡季 11月營收較去年同期大幅成長",
+      "summary_zh": "貨櫃三雄公布11月營收，雖面臨傳統淡季且營收微幅月減，但與去年同期相比大幅成長。其中長榮年增83%、陽明年增66%、萬海年增113%。",
+      "why_it_matters": "貨櫃三雄營收大幅年增顯示航運業擺脫傳統淡季低迷，對航運類股及產業動向具指標意義。",
+      "original_title": "貨櫃三雄力甩傳統淡季 11月營收大幅年增",
+      "published_at": "2026-12-09T11:07:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612090296.aspx",
+          "published_at": "2026-12-09T11:07:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5710/9930361",
+          "published_at": "2026-12-09T11:12:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台達電11月營收719.59億元 創同期新高與單月次高",
+      "summary_zh": "台達電公布11月營收達新台幣719.59億元，創下歷史同期新高及單月次高紀錄。法人指出其明年第一季營運表現預期淡季不淡。",
+      "why_it_matters": "台達電單月營收表現亮眼並預期淡季不淡，反映電子與相關供應鏈需求持穩。",
+      "original_title": "台達電11月營收719.59億元 寫同期新高、單月次高",
+      "published_at": "2026-12-09T06:55:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "工商時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrRTZXSnFBMVRWblVZV0JyY2RaQ3hIaTJ2NDkwYXUwOVpPZTN6bTY4eHVFdkdYeFJFNDFveXp6dFk3c2hvSlJ3NjRyRXJzU2xaeGl5UUx1R1JfUHdhNVMw?oc=5",
+          "published_at": "2026-12-09T06:55:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6686588",
+          "published_at": "2026-12-09T12:19:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "防範食用油異常囤貨 法務部啟動跨部會聯合稽查",
+      "summary_zh": "法務部針對近期食用油品價格持續上漲及攤商反映的情況，為防範廠商囤積食用油與哄抬價格，於5縣市同步啟動跨部會聯合稽查。",
+      "why_it_matters": "跨部會聯合稽查直接影響食用油市場價格穩定及相關餐飲業者的成本控制。",
+      "original_title": "防範食用油異常囤貨 法務部啟動聯合稽查",
+      "published_at": "2026-12-09T10:27:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612090281.aspx",
+          "published_at": "2026-12-09T10:27:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "苗栗男子隨機殺人未遂案 二審改判無期徒刑定讞",
+      "summary_zh": "男子邱明治去年在苗栗持刀刺傷2名學童及1名男子，一審被判刑29年，二審改判無期徒刑。最高法院駁回上訴，全案定讞。",
+      "why_it_matters": "隨機殺人未遂案二審改判無期徒刑定讞，對社會治安與司法量刑具指標作用。",
+      "original_title": "苗栗男隨機殺人未遂 判無期徒刑定讞",
+      "published_at": "2026-12-09T08:54:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612090230.aspx",
+          "published_at": "2026-12-09T08:54:50Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "二戰以來德國首次選出極右翼州政府 總理警告面臨轉折",
+      "summary_zh": "德國薩克森—安哈特州選出極右翼另類選擇黨州長，為二戰以來首次。總理默茨警告德國政治面臨深刻轉折。",
+      "why_it_matters": "德國主流政黨防線破裂並選出極右翼州政府，對歐洲政治局勢與德國政壇造成重大衝擊。",
+      "original_title": "二戰以來德國首次選出極右翼州政府",
+      "published_at": "2026-12-09T07:57:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T07:57:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "追蹤俄軍烏克蘭攻擊事件中的數十位死者家屬",
+      "summary_zh": "英國廣播公司報導並追蹤了俄軍對烏克蘭發動攻擊事件中的數十位死者家屬與受害者故事。其中包括護理師、救援人員與圖書館員等。",
+      "why_it_matters": null,
+      "original_title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "published_at": "2026-12-09T05:54:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T05:54:58Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T09:31:05Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳中國以貸款免還誘辦身分證吸收共諜 陸委會已移請查處",
+      "summary_zh": "媒體報導指出中國透過代辦集團以貸款免還為由誘使台灣人辦理中國身分證並吸收為共諜。陸委會表示已將相關情訊移請相關機關依法查處。",
+      "why_it_matters": "涉及國家安全與跨境吸納共諜案件，對防範滲透與維護國家安全具重要警示。",
+      "original_title": "中國傳以「貸款免還」誘台灣人辦身分證 陸委會：已移請查處",
+      "published_at": "2026-12-09T10:37:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612090287.aspx",
+          "published_at": "2026-12-09T10:37:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668110",
+          "published_at": "2026-12-09T11:54:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金正恩訪華剛結束 北韓向東部海域發射多枚彈道飛彈",
+      "summary_zh": "南韓軍方表示，北韓於週三向東部海域發射多枚短程彈道飛彈。此次發射距離北韓領導人金正恩結束對中國的國是訪問不到一週。",
+      "why_it_matters": "北韓在金正恩結束中國訪問後隨即發射飛彈，再度引發國際社會對區域安全與其核武動向的關注。",
+      "original_title": "金正恩訪華剛結束 北韓發射多枚彈道飛彈",
+      "published_at": "2026-12-09T08:27:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090207.aspx",
+          "published_at": "2026-12-09T08:27:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090219.aspx",
+          "published_at": "2026-12-09T08:38:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261209-%E6%9C%9D%E9%AE%AE%E5%90%91%E6%97%A5%E6%9C%AC%E6%B5%B7%E7%99%BC%E5%B0%84%E5%A4%9A%E6%9E%9A%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88",
+          "published_at": "2026-12-09T09:07:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612090280.aspx",
+          "published_at": "2026-12-09T10:24:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/金正恩访华刚结束-朝鲜发射多枚弹道导弹/a-80178741?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-09T11:26:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣當局批准上海市副市長赴台參加雙城論壇",
+      "summary_zh": "台北上海雙城論壇將於16日舉行，內政部聯審會同意上海市副市長盧山率團訪台，但禁止上海市台辦主任金梅與副主任李驍東入境。國台辦批評此舉為民進黨政府單向卡關，陸委會則回應是綜合評估兩岸局勢，沒有卡關問題。",
+      "why_it_matters": "雙城論壇為目前兩岸僅存的高級別官方交流平台，相關官員的出入境審查與雙方互動備受關注。",
+      "original_title": "台當局批准上海副市長赴台參加“雙城論壇”",
+      "published_at": "2026-12-09T10:01:10Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612090267.aspx",
+          "published_at": "2026-12-09T10:01:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668022",
+          "published_at": "2026-12-09T10:03:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-09/1076212",
+          "published_at": "2026-12-09T10:23:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667976",
+          "published_at": "2026-12-09T11:00:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261209-%E5%8F%B0%E7%95%B6%E5%B1%80%E6%89%B9%E5%87%86%E4%B8%8A%E6%B5%B7%E5%89%AF%E5%B8%82%E9%95%B7%E8%B5%B4%E5%8F%B0%E5%8F%83%E5%8A%A0-%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87",
+          "published_at": "2026-12-09T12:29:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "葉門青年運動反抗軍攻擊沙烏地阿拉伯首都摩天大樓 造成多人受傷",
+      "summary_zh": "葉門青年運動反抗軍對沙烏地阿拉伯首都的一棟摩天大樓發動空中攻擊，造成至少13人受傷。當局與大樓擁有者證實了這起攻擊事件。",
+      "why_it_matters": "沙烏地阿拉伯首都摩天大樓遭到葉門反抗軍攻擊並造成人員受傷，顯示中東區域安全情勢依然緊張。",
+      "original_title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "published_at": "2026-12-09T08:40:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "published_at": "2026-12-09T08:40:12Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-09T10:33:42Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "拳頭遊戲將於拉斯維加斯舉辦TFT與裡夫巴ウンド廣場慶典",
+      "summary_zh": "拳頭遊戲將於美國拉斯維加斯舉辦廣場慶典，期間將進行TFT維加斯公開賽與莉夫巴ウンド北區錦標賽。活動也包含表演與平台觀賽獎勵。",
+      "why_it_matters": null,
+      "original_title": "라이엇 게임즈, TFT·리프트바운드 광장 축제 개최",
+      "published_at": "2026-12-09T05:11:42Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324369",
+          "published_at": "2026-12-09T05:11:42Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "電競之聲全用俊獲頒總統表彰",
+      "summary_zh": "電競主播全用俊在2026韓國內容大獎中獲得總統表彰，以肯定其對遊戲產業發展的貢獻。",
+      "why_it_matters": null,
+      "original_title": "e스포츠의 목소리 전용준, 대통령표창 받았다",
+      "published_at": "2026-12-09T03:57:57Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "게임메카（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pY3lFU3o2bjlvdVFabzhqemF5eG1EY3Y0a2ZaRlVnSVlENGhtOUdDU1BVVlFydHdRN1pIUHpqbi1FbmlvempoVlEtLVFWSUpOMmlqaHhUN2bSAVtBVV95cUxOdEJKb2gteHNzamYzWE44YWl6ZTFoUjRIaUZyZlcwbW1WXzJqbDlFb0JVZTFLbGU0NEQ4cEktMEdMd05RVzhVM0NBM2FHWUQwRzZlWGwzRmNWZzRv?oc=5",
+          "published_at": "2026-12-09T03:57:57Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Zc1o4NklIQXhNYjJIblBTNHp3Y2ttWFJLWmpPTnotTkhMdGF0ZXVxYVJZSVRuVE90RUNvcVN2VXV6eEFydnEwQzgyWE1wSEJCcUtkbjZRZFQ3SFN3cFE?oc=5",
+          "published_at": "2026-12-09T06:17:21Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV1pSLWNRMGZpNG90SmpWTHlXS1N0c19Od0hhc0xyU0Z0YmJIWS1jczlMUXdSWVFoR1RISHZodEowSHZwVUVDanNPYUZ6RDRfbldWdDJwLWotQXZCNXhjY1Y0QzFOc09hWVhzaF9faUswbFRYbDNkNXZRdXlDQnFGa2laRFJLeUhrQXV0WUFxQUtld1YtMnpxbVQ5aWtrcVVKdXNzUHV4NVp3LWdMVXRXaVRWVm9Uc2ZGS2V2d1R3YkJlRUhWSnVUcS1aTVRvdFQ2bkhrZThjcVE3WTg?oc=5",
+          "published_at": "2026-12-09T10:05:22Z",
+          "language": "ko"
+        },
+        {
+          "name": "게임포커스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yZ1BDMmY5SVlPV3F1LWVnbVJjUkloQ2xrdDliaFcwZnREM2g4azQ4dE1hYWdJMDlFTzNtUEpyV2g0aDNBWHp3M0tyWWVab3o1QmFMeGh4dUhaTHhJWnlvRg?oc=5",
+          "published_at": "2026-12-09T11:54:24Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "拳頭遊戲禁止電競選手參與旗下遊戲相關預測市場",
+      "summary_zh": "拳頭遊戲宣布禁止旗下電競選手參與跟該公司遊戲相關的預測市場。",
+      "why_it_matters": null,
+      "original_title": "Riot bans esports pros from prediction markets on its games",
+      "published_at": "2026-12-09T09:11:59Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDFJOTJ1alU2UUNhOFRGVlN1d20zNTlZUklveWZtNkZ0YmxjT3NNZVNFR2cweHZVR2gxUk0tdUhuaURqUjJuazVYQm92OGgzXzlBS0VlUEMxSm1obWhVVTRvUTZKeUk2UXQ1cmNraDBrUEFxMmlLWVpleXZvay11cXJqTENqaVZLSXJTLUtR?oc=5",
+          "published_at": "2026-12-09T09:11:59Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "ESL Pro League第25賽季取消沙烏地阿拉伯改在斯德哥爾摩舉行",
+      "summary_zh": "ESL Pro League第25賽季的主辦地點做出變更，取消原訂在沙烏地阿拉伯的行程，改至斯德哥爾摩舉行。",
+      "why_it_matters": null,
+      "original_title": "ESL Pro League Season 25 leaves Saudi Arabia for Stockholm",
+      "published_at": "2026-12-09T11:26:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOW5QMXNMUW12dVhBUUxMYjY2RXpMenFrSU1Bb1Jncnk0LXhmaHVwSGFMUHlxSnl2VklTZkdiSFExNW01MGxVdmFENDNOZHIwQ0gyLW1lUzBXVWFMcllRbHJyYWRxS1Nvd3VPZ0s1SFNPYzFYSXpOQ01JdlEzdU1fbVdfanhwdw?oc=5",
+          "published_at": "2026-12-09T11:26:55Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejdPTmFKQzJESDU3eTF1eE85eF9FMXRYS1lQbjdEbmpybkVabU1WSUswYk9fQ2RRenk0S2t2TXZscUpTal9BTUpKaURLcGRBRkhrTzJyS0RzR1haQ1VHNG9wSjFDcnpKZ05MWC00VXRBUzduTkk0R0ZEelFfMGlaSDBR?oc=5",
+          "published_at": "2026-12-09T11:35:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Xipto Esports在SEA資格賽逆轉擊敗Oasis Gaming",
+      "summary_zh": "在VCT Pacific SEA資格賽中，Xipto Esports在落後一局的情況下逆轉，以2比1擊敗Oasis Gaming。",
+      "why_it_matters": null,
+      "original_title": "Xipto Esports come from a map down to beat Oasis Gaming in SEA Kickoff qualifier",
+      "published_at": "2026-12-09T07:16:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNURBNkI2bWhXbWdlLWdZYjNneUgzYmU3c1k1ZXM2VE9Mc0hGSk8yVEllekNkQW1Nb0drMFdvMDZuYkhEc2V1RUlXbE5nX0JCZFYweV91NEYwYldjVWFwcU9CWlR6R3o0WndEejFDS2ZObkROYUMwWFJPeFg4c05nR0NLMVB0ME02UHU2X0lIMzdzOUtfaGtDNjBKQ2U3aVg4TkN0QzBSZDkwVFFsbG5mNGtJUEt6eVBHVVE?oc=5",
+          "published_at": "2026-12-09T07:16:22Z",
+          "language": "en"
+        },
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Q2s1MnUydmQyVzBEcmp6dnFxTGNKZjVOVnVwS2xNWmhNU2UxV29YUmlqdEZTbzNJbURiVUdvRHRKaF8wLVpnVEp1Z2o3cnQ4Q0RicGlXYUE3NlhPUGpaWlRVVkRvNHIzTWFUNGxSOXk?oc=5",
+          "published_at": "2026-12-09T11:37:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 56181,
+    "output_tokens": 23872,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 56181,
+        "output_tokens": 23872
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": [
+    {
+      "source_id": "cnyes_forex",
+      "error": "ReadTimeout: The read operation timed out"
+    }
+  ]
+}
