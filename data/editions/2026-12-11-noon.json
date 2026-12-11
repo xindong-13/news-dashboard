@@ -1,0 +1,989 @@
+{
+  "edition_id": "2026-12-11-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-11T11:50:28.354338+08:00",
+  "window": {
+    "from": "2026-12-10T20:50:26.072889+08:00",
+    "to": "2026-12-11T11:50:28.354338+08:00"
+  },
+  "briefing": [
+    "台股早盤因美股重挫與通膨數據影響而大跌逾1800點，失守37000點。",
+    "以色列第38屆政府宣誓就職，由艾森科特接任總理。",
+    "行政院會通過環境基本法與氣候變遷因應法修法，刪除有關非核家園文字。",
+    "美國眾議院通過第四項戰爭權力決議案，要求總統川普停止對伊朗軍事行動。",
+    "Kiome證券舉辦DRX戰隊選手粉絲見面會，邀請150名客戶參與。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_011",
+    "evt_005",
+    "evt_009"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36874.49,
+      "change": -2005.63,
+      "change_pct": -5.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T03:51:55Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2010.0,
+      "change": -100.0,
+      "change_pct": -4.74,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T03:51:55Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49148.59,
+      "change": -1586.58,
+      "change_pct": -3.13,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7046.57,
+      "change": -211.5,
+      "change_pct": -2.91,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:04:20Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23334.339,
+      "change": -729.04,
+      "change_pct": -3.03,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8794.945,
+      "change": -433.2,
+      "change_pct": -4.69,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.1,
+      "change": 0.092,
+      "change_pct": 0.279,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-11T03:51:48Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.891,
+      "change": -0.028194,
+      "change_pct": -0.5731,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-11T03:51:14Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3646.23,
+      "change": -35.16,
+      "change_pct": -0.96,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T03:51:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46563.51,
+      "change": -2382.7,
+      "change_pct": -4.868,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-11T03:51:43Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤重挫逾1800點失守37000點 台積電跌85元",
+      "summary_zh": "受到美股重挫與通膨數據影響，台股早盤開低走低，大跌逾1800點至37066點。權王台積電下跌85元至2025元。",
+      "why_it_matters": "台股盤中暴跌逾1800點並失守37000點關卡，直接衝擊國內投資人資產與整體市場信心。",
+      "original_title": "台股早盤重挫逾1800點險守37000點關卡 台積電跌85元",
+      "published_at": "2026-12-11T01:05:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110032.aspx",
+          "published_at": "2026-12-11T01:05:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9933630",
+          "published_at": "2026-12-11T01:12:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110036.aspx",
+          "published_at": "2026-12-11T01:16:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9933659",
+          "published_at": "2026-12-11T01:30:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6684488",
+          "published_at": "2026-12-11T01:38:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690151",
+          "published_at": "2026-12-11T01:52:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OXJyMUNQLXBWb1JQdnBOanZFZVZ6QktpUy1Ta1puZHY1NW0yWUxianB6UEp5aWlXNTBZUnBESjlpWUg0ZDNSRXZfTzlRRVBJ0gFWQVVfeXFMT3ppZnZnTTlMOTZaVllWOWpjbExoTFM0ZldxaEVjck9KSTlQNk1KOHhzQmE5bjltelpQWU1oeFVvcm5IRXpJSHYyREVjZl9sM09jZDFoeGc?oc=5",
+          "published_at": "2026-12-11T02:01:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9933712",
+          "published_at": "2026-12-11T02:01:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690336",
+          "published_at": "2026-12-11T03:27:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美股全面重挫 華爾街擔憂聯準會結束牛市",
+      "summary_zh": "美國公布11月消費者物價指數年增率達3.7%，顯示通膨居高不下，引發市場對聯準會可能再度升息的擔憂。美股全面重挫，道瓊工業指數下跌超過1500點。",
+      "why_it_matters": "通膨數據高於預期導致聯準會升息預期升溫，全面打擊美股表現並牽動全球金融市場走勢。",
+      "original_title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市",
+      "published_at": "2026-12-10T17:15:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110003.aspx",
+          "published_at": "2026-12-10T17:15:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
+          "published_at": "2026-12-10T21:28:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690177",
+          "published_at": "2026-12-11T03:34:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股費半大跌 台股短線留意權值股賣壓與支撐",
+      "summary_zh": "受AI融資疑慮與升息預期夾擊，美股費城半導體指數大跌4.69%。投顧指出台股短線應留意電子權值股賣壓與37000至37500點的支撐表現。",
+      "why_it_matters": "美股半導體重挫與台指期夜盤大跌，預告台股短線面臨沈重的電子權值股賣壓與資金轉移壓力。",
+      "original_title": "美股費半挫4.69% 投顧：台股留意權值股賣壓與資金輪動",
+      "published_at": "2026-12-10T23:52:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110022.aspx",
+          "published_at": "2026-12-10T23:52:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9933537",
+          "published_at": "2026-12-11T00:00:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美軍戰略重心轉向太平洋 長程飛彈部隊自歐洲調移",
+      "summary_zh": "美國五角大廈將一支具備長程飛彈打擊能力的美國本土陸軍部隊，由歐洲調移支援太平洋地區。此項調整為美國戰略重心轉向中國的一環。",
+      "why_it_matters": "美軍將長程飛彈部隊自歐洲轉調太平洋，顯示其軍事戰略重心進一步向印太與中國方向傾斜。",
+      "original_title": "美軍戰略重心轉向 長程飛彈部隊由歐洲改支援太平洋",
+      "published_at": "2026-12-11T01:44:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110041.aspx",
+          "published_at": "2026-12-11T01:44:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9933695",
+          "published_at": "2026-12-11T01:54:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "黃仁勳再赴國會閉門聽證 議員批晶片供應鏈漏洞百出",
+      "summary_zh": "輝達執行長黃仁勳因婚外情風波引發國安疑慮，再度赴美國國會接受閉門聽證。聯邦眾議院情報委員會民主黨首席議員海姆斯會後批評，美國保護晶片供應鏈的能力漏洞百出。",
+      "why_it_matters": "輝達執行長涉入國安疑慮遭到國會聽證，凸顯美國對關鍵晶片供應鏈與反情報工作的安全漏洞擔憂。",
+      "original_title": "黃仁勳再赴國會閉門聽證會 美議員批晶片供應鏈保護漏洞百出",
+      "published_at": "2026-12-10T21:56:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261210-%E6%B0%91%E8%AA%BF-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9C%8B%E6%B0%91%E7%9C%BE%E8%AA%8D%E7%82%BA%E9%BB%83%E4%BB%81%E5%8B%B3%E4%B8%8D%E6%87%89%E9%87%8D%E6%8E%8C%E8%8B%B1%E5%81%89%E9%81%94",
+          "published_at": "2026-12-10T21:56:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110017.aspx",
+          "published_at": "2026-12-10T22:54:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110030.aspx",
+          "published_at": "2026-12-11T00:53:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9933615",
+          "published_at": "2026-12-11T01:00:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國移民紐約地鐵遇害引發外界對當地治安關注",
+      "summary_zh": "中國移民廚師梁傑財在紐約地鐵遭青少年攻擊身亡，引發外界對當地治安的關注。美國總統川普簽署行政命令，推動將犯下嚴重暴力罪行的未成年人以成年人身分起訴。",
+      "why_it_matters": "中國移民紐約地鐵遇害事件促使美國總統簽署行政命令，推動重罪未成年人以成年人身分起訴的立法改革。",
+      "original_title": "紐約地鐵有多少罪案？",
+      "published_at": "2026-12-10T16:46:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T16:46:44Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRS1Z0bl9tSm1KWmFBZlBzQ1JyVm5xTVd2U3NJaHppU2xfWFE2NEg2RDg1WFo4TnMyUnN3ZUxjYl83UExXekJGSlM5djF0dnJKdzQyWVJGWHNNQ2paNVhN?oc=5",
+          "published_at": "2026-12-10T20:50:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110012.aspx",
+          "published_at": "2026-12-10T20:50:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T02:36:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國11月消費者物價指數下滑 年增率仍維持3.7%",
+      "summary_zh": "美國11月消費者物價指數月減0.1%，但年增率仍維持在3.7%。此數據符合市場先前預期。",
+      "why_it_matters": "美國11月通膨年增率持平於3.7%，維持市場對利率走向與物價壓力的敏感度。",
+      "original_title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "published_at": "2026-12-10T22:57:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "published_at": "2026-12-10T22:57:36Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國眾議院通過第四項戰爭權力決議案試圖終止伊朗衝突",
+      "summary_zh": "美國聯邦眾議院以213票對208票表決通過第四項戰爭權力決議案，要求總統川普停止對伊朗的軍事行動。此舉為國會針對該衝突的首度表態，對川普構成政治挫敗。",
+      "why_it_matters": "美國國會通過決議要求總統停止對伊朗軍事行動，反映期中選舉後立法權對行政權的反制與政治角力。",
+      "original_title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "published_at": "2026-12-10T23:43:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+          "published_at": "2026-12-10T23:43:53Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110029.aspx",
+          "published_at": "2026-12-11T00:29:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "政院通過核電修法 龔明鑫證實核電再運轉進度",
+      "summary_zh": "行政院會通過環境基本法與氣候變遷因應法修法，刪除「非核家園」等文字，引發環團批評。行政院長卓榮泰表示將持續與社會各界溝通。",
+      "why_it_matters": "行政院推動修法刪除「非核家園」並推進核電再運轉進度，標誌著台灣能源政策的重大轉向。",
+      "original_title": "核電重啟有譜！龔明鑫證實政院已修法 親揭核電再運轉最新進度表",
+      "published_at": "2026-12-11T01:40:30Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669684",
+          "published_at": "2026-12-11T01:40:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612110040.aspx",
+          "published_at": "2026-12-11T01:42:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690330",
+          "published_at": "2026-12-11T03:38:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "馬斯克示警AI債務危機已到來 雲端業者融資困難",
+      "summary_zh": "特斯拉執行長馬斯克示警AI債務危機已經到來，指出新型雲端業者及連Meta等企業在籌措資料中心建設資金時都遭遇困難。Nscale等業者已因此暫停資料中心建設。",
+      "why_it_matters": "AI基建融資困難與債務危機浮現，可能對擴建中的全球人工智慧產業鏈與相關企業資金鏈造成衝擊。",
+      "original_title": "馬斯克示警AI債務危機「已到來」！新雲業者難籌資料中心建設資金",
+      "published_at": "2026-12-11T01:00:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6689990",
+          "published_at": "2026-12-11T01:00:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690093",
+          "published_at": "2026-12-11T02:00:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690108",
+          "published_at": "2026-12-11T03:00:50Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列新政府宣誓就職 艾森科特接任總理",
+      "summary_zh": "以色列第38屆政府宣誓就職，正直黨主席艾森科特以58票贊成、50票反對接任新任總理，將在位最久的尼坦雅胡拉下馬。艾森科特承諾擴大徵兵並徹查2023年10月7日事件責任。",
+      "why_it_matters": "以色列政壇變天由前軍方將領艾森科特接任總理，將對中東局勢、美以同盟及國內政治帶來新變局。",
+      "original_title": "以色列變天！艾森科特接任列總理 喊話年輕男女從軍、徹查哈瑪斯事件",
+      "published_at": "2026-12-11T00:11:25Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:11:25Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:12:22Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110048.aspx",
+          "published_at": "2026-12-11T02:17:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690176",
+          "published_at": "2026-12-11T02:20:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9933786",
+          "published_at": "2026-12-11T02:30:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Kiome證券舉辦DRX戰隊選手粉絲見面會",
+      "summary_zh": "Kiome證券舉辦DRX戰隊選手粉絲見面會，邀請150名客戶參與，這也是選手Viper歸隊後的首次粉絲見面活動。",
+      "why_it_matters": null,
+      "original_title": "키움증권, 키움 DRX 선수단 팬사인회 개최",
+      "published_at": "2026-12-10T23:33:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "더페어（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSGdSbkJfanhGT2NRNnZGblZ1eWlhbHZEZUZRai1mdU1URzRMb3Bwa01JbnpmUFFaRXRkYmlUdlo4cnZfVzhtaWtfdkVoNUJjb2xrcFY2LUt3dTY1dE9WbERialVJZnktWEpsZ3JsQ2TSAXRBVV95cUxPZldpRzFSWTVGVXQ1dEpCZGdMQVVZdXRuQ1RCbDh1d2ZNLVVsMDNTYkZPbVEzM2NmcHBRcnFDV1VlelVxakZBemRxeTNiSDRzY2lLQVkzS1lfcmF4T1lKWTRCcXA3WEQ0RzR2TUVmZlNIV3dOTw?oc=5",
+          "published_at": "2026-12-10T23:33:17Z",
+          "language": "ko"
+        },
+        {
+          "name": "PRESS9（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OXzUzM3BBekZyMGxCczNOMUNJUkdiVXNFZ1hPbjluNTREZDJPRkVQSmloN1FreGlfS2FOQU8tSUV6dHY1YW9zYWU1cUZvYkFINUhpTlYwYkhEbkZFX2E4X3dKVmdUZw?oc=5",
+          "published_at": "2026-12-11T00:02:16Z",
+          "language": "ko"
+        },
+        {
+          "name": "이뉴스투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04R0MtTXplVUtmVUROdTJxVHdpYnVvWUhaUkJHNEtHZ0MySzJCV29meVgtMEtVd3Z6c3E2a2p1b1k0UThlbWRSMERyYlhKcXpHV01EZndrVVZXNUdJWGQyZUgtTGV4WHFud282bUxtRzNCX0FG0gF0QVVfeXFMTThHQy1NemVVS2ZVRE51MnFUd2lidW9ZSFpSQkc0S0dnQzJLMkJXb2Z5WC0wS1V3dnpzcTZranVvWTRROGVtZFIwRHJiWEpxekdXTURmd2tVVlc1R0lYZDJlSC1MZXhYcW53bzZtTG1HM0JfQUY?oc=5",
+          "published_at": "2026-12-11T00:11:53Z",
+          "language": "ko"
+        },
+        {
+          "name": "팝콘뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kVFBUa1l2Y0w2dkhieGxHWU9TZ3JiYWJVX2VVSnFsQ2UxYlVnUmlNWGUyWWU2WVRmWUdzbFdWU2VTSUF3ei1fdkQ4SGpCdzdzM1k4cHpIQjNlS2tDS1E2V245RGRBc2dwYzA3aDNqaXFEZ9IBckFVX3lxTE9kVFBUa1l2Y0w2dkhieGxHWU9TZ3JiYWJVX2VVSnFsQ2UxYlVnUmlNWGUyWWU2WVRmWUdzbFdWU2VTSUF3ei1fdkQ4SGpCdzdzM1k4cHpIQjNlS2tDS1E2V245RGRBc2dwYzA3aDNqaXFEZw?oc=5",
+          "published_at": "2026-12-11T00:24:46Z",
+          "language": "ko"
+        },
+        {
+          "name": "데일리안（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUEFWWWpqeUROQWhLRURhTVVsbE9Ibzltdm9WdEp3LUxLZVlHT2RNWEtwYklDd1lJQUVQR3JLbDlvVWZWVEk5QzgzbDRzX2xHOEM2enFFZWdYUHNUM1JNNXdTYWtUZ0Zaak5HOTRzdXpoaFlxMWQ0MEQtM1Q4NktCMGJrVGwyOTZyVEppcm42M2FvYXR1SnNxSV9uZUFnMGtmR0lHeEMwUHhrUTBOLVRaaDlQN0lnVTZ2TEpyWDBYWVQxeUZWd01YanBvRXlkckgwTDF0UTM5cm9zdGNvTkhRcXRnNS1SdHhkaHdLME9VeFRkTXZ4RzJFbw?oc=5",
+          "published_at": "2026-12-11T00:44:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "시장경제신문（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5STGowUndqS0drdXJLWmJRVDFxOFQtVXhBVlBVbWljVWNQam1xR2lHNUpWcHpMdVkxWGZ4NnFicWlmRnAwbHJFanA1YUNOR21WUWtqMHNmSUwzYkcwcDF4Yi0xZERsbE01R2hQR2VDMnQ?oc=5",
+          "published_at": "2026-12-11T01:01:58Z",
+          "language": "ko"
+        },
+        {
+          "name": "매일일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSll6dFd2WExKVVQ2Q3VkQTJ3Y3pYemplaUI1aGl2dUxreWRxTnRERW1Cd2FmR2FIV1cweDZEM3VkWDlBQWdLQW9IRFZkX240WEJ5N3RETFloRVR3MjF6aEdxU0Q?oc=5",
+          "published_at": "2026-12-11T01:46:51Z",
+          "language": "ko"
+        },
+        {
+          "name": "뉴스1（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZWFNZlIzZ3hqRHRmeFVHbTJRQ2twT09LQzBVNjRkUmwtejBBc19Kc2pWU0xBVFJRMlBMQ0h3WWs2Ym9Fc3gwS1NsM3RSVmJhNU1KYUZHMTBtTklxb19B?oc=5",
+          "published_at": "2026-12-11T02:10:33Z",
+          "language": "ko"
+        },
+        {
+          "name": "인더뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NS1VJTDZ3VVpsRGlPX2VLZ3lxTjdUSTBuRE5fNmJUZFJ3UGVnMzMtQlRxOEZHMzBaNzd0eW9QQXRmbS12ZkRLS2p3ZWxoTjFwSGlGU0VETFVQSkdHckt1VlZyMk0?oc=5",
+          "published_at": "2026-12-11T02:18:42Z",
+          "language": "ko"
+        },
+        {
+          "name": "핀포인트뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fOWdabDNfZmVKMWZHb3ZXckkyR1FlSUlLSlVyb09wOHJkTDRlaFJNUnVQY1VCc3ZuQkU0RnlpUEpOdWUyZ25XVTNNMElYbWRCSFBSQ0NMVkRhdUFfYi1yb2IxdTZCZTUwZDRxQWthUTJTOE3SAXdBVV95cUxQQ2tyc0Y2b1h2RXBqaDlHR1pWOUd1UmltUHU0TVExVm9paGpOQXpmam9PSHZFRTBWV3FqOGNrX3hPdWFpZ2hPMFVabmZGS1dMRXFvMUE1Tm5MUG02Z2czVFptalJsZURpa3g2SVczWlFRNmJqWUxVMA?oc=5",
+          "published_at": "2026-12-11T02:30:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "센트럴경제（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5paDR0bmEwbXRIN1RVS3VWWG8wN1oxVm40R3NhV3c4WFNPN0x2Z2dJOVlfaXFKSGphTzBzSEVTM1BVODFrcWc4S3Z0T0szdnRDLUZPbmZzVlF5MXgwcWZiRVV3XzU4dU9VTlHSAWpBVV95cUxOaWg0dG5hMG10SDdUVUt1VlhvMDdaMVZuNEdzYVd3OFhTTzdMdmdnSTlZX2lxSkhqYU8wc0hFUzNQVTgxa3FnOEt2dE9LM3Z0Qy1GT25mc1ZReTF4MHFmYkVVd181OHVPVU5R?oc=5",
+          "published_at": "2026-12-11T02:49:52Z",
+          "language": "ko"
+        },
+        {
+          "name": "이코노미사이언스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dEJtNWVvRVJtOFB2MnhMbVFLdFNQOGFOR08xNW1tcFdEaTVvNUMtQ0NyTk5qZlhYUHNmemJieFhUV1BBSXlUV2VHVmg4dHBEVEV4QjJMWHBjMnZrQmx3SnNpaGRXX2xpa01KSjE1UQ?oc=5",
+          "published_at": "2026-12-11T03:16:41Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "SLL WINTER本月15日開賽，ShowMaker等選手將作為第六人出戰",
+      "summary_zh": "英雄聯盟賽事SLL WINTER將於本月15日開賽，共有8個隊伍進行듀얼 토너먼트（雙敗淘汰賽），並採用硬式無畏徵召（Hard Fearless Draft）禁選機制。包含ShowMaker等現役選手將作為第六人出戰，本屆賽事總獎金為2千萬韓元。",
+      "why_it_matters": null,
+      "original_title": "SOOP, SLL WINTER 15일 본선 개막",
+      "published_at": "2026-12-11T00:46:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324453",
+          "published_at": "2026-12-11T00:46:45Z",
+          "language": "ko"
+        },
+        {
+          "name": "www.xportsnews.com（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PUjNyMl9ETXZaR0RhaXRjZFFTSHlJSGNUaElvNUtwNU1zME85ZmJsaW5LdTIxNlktNUdJS2RwZXZtazlnVmR6aU5wa2x2Y0pBaTA1eg?oc=5",
+          "published_at": "2026-12-11T03:43:37Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "表態準備好投入台南立委補選 王義川：不分區終究要戰區域",
+      "summary_zh": "民進黨立委陳亭妃當選台南市長後，民進黨不分區立委王義川表示若黨認為他應該回台南，他已準備好投入立委補選，並指不分區立委終究要投入區域立委選舉。身兼立委補選徵召協調小組召集人的民進黨秘書長徐國勇則回應，黨內目前完全沒有進行討論與徵詢，相關說法皆為傳聞。",
+      "why_it_matters": null,
+      "original_title": "備戰台南立委補選？王義川：不分區立委終究要投入區域立委選舉",
+      "published_at": "2026-12-10T18:50:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BE%B5%E5%8F%AC%E7%8E%8B%E7%BE%A9%E5%B7%9D%E8%A3%9C%E9%81%B8%E5%8F%B0%E5%8D%97%E7%AB%8B%E5%A7%94-%E5%8D%A1%E5%A6%83-%E5%BE%90%E5%9C%8B%E5%8B%87-%E9%83%BD%E6%98%AF%E5%82%B3%E8%81%9E-%E6%9C%AA%E9%80%B2%E8%A1%8C%E4%BB%BB%E4%BD%95%E5%BE%B5%E8%A9%A2-025000836.html",
+          "published_at": "2026-12-10T18:50:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669736",
+          "published_at": "2026-12-11T02:36:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076485",
+          "published_at": "2026-12-11T02:55:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669767",
+          "published_at": "2026-12-11T03:07:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "最新政黨形象調查國民黨滿意度下降 黨內坦言深自檢討",
+      "summary_zh": "根據TVBS民調中心公布的最新政黨形象調查，民進黨整體滿意度上升至40％，民眾黨上升至31％，國民黨則下降至6％至29％並墊底。國民黨立委許宇甄對此坦言會深自檢討，民進黨團則批評其倒行逆施。",
+      "why_it_matters": null,
+      "original_title": "政黨滿意度墊底！許宇甄坦言一定深自檢討 喊話藍白合作管道依舊暢通",
+      "published_at": "2026-12-11T02:22:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669711",
+          "published_at": "2026-12-11T02:22:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669738",
+          "published_at": "2026-12-11T02:45:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669644",
+          "published_at": "2026-12-11T03:05:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "北市營養午餐驚見疑似鼠糞 議員批市府未完整說明",
+      "summary_zh": "台北市大附小的學生家長向議員陳情，指營養午餐中發現疑似鼠糞及遭到老鼠啃咬的異物。台北市教育局說明，11月18日獲報後曾至現場稽查確認無異常，後續已通知新北市強化追蹤，新北市也已進行多次稽查。",
+      "why_it_matters": null,
+      "original_title": "營養午餐廠房驚見疑似鼠糞！許淑華揭北市府早知情22天未完整說明",
+      "published_at": "2026-12-10T16:30:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5669533",
+          "published_at": "2026-12-10T16:30:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669654",
+          "published_at": "2026-12-11T01:55:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076488",
+          "published_at": "2026-12-11T03:00:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "吳克群稱赴中是為看見善意 學者質疑其說法與兩岸現實",
+      "summary_zh": "台灣藝人吳克群與明道以正式代表身分出席中國文聯全國代表大會，陸委會表示若違反兩岸條例最高可罰新台幣50萬元。吳克群對此稱若能看見彼此善意與愛「罰再多我都願意」，行政院長卓榮泰則表示不樂見並強調應有以台灣為主體的愛國精神。",
+      "why_it_matters": null,
+      "original_title": "吳克群喊兩岸善意、罰再多都願意 學者轟：中國打壓叫「善意與愛」？",
+      "published_at": "2026-12-10T19:04:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%97%9D%E4%BA%BA%E6%93%94%E4%BB%BB%E4%B8%AD%E5%9C%8B%E6%96%87%E8%81%AF-%E6%AD%A3%E5%BC%8F%E4%BB%A3%E8%A1%A8-%E9%82%84%E7%A8%B1-%E7%BD%B0%E5%86%8D%E5%A4%9A%E9%83%BD%E9%A1%98%E6%84%8F-%E5%8D%93%E6%A6%AE%E6%B3%B0%E7%A8%B1%E4%B8%8D%E6%A8%82%E8%A6%8B-030420561.html",
+          "published_at": "2026-12-10T19:04:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669568",
+          "published_at": "2026-12-11T00:02:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669465",
+          "published_at": "2026-12-11T02:00:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669756",
+          "published_at": "2026-12-11T03:04:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker六冠王白金滑鼠登場！Razer推聯名款附親筆簽名",
+      "summary_zh": "Razer推出與英雄聯盟選手Faker合作的六冠王白金聯名電競滑鼠與鼠墊，滑鼠印有其親筆簽名，並具備最高180小時的續航力。",
+      "why_it_matters": null,
+      "original_title": "Faker六冠王白金滑鼠登場！Razer推聯名款印親筆簽名、續航180小時",
+      "published_at": "2026-12-10T20:38:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "蕃新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83YWN1ZkRqRzZVYTMtRUxvYk1vMkJVaUN0ei00Qk12djNYRGZqa1Z6b0NoNl9QS0IteU1RQ1NWQU5nSXlmTm8xRjNwaDM4YmNxZVE?oc=5",
+          "published_at": "2026-12-10T20:38:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "商傳媒（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPak5TLTJ4YThkMEtRUjZSci1PTHN6d01NSUJZTWJVVDI2RzN1NG5hbWRQcEJHazFfcmpjaVJMTFBJRE0yd1YwYzRrTzVLMVhja203VGp3NUZLbDFXMkE0NlUxVk5SeTRTeGtyT2c5ak1KeTNDMER0eTJ6c0NRUnhsYnoxMWZNSUxJLUFpMDc5b3VBY1hwYm5aLXVLbkFrVlFyTUd3SGlHLXdBT3hNc1hHMk0yRVpnc3Joc3VHYjk3V0d2VV9fR0k1RVhJS2wtdXdjMm1LLXRjdmVZaXI0SEcyZm5MYWRoOXFVcUxOS0EwazVPRWVDTzNVRkY2M2Exd3NRSC01a2tQY3JpS2RLX3RvcEN4MWpmQWlxbnZJVExuV3hGYko2X0VhNE1IRDhVU2dRYm14M3o3RDVwbkRUNi11X2NaSmNBcXhQNTF3TzZRQkVMeWkxNmVwU3JxZjdrRjgtS0I0R0RKUXpQS3Nqa1ZsNEt0LWtGSDFEMkxfMEFjci1mYVdac0Y0cV94NklSODNMejNj?oc=5",
+          "published_at": "2026-12-11T01:22:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027年VCT北美公開資格賽與美洲盃晉級之路指南",
+      "summary_zh": "媒體報導了2027年VCT北美公開資格賽的相關資訊，以及隊伍通往美洲盃的晉級之路指南。",
+      "why_it_matters": null,
+      "original_title": "Everything you need to know about the 2027 VCT NA Open Qualifiers and the road to the Americas Cups",
+      "published_at": "2026-12-11T00:13:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWxXSUZEQkkxbFE4WlhhNWczR05HMjRPY3Ywa2VlUmlVSzhSWHRRRk11a1F1UnM2ZGxaNTNsUHRqUDdRMHNvaVlJRXZwUWlxdUk5OWFEMkk1cGU1b0hENVRJTVpFeEUwZ1BkRmZzTXQxVV9KdzFVSjRkYzB4THp6TVB5RE1EU0RoLXdOWU1tYUdCTGpVNUduWTVaY0ZjSjRacWhtZ0xvWVFzTHZUNFlmZlNKU204UzROaTRwQ2gwNHVuakN1ZEZwM3k5Q1pqQ291Rjgzbg?oc=5",
+          "published_at": "2026-12-11T00:13:18Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "絕對武力2地圖Cache攻略：點位說明與改動解析",
+      "summary_zh": "遊戲指南網站針對絕對武力2的地圖Cache發布攻略，說明各點位與地圖改動解析。",
+      "why_it_matters": null,
+      "original_title": "Cache Counter-Strike 2 Map Guide: All Callouts and What Changed",
+      "published_at": "2026-12-10T22:59:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "games.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmNzNGg1UHVCZVlLUlI5S2pUdmFPTWRJRjNnU21vS2hlR3hIamVPLUQwUFlMOVdCQ2tKeUpPMHFoemNYLUt1Q1g2alpHZDhzVE0yQjFqdmd1Y25mLTdZRnRZd0U0WkRxV0E0Rnp3T042MmhFbnJZZEpXdzVEZk5fMnJBcnM0QlRzejFxbHRhTTJKYU5TYmc?oc=5",
+          "published_at": "2026-12-10T22:59:17Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 55730,
+    "output_tokens": 23481,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 55730,
+        "output_tokens": 23481
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
