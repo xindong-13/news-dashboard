@@ -1,0 +1,914 @@
+{
+  "edition_id": "2026-12-11-night",
+  "edition_type": "night",
+  "published_at": "2026-12-11T20:50:33.061603+08:00",
+  "window": {
+    "from": "2026-12-11T11:50:28.354338+08:00",
+    "to": "2026-12-11T20:50:33.061603+08:00"
+  },
+  "briefing": [
+    "台股今日重摔2065.73點寫下史上第6大跌點，台積電下跌100元，三大法人合計賣超707.89億元。",
+    "加迪·艾森科特通過議會信任投票接任以色列總理，少數派聯合政府隨後成立。",
+    "台灣藝人明道與吳克群以正式代表身分出席中國文聯及作協代表大會，引發政府與立委關注。",
+    "總統賴清德出席台南智慧創新算力中心動土典禮，宣布推動台灣智慧國家行動方案。",
+    "知名選手Faker與雷蛇合作推出個人聯名系列產品，慶祝其職業生涯獲得六冠榮譽。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_014",
+    "evt_006",
+    "evt_008"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36814.39,
+      "change": -2065.73,
+      "change_pct": -5.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2010.0,
+      "change": -100.0,
+      "change_pct": -4.74,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49148.59,
+      "change": -1586.58,
+      "change_pct": -3.13,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7046.57,
+      "change": -211.5,
+      "change_pct": -2.91,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:04:20Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23334.339,
+      "change": -729.04,
+      "change_pct": -3.03,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8794.945,
+      "change": -433.2,
+      "change_pct": -4.69,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-10T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.096,
+      "change": 0.088,
+      "change_pct": 0.267,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-11T08:00:54Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.903,
+      "change": -0.016194,
+      "change_pct": -0.3292,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-11T12:55:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3718.19,
+      "change": 36.8,
+      "change_pct": 1.0,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T12:56:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46730.32,
+      "change": -1511.0,
+      "change_pct": -3.132,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-11T12:56:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "TGA 2026 得獎名單揭曉，GTA 6 奪年度遊戲等 7 項大獎",
+      "summary_zh": "在 2026 年遊戲大獎（TGA）中，GTA 6 奪下年度最佳遊戲等多個獎項。不同媒體對於其獲獎總數的報導略有出入，介於 7 到 8 項之間。",
+      "why_it_matters": "GTA 6 在 TGA 2026 橫掃多項大獎，確立了其在當年度遊戲市場的霸主地位與極高的產業影響力。",
+      "original_title": "TGA 26完整獲獎名單！GTA6奪年度遊戲狂拿7項",
+      "published_at": "2026-12-11T05:30:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQV0MxREdHMU9ZV3htRHp3V3JzZ2dOZnJvYjYxdlRwc0l5ajBwQWYtSmRKQTNqT2ljSEZjZlcwd3RXM1pIdWVlVDZRUkJGd3VvNzNqOWF2eXA0ZXBNXzNITWd2VXBSS21tdHZaVVlXVEp3WTcxWktGU081SzlFOEFCSm5DWERnQnJWaXlnT3hkRURZbUtXYkk3Y1pKVm5KWDNDS3k4RjJveHlGYnpJcHRuM1FJR0FBNzVqVGNNSWN2dS13eVJaTjJyX2lYVDRSTWJnNnl5cjBlZ3oxTmJBTUlXMVZacjJiNTNuT0djVlBZSEN0Q2JxN3BWclowLTRvc29oWHY0ZjJzbHdLdVAybFZ6WUZQd2xfRzk3a3RkYkFDcEdoczZOZDd2WUJGMXlSazVJS29CN1BVS2k0cDhFWEVrT2xoUDlrWml5WHhFM1ZoSkhqd3pFTEtFWFluczRVQktJS3RJOUFlRFQ5NzZJNGJKMVpHQVE2dGRSOW5wQk5mT0x0ekdTaWQ4Qy1Ya2g1ck9kUjFrZzNpaw?oc=5",
+          "published_at": "2026-12-11T05:30:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday遊戲雲（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DSzJ1Vkp2ZDFPTmJJY0pqUEY3VHB6ZHhiRmhDWmM4N3lnZzdHTDNkb1BZRTVNdTd3NUlhdFE0Z1M5bHBXajgycUxVbm5lOXFtY1NTZG9HONIBTEFVX3lxTE9qNk03Q3poUzE2bzk1N09pYTB2azZvWGdHNmR1RmljZVMzWG9PSGd4R1dFTWNZcl80M1Vzb3NWWlhmXzVJel9MY1hiMmo?oc=5",
+          "published_at": "2026-12-11T06:58:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+          "published_at": "2026-12-11T11:14:40Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股重摔2065.73點寫史上第6大跌點 台積電跌100元",
+      "summary_zh": "台股今（11）日開低走低，終場下跌 2065.73點，收在 36814.39點，跌幅 5.31%，創下史上第 6 大跌點。其中台積電下跌 100元，台達電與聯發科挫幅超過 8%。",
+      "why_it_matters": "台股創下史上第 6 大跌點並失守 37000點大關，權值股全面重挫，對國內資本市場與投資人信心造成強烈衝擊。",
+      "original_title": "台股重摔2065.73點寫史上第6大跌點 台積電跌100元",
+      "published_at": "2026-12-11T05:58:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSmlJN012QXBLSS1Za1k3WHhscUxfZjlvVGxRUVcxckJjTWh1Y1VFTnMzQWVFdzB3QjJiLWl5RTd5bGR6cjRiT0kxclpUZ1dxSlZQN1owS2hRSUs1dTFOd2JULWFwb3JjdFA4YnNrREtidWFjNTV2Rm8tTW1yUkdMc2JVSGN5QXlWQTZJMzBtZWV1Q1E0NHJhdkJRM3U2SGZ0ZGdydG5ZTi1UNFp4d3A4LWhvaThfT1J2Y2xCN2pqUGlSMmZ1NzR5LW13V05WSnZGNWptMi1PaFZpS0N6eHEtMlBQVkJIbmtjVmdobVZuV092SzJOQ1JwU0dkNllxOE92LTFsREZxVHduMF9MNmQ1Z0Nod0NhdTdpN1FuYkdIN1l0YW5mWmZMOWVkU0xGaGItdFlmT3dma3hWM0kwam1rR2o5SW9hM3NMdzBFQm9ISFQtVnRCTFVsemdfVlg2WktrcmMzM1hsMURLRlk2cUFjUC1EdjVUWlZ0dnZOdlEzQUxYa2dybGpmVjQ4TVdXd0FMTHZfUnFJRGhIMHlrOUJWYWxwYlZvVmctXzRXdUlYd3BKQ3A1V0p1U09tem5IZkttaUVFb3p3Qnc3WUE3cHo1RngzZXdKWU95cXI4QWtZZnJIdktHRUw4bURjaHlNZHNPcGJ1NUZCcUdhS00?oc=5",
+          "published_at": "2026-12-11T05:58:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9934349",
+          "published_at": "2026-12-11T06:00:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9934441",
+          "published_at": "2026-12-11T06:30:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+          "published_at": "2026-12-11T09:48:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "工商時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Sd0pZbTBmSzFlaWdsWmYxZnc3OFJWZFZCRzQ2TWUxa09TNUdsNFViam95V1NqeEM0Uzg3SDEwVGhvRmhrYVFybVhRQnZtSkJHSG1FdGFIamowb1FLd3hJ?oc=5",
+          "published_at": "2026-12-11T10:12:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6691013",
+          "published_at": "2026-12-11T10:53:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "金管會：台股跌5.31%居亞洲主要股市之間 續關心國際情勢",
+      "summary_zh": "台股今日終場下跌 5.31%，金管會指出此跌幅介於亞洲主要股市之間。金管會並表示，將持續關心市場環境及國際情勢。",
+      "why_it_matters": "在台股大跌之際，金管會公布的數據與市場關注動向，有助於穩定投資人對國內金融市場穩定性的信心。",
+      "original_title": "金管會：台股跌5.31%居亞洲主要股市之間 續關心國際情勢",
+      "published_at": "2026-12-11T10:43:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612110237.aspx",
+          "published_at": "2026-12-11T10:43:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9935019",
+          "published_at": "2026-12-11T10:54:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美伊衝突加劇燃料短缺 伊朗宣布全國放假節能",
+      "summary_zh": "受美伊戰爭加劇燃料短缺影響，伊朗宣布將本週六（12日）訂為國定假日。此舉旨在遏止流感疫情並節省燃料。",
+      "why_it_matters": "美伊衝突引發的燃料短缺已實質影響伊朗的正常經濟運作與國家行政安排。",
+      "original_title": "美伊戰爭加劇燃料短缺 伊朗再放國定假日節能",
+      "published_at": "2026-12-11T11:45:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110252.aspx",
+          "published_at": "2026-12-11T11:45:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9935068",
+          "published_at": "2026-12-11T11:55:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "世界氣象組織：創紀錄聖嬰現象將延續至2027年",
+      "summary_zh": "聯合國世界氣象組織（WMO）表示，當前聖嬰現象是有紀錄以來最強的一次，預料將持續至 2027年。這項氣候現象將延續相當長的一段時間。",
+      "why_it_matters": "史上最強聖嬰現象延長至 2027年，可能對全球氣候異常、農業生產與極端天氣事件帶來長期且廣泛的衝擊。",
+      "original_title": "世界氣象組織：當前聖嬰現象創紀錄 將延續至2027年",
+      "published_at": "2026-12-11T11:01:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110241.aspx",
+          "published_at": "2026-12-11T11:01:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9935037",
+          "published_at": "2026-12-11T11:12:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "明道與吳克群出席中國文聯活動 陸委會與海基會回應",
+      "summary_zh": "台灣藝人明道與吳克群以正式代表身分出席中國文聯及作協代表大會，引發政壇議論。海基會秘書長羅文嘉表示不應去聽訓鼓掌，行政院長卓榮泰呼籲兩岸交流應秉持對等原則；民進黨立委則計畫提案修法討論撤銷國籍。",
+      "why_it_matters": "台灣公眾人物赴中國參加官方組織活動再度觸動兩岸敏感神經，並促使朝野立委檢視相關國家安全與兩岸交流法規。",
+      "original_title": "明道、吳克群擔任中國文聯「正式代表」 羅文嘉：不應聽訓鼓掌叫好",
+      "published_at": "2026-12-11T06:13:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612110127.aspx",
+          "published_at": "2026-12-11T06:13:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670334",
+          "published_at": "2026-12-11T11:05:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076607",
+          "published_at": "2026-12-11T11:06:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "戴錫欽請辭北市黨部主委 並宣布不爭取議長連任",
+      "summary_zh": "台北市議會議長戴錫欽日前請辭國民黨台北市黨部主委後，今日進一步宣布不爭取議長連任。他表示在徵詢市議員當選人意見後決定交棒，為黨內正副議長初選投下震撼彈。",
+      "why_it_matters": "台北市議長放棄連任將牽動地方議會龍頭之爭與國民黨內權力佈局。",
+      "original_title": "政壇震撼彈！戴錫欽請辭北市黨部主委 不爭取議長連任",
+      "published_at": "2026-12-11T04:14:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%94%BF%E5%A3%87%E9%9C%87%E6%92%BC%E5%BD%88-%E6%88%B4%E9%8C%AB%E6%AC%BD%E8%AB%8B%E8%BE%AD%E5%8C%97%E5%B8%82%E9%BB%A8%E9%83%A8%E4%B8%BB%E5%A7%94-%E4%B8%8D%E7%88%AD%E5%8F%96%E8%AD%B0%E9%95%B7%E9%80%A3%E4%BB%BB-121400842.html",
+          "published_at": "2026-12-11T04:14:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076606",
+          "published_at": "2026-12-11T11:04:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "智慧算力中心動土 賴清德：10年內帶動千億美元投資、建置2GW算力設備",
+      "summary_zh": "總統賴清德今（11）日出席台南沙崙智慧創新算力中心動土典禮，宣布推出「台灣智慧國家行動方案」。規劃在未來 10 年內公私協力帶動 1000 億美元投資，建置至少 2GW 先進算力設備。",
+      "why_it_matters": "政府推動的大規模算力投資與主權 AI 基礎建設，將直接影響台灣未來十年的科技製造優勢、產業轉型及相關供應鏈發展。",
+      "original_title": "智慧算力中心動土 賴清德：10年內帶動千億美元公司投資、建置2GW算力設備",
+      "published_at": "2026-12-11T05:13:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612110107.aspx",
+          "published_at": "2026-12-11T05:13:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076537",
+          "published_at": "2026-12-11T05:51:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690995",
+          "published_at": "2026-12-11T10:59:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "三大法人賣超台股707.89億元",
+      "summary_zh": "台股今（11）日收在 36814.39點，三大法人合計賣超 707.9億元，外資現貨賣超 501.88億元，其中台積電遭賣超 7111張、收 2010元。不過外資在期指方面回補期貨空單 3386口，但未平倉仍有空單 96653口。",
+      "why_it_matters": "三大法人同步大幅賣超反映法人對台股後市轉趨保守，權值股遭遇沈重賣壓。",
+      "original_title": "三大法人賣超台股707.89億元",
+      "published_at": "2026-12-11T07:30:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9934576",
+          "published_at": "2026-12-11T07:30:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690841",
+          "published_at": "2026-12-11T09:12:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker 推出個人聯名系列，參與雷蛇設計慶祝六冠榮譽",
+      "summary_zh": "知名選手 Faker 與雷蛇合作推出個人聯名系列產品，慶祝其職業生涯獲得六冠榮譽。該系列由 Faker 親自參與設計，並於 9 日在新加坡雷蛇總部正式公開。",
+      "why_it_matters": "電競傳奇選手 Faker 的個人聯名產品發表，結合了其六冠榮譽與周邊硬體市場，備受全球電競粉絲關注。",
+      "original_title": "[인터뷰] ‘페이커’ 이상혁, “팬들이 만족할 레이저 제품 만들고 싶다”",
+      "published_at": "2026-12-11T04:31:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324446",
+          "published_at": "2026-12-11T04:31:27Z",
+          "language": "ko"
+        },
+        {
+          "name": "T客邦（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWZLWmlrWU1Ia3g0QmlQdlVLejUtOXBLNmcyUWR1QzZIa2ZNYmI4ZG5VY05QQ1ZOLTZJTlZlcXNRVFY2azZTNTNHcm45ZXlfdlpyd0EzSnc4ZWxZekxnQlJkQmctN3RMN2JYMkdfLXl2a0wtWi1rdy14MlFZeHZhOHVXQU9vaVV3UWxXQTdETQ?oc=5",
+          "published_at": "2026-12-11T06:45:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "烏克蘭將領基輔遇襲身亡 汽車炸彈案被定調為恐怖攻擊",
+      "summary_zh": "烏克蘭基輔市中心發生汽車炸彈爆炸案，造成至少 4 人死亡、1 人受傷，死者包含烏克蘭準將謝爾希・西爾琴科。烏克蘭檢察總長辦公室已將此起爆炸案暫時定調為恐怖攻擊。",
+      "why_it_matters": "烏克蘭高階將領在首都遇襲身亡，顯示戰時國內核心地區的安全防線面臨嚴重威脅。",
+      "original_title": "Car bomb kills Ukrainian general in centre of Kyiv",
+      "published_at": "2026-12-11T12:32:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "published_at": "2026-12-11T12:32:14Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T12:37:28Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+          "published_at": "2026-12-11T12:40:48Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "兒少法強制收養媒合規定不符最佳利益 憲法法庭判決違憲",
+      "summary_zh": "憲法法庭做出 115 年憲判字第 8 號判決，認定兒少法第 16 條第 1 項規定，在父母或監護人已覓得適當收養人時，仍一概強制交由媒合服務者代覓收養人的規定不符兒少最佳利益，宣告違憲並自即日起失效。",
+      "why_it_matters": "此一憲法判決推翻了現行收養強制媒合機制，將直接影響未來國內收養程序的法律規範與兒少權益保障。",
+      "original_title": "兒少法收養強制媒合服務機制 憲法法庭判部分違憲",
+      "published_at": "2026-12-11T04:31:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612110096.aspx",
+          "published_at": "2026-12-11T04:31:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612110181.aspx",
+          "published_at": "2026-12-11T08:59:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "summary_zh": "亞洲協會預計2027年中國增長目標將定在4.5%左右，北京將維持支持性的財政和貨幣立場，且財政赤字不會大幅擴張。",
+      "why_it_matters": "反映中國對2027年經濟成長的預期與財政政策走向，對評估整體區域經濟與市場情勢具參考價值。",
+      "original_title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "published_at": "2026-12-11T11:19:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T11:19:33Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "加迪·艾森科特通過議會信任投票 接任以色列總理",
+      "summary_zh": "加迪·艾森科特領導的少數派聯合政府通過議會信任投票，接替尼坦雅胡成為以色列新任總理。受以色列換總理與AI股票修正等因素影響，國際油價大幅下跌近5%。",
+      "why_it_matters": "以色列政權更替牽動中東局勢與伊朗戰爭風險，並直接引動國際油價顯著重挫。",
+      "original_title": "加迪·艾森科特：從將軍到以色列總理",
+      "published_at": "2026-12-11T06:50:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T06:50:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/加迪·艾森科特：从将军到以色列总理/a-80162033?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-11T09:00:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612110216.aspx",
+          "published_at": "2026-12-11T09:52:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9934943",
+          "published_at": "2026-12-11T10:01:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "published_at": "2026-12-11T12:14:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "英雄聯盟榮獲 TGA 2026 年度最佳電競遊戲",
+      "summary_zh": "英雄聯盟在 The Game Awards 2026 中榮獲年度最佳電競遊戲。",
+      "why_it_matters": "確認了英雄聯盟在年度電競領域的指標性地位與持續影響力。",
+      "original_title": "Game Awards 2026: Best Esports Game Of The Year Goes To League Of Legends",
+      "published_at": "2026-12-11T11:37:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMVNrRFdnXzJ5QXBVQW42TTNEQm02bWJoamhudFV2YndGWlQyWTdlUU9WV0tjUnkwLVgyVzdXV19wMUJZdVNLRUFRa0hTWnF0X2FuNmtXbWJhcl9DakJCUmR4N3ZiT01FTFdYRlhVaVNJc0FoYjRoUk5hVzhhelVrU3dIVHF3c0NIaEE?oc=5",
+          "published_at": "2026-12-11T11:37:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "花蓮縣長選舉完成重新計票 張峻陣營將提選舉無效之訴",
+      "summary_zh": "花蓮縣長選舉完成重新計票作業，張峻陣營表示票數雖追近百票但未翻轉結果，並指出選務缺失多，將在法定期間內提起選舉無效之訴。",
+      "why_it_matters": null,
+      "original_title": "花蓮縣長選舉重新計票作業完成 張峻陣營將提選舉無效訴訟",
+      "published_at": "2026-12-11T03:51:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%8A%B1%E8%93%AE%E9%A9%97%E7%A5%A8%E7%B5%90%E6%9D%9F-%E5%BC%B5%E5%B3%BB%E5%B0%87%E6%8F%90%E9%81%B8%E8%88%89%E7%84%A1%E6%95%88-%E6%B8%B8%E6%B7%91%E8%B2%9E-%E5%B0%8A%E9%87%8D%E4%BA%BA%E6%B0%91%E9%81%B8%E6%93%87-115100828.html",
+          "published_at": "2026-12-11T03:51:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%8A%B1%E8%93%AE%E7%B8%A3%E9%95%B7%E9%A9%97%E7%A5%A8%E4%BD%9C%E6%A5%AD%E7%B5%90%E6%9D%9F-%E5%BC%B5%E5%B3%BB%E5%BE%8B%E5%B8%AB%E5%9C%98%E6%93%AC%E6%8F%90%E9%81%B8%E8%88%89%E7%84%A1%E6%95%88-%E5%9C%96-122046829.html",
+          "published_at": "2026-12-11T04:20:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hWHRuWURLMlhpNGt0eWVqX1NYWmRBUmtnRGYzeHBvbWUwcU1JWmszeDNROFkxcG9rc2VqT3c1NlR4VURRYjU0NE9IcWF2dF9HU0ln0gFYQVVfeXFMUGoxVTdlU19uRHJSRk01NVotbFdFVGF5U2Z1eUxIRVZVYWhYTDNkZzFIYlM4Y28xM19SSkJkSUd4VFFDOXlBX0swZ1NGTUZvam9kWnpvNVNRMw?oc=5",
+          "published_at": "2026-12-11T09:43:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076602",
+          "published_at": "2026-12-11T10:17:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZXZHV015WHNNNFN1TFlhZU94WnhuX1loY0hZWHRBM0xQcjRXcjRRbWJLcDc1YTlkOXZjeDFsQjBhWEFjQVpJclJvWERqOEJ5aWhZQmNlVTR6QUdBb2FB?oc=5",
+          "published_at": "2026-12-11T10:32:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612110234.aspx",
+          "published_at": "2026-12-11T10:32:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670306",
+          "published_at": "2026-12-11T10:40:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670266",
+          "published_at": "2026-12-11T11:26:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "周軒：藍色天空事件是境外勢力登峰造極的攻擊",
+      "summary_zh": "沈伯洋競選辦公室媒宣中心召集人周軒表示，「藍色天空1010」事件是境外勢力最登峰造極的攻擊，並認為這次選舉是測試新型態介選是否成功的試金石。",
+      "why_it_matters": null,
+      "original_title": "周軒：「藍色天空」事件是境外勢力最登峰造極的攻擊",
+      "published_at": "2026-12-11T03:52:46Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-11/1076516",
+          "published_at": "2026-12-11T03:52:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612110113.aspx",
+          "published_at": "2026-12-11T05:35:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "T1 教練回顧世界賽，稱 LPL 戰隊最難打且 AL 訓練賽恐怖",
+      "summary_zh": "T1教練回顧世界賽歷程，指出LPL三大戰隊最難打，並提到AL在訓練賽的戰績相當恐怖。",
+      "why_it_matters": null,
+      "original_title": "T1教練回憶世界賽歷程，LPL三大戰隊最難打，AL訓練賽戰績相當恐怖",
+      "published_at": "2026-12-11T08:30:40Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sohu（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOcmF5REhzSEdYbENrOUlSaVl5Sm42TTR0Yk5pZFQ0N1hyZ096RXo2dFRVRFpxYWhSenczbkxVN2w0S1V2cVZGWUhraktSejRRQXNnU1I5RDJTN3E0enVxcHhpMG5MSmlxVTNKZ0xxaDR3alhjcTlZRHFUeGRqMW10dzZMTlJRVHF4WjZTUlh3ODcyS0Y4Y0hoMG51OEU3c0diRzdaR1JOOEFFR0E0NnU5R3FqRGZWQTFRWDF4Z2FkdFM4UllCNzVaMHd1SVgwcmZkaWFZOTItWTBGd1Q0am1RNXVHNmZKcUt3eXhzZGNnY2pOTVRmd0MteFNrcmRrUmVOaDVHQkQ0bHBEVlVLYUZXT0ZLVllBYWVHY1pIY1lwbzM5QQ?oc=5",
+          "published_at": "2026-12-11T08:30:40Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "nafany拆包立功助THE ONE擊敗Vitality晉級Major四強",
+      "summary_zh": "nafany在比賽中成功拆包立功，助THE ONE擊敗Vitality並晉級Major四強。",
+      "why_it_matters": null,
+      "original_title": "nafany’s ninja defuse sends THE ONE past Vitality and into the Major semi-finals",
+      "published_at": "2026-12-11T11:25:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LV2tBOXdfdkdkLWQzM08wdngyX0xiSi1rclNDWTk0Vm5YQVNvbTg4NGNoTHc5Q1RnR094eVRtTDNSY3NXampaR3RJb3Z5ZEptUkJUem1VVXpCTVdKUnN0NDlrVDcyQlc1M2dGdVgzdFdueVRmUjU0aU45bk5iQlU?oc=5",
+          "published_at": "2026-12-11T11:25:21Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪短篇動畫電影OPERATION NIGHTFALL正式發表",
+      "summary_zh": "官方正式發表特戰英豪短篇動畫電影《OPERATION NIGHTFALL》，這是一部與動畫工作室「Fortiche」共同製作的24分鐘故事。",
+      "why_it_matters": null,
+      "original_title": "「VALORANT」短篇動畫電影「OPERATION NIGHTFALL」正式發表！與動畫工作室「Fortiche」共同製作的24分鐘故事",
+      "published_at": "2026-12-11T06:21:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Saiga NAK（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ckdncFR6cE4wWGREQWtEUTBxWWtZd1d6b1g2a1JrTlgxR1daaUYwWHBWeVA1U1VXMVpTVEUydm9wbU85NTE3R1o2dXlBUk0yc24tYUlRS1VOQzFzZUg0U0FuU0lVVDlLQzVUSTROT1hPbkVIMmFKTXU1SdIBgAFBVV95cUxPcVJLaWJjeWU0UDNMa2tYYkNkLU9feVcxMEFBT3hfbHpFV2lkZ2dSSmRoY1IxeTRZLVd1VEN3VFRqV1l2TGFQU1FzVFRER05nTmh2S1IzREtYX19YTWZIeUZqNmpKMG53MTJ0dENINEJzMHVRdnpRcUhjLWFiOHVYcw?oc=5",
+          "published_at": "2026-12-11T06:21:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Chase Your Sport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1FYMnZjMjdxUURsY2VPdkxwWTcycVZnbXZTVlp0QVBvblYxb3VIakRlLTNvVXppb1hPTUYtcGNXZTdRclJHaVlMamZ4VE1xb2x6Z1o3ZGNwcEpGRnYxRkR2STdVMzdyZTA4SGVNOVpRVG5ydVplVk5hS3RjWVkzMVZzdmlCYXkzQjRJOQ?oc=5",
+          "published_at": "2026-12-11T07:01:48Z",
+          "language": "en"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/valorant/fade-leads-operation-nightfall/",
+          "published_at": "2026-12-11T08:48:15Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54320,
+    "output_tokens": 23061,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 54320,
+        "output_tokens": 23061
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "跨批去重 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
