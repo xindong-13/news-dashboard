@@ -1,0 +1,870 @@
+{
+  "edition_id": "2026-12-13-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-13T11:50:25.838569+08:00",
+  "window": {
+    "from": "2026-12-12T20:50:25.656928+08:00",
+    "to": "2026-12-13T11:50:25.838569+08:00"
+  },
+  "briefing": [
+    "塞爾維亞首都貝爾格萊德巴里奇鎮一家炸藥廠發生連環爆炸，造成11死逾1600傷，當局已宣布緊急狀態。",
+    "美國眾議院通過法案計畫禁止中國汽車在美國銷售至2042年，中國商務部已約談通用汽車等美車商。",
+    "空軍鳳翔專案籌獲的66架全新F-16V戰機中，第3批6架預計年底飛返台灣，首度包含雙座機。",
+    "中央銀行將於17日舉行理監事會議，學者預期升息半碼機率高且房市將維持審慎基調。",
+    "FURIA在PGL新加坡Major準決賽直落二擊敗1win，將與NAVI爭奪冠軍。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_016",
+    "evt_001",
+    "evt_003",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36814.39,
+      "change": -2065.73,
+      "change_pct": -5.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2010.0,
+      "change": -100.0,
+      "change_pct": -4.74,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:04:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23587.962,
+      "change": 253.62,
+      "change_pct": 1.09,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change": 372.89,
+      "change_pct": 4.24,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.096,
+      "change": 0.088,
+      "change_pct": 0.267,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-11T08:00:54Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.897,
+      "change": -0.022194,
+      "change_pct": -0.4512,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-11T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3720.1,
+      "change": 38.71,
+      "change_pct": 1.05,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 48031.7,
+      "change": 590.03,
+      "change_pct": 1.244,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-13T03:52:21Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普傳施壓澤倫斯基 要求赴莫斯科談判",
+      "summary_zh": "美國總統川普與烏克蘭總統澤倫斯基通電話時氣氛緊繃，川普數度提高音量指控澤倫斯基阻撓結束戰爭，並要求他親赴莫斯科與俄羅斯總統普丁談判。川普同時質疑基輔當局是否真心想結束戰爭，並明確表示烏方不應期待美國提供更多愛國者防空攔截飛彈。",
+      "why_it_matters": "反映美國對烏克蘭政策與軍援立場可能出現重大轉變，牽動俄烏戰爭未來走向與美烏關係。",
+      "original_title": "金融時報：川普施壓澤倫斯基 要求赴莫斯科談判",
+      "published_at": "2026-12-12T19:55:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612130006.aspx",
+          "published_at": "2026-12-12T19:55:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lRWtiaDZad2dpUHBOWGNJQjE2RDhvNzczdzRHU1JuMTFpdHVLdmZ2RWFMRURuQkRXa3R5UXI1dzl1Z0xuYTBjVnlZcy15aTJieHVXUlhzcjFNYW9JVk1Qd285TkV0QdIBa0FVX3lxTE1ubmVsUjlUZGJVNEl4dDBrbTNaYTFRcDJSXzEwempLR2pTQ1ktQUFPTHlic1ZCUGZlNlpCZ04zU2FXeWlnTW9hUXlueGtvdVdBVUJ4cy1WaFhYdnhQaFAxcDVxQ0R6aEpEUkdJ?oc=5",
+          "published_at": "2026-12-12T20:00:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9936949",
+          "published_at": "2026-12-13T01:14:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "塞爾維亞炸藥廠發生連環爆炸 釀11死逾1600傷",
+      "summary_zh": "塞爾維亞首都貝爾格萊德西南約30公里的巴里奇鎮一家炸藥廠發生連環爆炸，造成至少11人死亡、超過1600人受傷，其中包括14名中國公民。當地當局已宣布緊急狀態並疏散全鎮居民，爆炸原因仍在調查中。",
+      "why_it_matters": "重大工安意外造成嚴重傷亡並迫使全鎮疏散，已驚動國際社會並促使歐盟與多國表達提供援助意願。",
+      "original_title": "塞爾維亞炸藥廠爆炸 至少11死 逾1600人傷",
+      "published_at": "2026-12-12T12:55:23Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261212-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%917%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C1300%E5%A4%9A%E4%BA%BA%E5%8F%97%E5%82%B7%EF%BC%8C14%E5%90%8D%E4%B8%AD%E5%9C%8B%E5%85%AC%E6%B0%91%E7%95%99%E9%99%A2%E6%B2%BB%E7%99%82",
+          "published_at": "2026-12-12T12:55:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612120183.aspx",
+          "published_at": "2026-12-12T14:20:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸-至少11死-逾1600人伤/a-80209004?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-12T15:21:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T17:59:21Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612130005.aspx",
+          "published_at": "2026-12-12T19:08:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T19:36:43Z",
+          "language": "en"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNUTV1czZuR0JLYk5fTjZOYjlwazhXa01lZnZfUnVqd2pBQTlLZzZmWkhILUEzd1hkYWtLNHQ2MWhRcngzejJfUzQ3ck0zallHN1N5ekVNNlFHcE5yWG5KZG9KQVROUy1KaFU2Mi1SVU1JejFKSGRaYVl2bFVDbkE2OGo5VWM4blF1VW9Rc01URHpha2VjRkRFaVJqdTdGZzJMbG9STGJlb1BVc1hrbUMwbWlJY3ZtLVlYMnpIWjZLZXE5WVdDRGtOTDhQVFp4UjlLYnJiemZxNFUwY0prSjBETmRWUmJWT1l1S0JDRFNBUVRMbDR2YUF4a3dlMFVyRldRYzZsTWdsUDJBSHNDaW54b1ZKalozUlZOb29XaGhmZ1FVWHdzX3BDR3pKZ2YwTl9xOGVfeG95MEN5Yk1xaHR4M3VHcEh5UmVwakM4Tm1XaGhBU3pka2tqX2JwT1FoZE8yd0RHTEtBVTUzeVJCWDVxa2NXVWRyQjY1VnRtOHViQm9JVUJwWUVBRVFHTQ?oc=5",
+          "published_at": "2026-12-12T23:14:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+          "published_at": "2026-12-12T23:15:10Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T02:09:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "學者預期央行17日升息半碼機率高，房市將維持審慎基調",
+      "summary_zh": "中央銀行將於17日舉行理監事會議決定是否升息，學者認為考量匯率穩定及抑制通膨預期心理，升息半碼的機率高。在房市方面，預期央行將維持審慎基調，大幅鬆綁信用管制的可能性不高。",
+      "why_it_matters": "若央行如預期升息，將影響貸款族的還款負擔，並牽動國內房市信用管制的走向。",
+      "original_title": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+      "published_at": "2026-12-13T02:12:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130032.aspx",
+          "published_at": "2026-12-13T02:12:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9937031",
+          "published_at": "2026-12-13T02:21:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股走揚助台股反彈，法人：前波低點不宜跌破、待量能迴流",
+      "summary_zh": "受美國聯準會升息、AI融資成本升高及美國加強出口管制影響，台股上週下跌10.13%。隨著美股走揚與台積電ADR上漲，法人認為台股短線有望跌深反彈，但仍需等待市場信心與量能迴流。",
+      "why_it_matters": "台股短線面臨回檔壓力，法人觀點與成交量能將是判斷大盤能否止跌回穩的重要指標。",
+      "original_title": "美股走揚助台股反彈 法人：前波低點不宜跌破待量能回流",
+      "published_at": "2026-12-13T01:54:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612130029.aspx",
+          "published_at": "2026-12-13T01:54:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9936995",
+          "published_at": "2026-12-13T02:00:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美擬禁中國汽車銷售至2042年 中國商務部約談通用等美車商",
+      "summary_zh": "美國眾議院通過「2026年聯網車安全法」，計畫禁止中國汽車在美國銷售至少至2042年。對此，中國商務部證實已約談通用汽車等美國汽車製造商，並揚言必要時將採取措施維護中國企業權益。",
+      "why_it_matters": "美中貿易與科技戰再擴大至汽車領域，美企在中國市場恐面臨反制風險。",
+      "original_title": "美擬禁中國汽車銷售至2042年 中國商務部約談通用等美車商",
+      "published_at": "2026-12-12T14:57:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612120190.aspx",
+          "published_at": "2026-12-12T14:57:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "三立新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wY3BRZkZqVmhaTnZPbnpybnVUM2JEdzhfSDAtbHB3TGRhQ05VWXpUUHNpRUdtUFRfVTFCMHBLZTRIZWRwX2tiaNIBTEFVX3lxTFBTc1UtcE13bDRoX2ZUTENhQ1JzY2dSV2xMb1g0WFBoczdMZkNqcktkOEE5c29xdENoM2Y0ejRVNkNPNmRrbmNMaWowOG4?oc=5",
+          "published_at": "2026-12-12T22:27:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普將於G20峰會與越南簽署貿易協議 美印談判有望推進",
+      "summary_zh": "美國官員表示，總統川普預計在G20峰會期間與越南簽署貿易協議，美印之間的類似協議也有望取得重大進展。不過，官員預料峰會期間不會就美中關係發布任何消息。",
+      "why_it_matters": "顯示美國正持續透過雙邊貿易協議深化與亞洲新興經濟體的經貿連結。",
+      "original_title": "川普將於G20峰會與越南簽署貿易協議 美印談判可望取得進展",
+      "published_at": "2026-12-13T01:39:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612130023.aspx",
+          "published_at": "2026-12-13T01:39:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9936979",
+          "published_at": "2026-12-13T01:45:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "第3批F-16V戰機年底前飛返台灣 首度包含雙座機",
+      "summary_zh": "空軍鳳翔專案籌獲的66架全新F-16V（Block 70）戰機中，第3批6架預計在今年底飛返台灣。立委王定宇與知情人士指出，這批戰機包含5架單座機與1期首度返台的1架雙座機。",
+      "why_it_matters": "有助於強化台灣空防戰力與飛行員訓練能量。",
+      "original_title": "第3批F-16V blk70年底前飛返台灣 首度包含雙座機",
+      "published_at": "2026-12-13T02:33:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612130037.aspx",
+          "published_at": "2026-12-13T02:33:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國移民紐約地鐵遇害 華府數千人集會要求正義",
+      "summary_zh": "中國移民廚師梁傑財在紐約地鐵遭暴力襲擊身亡，引發全美社會憤慨。全美超過100個城市串聯集會，其中在華府約有4000人到場，訴求伸張正義並確保每個人都能安全回家。",
+      "why_it_matters": "治安事件引發全美大規模亞裔社群與民眾串聯，凸顯美國公共安全與仇恨犯罪議題受到高度關注。",
+      "original_title": "中國移民梁傑財紐約遇害 華府數千人集會要求正義確保回家路安全",
+      "published_at": "2026-12-12T20:44:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261212-%E5%85%A8%E7%BE%8E%E7%88%86%E7%99%BC%E8%81%B2%E6%8F%B4%E7%B4%90%E7%B4%84%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%8A%E8%A1%8C",
+          "published_at": "2026-12-12T20:44:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612130009.aspx",
+          "published_at": "2026-12-12T23:38:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612130014.aspx",
+          "published_at": "2026-12-13T00:21:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 PGL新加坡Major總決賽NAVI對決FURIA觀賽資訊",
+      "summary_zh": "CS2 PGL新加坡Major賽事由NAVI與FURIA在準決賽勝出，晉級總決賽對決。相關賽事時間與觀賽資訊已由主辦方與各平台公布。",
+      "why_it_matters": null,
+      "original_title": "CS2 PGL Singapore Major Grand Final: NAVI vs FURIA Start Time, Prize Money and How to Watch",
+      "published_at": "2026-12-12T18:40:57Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDJoSFBHdnJJRnJmVVBGTmZxSUtDRGtBeXRJVlduZDBHbTJsWURadHNvZnFxM0hTZzhUY3YwY2FmOXRZaFN2QVFDWHZ4N3FDUDRqcUp3WVVwcUpmS09uU2xEVG5pZm4xYWoycFd6ZVZyWFRNS2xOZ2RTeVNObG5sVW5hS3gtS1Iwd1ZpWnVxdmw1Rkpmd0E?oc=5",
+          "published_at": "2026-12-12T18:40:57Z",
+          "language": "en"
+        },
+        {
+          "name": "stupidDOPE（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEpLVjhoUHdCdnFMdElmaXpSN0tTVGtPS180ZlNwdmF5YU9uOWpSTnp2NE1DNFF1bkU0b2JxendjZVhYWGU2VUd5VEdDaXBfUHppRzlReFpRYmc1c1lCSDExbXZPYXVHbmVoVFhJaktLUTdYLVJLbjJxN2ppT3NtNm9tLV9YbTNVUXZ1RENZLXdkeGRjcFpZMmFUWDU0ZkNJQXFYbjVmMlVfYURr?oc=5",
+          "published_at": "2026-12-13T00:33:46Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "AI股震盪台股承壓 分析師點名高息績優股與ETF迎戰",
+      "summary_zh": "輝達股價下跌、博通大漲帶動AI股大洗牌，導致台股震盪承壓。分析師點名高息績優股與相關ETF，作為投資人因應盤勢波動的選擇。",
+      "why_it_matters": null,
+      "original_title": "輝達落難、博通狂飆AI股大洗牌！台股跌不停分析師點名2檔高息績優股、3類ETF迎戰震盪行情- 證券",
+      "published_at": "2026-12-13T01:37:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "工商時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTFZHblQxX1o2anZBdnFFY2FJWlhJaGpQVm5ZYlQyd01kOEFQZnZFZHBNaVRUVlhWMEZxMlRrdVprY09NS1pqM3RsSGNrQUZBQm5oN0RFS1RncmkyQXN3?oc=5",
+          "published_at": "2026-12-13T01:37:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股上週急跌 國家隊進場護盤大舉買超",
+      "summary_zh": "台股上週大幅下跌，市場傳出國家隊進場護盤，大舉買超並敲進特定ETF與權值股。相關資金動向引發市場關注。",
+      "why_it_matters": null,
+      "original_title": "台股上週崩殺4149點！國家隊趁機補血00406A逾21.7萬張 再砸44.5億元狂掃0050",
+      "published_at": "2026-12-12T23:30:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPQTR3THNHX0lzUE1Gck90NkJGQ0tfVm9KMVJEYkljNE16ZHlYZUVPYjloWjFuNHRDY01GNjI0SzBQT0tpb1JFM0xMR2VPQkpOejFTZWVudHQtQXUxLTNFby1xNWFNc3JDSEZxb05oVDAxQm5CdXJPczlreFhJa3V6V0Z0SjJORjFxVjdWZi16VHE4WlJmQWRQSFc4eVc5ZWNId0tOWWt5YTdrbElnamtCb2hlejJIS2tkRHkyTGdqbFNOUnBTWGZwWFA5ekhlZHpvQ3FLb0htUHdfUUozQTExYUNMOFl2amZobHRUTUJibDRYMjFWdVRRaVJFZlVhdml5eVBDWVFCeTNUUlhGWENiVzQzTWdUWXhDUUtTaGZfZ0MwN09jOTdUcWZSLXhDUm8wN0QwSEZ3U0lDZEw0TTB6aTh1cmZGNjhOUXcxd0dCX1R3cFgxN0xEV19DMmFQNDFSU21fenRQVllOdzEwWmNDamlOOFg5Vld0dUVHS2xGQUpVdllVMWN4YnVpazd3a2c?oc=5",
+          "published_at": "2026-12-12T23:30:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "WTT年終賽林昀儒與鄭怡靜奪下銀牌，創下台灣歷史最佳紀錄",
+      "summary_zh": "台灣桌球選手林昀儒與鄭怡靜在WTT年終賽中闖入決賽，雖然首局獲勝但最終不敵中國組合，拿下銀牌。此成績創下台灣在該賽事歷史的最佳紀錄。",
+      "why_it_matters": "創下台灣在WTT年終賽混雙項目的歷史最佳成績，證明我國桌球雙打在國際頂級賽事具備競爭力。",
+      "original_title": "​WTT年終賽》林昀儒／鄭怡靜拿首局仍難敵「莎頭組合」 收台灣史上最佳銀牌",
+      "published_at": "2026-12-13T01:01:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo運動（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPSHpFUkFsSGpkRU5kSDR6azktVjg2OWNwMGVmLXAyRUVMcmdtTlFLTmo5N1g2ZV9XUTZ4OG8zYm01UUlBYnVZOFhUNlNIUGRMTHFnSFAyZHgyQjVxa2ZuMEZhRUdCVFZhZ0Nwd01jeWNydTQ3NVppMlpXSUJZbmRXWVV4X211NThtOC1YS003VmV1Q2xkZVpPNHFQYjVKLUNIaWU1alVlUmxVdUpsVTBjTGdzR3N0cXplbXl2dXBoWmdGM3JwZ1QxQzlmd05HRzhrT1Y4NDl0T0xuQUNzMW9BZHkyVWt5MzY2ZGxiT0VfX044NzFjMVExWm5vRUhYUzc0T2t6Nm9HQzBPWjBDcllJT1pWSW1vWXotUWZmdmFsbmZTOThJbE9DTXc5eEdSLTJpQ2FINTYxUWdBY1J6R2t1YWpEYi1fUk1uV1NhaGZhSTlqblhkQkszT09PQ1VReER3YkFhUnAyUVQtRHVISDhnODNhRno3ZXZZRGVkT3RXcHpDSkxNbXphSGxRZGNyWVRPWkRYTjVmamVERW9BN1RnOVVXNVg3SVJyR0FaMUZEeVptVGdOYVE?oc=5",
+          "published_at": "2026-12-13T01:01:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "彭博預測央行將升息半碼，業界仍保留按兵不動可能性",
+      "summary_zh": "彭博預測央行將於週四升息半碼，不過業界仍保留按兵不動的可能性。相關預測基於四大理由。",
+      "why_it_matters": "央行升息與否將影響國內利率水準及借貸成本，備受市場關注。",
+      "original_title": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+      "published_at": "2026-12-12T21:58:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxONnF4ZTA4MHI1dDI2MGMtQkZDZE5MNHg3c0pfTS0yTnMySEYwMlpXbmUzVnBZQmV2bUtJcERQVzFPLXpoQ3NpMjdobXU4bmFMWXBaYmpYMDFXVHVwV1hjR2FwRXdOQy1aektVU3Mtalc3N3pKclVkM1BYSl80VEQyQ21nTUhtbHBPX3YwZ0NMWlk0Vk9UZ000aVVGZnZxRWpjZ0hWNmJYNlNwbUY5ODR1d3dZZ0dSQ0ROWlBLcHBKY0sxVHMxRW1xQmxxbFpOQlo4YTF4Nm96RWpvOVZmVmxpLW93N29EUHJCVXMyYkh3T0djSFdheWE3Q0hrWnd5Z0EyMG1zSzd3WF9QQmtUSkZ1UExLZUlSN1NTTl9ybmdMVzU4ZlJ3dFZvSTRBSjJPZUM0WTlFVmltdmM1VHdvMHFXbGg5SURsREk0VVBBTk1WY2s5VUZRV2VxZ3IzNWNsQWRfVm5ySWx6eThzRVd1TG81dmZYT1hRaGcyNUFIOFlrMEVXb2ZQWE1BdFhRQ09LVm5CYmJrRnFsTTBsMWNERFBhc1V3R0hmQQ?oc=5",
+          "published_at": "2026-12-12T21:58:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 Major準決賽NAVI對決G2賽果與比分",
+      "summary_zh": "在CS2 Major準決賽中，NAVI擊敗G2，成功晉級PGL新加坡Major總決賽。",
+      "why_it_matters": "決定了PGL新加坡Major冠軍賽的晉級名單與賽事走向。",
+      "original_title": "NAVI vs. G2: CS2 Major semifinal score and result",
+      "published_at": "2026-12-12T13:40:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZkZoNFd3NjNpY0pGWldIVk02LVI4RXl4NmxzcFloV2JwRjdWYlg2TXNDTnpuSnNrUjZsZVc2aC00MFZQSzkxTWRNa214djlHcjRXVF9xZ1NrdWV3YTVLclNQMmFTemZ3dWU2ZjEwQkNVTDlMdXhBa1FUeHV3T19PZnNya1dJTmdDUVE?oc=5",
+          "published_at": "2026-12-12T13:40:02Z",
+          "language": "en"
+        },
+        {
+          "name": "NeoTeo（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGtFbTJfalhqU0pZaE40cHRYTGlOMmpVZUMxcWdPbFlDbVdMaXQ0VTBtbzJ0aU1VcWdtS1VMdWlYcExsN1dDTnNNX1pSNldDQWFMM2JHSE1HMU5mNll6QVY1dmNOekVrRnZkNGxvN2ZhdzloWl8yV1BBX0lMNldWMkVmWE1YclBTc3c?oc=5",
+          "published_at": "2026-12-12T17:00:57Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 4,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Leviatán贏得2026年特戰英豪輻能國際邀請賽冠軍",
+      "summary_zh": "Leviatán在2026年特戰英豪輻能國際邀請賽中，以逆轉勝擊敗All Gamers奪下冠軍。",
+      "why_it_matters": "確立了Leviatán在該國際邀請賽的冠軍地位與賽事結果。",
+      "original_title": "Leviatán win VALORANT Radiant International Invitational 2026",
+      "published_at": "2026-12-12T14:05:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHNpeXFTb1FtUkppSEpTUXlXeFpHeEdqVXJJMFcxeEw1bXU5bFBiNDB5d2huY1VmQTVmRjh6ZUwyRzN4OHRxY1VScF9tdEdHYnVlOURxYk1SYXdEa01ocjh4Sk9YUVZPckNtTm81T1U3Rzd0VzVCT2xYRHZSY2hqemhXYjFGZERXM2NKWGhteHdoMWhqVG1TZkRlR1BWOHc2NmMwR0pUbkM?oc=5",
+          "published_at": "2026-12-12T14:05:49Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXozVXNUTTVxNW4zVld2a0VLOXZ0QWJLcmZpdXVkUWZ1YmtjX2RDU3VVR3BNaUtYdVZvaEdqRTNXbHRXY004VlZ1d3diVE1fUmRfUDlVcjNSQzBhd1pjMG9zTkVGYXd2ZEFPZHF3ajhwbFFnUjNldkQteEFDVGRrQzMyZ2hHUzB4UVB0dGU5SnQ?oc=5",
+          "published_at": "2026-12-12T14:32:09Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FURIA直落二擊敗1win 闖入PGL新加坡Major決賽",
+      "summary_zh": "FURIA在PGL新加坡Major準決賽以直落二擊敗1win，取得決賽門票。35歲選手FalleN也成功闖入連續第二場Major總決賽，將與NAVI爭奪冠軍。",
+      "why_it_matters": "確立了PGL新加坡Major總決賽由NAVI對陣FURIA的對戰組合。",
+      "original_title": "FURIA Dominate 1win 2-0 in PGL Singapore Major Semifinal to Secure Grand Final Spot",
+      "published_at": "2026-12-12T14:19:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDlFRHduV0NxUm1saXdqQXFpWWh3ei1ia0tOSDBXcXNHQ0JYZVRwZGM4azlfWlN6VERKZ2pTMlVqWUpCd3pUU2ppOU9vNWpjRW9CdHR4dWhJX1BxcUQ1TEd0dDNINUx0eDhPSnVlNA?oc=5",
+          "published_at": "2026-12-12T14:19:00Z",
+          "language": "en"
+        },
+        {
+          "name": "GosuGamers（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamxmeERsci1fZHFZOW9FMGc2a2ZrNGdSbUlxTUtKQVp3TXpKWnFfalF2a2U1bThOYlFzTDJZOWcxWUR0M0k1WnU5VWhvZnJKbThjcTdNSFR3bUhWZzUyLWg2RE1WLUhxU1hOTUZzOVRoVml0NmhDeExWMlFieTJLYUtwaFRTNDMtLUZPbVN4b3lBNEhfZmhjMjRSWnhVSWZ4TzFKY194amlqOUdUNmIzOFAyUDQ?oc=5",
+          "published_at": "2026-12-12T14:21:59Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEM5OThJbzBwZU1EeF9NYU9rRmE5RGNOUTNTRkd5eXhmc3BtLUlCUGlOSkhSb0dHY1V2UC1RZDI1TEF3SEN4a2U0cnp6cDRhNzROeDhVMTFINkVCNE96RVFiTzNJSG9wSm56aHk2aW9OOXVVZzQ2Q21ZZmFuelpWQXoySnVXbEJ5ZFBOODFmYUVkdw?oc=5",
+          "published_at": "2026-12-12T15:10:15Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDF5ZGFHVGR5TXB6OF9PZFd4TUNhV3BIZE1NR0tja2pZSVpnM2hYVzRJWUlNMjFvSHQwS1U5NFNhNkVwUGV2elBmMmQzODhvZkZHNl9jZGtxdlh2TEJmckRES3BjVjRXQXUtUFhzU0I4UTFxM0FldWMwaUIzbjV3N3N6V25oWDlHOG1qRndqRURteEpwcGZXSG5OQU1xS3g5NWU5dHZXa3JpVjkydnFn?oc=5",
+          "published_at": "2026-12-12T15:36:29Z",
+          "language": "en"
+        },
+        {
+          "name": "escorenews.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWNqaFV4dWQwUlRMMFNaQUZJRTB3VjlLUUNCLU9WdmNpbGZTQmZBRjkzaGVFdDVIcDZTRWdxaTI1ZGw4SzdkN3hqNTU0ZFpJM2dSR25EUlh1TVVsR3pvd3NVSHJwOTJHbU5lcEh0Y2p0WGFjaWpLamk5LXc0T29aQWVHVV81WVdrZWktbEVQTW5lMXM4Y1AtUm00SXRRNlFQVzBoblMwLVh0ZFppREtVRERzQVNuRk8yLWNZNElkV1MwZw?oc=5",
+          "published_at": "2026-12-12T18:33:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "嘉義縣民雄鄉代謝秋香與前立委何金松涉賄 遭收押禁見",
+      "summary_zh": "嘉義縣民雄鄉鄉民代表當選人謝秋香與前立委何金松涉嫌透過張姓樁腳以每票500元買票。嘉義地檢署拘提兩人後，向法院聲請羈押禁見獲準。",
+      "why_it_matters": null,
+      "original_title": "嘉縣民雄鄉代謝秋香、前立委何金松涉賄 收押禁見",
+      "published_at": "2026-12-12T19:06:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E4%BB%A3%E8%AC%9D%E7%A7%8B%E9%A6%99-%E5%89%8D%E7%AB%8B%E5%A7%94%E4%BD%95%E9%87%91%E6%9D%BE%E6%B6%89%E8%B3%84-%E6%94%B6%E6%8A%BC%E7%A6%81%E8%A6%8B-030647817.html",
+          "published_at": "2026-12-12T19:06:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671292",
+          "published_at": "2026-12-13T01:32:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612130043.aspx",
+          "published_at": "2026-12-13T03:06:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黃健豪稱盧秀燕將選總統 柯文哲：民眾黨不替藍營決定",
+      "summary_zh": "立委黃健豪表示台中市長盧秀燕將會參選總統。民眾黨創黨主席柯文哲對此表示盧秀燕是適當人選之一，但也強調民眾黨不替國民黨決定人選。",
+      "why_it_matters": null,
+      "original_title": "黃健豪稱盧秀燕會表態選總統 柯文哲:民眾黨不替藍營決定人選",
+      "published_at": "2026-12-12T19:13:42Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%BB%83%E5%81%A5%E8%B1%AA%E7%A8%B1%E7%9B%A7%E7%A7%80%E7%87%95%E6%9C%83%E8%A1%A8%E6%85%8B%E9%81%B8%E7%B8%BD%E7%B5%B1-%E6%9F%AF%E6%96%87%E5%93%B2-%E6%B0%91%E7%9C%BE%E9%BB%A8%E4%B8%8D%E6%9B%BF%E8%97%8D%E7%87%9F%E6%B1%BA%E5%AE%9A%E4%BA%BA%E9%81%B8-031342623.html",
+          "published_at": "2026-12-12T19:13:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671333",
+          "published_at": "2026-12-13T03:13:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "林郁方批鄭麗文兩岸言論 與台灣民意違背",
+      "summary_zh": "國民黨主席鄭麗文在敗選後堅決不下台，前立委林郁方對此提出批評，指其打敗仗卻假裝打勝仗，並批評其兩岸言論與台灣民意違背。",
+      "why_it_matters": null,
+      "original_title": "痛批鄭麗文幹嘛說習近平的手很柔軟 林郁方：不想說妳三八",
+      "published_at": "2026-12-12T21:56:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671216",
+          "published_at": "2026-12-12T21:56:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZVNxOExQRS1BbS1ySkdVdEoycWFlZjYwYUEtZUlrUVgtbWRuVHd1QkZleWVjNWp2TUJmRWlHbVlQdnJ3enVSY2g5U1pxUE9Jbm1xaTRLUkdBMjJ2YWVWY2tnMFpyVlZWenfSAW9BVV95cUxOOUJabUlzQmZaSzhiZHhxQVpHaTdCVnpIbjUxLXA3STU2ZWM5T3RJWG5OUnEyTHFzUWdVbkdZMHUtTkRjNmJsSDJyTzcxU1kxSTFMNTl2aXBEWkQyOGp1THByX05KWm1saGdTZXMxOXc?oc=5",
+          "published_at": "2026-12-12T21:56:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-13/1076699",
+          "published_at": "2026-12-13T02:04:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "韓媒：LCK海外觀眾較前年增長20% 佔比突破70%",
+      "summary_zh": "根據韓媒報導，LCK的海外觀眾較前年增長20%，且海外觀眾佔體觀眾比例突破70%。",
+      "why_it_matters": null,
+      "original_title": "[情報站]韓媒：LCK海外觀眾較前年增長20%，佔整體觀眾比例突破70%",
+      "published_at": "2026-12-12T13:21:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tVUFWX1lNZ0hyOW5GWldDbGExYk5COFNHZnlFS1ZUQ2xRSXAwWjRETmxIN0dQdGlieVJ2S0tJcGdacWhVcVNfbWF6UQ?oc=5",
+          "published_at": "2026-12-12T13:21:11Z",
+          "language": "zh-CN"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53786,
+    "output_tokens": 23471,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 53786,
+        "output_tokens": 23471
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
