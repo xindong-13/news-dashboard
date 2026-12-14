@@ -1,0 +1,970 @@
+{
+  "edition_id": "2026-12-14-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-14T11:50:27.640168+08:00",
+  "window": {
+    "from": "2026-12-13T20:50:25.347805+08:00",
+    "to": "2026-12-14T11:50:27.640168+08:00"
+  },
+  "briefing": [
+    "在美股反彈與日韓股勁揚帶動下，台股早盤漲逾 800 點站回 37600 點，台積電上漲 65 元。",
+    "FURIA 在 2026 年新加坡 PGL Major 決賽中以 3 比 1 擊敗 NAVI 奪下冠軍。",
+    "國軍教育召集擬改為一年一次、每次 14 天，國防部將研議補償機制。",
+    "加拿大前總理馬丁辭世，享壽 88 歲，其曾於財長任內推動成立 G20。",
+    "三星計劃於 2027 年進軍光引擎市場，並挑戰台積電的佈局。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_004",
+    "evt_008",
+    "evt_002",
+    "evt_003"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 37115.67,
+      "change": 301.28,
+      "change_pct": 0.82,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T03:51:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2045.0,
+      "change": 35.0,
+      "change_pct": 1.74,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T03:51:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:04:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23587.962,
+      "change": 253.62,
+      "change_pct": 1.09,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change": 372.89,
+      "change_pct": 4.24,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.138,
+      "change": 0.042,
+      "change_pct": 0.127,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-14T03:49:52Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.903,
+      "change": 0.009893,
+      "change_pct": 0.2022,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-14T03:48:37Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3702.69,
+      "change": -26.85,
+      "change_pct": -0.72,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T03:51:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47471.36,
+      "change": -564.5,
+      "change_pct": -1.175,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-14T03:51:32Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 5,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FURIA 擊敗 NAVI 奪下 2026 年新加坡 PGL Major 冠軍",
+      "summary_zh": "在 2026 年新加坡 PGL Major 《絕對武力 2》（Counter-Strike 2）決賽中，FURIA 以 3 比 1 擊敗 NAVI，成功奪下冠軍。",
+      "why_it_matters": null,
+      "original_title": "FURIA Wins PGL Major Singapore 2026 Counter-Strike 2 Title, Beating NAVI 3-1 in Final",
+      "published_at": "2026-12-13T15:14:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1piSkNXS0ctR0YtSDczcjlfNFdka0llYmVuYm5tRklMbDVHMUVlRjE1UHlMM185dWZscWJXT1VfYjNycVR6d2hqTDc4c1k5ODJzWFN1VzI4cDM3VC1WMWtMUmRHZG9QLVljbXgzeUJQNlBzYW1tLVFVX004T2N4clJVU09pNS11?oc=5",
+          "published_at": "2026-12-13T15:14:38Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54NnJDQVJvTDNMZkRwMm80OVVXV3Q5WWVOUU5kSWxLdDUxTTV5ZEFlN0NweTJxRndKa2JpOUZMTTMwVHhuRENkNE5KXzI0bkhITEl6UGxhRksxcVVPdVl4dTlhTQ?oc=5",
+          "published_at": "2026-12-13T15:51:19Z",
+          "language": "en"
+        },
+        {
+          "name": "Esports Charts（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SQ1BkZGhvMGZlZnFjdHY5d25DNG9fUnpoUU1xbzZHXzFwTHFrZks5bTBtTGZaankwRzRJLUk4aWQtU0JHbV8wWFRxMmRGMFI1bGw2VU92ZHZZRGo1TndONkFkeko5YjI3TF9J?oc=5",
+          "published_at": "2026-12-13T16:01:21Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVBZN1g0NmhPUFV4T0VxUS1ncVg5X0hEeGNPWnFFZUtwalZDVGVRb0hzV1RXMEJWdkN6cFkySHpsT1huazRyR21zZFFzbWw2ejE0OXBjVGZFV1ZmSVhaOVJlZEZrMkFDN0Q3eGlrS0l3amNCQV9URE81bW1jWWtCUWZqNnh1T3Ny?oc=5",
+          "published_at": "2026-12-13T16:07:51Z",
+          "language": "en"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0VXZTRQeUUzSzJuazVBQmVtT29XM3lDS21qZnpOczVmWGRXdU5BMndaWkozbmNBXzVqcF9udTVueUFGREozamdPMXNpaDFsMzNoaVE1YUtVTkNueVBocE5hN1RLZGF5dkE3OS1tQTRyMkdWcUNmdzRkY1FBbDQ4a2R1VmN6OENpd0xOd2k3R2pEOGlfNkZ2dzZEQVg1M0oxY3hoRUtaQVotQUk3aktnYUNpdUtCMEhFNjBj?oc=5",
+          "published_at": "2026-12-13T16:40:45Z",
+          "language": "en"
+        },
+        {
+          "name": "Happy Gamer（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HV2ZqQUgtZXJGWXBPRVo0a1lHMzd2aU84RS1PUVFmRHZlcjlwRENDeENSMVVwaVNmSHQ2RkJfUGdiaXNUeGtyVGdwSTdURHJETHRkZXFORlpxMmtRMk4wYW5RS1VOdUxFYktiZzl2QnJHZ0NlbVJF?oc=5",
+          "published_at": "2026-12-13T17:31:20Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHhqcGtxLVQzczNFdmNRYjFsSURna2k0czRMX2hTZTlmNWt2UkRaYWhxaE9hUjk2aG5JTTM0d05naHBUTmozQUprY2ZYcGRRalZoRDZ4WmVNR2ZVLW1oNDl6eUlBN19qYkh5WEQ2OTh6eUxZYk1DSnVMUngtMDJGTVdZUGZaS0dIZ2o5cEJxdw?oc=5",
+          "published_at": "2026-12-13T17:32:51Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2pkeDJzWVdpSmZxTzI5OWF6UWhQbWh1UmhDTVE1WnNmazBQTE1pNUN6REduSGZUVVZHMzc1SFNJWkNXbkdtN1h5ME5nUVRNdlVQdHhmVk9zcGc3X285djBpOTVWVDBMVXl3OExzNUtiZE9NZ2tmcm55bGg3d2Y4R1p5MTJ2N1JyYUgxaExlVUlYYV81Umc?oc=5",
+          "published_at": "2026-12-13T18:02:37Z",
+          "language": "en"
+        },
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXpPMkZxM2x6bDk5dHpTNVJ0UHF3QURqVVlsUFFURVhqdkVuNkg0SXozUHFJRWlVaEd2ZV9naF9yc3o1aGJSWXVDbjNJT2YyTGE4ODUzWFRZRlZFYklVT214RWxpT19ORkxmcnpPS2tKWXBsSktyeG1PVWRITTl6RUNuUFd0amo4?oc=5",
+          "published_at": "2026-12-13T18:09:00Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUhIcDVwcU85VjU2dThnUXFGLUV0aUhSeWw4T2ttV0ZRUlJXVm1Pc1dLM0g5VnA3bTYzdjZ2WlcyMGR4U0FrVHk2MGlLTkZwMmVINDYyd0MwRUJOY2dQdTZQbTNNNURxVWJnTjBmZVRwRHFfRFFzSElHVnhsY1o5REJ5dHpNcHJwMjhNQVNJWTVfSnNZTHBrRWk4dFV2UnZZdGc?oc=5",
+          "published_at": "2026-12-13T18:41:00Z",
+          "language": "en"
+        },
+        {
+          "name": "stupidDOPE（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeURKajJwNUJzVWViT3BtMkNBTFl2WTRDYmVDRHlWMXlTYkNNMzAtUUFLUzZJRVUtczRKbHlyd0tFY2tvWW5QQnlVcUprdTJxMWpaT0kzdE5KdHExblFvTVBtaEYtYU9VOVRQcHJXTHBDVi1HbXliS3UyQ2RQQmExMnEyazI4WDJrMFRQWEktS3p1RjVCNi1yUnpaT19aRUMzVlkyT3M2eFY?oc=5",
+          "published_at": "2026-12-13T19:15:46Z",
+          "language": "en"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnV4YUY4aE9Pc0FJajRESW04dlhpMDJSWTZoZndZbHZKbzlOS0FNYkxrckVhQkhybDU5aW4wdHdmckxHTi12c2ZmZi1hV3d1Nldib0p3N19DV243NVg0OS1HY0FsWGhtektpT3BSbnE0YlpULVBveHFoaWM1a0FMNjVjd1R3a01TYUJITTZsVXRWRW92LUxNTVhzclVYVVRQSWdKbnh2c1N1eGhRbG12dUwxVXhtOWRibllmMXdPdWxSZ0JEdFE?oc=5",
+          "published_at": "2026-12-13T19:23:54Z",
+          "language": "en"
+        },
+        {
+          "name": "Insider Gaming（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRmUxd1VLOHBCWW8wdXhpLUxfbGRrbC1qbjlkWHU2RWlhUzExMG9EUEJxLUNFUi03RUN4WFNwNmF5X0lORGZhNXRVaHFYMFYxSWFUUlNtVE1ULVZUXzFBLWtwMDlBVEg3Y0I4UUt2ZlV6MHEzcEJxRzdfZTNuZw?oc=5",
+          "published_at": "2026-12-13T19:43:30Z",
+          "language": "en"
+        },
+        {
+          "name": "Game News Plus（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFU1bEMwbkRlQllESGN4dG1tUko2d2Vydm5DTFdtYVFTMFduakh0VkZwM3cxT1BIWEpibVZmX0pubXRRdDVzWnBFZENWblJZT1ZtaTNrQlJwaHQ3alBTRDhrYWVfcENnZUszZmozaHVuRWc0MUl6M1VuYURlZFdFV0hEUnBFUmVFa2NudEFjWnpReEtCUDNOU2JTTUt6b2lKN216a2l6dWFkZw?oc=5",
+          "published_at": "2026-12-13T21:04:09Z",
+          "language": "en"
+        },
+        {
+          "name": "Qazinform（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzV4OEFMR1F0ZmhfcWdJTVBsbElVX0RzNGZPR2tLN3lVMllvSnlMWUNpdWVMVUdnSlhMZk1qRHZvOE40Vno3MW1LRGdxTF9oRjFQazNpbXdEaEpfUW16MXhNTmZiN0EtWFJvb09KTlBqSFlicnNET1JOcGNMSmZQREZUam0zODN6cWpwaGNJRUNDRFQyLXZ1MTNBWmVTTkdKc2fSAaIBQVVfeXFMTjkzZ0hKUXMzY3Atbnd0d0pTeDd0Rm5FUmRUX1pqMG9pSF9TS0lOdGI1UmtIdU9QSkNlQjhqZmRSTTJaYjBDQ2tTUmdmN2t4RmNKeWlaenltZ09FQ2kxQ3NEM1NFSGxvN2VrWmRWcVpqemg0dzFNNnEzZFVIaHRHVVNOakVSTm1kamdwb0JmcVB3NXhSZU9PdmQ0TEJGTHM3VkV3?oc=5",
+          "published_at": "2026-12-13T21:26:50Z",
+          "language": "en"
+        },
+        {
+          "name": "Wisevoter（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qTFhGb3EtM05uQjF0SnVEV3hlY3h3VVlETkZzYS1FSUtBUnFIU1ZZUC1haWRETHNicE5NTTlLRUxJbDNRU19wb2JkN0ttNXVwWUxmRmpaaS0xTEktMGlDM0FTYVh1ejJpbUl3dWtrR1VjT1ZYdGszVG9Ga3lybTg?oc=5",
+          "published_at": "2026-12-13T21:42:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美專家：中國人口結構影響作戰意願 台海衝突恐損失慘重",
+      "summary_zh": "美國戰略專家魯瓦克指出，中國的人口結構將影響社會承受作戰人命損失的意願，而台海戰爭恐讓中方在海上損失慘重。",
+      "why_it_matters": "突顯美方專家對中國人口結構與台海衝突承受力的評估，影響各界對區域安全的戰略判斷。",
+      "original_title": "美專家：人口結構影響中國作戰意願 若發生台海戰爭恐損失重大",
+      "published_at": "2026-12-14T00:35:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UYnNfaS05ejFYYm5zc3ZiTXFLWGk3OHVOQnM1aVFKMDFsbjVFS3Zyazg4RUtrNE9LWllrc3EwQkF0S1NhM1ZMYkt5VEF3UkxhRkVkZlM2Vk12TmNqQjFF?oc=5",
+          "published_at": "2026-12-14T00:35:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140015.aspx",
+          "published_at": "2026-12-14T00:35:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9938244",
+          "published_at": "2026-12-14T00:45:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671913",
+          "published_at": "2026-12-14T01:44:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "教召擬改為一年一次十四天 國防部研議補償機制",
+      "summary_zh": "國軍教育召集自明年起調整為一年一次、每次 14 天。國防部長顧立雄表示，將蒐集各方回饋意見並全面檢討，進一步研議教召制度的補償機制。",
+      "why_it_matters": "直接影響台灣後備軍人的服役天數與權益補償，牽動整體後備戰力政策的推動。",
+      "original_title": "教召1年1次14天 顧立雄：研議補償機制",
+      "published_at": "2026-12-14T01:35:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-14/1076792",
+          "published_at": "2026-12-14T01:35:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671975",
+          "published_at": "2026-12-14T01:55:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612140043.aspx",
+          "published_at": "2026-12-14T03:03:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股早盤漲逾800點站回37600點 台積電上漲65元",
+      "summary_zh": "在美股反彈與日韓股勁揚的帶動下，台股今天開高，早盤漲逾 800 點，站回 37600 點之上，台積電則上漲 65 元至 2075 元。",
+      "why_it_matters": "反映台股在上週重挫後的強勁反彈行情，對投資人信心與台積電股價走勢具指標意義。",
+      "original_title": "台股早盤漲逾800點 台積電漲65元",
+      "published_at": "2026-12-13T23:54:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140010.aspx",
+          "published_at": "2026-12-13T23:54:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9938195",
+          "published_at": "2026-12-14T00:00:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692394",
+          "published_at": "2026-12-14T00:47:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692398",
+          "published_at": "2026-12-14T00:59:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140020.aspx",
+          "published_at": "2026-12-14T01:12:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9938317",
+          "published_at": "2026-12-14T01:21:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692436",
+          "published_at": "2026-12-14T01:28:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140049.aspx",
+          "published_at": "2026-12-14T03:20:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9938653",
+          "published_at": "2026-12-14T03:30:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安",
+      "summary_zh": "塞爾維亞首都貝爾格勒郊區的炸藥工廠發生連環爆炸，死亡人數已增加至 14 人，並造成逾 1700 人受傷與數百棟民宅受損，當局已宣布加強重要國防設施的安全戒備。",
+      "why_it_matters": "重大工安事故導致嚴重傷亡，促使當地政府升級國防設施安全戒備。",
+      "original_title": "塞爾維亞炸藥廠爆炸增至14死 當局加強國防設施維安",
+      "published_at": "2026-12-13T20:59:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T20:59:41Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140006.aspx",
+          "published_at": "2026-12-13T21:35:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "三立新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSdC01TkgwamVrclY3aTcxX1dINXI4NlJjTEZybnVGdmRJUDE0TXpYcVlwZTFKWjR1OU85a19EcEhUcTNmWkxmVtIBTEFVX3lxTE1nVGdrejZPeUlMdS1XU2VpZUl1cm1qcUpvaFpTZU5vZnQzMUR5VXVyMlpabm85SnRJclZMSHotLWg0TTkxRXVQZ1h6T2I?oc=5",
+          "published_at": "2026-12-13T23:40:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "歐盟領袖會晤習近平 促貿易關切議題獲具體成果",
+      "summary_zh": "歐盟領袖範德賴恩與柯斯塔在 20國集團（G20）峰會前夕會晤中國國家主席習近平，強調雙方在貿易關切議題上必須取得具體且持久的成果。",
+      "why_it_matters": "牽動歐中之間的貿易關係與經貿談判進展，影響雙邊未來政策互動。",
+      "original_title": "歐盟領袖會習近平 促貿易關切議題能獲具體成果",
+      "published_at": "2026-12-14T02:41:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140036.aspx",
+          "published_at": "2026-12-14T02:41:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9938515",
+          "published_at": "2026-12-14T02:48:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英軍最高將領示警：俄羅斯2027年恐加強攻烏與歐洲混合戰",
+      "summary_zh": "根據英國軍方最高將領發表的英軍現況年度演講摘要，俄羅斯極有可能在 2027 年加強攻擊烏克蘭，並加劇對歐洲發動混合戰。",
+      "why_it_matters": "預示未來歐洲安全情勢與俄烏戰爭的可能發展，影響歐洲各國的防衛部署。",
+      "original_title": "英軍最高將領示警：俄羅斯2027年恐加強攻烏及對歐混合戰",
+      "published_at": "2026-12-14T02:29:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140033.aspx",
+          "published_at": "2026-12-14T02:29:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9938512",
+          "published_at": "2026-12-14T02:48:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "加拿大前總理馬丁辭世享壽88歲 曾推動成立G20",
+      "summary_zh": "加拿大政府宣布前總理馬丁辭世，享壽 88 歲。馬丁曾任總理約 2 年，並在財長任內推動成立 G20。",
+      "why_it_matters": "加拿大重要政治人物逝世，其生前推動成立 G20 的經歷對國際經濟治理具歷史地位。",
+      "original_title": "加拿大前總理馬丁辭世享壽88歲 財長任內推動成立G20",
+      "published_at": "2026-12-13T22:22:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261213-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%89%8D%E7%B8%BD%E7%90%86%E4%BF%9D%E7%BE%85%C2%B7%E9%A6%AC%E4%B8%81%E5%8E%BB%E4%B8%96-%E4%BA%AB%E5%B9%B488",
+          "published_at": "2026-12-13T22:22:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140009.aspx",
+          "published_at": "2026-12-13T22:24:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T01:08:02Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYTZmRjA0X2V0ZldXd1VTREdsQmNkeEJ6clZ6OEE4LVBJOWpUX1RxSjd0WTFmcmJoVFdjeWVyVXVWLVlSb3N6Zl9TX25ibnRGcEZoMnJadXo1cWc?oc=5",
+          "published_at": "2026-12-14T01:08:02Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published_at": "2026-12-14T01:24:02Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140024.aspx",
+          "published_at": "2026-12-14T01:47:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9938496",
+          "published_at": "2026-12-14T02:45:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川習會將登場 顧立雄：與美方密切聯繫對台軍售進度",
+      "summary_zh": "美國總統川普與中國國家主席習近平將在 G20 場邊會晤。國防部長顧立雄表示，國防部正與美方密切聯繫對台 140 億軍售進度。",
+      "why_it_matters": "川習會動向牽動美中互動與台灣的國防軍售進程，備受各界關注。",
+      "original_title": "川習會牽動140億對台軍售案？ 顧立雄：與美方密切聯繫",
+      "published_at": "2026-12-14T02:06:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671986",
+          "published_at": "2026-12-14T02:06:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "華為昇騰挑戰輝達地位 中國國產算力加速突圍",
+      "summary_zh": "華為昇騰挑戰輝達地位，推動中國國產算力加速突圍，劍指 10 兆級參數大模型。",
+      "why_it_matters": "反映中國本土算力與晶片技術試圖打破對輝達 GPU 依賴的趨勢，牽動全球 AI 晶片競爭格局。",
+      "original_title": "輝達GPU依賴鬆動！華為昇騰劍指10兆級參數大模型 中國國產算力加速突圍",
+      "published_at": "2026-12-14T03:40:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692540",
+          "published_at": "2026-12-14T03:40:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "三星擬2027年進軍光引擎市場，挑戰台積電佈局",
+      "summary_zh": "三星計劃於 2027 年進軍光引擎市場，並預計在 2029 年提供 CPO 製造與封裝服務，挑戰台積電的相關佈局。",
+      "why_it_matters": "預示先進半導體與矽光子技術領域將出現新的競爭態勢，對台積電在封裝與光引擎市場的佈局構成挑戰。",
+      "original_title": "三星打出下一張王牌！2027年進軍光引擎市場 挑戰台積電",
+      "published_at": "2026-12-14T03:00:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692397",
+          "published_at": "2026-12-14T03:00:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "forex",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "華爾街集體看多美元，預期強勢週期有望延續數年",
+      "summary_zh": "美元擺脫拋售交易並創下兩年最長連漲，華爾街多家機構集體看多，預期美元強勢週期有望延續數年至 2027 年。",
+      "why_it_matters": "影響全球資金流向、匯率市場及跨國企業的財務規劃。",
+      "original_title": "「拋售美國」交易退潮！華爾街集體看漲：美元有望迎來持續數年的強勢週期",
+      "published_at": "2026-12-14T02:50:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692461",
+          "published_at": "2026-12-14T02:50:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Nscale停工引發AI融資疑慮，新雲端資料中心資金收緊",
+      "summary_zh": "Nscale宣布暫停西維吉尼亞州巨型資料中心建設，待融資到位後將恢復，微軟也放棄擴大租用德州算力選擇權。公司營收至今年第三季增13倍、債務卻增40倍，反映新雲端資料中心資金收緊。",
+      "why_it_matters": "Nscale停工反映新雲端資料中心資金收緊與AI融資壓力，凸顯市場對大型AI基礎建設資金來源的疑慮。",
+      "original_title": "Nscale停工揭開AI融資危機！別亂猜底，盯緊「三大止穩訊號」與年線強勢股！",
+      "published_at": "2026-12-14T00:30:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6690352",
+          "published_at": "2026-12-14T00:30:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台中市長當選人何欣純公布首波小內閣名單",
+      "summary_zh": "台中市長當選人何欣純公布首波市府小內閣名單，副市長由張廖萬堅與林傑出任。首波人事佈局涵蓋多位曾任林佳龍市府官員及蔡其昌幕僚，強調專業、在地與年輕原則。",
+      "why_it_matters": null,
+      "original_title": "何欣純公布首波小內閣 副市長張廖萬堅、林傑出任",
+      "published_at": "2026-12-13T23:42:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671881",
+          "published_at": "2026-12-13T23:42:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671899",
+          "published_at": "2026-12-14T00:19:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-14/1076788",
+          "published_at": "2026-12-14T01:27:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671935",
+          "published_at": "2026-12-14T01:34:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612140023.aspx",
+          "published_at": "2026-12-14T01:36:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5671980",
+          "published_at": "2026-12-14T02:27:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "回顧 Chovy 的世界賽決賽歷程與未來展望",
+      "summary_zh": "韓國媒體關注中路選手 Chovy 過去五度闖入英雄聯盟世界賽決賽的歷程，並討論其未來的賽事表現。",
+      "why_it_matters": null,
+      "original_title": "5번 모두 롤드컵 결승에 오른 미드였다…이번엔 ‘쵸비’의 차례?",
+      "published_at": "2026-12-14T02:33:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "스포츠경향（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mZnhnTUQ3YUY3NndQRkwydjFJZTQ5U1k1X2ZTakdGVE1CUzNXbVh2b0RYMUozaE0ya2lVVGJYWUlCeUV0c040VXRHTW4ta3daRTh6dDVHZ2VVNVJLQ3fSAWNBVV95cUxOdGYxT3A4bGFlYXp4cTN3OXZEckNYcmdyNDllRzIwX3kwaXlYcHEwbXQzd0J1eXR3YmhhcTUtNWd3WEEyUUtxMjVnOUNIWlZWLTk0VlJMLVBTaHZEVXFFWHktLUk?oc=5",
+          "published_at": "2026-12-14T02:33:00Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民進黨研議與小水滴保持合作 沈伯洋談陪伴與互動",
+      "summary_zh": "民進黨主席賴清德宴請九合一選舉失利選將，並指示未來由立委沈伯洋與黨中央研擬方針，持續與「小水滴」保持合作。沈伯洋表示現階段透過每週直播陪伴大家，希望民眾對國家的關心不只限於政黨。",
+      "why_it_matters": null,
+      "original_title": "如何留住小水滴？沈伯洋稱「先陪伴」：盼關心國家不只限於對政黨",
+      "published_at": "2026-12-13T19:36:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%A6%82%E4%BD%95%E7%95%99%E4%BD%8F%E5%B0%8F%E6%B0%B4%E6%BB%B4-%E6%B2%88%E4%BC%AF%E6%B4%8B%E7%A8%B1-%E5%85%88%E9%99%AA%E4%BC%B4-%E7%9B%BC%E9%97%9C%E5%BF%83%E5%9C%8B%E5%AE%B6%E4%B8%8D%E5%8F%AA%E9%99%90%E6%96%BC%E5%B0%8D%E6%94%BF%E9%BB%A8-033617419.html",
+          "published_at": "2026-12-13T19:36:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672098",
+          "published_at": "2026-12-14T03:36:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "蔡英文形容台灣社會是強健機器但太吵了 鼓勵年輕人從政",
+      "summary_zh": "前總統蔡英文形容台灣社會是一部強健但「太吵了」的機器，表面看似混亂吵鬧，底下卻充滿力量與能量。她鼓勵年輕學者不要拒絕進入政府與參與政治的機會，並銘記從政是為了讓社會變得更好。",
+      "why_it_matters": null,
+      "original_title": "蔡英文妙喻台灣社會是部強健機器「但太吵了！」",
+      "published_at": "2026-12-13T19:29:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%94%A1%E8%8B%B1%E6%96%87%E5%A6%99%E5%96%BB%E5%8F%B0%E7%81%A3%E7%A4%BE%E6%9C%83%E6%98%AF%E9%83%A8%E5%BC%B7%E5%81%A5%E6%A9%9F%E5%99%A8-%E4%BD%86%E5%A4%AA%E5%90%B5%E4%BA%86-032901951.html",
+          "published_at": "2026-12-13T19:29:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672083",
+          "published_at": "2026-12-14T03:29:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "南韓將接連舉辦多場電競年度頒獎典禮",
+      "summary_zh": "南韓國內將於15日至17日連續舉辦三場大型電競年度頒獎典禮，聚集電競界重要人物。",
+      "why_it_matters": null,
+      "original_title": "2026 e스포츠 별들의 축제…15~17일 3대 시상식 잇따라 개최",
+      "published_at": "2026-12-13T15:14:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "뉴스아이이에스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sb1Z4cTd1YW9taGhzalFaUUdEY2NPcWU3T3ljTXNtck04LXpWZWdPeTEwN1lZblJLeDVhMmhqdkNyeDE1eXZxc1g2ZmhpT1pDQ1AzdjdVVWtQTXFsNnc4NFBNNXZXdWpjTndpQXdn0gFyQVVfeXFMT216Rk4zLVNucWNCZEF2WUgxMnU4dVRGLTRxV1kyaXMwVFk4SVNoRUlyc01sWnVDdHllX20xQ3duUDVad0VNWGRiOGJaeFE5WU5RSTc4SVRteHNSa3U0LWJ6YjRSYnpCT09yOHpxYkVGdVZn?oc=5",
+          "published_at": "2026-12-13T15:14:27Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK 中路選手 ShowMaker 宣布將於 2027 年退役",
+      "summary_zh": "LCK 中路選手 ShowMaker 宣布將於 2027 年退役。",
+      "why_it_matters": null,
+      "original_title": "LCK Midlaner ShowMaker Announces He’ll Retire in 2027",
+      "published_at": "2026-12-13T17:58:25Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Insider Gaming（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGQ5NmswSlRjV2tfZTNIQVExUmxmRVJwYnl2aE5xTGZfcV93Mk5jbFpDaGM0MWU2S081bDZGTnNZeFZNRnFiQXI5MDI0NGZoSXVpVWtjS1ZHOE5ZNzlwYzhrUnNQaEpKZFctQk9oLV9PS0V0UUxYdklZQWphNi1GVTBsZHBlSDQ?oc=5",
+          "published_at": "2026-12-13T17:58:25Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Fnatic 因債權人向高等法院提交通知面臨接管程序",
+      "summary_zh": "由於債權人向高等法院提交通知，電競戰隊 Fnatic 的三個集團公司面臨接管程序。",
+      "why_it_matters": null,
+      "original_title": "Fnatic Faces Administration as Lender Files High Court Notices Against Three Group Companies",
+      "published_at": "2026-12-13T20:06:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3J2ZFpzZmQzWjRNVHdkVXNTMzkwbWlOMkpxV3ZQT3RiZGZ4bUV6NGg2VEs4U0d1SjJ3YjdLZW9ha3VUeENVNFpjdkg0S3c3QXB6Sl9nS1R5akpVaDNnLUMzamJ3Qk5YT0lnLWFWRXZWN2JCTlVEMS1QN3FNeVRvVF95Q2RSRFdPcGNqcDRsV0FLSE9NZGZjOFdBM2V6MEtfRXc?oc=5",
+          "published_at": "2026-12-13T20:06:14Z",
+          "language": "en"
+        },
+        {
+          "name": "The Esports Advocate（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckZIOW1hRnhXNDZpMERwZHNkVUotVllSVkJfQXh5S3dqTnRzMXdIeGRMMG9FWmk0ZTRJZGx2YzFtUHNtaE5aZzBtRnQ5cGFaeVFYYTliOW9GR25OWlpQS05vb0E4ZzYwZXJZb2tPOWRKOXJJTThZXzRkRFVxekQ5QVYtTVNGN1F6clpWdVBaWnllR2xqbXhtdWRnMWh5UQ?oc=5",
+          "published_at": "2026-12-13T23:24:35Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52057,
+    "output_tokens": 21450,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52057,
+        "output_tokens": 21450
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
