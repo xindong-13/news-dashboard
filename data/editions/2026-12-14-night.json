@@ -1,0 +1,835 @@
+{
+  "edition_id": "2026-12-14-night",
+  "edition_type": "night",
+  "published_at": "2026-12-14T20:50:26.855301+08:00",
+  "window": {
+    "from": "2026-12-14T11:50:27.640168+08:00",
+    "to": "2026-12-14T20:50:26.855301+08:00"
+  },
+  "briefing": [
+    "中國西北部甘肅省發生規模5.8強震，造成至少61至62人死亡，建築物倒塌並在嚴寒中持續搜救。",
+    "台北上海城市論壇本週三將在台北登場，上海代表團由副市長盧山率領，為歷年首次無台辦領導層參與。",
+    "友達光電董事會決議處分華亞科技園區土地，合計處分利益達新台幣121.53億元。",
+    "加密貨幣交易所拓荒數碼科技宣布因業務營運規劃調整將停止營運。",
+    "《英雄聯盟》戰隊選手ShowMaker提及2027賽季可能成為入伍服兵役前的最後一個職業賽季。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_007",
+    "evt_009",
+    "evt_002",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 37028.17,
+      "change": 213.78,
+      "change_pct": 0.58,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2050.0,
+      "change": 40.0,
+      "change_pct": 1.99,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:04:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23587.962,
+      "change": 253.62,
+      "change_pct": 1.09,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change": 372.89,
+      "change_pct": 4.24,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-11T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.04,
+      "change": -0.056,
+      "change_pct": -0.169,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-14T08:00:30Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.873,
+      "change": -0.020107,
+      "change_pct": -0.4109,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-14T12:52:05Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3716.21,
+      "change": -13.33,
+      "change_pct": -0.36,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T12:53:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46937.05,
+      "change": -776.05,
+      "change_pct": -1.626,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-14T12:53:05Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國西北部發生強震造成至少62死，救援人員在嚴寒中搜救",
+      "summary_zh": "中國西北部甘肅省發生規模5.8強震，造成至少61至62人死亡。大批建築物倒塌，救援人員在雪地與嚴寒天氣中持續搜救受困民眾。",
+      "why_it_matters": "嚴重震災造成重大人員傷亡並考驗高海拔地區的極端天候救援能力。",
+      "original_title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+      "published_at": "2026-12-14T06:46:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "published_at": "2026-12-14T06:46:24Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T09:19:52Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T09:43:56Z",
+          "language": "en"
+        },
+        {
+          "name": "AP News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+          "published_at": "2026-12-14T10:54:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "友達處分華亞廠土地給矽品與元太 獲利121.53億元",
+      "summary_zh": "友達光電董事會決議將華亞科技園區部分土地售予元太科技，交易總金額約新台幣27.37億元，預計處分利益約17.53億元。加上先前部分售予矽品精密，友達合計處分利益達121.53億元。",
+      "why_it_matters": "面板廠友達透過處分廠房土地資產獲得龐大處分利益，對財務表現有顯著助益。",
+      "original_title": "友達華亞廠賣給矽品元太 合計處分利益達121.53億元",
+      "published_at": "2026-12-14T08:37:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692854",
+          "published_at": "2026-12-14T08:37:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140210.aspx",
+          "published_at": "2026-12-14T09:40:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9939601",
+          "published_at": "2026-12-14T09:54:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "習近平抵美出席G20峰會：川普未親自接機，白宮降低會晤期待",
+      "summary_zh": "中國國家主席習近平抵達美國出席G20峰會，美國總統川普未親自前往接機。白宮在會晤前夕降低外界對「習特會」的期待。",
+      "why_it_matters": "美中元首互動與接待規格牽動全球最大兩個經濟體的雙邊關係走向。",
+      "original_title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
+      "published_at": "2026-12-14T07:16:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T07:16:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HZzFFV3k0WlBrS0hjUU42VEtFYzh1UnFfZmd5clVfaUE3ckF0NFdWeUcwSkNaRUNONEtBdTR3ano5RVpxdkpzcEtjd0o1LUFxTnhfR1VRTndNNHNWeVRuNU5DTF9tRU3SAWxBVV95cUxQR3NLTDI0aGZtc2kxVWRzWlJGQUw0WUpEeVdmZnQ2OTF1bmRIVG9iWlVWS2JCaFl1ZDRkTVZpLVpnRi1hd3MzNkFMUjhDZnhGMWFQTVZTOGVfZEw0T1FxR0puM1hDQkMwRjZvczk?oc=5",
+          "published_at": "2026-12-14T07:24:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "crypto",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "加密貨幣交易所 ZONE Wallet 宣布停止營運",
+      "summary_zh": "加密貨幣交易所拓荒數碼科技（ZONE Wallet）公告因業務營運規劃調整將停止營運，於今天中午12時起暫停入金，並將於21日中午12時起截止提領。金管會已證實收到暫停營運申請。",
+      "why_it_matters": "虛擬通貨平台暫停營運與提領期限將影響台灣用戶的資產提領與權益。",
+      "original_title": "ZONE Wallet停止營運 21日中午起截止提領",
+      "published_at": "2026-12-14T11:25:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140244.aspx",
+          "published_at": "2026-12-14T11:25:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9939742",
+          "published_at": "2026-12-14T11:36:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國稀土出口管制衝擊供應鏈 料成川習會焦點",
+      "summary_zh": "隨著G20峰會在邁阿密登場，美國總統川普與中國國家主席習近平將舉行今年第四次川習會。中國對稀土實施的出口管制已造成價格飆漲與庫存短缺，並威脅AI晶片供應鏈，預料將成為會談焦點。",
+      "why_it_matters": "中國稀土管制與美中元首交手將直接衝擊全球高科技與AI晶片供應鏈穩定。",
+      "original_title": "中國稀土出口管制衝擊供應鏈 料成川習會重要議題",
+      "published_at": "2026-12-14T10:48:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140237.aspx",
+          "published_at": "2026-12-14T10:48:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9939700",
+          "published_at": "2026-12-14T11:00:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外資終結連6賣轉買 台股終場漲213點",
+      "summary_zh": "台股今天終場上漲213.78點，收在37028.17點，呈現弱勢反彈格局。外資終結連續6天賣超轉為買超新台幣249億元，買超標的以ETF及台積電為主，並調節金融股。",
+      "why_it_matters": "外資由賣轉買及類股資金挪移影響台股短期反彈動能。",
+      "original_title": "外資終結連6賣轉買 買超ETF、調節金融股",
+      "published_at": "2026-12-14T10:20:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612140226.aspx",
+          "published_at": "2026-12-14T10:20:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9939667",
+          "published_at": "2026-12-14T10:30:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "ShowMaker 提及 2027 賽季可能成為入伍前最後一季",
+      "summary_zh": "《英雄聯盟》戰隊選手 ShowMaker 提及 2027 賽季可能成為其入伍服兵役前的最後一個職業賽季。他並感性表示 DK 就像是他的家。",
+      "why_it_matters": "知名電競選手面臨兵役與職業生涯規劃，將牽動戰隊未來陣容佈局。",
+      "original_title": "'Showmaker' 허수, 2027시즌이 입대 전 마지막 시즌 될 가능성 언급",
+      "published_at": "2026-12-14T07:30:25Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "COOL-STYLE 潮流生活網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxORGd4WWt5OGg5ZERadHMtZF9MU1JJb1B2SVE3a0dVVGsxVXgzc2czSEJPNEhBQnJsZ0FNWGZiaEtfbEhSQjJqY1E4bUZFSlhHenVjYXJlV2RUNDY2dVZDOGlYbGRLZWdtc09VQVRiVDFYRllBUEJzTlZpb0JvRUcycFBSVmcwTkF3Z1FnaUp0RVp1TGx0RVVrWi1uMXhoWWpSSlZBMlg3cnA4U0E0dkoxbVdUMlR2d3RIQU1QVkRpbzdsM0RrTUxqOTlpNks0SVl1bFFqMVRuaXYtTEJicnk0dGxOMjJUejB6YTI4cXRQMzdpMEl4enphalZuQjJ2RXZ5cWthZEdpeG92NEk2SmdSc1lEUlpZdS1KYkp4M1ppYVhTbG0wY0VyTzg4eUJmZ3FZYzdZeGRXNk13TVc2cEVETWJGWjZJTDk4Ml93ajFGTExORnpYcm80UTI0cnhJZ9IB4wJBVV95cUxQdnBxM2xuV0NuVEtVT2ZMRVhTWmdPVXpTZXRJUXNnMFczUUxXX3MtNkk4XzBhQjB1V3VkbXVIeDdtVEo0WDRRWGlJckRJNVJWWjhIckdDazV0Y1ByUVRxQVlpM3dnM0lSSXNoVWRPYUpobWRRNk9mZTVVUHlUcUtTT0ozVjBNQTZFWWthdnRjSnM3TzhPTENZR3R6TnA5MUszcklEdm13SjBXTXVBb0RIZWZDblV3VGFVRW1yNnA1Y3NfQmtyTFhQZDQzMmROakxEOXZVLUpjRkdjSVVfakdSN2ppLXNVQVQ5blpqMXItVm1IS1lkZWhrMkFhdUktU1lJcjJZeWloUHJvb25FQVNrcGVvOGhObkRvUFQ3Nm1mZWFyeFBIdWhnRUhlMmFfRTNBNmlfN0xUdUlGMnM1cGtLdWJvemdIekN0ZTJKNnhURXhENUItUnpXZG9LV2JzSFpoNGpz?oc=5",
+          "published_at": "2026-12-14T07:30:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "뉴스투온（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFU3pXYXZRWU4zY1h3dms1VmV5TlFBRS1RUnZqQ2N3dndKLUJveXNES0hxUW81aDZRSjBkdGVPLWxOLVV3eTlia2xXREtKNGt5bmhlQjkyTmFuR2tnWndRRktBS0xMNmxwSGt5TQ?oc=5",
+          "published_at": "2026-12-14T08:36:35Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRsSzRoQnhXNEJkUHItb2I4blZOVHlyRmZvUnRXVDc1WjUwNEwxMnAtVUxiU3VQcXh4ZDJaWWRmY05oZEhnQ21ydEdQb2tWVHFLVnlyQmFZRWdWTkFOYmZaZmNuTTlEOUUwSFVZWm42aUJuYU1xeDlVaWlfekU2dzNWZWVTWWZ6bGFxM21rb0pOTkoxYjZWMm9qcW95YmVhbnJQbW5rNFhLU2xrbkFRVVRDMkRyUQ?oc=5",
+          "published_at": "2026-12-14T11:11:51Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1hIVVlkREJZbHNCZ2V5c2l3cFZ1RUUwVG02SWNoRFdNd1I2aTJ2ODJMUXM4VUZ4V0xROEs0Vnd0WV8wWDNQVDRBVkpNR2ZNTEo5SFZSM1JmUGpHMXBjdWZYSm1RT3JGdk9EeGcwWlZGWjVKM3AwOHRoTHFJbWdZZzRSQ0pqeHFPMUc4b09GUGJfZm1ZbVJrV1BaX1BDaXZjV1BsOG5oeWowWWExMll3NEtuUDN3QQ?oc=5",
+          "published_at": "2026-12-14T11:11:51Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "習近平會見德國總理後，中國商務部解除ASML德國供應商管制",
+      "summary_zh": "中國國家主席習近平在美國會見德國總理梅爾茨並討論中歐貿易摩擦後，中國商務部隨即宣布將荷蘭半導體設備大廠艾司摩爾（ASML）的重要德國供應商Sindlhauser自出口管制名單中移除。",
+      "why_it_matters": "此舉緩解了半導體關鍵設備供應鏈的管制壓力，牽動全球晶片設備流通。",
+      "original_title": "習近平會德總理後 中國商務部將ASML德國供應商解除管制",
+      "published_at": "2026-12-14T03:55:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612140071.aspx",
+          "published_at": "2026-12-14T03:55:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "世界新聞網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAweHMtRUZWeE9zY2FzTG51VjY0UWthVktvMUZ5OTFKWUg1UGdkbmtJaVdqLXZTeVZ6YnpZMTB0dTJxMjd6eGZwT3JteERfOUhwNjhJVVBrSzRlWnZ0NGJDMHhR0gFnQVVfeXFMTmJaM3o3akVjcjF6U3MwX3MwUFNPN2ozNFlHRTJtMVlTQ2tOUHV2Y1hTLTA0TU9ZSnQzRjhZZ0Ffd2UyN1pYNERMbGpPczhtbmNueW5VRWdKZXh6OHlRS2tsdHhlWFdSQQ?oc=5",
+          "published_at": "2026-12-14T04:08:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "Meta旗下IG與臉書等服務在美故障，大批台灣用戶受影響",
+      "summary_zh": "Meta旗下Instagram、臉書、WhatsApp與Muse等服務在美國及全球發生故障，大批台灣與全球用戶受到影響並回報災情。Meta證實部分用戶存取困難並正盡快恢復，但未說明原因。",
+      "why_it_matters": "大型社群與通訊軟體大當機影響全球用戶與商業工具的正常運作。",
+      "original_title": "Meta旗下IG、臉書及Muse等在美故障 大批台灣用戶也通報災情",
+      "published_at": "2026-12-14T05:33:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94b0pYTVFjRUlJaUhZWk0zLWpvaDMzcHVtdUMxbTdxX0k4X19jazVnUmVZVVpURTdwLVZkMlFiNTd1SUpQOV9EblJteVEwWXQ0bi16Z3ZYWmtwY21ubEdB?oc=5",
+          "published_at": "2026-12-14T05:33:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612140108.aspx",
+          "published_at": "2026-12-14T05:33:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6692972",
+          "published_at": "2026-12-14T10:22:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+          "published_at": "2026-12-14T12:46:19Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雙城論壇本週三台北登場，上海台辦首度無領導層參與",
+      "summary_zh": "台北上海城市論壇（雙城論壇）本週三將在台北登場，上海代表團預計有100人來台並由副市長盧山率領。不過上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦領導層參與。",
+      "why_it_matters": "雙城論壇層級與中方人員參與模式反映當前兩市與兩岸官方互動的微妙變化。",
+      "original_title": "「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？",
+      "published_at": "2026-12-14T09:13:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T09:13:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "學者分析川習四會後 美國對台軍售可望分批進行",
+      "summary_zh": "學者分析指出，在美國總統川普與中國國家主席習近平舉行第四次川習會後，美國對台軍售可望以分批方式進行。美中領導人會晤將影響對台軍售時程，後續仍需觀察美方批准項目及實際交付進度。",
+      "why_it_matters": "美中高層互動對台海安全與國防軍售時程有直接影響。",
+      "original_title": "川習四會 分析指美國對台軍售可望分批進行",
+      "published_at": "2026-12-14T07:38:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612140159.aspx",
+          "published_at": "2026-12-14T07:38:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "G20邁阿密峰會登場 習近平與川普試圖維持緩和關係",
+      "summary_zh": "G20峰會在佛州邁阿密登場，世界領袖預期將討論人工智慧等關鍵議題。習近平與川普正努力維持雙邊脆弱的緩和關係。",
+      "why_it_matters": "G20峰會的多邊互動與美中領袖對話是牽動全球政經與科技政策的關鍵指標。",
+      "original_title": "G20邁阿密峰會 習近平特朗普正努力維持脆弱的緩和關係",
+      "published_at": "2026-12-14T12:02:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "published_at": "2026-12-14T12:02:02Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261214-g20%E9%82%81%E9%98%BF%E5%AF%86%E5%B3%B0%E6%9C%83-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%89%B9%E6%9C%97%E6%99%AE%E6%AD%A3%E5%8A%AA%E5%8A%9B%E7%B6%AD%E6%8C%81%E8%84%86%E5%BC%B1%E7%9A%84%E7%B7%A9%E5%92%8C%E9%97%9C%E4%BF%82",
+          "published_at": "2026-12-14T12:11:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "境外勢力威脅加劇 最高檢統計國安案件超越去年",
+      "summary_zh": "最高檢察署統計，今年截至11月底，檢察機關新收國安相關案件已達139件、286人，數量超越去年全年的107件。最高檢表示，執法機關將持續整合情資並強化合作，打擊境外敵對勢力。",
+      "why_it_matters": "反映台灣面臨的境外勢力威脅持續增加，國安相關案件的偵辦數量較去年顯著成長。",
+      "original_title": "境外勢力威脅加劇 最高檢：國安案件新收139件超越去年",
+      "published_at": "2026-12-14T12:34:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672710",
+          "published_at": "2026-12-14T12:34:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國防部116年度預算完成初審 凍結215.8億元",
+      "summary_zh": "國防部116年度預算完成初審，總共631案預算提案全數審議完畢，其中40案未達成共識送交朝野協商。在公開部分，初審共凍結約215.8億餘元，並減列約1億8440萬餘元。",
+      "why_it_matters": "顯示立法院對國防預算的審查力道與凍結金額規模，將影響國防部後續的政策執行與資金運用。",
+      "original_title": "國防部116年度預算完成初審 凍結215.8億、減列1.8億",
+      "published_at": "2026-12-14T10:50:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5672641",
+          "published_at": "2026-12-14T10:50:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普擬撤換聯準會理事庫克 白宮舉行聽證會審視解職理由",
+      "summary_zh": "美國總統川普擬以房貸申報爭議撤換聯準會理事庫克，白宮舉行閉門聽證會審視是否構成正當解職理由。司法部信函指出目前未對庫克進行刑事調查，庫克則質疑程序不公並拒絕出席。",
+      "why_it_matters": "牽動美國聯準會的獨立性，市場擔憂可能進一步影響債市與通膨預期。",
+      "original_title": "川普憑什麼撤換Fed理事？白宮聽證前夕曝司法部目前未偵辦庫克房貸案",
+      "published_at": "2026-12-14T10:25:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+          "published_at": "2026-12-14T10:25:06Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6693082",
+          "published_at": "2026-12-14T11:50:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "龍潭科學園區三期啟動 國科會證實台積電進駐電力無虞",
+      "summary_zh": "國科會主委吳誠文證實台積電有意進駐龍潭科學園區三期，開發約需2年，完工後預估年產值達5500億元並創造4500個就業機會。經濟部與台電表示供電已妥善解決，終期用電需求規劃中。",
+      "why_it_matters": "確認台積電未來擴廠的電力供應與科學園區開發進度，對台灣半導體產業佈局具關鍵影響。",
+      "original_title": "龍潭科學園區三期啟動 國科會今證實台積電進駐電力無虞",
+      "published_at": "2026-12-14T11:22:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6693128",
+          "published_at": "2026-12-14T11:22:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027 VCT EMEA Kickoff賽程公布：Fnatic將對陣BBL Esports",
+      "summary_zh": "2027 VCT EMEA Kickoff賽程公布，Fnatic將在首場對陣BBL Esports，隨後將在柏林迎戰Karmine Corp。",
+      "why_it_matters": null,
+      "original_title": "Fnatic draw BBL Esports at VCT EMEA Kickoff 2027, with Karmine Corp next in Berlin",
+      "published_at": "2026-12-14T07:21:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHQ2UUg4eWYtbmlIalllVzJVZk9ZWEMwd2NpeUx6QmVMQjk2bmQ2dXpHdHpEU21VLXpJb0JubW1TNXFuWUFZSV9GRU5JVE93QXdNcDk4UFpTQkFWTURfM1d5emZGaG15bGdvc2xfd2NBVnR6RlNOejF0Zm05NU9VRXZENTFLRFJYYmRaY1dhZVdYMHlja1RBM293d2JlU2ZmNy1pNjg0S1RSb2pvU09iWV9kVUw?oc=5",
+          "published_at": "2026-12-14T07:21:12Z",
+          "language": "en"
+        },
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tRS1QRVd3blhZTVNHd0dacnRwRUV5UWtfNjJqLUV1VF95THdUZ1lTSWxMQ2lndUpiSzZSYTlQLW9BblZjdUVIRXJ6UVVXMklkSDM1dGF6S1JaYkZZcGdObk9FUkN1SUx1bXFMT0R5eTBMUTlyYVlTQ3B1Zw?oc=5",
+          "published_at": "2026-12-14T09:02:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027 VCT Pacific Kickoff將於1月在曼谷舉辦",
+      "summary_zh": "2027 VCT Pacific Kickoff賽事將於明年1月在曼谷舉辦，官方並已公布賽事對戰組合。",
+      "why_it_matters": null,
+      "original_title": "VCT Pacific Kickoff to be held in Bangkok next January",
+      "published_at": "2026-12-14T06:41:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWZhRjk0S3k1M0JoektucWpETmJNM2NwYl8xd0Iwb1FTTG1DNXlLMXZFSDVPUkRFdDlRTnBaTTFKbVpPWnFlNlpiQ2NWZWNVV0lXbWU5X21vcXR5eWdiX2FlTnE2N2ZIVGVRc3J0MFE0ZVd5alVkeEZpSmcxaEhOellZOU9EbEtCQVlkbnFaRlBIVVFyYm5qdA?oc=5",
+          "published_at": "2026-12-14T06:41:23Z",
+          "language": "en"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUhzbmJ2ZEtyTURRTjNkLVp1TGFwT0xxVHJEdTZWNGtnOGk4UmUwWWYyZmlzdVVTT2VydEFUM0txS0JxemlMbjBmbEwyLVpZZnByd1N0OXU2Wk1DN3RpNER3a1laOG13bGRVMlZEcXFsOENIdTVKOFluVGd4VlExbndhZFh1MzhWUGR2MTN2UQ?oc=5",
+          "published_at": "2026-12-14T07:00:00Z",
+          "language": "en"
+        },
+        {
+          "name": "게임메카（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yNkJWQnZuT29pRHM1VGUyYW9FLVFWNVVuY2hpZFgxTUZ2RTdDZThuUlpuN0dRNmJUYjZodmRQM0QtQUNxVV9CNElSQ18zYVBuYnEzZlFnM21EdEVv?oc=5",
+          "published_at": "2026-12-14T07:24:59Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FalleN超越Jame 創下Major歷史最多殘局紀錄",
+      "summary_zh": "選手FalleN在比賽中超越Jame，創下Major歷史上最多的殘局紀錄。",
+      "why_it_matters": null,
+      "original_title": "FalleN passes Jame for most clutches in Major history",
+      "published_at": "2026-12-14T11:43:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81OTI0VGgxUlFsMk43ZENpYVBJSGN1WWxFY0tFUHA4SzNmNFBYNE1lbG5qQW9JSVlIZHRhaTdzMHJydUhDMDE2LS1JMXh1cE5ONmlYclFUTEI3WVFXYVZBOVVsNEp6anhIMk5WdGdMRjNuNDVfNXB3SUo4RnBiNDg?oc=5",
+          "published_at": "2026-12-14T11:43:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Fnatic橫掃G2 Esports 贏得2026 Red Bull Home Ground冠軍",
+      "summary_zh": "Fnatic在決賽中橫掃G2 Esports，贏得2026 Red Bull Home Ground冠軍。",
+      "why_it_matters": null,
+      "original_title": "Fnatic sweep G2 Esports to win Red Bull Home Ground 2026",
+      "published_at": "2026-12-14T06:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWJzSlkyb2d0ZzZIdUNNdzhpTjVCckROSFVzRnpGbEhUY3NUdVlibmFuNE1keTlOamQwdzA1T2s1WFNPc1BOZm9SV1dDTTcxUERGSnVkc3JlMXM0VHdlcktib2VjMjZ4eklwY0wtNWRZbDlUem5KNnU4UEs5NkxDN2FGRkJVWktYb1hJeGE1NW8tRlJSeUxYNjdmc0FNLTdaeUE?oc=5",
+          "published_at": "2026-12-14T06:00:00Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOC1Fem90VFdOdG5iamtnNFNRNWZadWY0M0lPc0ZZT3E3aEVSRFdkMjQ3c1dSb0l1N0NtR1ZhZXpOQ01LVDZEVENMUTgzaS1URkRac2gzUzRZYkdfZmRTRk1MZW5fN0VabjdGQS1EbWs3UlRxWklWY3FwRFEyb2tRV2hTYVRLc1pPSnhLWHQzSk1OUQ?oc=5",
+          "published_at": "2026-12-14T09:27:55Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54278,
+    "output_tokens": 23372,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54278,
+        "output_tokens": 23372
+      }
+    ],
+    "errors": [
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
