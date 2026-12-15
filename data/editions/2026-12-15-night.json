@@ -1,0 +1,832 @@
+{
+  "edition_id": "2026-12-15-night",
+  "edition_type": "night",
+  "published_at": "2026-12-15T20:50:25.521679+08:00",
+  "window": {
+    "from": "2026-12-15T11:50:26.008907+08:00",
+    "to": "2026-12-15T20:50:25.521679+08:00"
+  },
+  "briefing": [
+    "俄羅斯總統普丁透過視訊出席G20峰會並稱烏克蘭戰爭並非入侵，西方多國領導人則敦促其停止戰爭。",
+    "台股終場下跌926點收在36102點，輝達股價挫跌創五月以來低點且漲幅全數回吐。",
+    "民進黨呼籲立法院儘速審查總預算，確保能在農曆春節前發放普發新台幣1萬元。",
+    "英雄聯盟LCP公布2027年新賽季賽制，取消冠軍積分制並改由地區聯賽打起。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_003",
+    "evt_002",
+    "evt_012",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36102.06,
+      "change": -926.11,
+      "change_pct": -2.5,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2000.0,
+      "change": -50.0,
+      "change_pct": -2.44,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 48499.55,
+      "change": -494.33,
+      "change_pct": -1.01,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 6984.58,
+      "change": -81.59,
+      "change_pct": -1.15,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T21:04:48Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23308.749,
+      "change": -279.21,
+      "change_pct": -1.18,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8886.083,
+      "change": -281.75,
+      "change_pct": -3.07,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-14T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.118,
+      "change": 0.078,
+      "change_pct": 0.236,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-15T08:00:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.871,
+      "change": 0.023767,
+      "change_pct": 0.4903,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-15T12:54:07Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3708.2494,
+      "change": 43.5,
+      "change_pct": 1.19,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T12:54:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 45867.06,
+      "change": -1070.99,
+      "change_pct": -2.282,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-15T12:54:44Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "普丁線上出席G20峰會 西方領袖敦促結束烏克蘭戰爭",
+      "summary_zh": "俄羅斯總統普丁透過視訊出席G20峰會，稱烏克蘭戰爭並非入侵並主張俄羅斯對和平保持開放。西方多國領導人則敦促普丁立即停止戰爭並結束殺戮。",
+      "why_it_matters": "突顯美國與歐洲盟友在俄烏戰爭處理方式上的分歧，並對國際外交施壓與區域局勢造成影響。",
+      "original_title": "普京線上出席G20峰會 馮德萊恩等促其今日結束選擇的戰爭",
+      "published_at": "2026-12-15T04:27:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T04:27:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "published_at": "2026-12-15T10:16:20Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261215-%E6%99%AE%E4%BA%AC%E7%B7%9A%E4%B8%8A%E5%87%BA%E5%B8%ADg20%E5%B3%B0%E6%9C%83-%E9%A6%AE%E5%BE%B7%E8%90%8A%E6%81%A9%E7%AD%89%E4%BF%83%E5%85%B6%E4%BB%8A%E6%97%A5%E7%B5%90%E6%9D%9F%E9%81%B8%E6%93%87%E7%9A%84%E6%88%B0%E7%88%AD",
+          "published_at": "2026-12-15T10:18:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump",
+          "published_at": "2026-12-15T12:03:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達股價挫跌創五月以來低點，黃仁勳回任後漲幅悉數回吐",
+      "summary_zh": "人工智慧晶片大廠輝達股價終場挫跌3.1%，收在123.62美元，創下2025年5月以來新低。此波跌勢使得黃仁勳回任執行長以來的股價漲幅全數回吐。",
+      "why_it_matters": "反映市場對AI產業的疑慮與修正，牽動全球科技股與半導體類股的走勢。",
+      "original_title": "輝達股價跌跌不休 黃仁勳回任執行長以來漲幅悉數回吐",
+      "published_at": "2026-12-15T09:04:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612150223.aspx",
+          "published_at": "2026-12-15T09:04:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+          "published_at": "2026-12-15T09:10:31Z",
+          "language": "en"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40Vl9nUGZycXhkTFBWOUExeG5kNk01QmlnM09FSW5YUmZSeDlHaFM0Qk5BNXF3MU5DcWJEUEFxSENIR2JpQ282Q3FYUWxsTUxTb0pZ?oc=5",
+          "published_at": "2026-12-15T09:24:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2026年LCK年度選手三強爭霸，頒獎典禮16日舉行",
+      "summary_zh": "2026年LCK年度選手獎項入圍名單公布，由Zeus、Chovy與Ruler三人展開三強爭霸，頒獎典禮將於16日正式舉行。",
+      "why_it_matters": "作為英雄聯盟韓國賽區的年度盛事，備受電競社群關注並影響選手年度榮譽。",
+      "original_title": "2026년 LCK 최고의 선수는? '제우스·쵸비·룰러' 3파전…포지션별 선수상 후보도 공개, 16일 시상식 개최",
+      "published_at": "2026-12-15T07:04:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRGJ6bTM2VzRNSXlrYjRBRFpPUnJIUWZ1UE9RclFaemdtajlwOWJfblItSjBqT0tfakk2Z1o5SFk4OVo4ZjVzWE5NYw?oc=5",
+          "published_at": "2026-12-15T07:04:26Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbzVKRU0tT2swTkdfZkM5TUFGQ2FIeDk3Z0dnLVdpVjB1Y2JtX0JQVUxZR1ljRnY4N0NLLUZmejNCRkNrWldCVTRBUk1YTDg2R2FzRUhHbTg3V1RJM3VnU2VKczltcktNaDZraXlmNTJlbjlfTWx2MllGRkhQRmFTdVFycllKQmtqNERYRkdnWU40RldSNW1sblFHVWZ2cHlodXkzWDdmZXktbmkt?oc=5",
+          "published_at": "2026-12-15T07:49:01Z",
+          "language": "en"
+        },
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcU1GUUhaX2prM1V0aHZqS0dwWTAyajlqTnVKVk1xbWx2QWZ0ZzBKcGQ0MzVwOFVyOFhYNjc1bkYzOVAwSlZqRmEzaVlLWkNqUjFJUlptQ2lndHVBUlR2UHRYOG9ILXI5bERMczFNOHI2YjZBVFlMN29zS2lsSk5ZWkxYTXdUcEJLbmpEbWN0YjVhUzZPMk5CWFVXQW5GQnhkOTFnRjN2aDVIb0Ja?oc=5",
+          "published_at": "2026-12-15T07:58:41Z",
+          "language": "ko"
+        },
+        {
+          "name": "MHN스포츠（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OaE9WV2tpWXdRWlRFdVNublJPcG5nWkM5eS02ZDB3RFNkcWt5OFhaWEpuUk5vVWRjV0JYUXJOMlNZYzV4UzROTGROM0tvUnZleFZBQWxtMUpRRmd0c1VqekJ4SQ?oc=5",
+          "published_at": "2026-12-15T08:44:28Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雙城論壇歡迎晚宴 上海副市長盧山喊兩岸一家親",
+      "summary_zh": "台北上海雙城論壇將於16日登場，北市府於15日舉辦歡迎晚宴。上海市副市長盧山在致詞時表示兩岸同根同源，並喊出兩岸一家親，期盼雙方越走越近。",
+      "why_it_matters": "象徵兩岸城市交流持續進行，並牽動兩岸地方互動與政治風向。",
+      "original_title": "雙城論壇晚宴》上海副市長盧山喊「兩岸一家親」 盼越走越近",
+      "published_at": "2026-12-15T04:20:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87%E6%99%9A%E5%AE%B4-%E4%B8%8A%E6%B5%B7%E5%89%AF%E5%B8%82%E9%95%B7%E7%9B%A7%E5%B1%B1%E5%96%8A-%E5%85%A9%E5%B2%B8-%E5%AE%B6%E8%A6%AA-%E7%9B%BC%E8%B6%8A%E8%B5%B0%E8%B6%8A%E8%BF%91-122017564.html",
+          "published_at": "2026-12-15T04:20:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673798",
+          "published_at": "2026-12-15T12:20:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "雙城論壇晚宴登場 蔣萬安用台語喊向前行盼繼續對話",
+      "summary_zh": "台北上海雙城論壇於16日舉辦，台北市長蔣萬安在歡迎晚宴中感謝歷屆市府開啟對話之路，並特別以台語喊出向前行，表達持續推動兩岸對話的期盼。",
+      "why_it_matters": "展現台灣地方政府對兩岸交流的態度與具體實踐，受到各界關注。",
+      "original_title": "雙城論壇晚宴 蔣萬安台語喊「向前行」盼繼續對話",
+      "published_at": "2026-12-15T04:03:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87%E6%99%9A%E5%AE%B4-%E8%94%A3%E8%90%AC%E5%AE%89%E5%8F%B0%E8%AA%9E%E5%96%8A-%E5%90%91%E5%89%8D%E8%A1%8C-%E7%9B%BC%E7%B9%BC%E7%BA%8C%E5%B0%8D%E8%A9%B1-120330747.html",
+          "published_at": "2026-12-15T04:03:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673777",
+          "published_at": "2026-12-15T12:03:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "英雄聯盟LCP公開2027新賽季賽制，取消冠軍積分並改由地區聯賽打起",
+      "summary_zh": "英雄聯盟LCP公開2027年新賽季賽制，宣布取消冠軍積分制，未來所有隊伍皆須從地區聯賽重新打起。",
+      "why_it_matters": "大幅改動賽事晉級與積分結構，將對戰隊經營策略與賽季規劃產生深遠影響。",
+      "original_title": "《英雄聯盟》LCP 公開 2027 新賽季賽制取消冠軍積分制、所有隊伍須從地區聯賽打起《League of Legends》",
+      "published_at": "2026-12-15T11:09:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "GNN 新聞網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scXI1Y2lCUFAxdzFpajd6dWVodl9vQ3R6QWhQZ05XWXlONERqTWZOOGd1NnNYRklqU0x3cXpVUXJUNTZzdVdkelZpLXNxQTN1MXItaU5MVVk?oc=5",
+          "published_at": "2026-12-15T11:09:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CMoney（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aZzBBblpJT2NHQXFxa2UydGZMMjVoMHU3ZS1HTjdfRzlyTTM2YUhralFwRUUwVXN6aE1idTBkeENWVXhYMmN5S2RCbFZLQlNKZDljRFd5Zng?oc=5",
+          "published_at": "2026-12-15T11:25:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "印度煤礦爆炸逾50人受困，救援持續進行",
+      "summary_zh": "印度西孟加拉邦的一座煤礦發生爆炸事故，造成超過50名礦工受困地下。當地正持續進行大規模的搜救行動。",
+      "why_it_matters": null,
+      "original_title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "published_at": "2026-12-15T07:53:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T07:53:41Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T11:15:07Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普回應普丁發言：結束烏克蘭戰爭一個巴掌拍不響",
+      "summary_zh": "針對歐洲領導人在G20峰會上批評俄羅斯總統普丁，美國總統川普回應表示，結束烏克蘭戰爭是一個巴掌拍不響。",
+      "why_it_matters": "反映美國政府對俄烏衝突的最新立場，並牽動國際外交與美歐關係。",
+      "original_title": "普京在G20發表演說後 特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+      "published_at": "2026-12-15T09:25:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T09:25:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T10:24:52Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "印度與美國於G20場邊簽署臨時貿易協定",
+      "summary_zh": "印度總理莫迪與美國總統川普在G20峰會場邊見證兩國簽署臨時貿易協定。印度輸美商品享有優於競爭對手的關稅，且當地的農、乳業仍獲得保護。",
+      "why_it_matters": "有助於提升印度出口至美國的競爭力，並牽動兩國經貿關係發展。",
+      "original_title": "G20場邊簽臨時貿易協定 印度輸美關稅優於對手、保護農乳業",
+      "published_at": "2026-12-15T08:09:42Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612150202.aspx",
+          "published_at": "2026-12-15T08:09:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國泰金上修今年台灣經濟成長率至13.1%，預期央行將升息半碼",
+      "summary_zh": "國泰金將台灣今年經濟成長率預測值上修至13.1%，並預期央行在17日的理監事會議可能升息半碼。此調整主要基於出口與投資暢旺以及通膨率超過2%等因素。",
+      "why_it_matters": "預告台灣總體經濟表現強勁及央行貨幣政策動向，牽動國內利率與金融市場。",
+      "original_title": "國泰金上修台灣經濟成長率預測值至13.1% 估央行17日可能升息半碼",
+      "published_at": "2026-12-15T08:35:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
+          "published_at": "2026-12-15T08:35:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股終場下跌926點收在36102點，台積電力守2000元關卡",
+      "summary_zh": "受到AI產業疑慮未除及費城半導體指數下挫影響，台股終場下跌926.11點，收在36102.06點，跌幅2.5%。其中台積電力守2000元整數關卡，成交金額為6019.83億元。",
+      "why_it_matters": "反映台股隨國際半導體走弱而大幅修正，直接影響投資人信心與資產配置。",
+      "original_title": "台股量縮退守36000點 台積電撐住2000元大關",
+      "published_at": "2026-12-15T06:59:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612150167.aspx",
+          "published_at": "2026-12-15T06:59:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民進黨呼籲立法院儘速審查總預算 確保春節前發放普發萬元",
+      "summary_zh": "民進黨呼籲立法院在明年1月5日前完成中央政府總預算案三讀，以便政府能在農曆春節前啟動普發新台幣1萬元及發放成長津貼，減輕育兒家庭負擔。",
+      "why_it_matters": "攸關全民能否在農曆年前領取現金紅包及相關福利政策的實施進度。",
+      "original_title": "綠：總預算三讀期限倒數21天 籲藍白民生優先別再拖",
+      "published_at": "2026-12-15T06:27:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612150156.aspx",
+          "published_at": "2026-12-15T06:27:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261215/3289179.htm",
+          "published_at": "2026-12-15T15:30:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-15/1077126",
+          "published_at": "2026-12-15T08:51:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "歐洲議會議員支持「歐洲製造」法案，擴大採購限制",
+      "summary_zh": "歐盟擴大「歐洲製造」規則適用範圍，允許日本與韓國產品參與公共採購。在戰略性領域中，僅限在歐盟、英國及歐洲自由貿易聯盟國家生產的商品可被視為「歐洲製造」。",
+      "why_it_matters": "此舉旨在應對中國競爭並收緊資金流向，將影響歐洲市場的對外採購與相關產業鏈。",
+      "original_title": "不畏中國報復威脅 歐洲議會議員支持“歐洲製造”等相關規定",
+      "published_at": "2026-12-15T10:30:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261215-%E4%B8%8D%E7%95%8F%E4%B8%AD%E5%9C%8B%E5%A0%B1%E5%BE%A9%E5%A8%81%E8%84%85-%E6%AD%90%E6%B4%B2%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E6%94%AF%E6%8C%81-%E6%AD%90%E6%B4%B2%E8%A3%BD%E9%80%A0-%E7%AD%89%E7%9B%B8%E9%97%9C%E8%A6%8F%E5%AE%9A",
+          "published_at": "2026-12-15T10:30:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/欧盟议员支持收紧-欧洲制造-规定/a-80229562?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-15T12:39:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "澳洲超市巨頭遭網路攻擊 生鮮食品供應中斷",
+      "summary_zh": "澳洲超市巨頭伍爾沃斯（Woolworths）遭受重大網路攻擊，導致肉類、水果、蔬菜與牛奶供應中斷。顧客面臨貨架空空如野的狀況，網購服務也受到影響。",
+      "why_it_matters": "大型零售商遭遇網攻導致生鮮供應中斷，直接影響澳洲數百萬民眾的日常民生消費與物流運作。",
+      "original_title": "澳洲超市巨頭遭網攻 肉品蔬果牛奶供應中斷",
+      "published_at": "2026-12-15T07:17:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612150175.aspx",
+          "published_at": "2026-12-15T07:17:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+          "published_at": "2026-12-15T09:30:15Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達晶片疑違規流入中國，美參院兩黨要求商務部說明",
+      "summary_zh": "美國參議院兩黨在聽證會上要求商務部說明，是否忽視輝達先進AI晶片出口管制的警訊。調查焦點包含新加坡Megaspeed涉嫌將晶片走私至中國。",
+      "why_it_matters": "涉及先進AI晶片出口管制與走私疑雲，可能促使國會重新檢討出口管制權及相關罰則。",
+      "original_title": "輝達晶片疑流入中國！盧特尼克點名拜登 美參院兩黨要他說清楚",
+      "published_at": "2026-12-15T12:12:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6694601",
+          "published_at": "2026-12-15T12:12:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker、Keria與Zeus獲南韓電競名人堂年度之星表揚",
+      "summary_zh": "南韓電競名人堂舉行儀式，宣布Faker、Keria與Zeus獲得2026年年度之星表揚。T1戰隊對此發文表達祝賀。",
+      "why_it_matters": "指標性選手獲得官方名人堂肯定，反映了其在當年度南韓電競界的重要成就與影響力。",
+      "original_title": "Faker, Keria and Zeus named 2026 Stars at Korea's Esports Hall of Fame ceremony",
+      "published_at": "2026-12-15T09:49:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04cVpxT2VORWJwSTNUY2ZaMXVCV09GSG1EQ3JqblJ2VS14UDktWlUzTEUzNkMxeDlDSlhXYllnOWlxNDlZWlNrYlBnOA?oc=5",
+          "published_at": "2026-12-15T09:49:21Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVBoLU54QlhidE12LWVMeXE3SFpYYVNJOWdncWFOVDdPend2YWhYZkJVa1pUQm9mUU9BUGZ3WmFDdUpMbG9xbVoyb0MyTzNqQTFNaHdHVnZLeXZkRmVGc01uRTBfZE4tQlVoNGd0ZWpSNGNhRkJucFhSY1o3N0ozMFFSNGRnQUtOWTFWMlFqaGJmTjNoUzR3SVpQdlNlZUViaTZLcDZ1WXhOUkhTejNfZDRPOUtFMHNxMVhVN2FrUQ?oc=5",
+          "published_at": "2026-12-15T11:27:35Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "21歲哈薩克選手贏得2026年PGL新加坡Major決賽",
+      "summary_zh": "一名21歲的哈薩克選手贏得2026年PGL新加坡Major《絕對武力2》決賽冠軍。賽事結果揭曉了本屆的頂尖優勝者。",
+      "why_it_matters": null,
+      "original_title": "21-year-old Kazakhstani esports player wins PGL Major Singapore 2026 Counter-Strike 2 tournament",
+      "published_at": "2026-12-15T09:54:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Zamin.uz（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTlkwWUN1WFY5MVhFb1hWVDgteEo4cERwS3l2eFRES2dCbUlVaXhwREhrczl4dVpaZnNKaDE4MWlzVWVncTkzWEZGV3lTN0w2RGJTNTlIX3NUVEpPOTNyR3dSZGtGQXJVVGZqVGNWdXlVMnI1ZXNJSEVka2RPaWk4V0RWejZyLVlydV9oY3MwM3BaeS1nVU9lSEZEeG5MaWV0bnFHa2hwa3hoYkRRaElyNEVfaEllMFFFUnF2Mk1LcS1VeG9wZlloSGFrcXJvZm8?oc=5",
+          "published_at": "2026-12-15T09:54:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "前記者林宸佑涉共諜案更裁70萬元交保 檢方將提抗告",
+      "summary_zh": "前記者林宸佑涉共諜案遭羈押，經橋頭地院更裁後以70萬元交保並須接受科技監控。橋頭地檢署表示無法認同並將提出抗告。",
+      "why_it_matters": null,
+      "original_title": "林宸佑涉共諜案更裁70萬交保科技監控 檢提抗告",
+      "published_at": "2026-12-15T08:51:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612150219.aspx",
+          "published_at": "2026-12-15T08:51:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673590",
+          "published_at": "2026-12-15T09:00:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612150225.aspx",
+          "published_at": "2026-12-15T09:15:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "屏東縣議員當選人兼萬巒鄉長林國順涉賄選 遭裁定羈押禁見",
+      "summary_zh": "屏東縣議員當選人兼萬巒鄉長林國順涉嫌賄選，遭屏東地院更裁羈押禁見。縣府將請鄉公所秘書代理鄉長職務至就職前一天。",
+      "why_it_matters": null,
+      "original_title": "屏東縣議員當選人、萬巒鄉長林國順涉賄 羈押禁見",
+      "published_at": "2026-12-15T04:05:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%95%B6%E9%81%B8%E4%BA%BA%E6%9E%97%E5%9C%8B%E9%A0%86%E6%B6%89%E8%B3%84%E9%81%B8%E6%94%B6%E6%8A%BC-%E8%90%AC%E5%B7%92%E9%84%89%E5%85%AC%E6%89%80%E4%B8%BB%E7%A7%98%E4%BB%A3%E7%90%86%E9%84%89%E9%95%B7%E8%81%B7%E5%8B%99-114511479.html",
+          "published_at": "2026-12-15T04:05:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612150230.aspx",
+          "published_at": "2026-12-15T09:19:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5673770",
+          "published_at": "2026-12-15T12:05:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT中國賽區2027年巡迴賽規劃：涵蓋六座城市、大師賽與冠軍賽",
+      "summary_zh": "VCT中國賽區公布2027年巡迴賽規劃，賽事將涵蓋六座城市，並包含大師賽與冠軍賽。相關日程與地點安排已對外公開。",
+      "why_it_matters": null,
+      "original_title": "VCT China 2027 tour: six cities, Masters and Champions",
+      "published_at": "2026-12-15T12:10:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenRwc0hIYktLNDNiZUUxbHRGN0xHQXpTeWpqVlVyckUycTJrR2p5bjVtN2tBQ2F1aTRDTi1iNThmZ1dWaE0temFyY0QwQzRLSF9TRmhrZFhDT2lwZWxJUGlxMUxaS3I0RnVOWlRpZHJ1MmVsVlh5Z0FyajJPRXVQcnc1WjJ3eEgzMUtzWQ?oc=5",
+          "published_at": "2026-12-15T12:10:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54815,
+    "output_tokens": 23163,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54815,
+        "output_tokens": 23163
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "導讀 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
