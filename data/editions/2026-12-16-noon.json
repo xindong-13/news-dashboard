@@ -1,0 +1,869 @@
+{
+  "edition_id": "2026-12-16-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-16T11:50:29.541832+08:00",
+  "window": {
+    "from": "2026-12-15T20:50:25.521679+08:00",
+    "to": "2026-12-16T11:50:29.541832+08:00"
+  },
+  "briefing": [
+    "美國總統川普與中國大陸國家主席習近平在邁亞密舉行私人晚餐，創下今年美中領袖相處時間的歷史紀錄。",
+    "台積電拍板赴美國德州投資226億美元建置2奈米廠，經濟部長龔明鑫表示最先進技術與產能一定會留在台灣。",
+    "國民黨台北市議員汪志冰被控涉嫌詐領助理費約1100萬元，士林地檢署訊後將其聲押禁見。",
+    "俄羅斯與烏克蘭在美國斡旋與阿聯酋協調下展開大規模戰俘交換，為戰爭爆發以來規模最大的一次。",
+    "人工智慧晶片大廠輝達股價收盤下挫至119.22美元，較10月高點下殺50%且市值蒸發近2.9兆美元。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_011",
+    "evt_007",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36757.27,
+      "change": 655.21,
+      "change_pct": 1.81,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T03:50:55Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2015.0,
+      "change": 15.0,
+      "change_pct": 0.75,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T03:51:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 47713.51,
+      "change": -786.04,
+      "change_pct": -1.62,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 6893.46,
+      "change": -91.12,
+      "change_pct": -1.3,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:04:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23106.427,
+      "change": -202.32,
+      "change_pct": -0.87,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8840.186,
+      "change": -45.9,
+      "change_pct": -0.52,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.172,
+      "change": 0.054,
+      "change_pct": 0.163,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-16T03:50:55Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.853,
+      "change": 0.022211,
+      "change_pct": 0.4598,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-16T03:49:36Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3687.07,
+      "change": -18.46,
+      "change_pct": -0.5,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T03:51:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 44815.27,
+      "change": -349.44,
+      "change_pct": -0.774,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-16T03:50:56Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電拍板226億美元德州建廠 魏哲家：先進晶片需求旺",
+      "summary_zh": "台積電拍板赴美國德州布拉索斯郡投資226億美元建置2奈米廠，第一階段預計創造2,099個工作機會並於2031年啟用。經濟部長龔明鑫對此表示，台積電最先進的技術、最大產能與完整供應鏈一定會留在台灣，2030年前1.6奈米或1.4奈米製程也只會在台灣生產。",
+      "why_it_matters": "台積電的大規模海外投資與台灣官方對先進製程根留台灣的保證，牽動全球半導體供應鏈佈局及台灣的產業優勢。",
+      "original_title": "台積電拍板226億美元德州建廠 魏哲家：先進晶片需求旺",
+      "published_at": "2026-12-16T00:57:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6694813",
+          "published_at": "2026-12-16T00:57:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160031.aspx",
+          "published_at": "2026-12-16T01:13:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9942773",
+          "published_at": "2026-12-16T01:21:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160040.aspx",
+          "published_at": "2026-12-16T01:37:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9942815",
+          "published_at": "2026-12-16T01:45:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160051.aspx",
+          "published_at": "2026-12-16T02:00:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9942907",
+          "published_at": "2026-12-16T02:12:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川習會閉門晚餐落幕 兩人今年互動創領袖歷史紀錄",
+      "summary_zh": "美國總統川普與中國大陸國家主席習近平在佛州邁亞密舉行私人晚餐，歷時近3小時後落幕。這場會晤創下2026年美中領袖相處時間的歷史紀錄。",
+      "why_it_matters": "美中兩國元首長時間會晤，其互動與後續動向對全球政經局勢具有指標性影響。",
+      "original_title": "川普習近平密談近3小時落幕！2026年相處時間創美中領袖歷史紀錄",
+      "published_at": "2026-12-15T17:57:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261215-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E6%9C%83%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E8%A8%8E%E8%AB%96ai%E9%A0%98%E5%9F%9F%E7%9A%84%E6%BD%9B%E5%9C%A8%E5%AE%89%E5%85%A8%E9%98%B2%E8%AD%B7%E6%8E%AA%E6%96%BD",
+          "published_at": "2026-12-15T17:57:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160018.aspx",
+          "published_at": "2026-12-15T23:45:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvX2pNMVR2MWFtUWVzaktnUi1RVjF3MjQxOTlaT0xReHdCMUE2ck1hWmQ0RUxTbjNJSWFzZEo3ZVBlODZoOTdNOFdYQmc1ckly0gFWQVVfeXFMUHh1MHNxa3VsUW16QTdLVzN1MTFDVEhEYmc5RGg1Z0ZWZGptMmhQTl9ZSUtQMWV0SjhQRW9ZSElzVkxXVEN5Vmt5bkJxRnFhMXlCSHhDMHc?oc=5",
+          "published_at": "2026-12-16T02:02:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9942865",
+          "published_at": "2026-12-16T02:02:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkaC0tclpISnlybUR1czdMb3BwYUp5UlB6dVh3U1FOTXlKeC0yM21mNDhsRC1QM25EUEtqbWV3SGxtdzROTHhTcGhTS0RmZzBq0gFWQVVfeXFMTUdOQkVaRlY0Vndfa2gzdDAwU2Z4SXFGb3BER2dSc3FiZ05BaVNCLW5MSXB2YjF0SXhkbnpremZTdHl5TkRna1JuTWZCRUZDMFB2dmpEcnc?oc=5",
+          "published_at": "2026-12-16T02:30:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9942961",
+          "published_at": "2026-12-16T02:31:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160064.aspx",
+          "published_at": "2026-12-16T02:42:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9943051",
+          "published_at": "2026-12-16T02:54:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "published_at": "2026-12-16T02:59:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "澤倫斯基：若俄羅斯同意停戰 願卸任且不再參選",
+      "summary_zh": "烏克蘭總統澤倫斯基表示，如果俄羅斯同意停止戰爭，他已準備好卸下職務，且不再參加未來的選舉。同時他也批評美國犯下歷史性錯誤。",
+      "why_it_matters": "烏克蘭元首對於停戰條件的表態，可能牽動俄烏戰爭的談判進展與烏克蘭國內政局。",
+      "original_title": "澤倫斯基：若俄羅斯同意停戰 願卸任且不再參選",
+      "published_at": "2026-12-15T22:08:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160012.aspx",
+          "published_at": "2026-12-15T22:08:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10ZnFQR3IzV2ZlQXBqdGlqdnJ5aS1Qa1BPNWlxcW10c0pXaFQ0ekN1YTUxdzN4QW9WWDctS0hCczk2MlA0YzNLTklSUUNmNlJIbVdJYU1xb2RDRnc1ek5TMFJucTNLQdIBa0FVX3lxTFBiNWlST0I0Q2syZXAzYjlhQjQ4UVllN3ljQXFoRlk2N1lOUjVkZHI4NEh4dC0yU3dHU3daWXlrcW00NlNoUGw2UklqQk0wVEVCc2ZJSmY0eFBlZHlLRlJLbG51M2hnekd2ZU0w?oc=5",
+          "published_at": "2026-12-15T23:40:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳輝達提供甲骨文157億美元設備融資 引發循環融資疑慮",
+      "summary_zh": "輝達傳出為甲骨文提供157億美元的設備融資，以固定利率5.5%、5年償還並以設備作為擔保。這項融資引發市場對輝達為客戶提供融資或擔保可能形成循環融資的疑慮。",
+      "why_it_matters": "輝達向客戶提供大額融資以鞏固訂單的做法，凸顯了AI基礎建設擴張過程中的資金鏈與信用風險。",
+      "original_title": "Semafor：輝達提供甲骨文157億美元設備融資",
+      "published_at": "2026-12-16T01:30:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6694815",
+          "published_at": "2026-12-16T01:30:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9943165",
+          "published_at": "2026-12-16T03:27:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達股價較高點腰斬 市值蒸發近2.9兆美元",
+      "summary_zh": "人工智慧晶片大廠輝達股價收盤下挫至119.22美元，較10月6日的高點下殺50%，市值蒸發近2.9兆美元。",
+      "why_it_matters": "輝達市值大幅蒸發反映出市場對AI相關類股的高波動與資金流向轉變。",
+      "original_title": "輝達股價續弱較10月高點腰斬 市值蒸發近2.9兆美元",
+      "published_at": "2026-12-15T22:21:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160014.aspx",
+          "published_at": "2026-12-15T22:21:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "AI發展與利率走向充滿不確定性 美股收盤盡墨",
+      "summary_zh": "華爾街股市早盤一度反彈，隨後因人工智慧發展布局和未來利率走向充滿不確定性，拖累美股終場收盤盡墨。",
+      "why_it_matters": "AI發展前景與聯準會利率走向的不確定性持續幹擾美股表現，牽動全球金融市場情緒。",
+      "original_title": "AI發展與利率走向籠罩不確定性 美股收盤盡墨",
+      "published_at": "2026-12-15T22:18:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160013.aspx",
+          "published_at": "2026-12-15T22:18:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯與烏克蘭展開戰爭以來最大規模戰俘交換",
+      "summary_zh": "俄羅斯與烏克蘭在美國斡旋與阿聯酋協調下展開大規模戰俘交換，雙方第一階段各釋放500人，預計最終人數將達到雙方各約1,700人獲釋。這是戰爭爆發以來規模最大的一次換俘行動。",
+      "why_it_matters": "大規模戰俘交換顯示雙方在特定人道議題上有所交集，為戰事緊繃局勢中少數的實質突破。",
+      "original_title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "published_at": "2026-12-15T17:42:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T17:42:03Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261215-%E4%BF%84%E7%83%8F%E5%95%9F%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%8F%9B%E4%BF%98-%E9%9B%99%E6%96%B9%E5%90%84%E9%87%8B500%E4%BA%BA",
+          "published_at": "2026-12-15T18:03:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T21:32:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Anthropic稱人類無法跟上AI發展的速度已經開始",
+      "summary_zh": "人工智慧公司Anthropic共同創辦人傑克克拉克表示，人類無法跟上AI發展速度的奇點時刻已經開始發生。",
+      "why_it_matters": "AI產業指標人物對於技術發展速度的表態，凸顯人工智慧對人類社會與勞動市場帶來的轉變與壓力。",
+      "original_title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "published_at": "2026-12-15T18:02:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-15T18:02:43Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普：曾與習近平談及黃仁勳風波 稱已傷害美國經濟",
+      "summary_zh": "美國總統川普在G20峰會後記者會表示，他曾與中國國家主席習近平談及輝達執行長黃仁勳面臨的相關指控，並認為這場爭議已經對美國經濟造成傷害。",
+      "why_it_matters": "美中元首在會談中觸及半導體企業高層的爭議，凸顯科技戰與經貿摩擦對兩國經濟的實際影響。",
+      "original_title": "川普：曾與習近平提到黃仁勳風波 指此事已傷害美國經濟",
+      "published_at": "2026-12-16T01:29:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612160037.aspx",
+          "published_at": "2026-12-16T01:29:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+          "published_at": "2026-12-16T02:54:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳輝達售亞馬遜 AI 晶片 給予最長一年付款期",
+      "summary_zh": "英國金融時報報導，輝達給予亞馬遜最長一年時間，支付價值數百億美元的人工智慧晶片貨款。此舉凸顯出AI算力擴張過程中的資金鏈與信用風險升高。",
+      "why_it_matters": "晶片大廠延長客戶付款期限的作法，反映出高昂AI硬體成本對買方資金的壓力及供應鏈的應對策略。",
+      "original_title": "金融時報：輝達售亞馬遜AI晶片 給予最長一年付款期",
+      "published_at": "2026-12-15T19:41:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160007.aspx",
+          "published_at": "2026-12-15T19:41:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6694839",
+          "published_at": "2026-12-16T03:16:57Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "北市議員汪志冰涉詐助理費 17年獲利1100萬",
+      "summary_zh": "國民黨台北市議員汪志冰被控自2009年至2026年間，找親友當人頭浮報助理費，不法獲利約1100萬元。士林地檢署指揮調查局搜索並將汪志冰聲押禁見。",
+      "why_it_matters": "現任市議員涉嫌長期詐領助理費遭聲押，對地方政壇與議會形象造成衝擊。",
+      "original_title": "汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
+      "published_at": "2026-12-15T19:08:46Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%AD%B0%E5%93%A1%E6%B1%AA%E5%BF%97%E5%86%B0%E6%B6%89%E8%A9%90%E9%A0%98%E5%8A%A9%E7%90%86%E8%B2%BB1100%E8%90%AC%E5%85%83-%E5%A3%AB%E6%AA%A2%E8%81%B2%E6%8A%BC%E7%A6%81%E8%A6%8B-030846503.html",
+          "published_at": "2026-12-15T19:08:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E7%96%91%E5%88%A9%E7%94%A8%E8%A6%AA%E5%8F%8B%E7%95%B6%E4%BA%BA%E9%A0%AD%E8%A9%90%E9%A0%98%E5%8A%A9%E7%90%86%E8%B2%BB-%E5%9C%8B%E6%B0%91%E9%BB%A8%E4%B8%83%E9%80%A3%E9%9C%B8%E8%AD%B0%E5%93%A1%E6%B1%AA%E5%BF%97%E5%86%B0%E9%81%AD%E8%81%B2%E6%8A%BC-234433151.html",
+          "published_at": "2026-12-15T19:15:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673987",
+          "published_at": "2026-12-15T23:52:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
+          "published_at": "2026-12-15T23:55:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612160020.aspx",
+          "published_at": "2026-12-15T23:55:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674224",
+          "published_at": "2026-12-16T03:37:41Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中資定位站涵蓋70處軍事營區 國安局全面查緝",
+      "summary_zh": "境外業者GEODNET被揭露以金錢誘使民眾在屋頂架設GNSS基準站，國安局長蔡明彥表示全台站點涵蓋範圍廣泛，國安局已聯手相關部會全面查緝。",
+      "why_it_matters": "境外定位站涵蓋軍事營區引發國安疑慮，牽動台灣的軍事情報安全與防護網。",
+      "original_title": "涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
+      "published_at": "2026-12-16T01:46:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674075",
+          "published_at": "2026-12-16T01:46:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國安局：中共運用AI與生成帳號介選手法解析",
+      "summary_zh": "國安局長蔡明彥表示，中共在九合一選舉期間運用AI工具製作大量社群帳號，生成圖卡文字與擬真影音來介選。中共這次集中攻擊民進黨台北市長候選人、立委沈伯洋，並依受眾閱讀偏好進行精準投放。",
+      "why_it_matters": "顯示境外勢力利用AI進行精準輿論幹預的實務手法，影響台灣選舉安全與防範機制。",
+      "original_title": "國安局九合一操兵防中共介選2028 蔡明彥：AI生成帳號依受眾閱讀偏好投放",
+      "published_at": "2026-12-16T01:46:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674086",
+          "published_at": "2026-12-16T01:46:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "Faker 連 5 年入選名人堂！攜手 Zeus、Keria 包辦英雄聯盟席次",
+      "summary_zh": "選手 Faker 連續 5 年入選名人堂，並與 Zeus、Keria 共同包辦英雄聯盟席次，T1 戰隊也達成 4 連霸。",
+      "why_it_matters": "突顯頂尖電競選手與T1戰隊在英雄聯盟賽事中的長期統治力與歷史地位。",
+      "original_title": "Faker連5年入選名人堂！攜手Zeus、Keria包辦LOL席次 T1戰隊4連霸",
+      "published_at": "2026-12-16T03:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday運動雲（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sWUw0ODg0bTdlUGttUHVSMHhoNXNnMDNTMl9uVDNqSmZzSkFKdjczYzBjRjRWQUVvVFhLN1RMakN2NnF3U0VjWjhEYUQwdjFO0gFPQVVfeXFMTlJ6dUlJUC1ab2NhX3QwQWlQX1Jjdzd6bXVCdEl6WlFIZk53UURLQUJiU2o0WkJibVNTaWdrTURCNG9lVGVlUEoxbEFIbkFvbw?oc=5",
+          "published_at": "2026-12-16T03:00:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "NAVI 擊敗 G2 晉級 PGL 獅城 Major 決賽",
+      "summary_zh": "NAVI 在 PGL 獅城 Major 擊敗 G2，成功晉級決賽。這是 NAVI 自 2024 年哥本哈根賽事以來首次闖入 Major 決賽。",
+      "why_it_matters": "標誌著NAVI重返頂級CS賽事決賽舞台，對賽事競爭格局具指標意義。",
+      "original_title": "NAVI sweep G2 to reach first Major final since Copenhagen 2024 at PGL Major Singapore",
+      "published_at": "2026-12-15T19:43:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports.net（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZVJFU1lQOXZSX1lsQ2RycHBNOUh0LXpPVlJiUXVpb0JpeHBZbERnNHltZ2ItNDIwRFNvUmF5VUFqRWhHUGNoTXROeTh2UXZXMmw0M2REVUlJUDEwcHo5TXhFQnRLS2JWRVA1b0NHTUZfZjlqb1lheUplT3MwaWEzTW9XSTVLX19pemVKWTZiNnkxNEJVX2Y1OXVfdnZjcmdkd2owT3I1QnFtZ005ZnRLUGxHNzJka0dKX1pQSjh2QQ?oc=5",
+          "published_at": "2026-12-15T19:43:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "沈伯洋談國防預算：最怕「拖」錯過採購時機",
+      "summary_zh": "民進黨立委沈伯洋在直播節目中表示，審查國防預算最怕遭到拖延，導致錯失採購時機或無法打入供應鏈。他指出近幾年各式各樣的拖延，已對台灣造成許多傷害。",
+      "why_it_matters": null,
+      "original_title": "沈伯洋談國防預算最怕「拖」 錯過採購時機傷害大",
+      "published_at": "2026-12-15T15:11:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612150342.aspx",
+          "published_at": "2026-12-15T15:11:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261216/3289405.htm",
+          "published_at": "2026-12-16T05:56:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "吳志中專訪：台灣絕不能淪為大國談判籌碼",
+      "summary_zh": "外交部政務次長吳志中接受奧地利媒體專訪時強調，台灣絕不能淪為大國談判的籌碼。他重申中華民國台灣是主權國家，並非中國的一部分，無意挑釁中國也無須另行宣布獨立。",
+      "why_it_matters": null,
+      "original_title": "吳志中接受奧地利媒體專訪 強調台灣絕不能淪為大國談判籌碼",
+      "published_at": "2026-12-15T13:10:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612150322.aspx",
+          "published_at": "2026-12-15T13:10:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-16/1077217",
+          "published_at": "2026-12-16T02:14:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT Americas 2027 啟動賽維持八家贊助商，明年 1 月 14 日於聖保羅開打",
+      "summary_zh": "VCT Americas 2027 啟動賽將維持八家贊助商，包含 Red Bull、Verizon 與 HP 等夥伴全數回歸。賽事預定於明年 1 月 14 日在巴西聖保羅開打，由 12 支隊伍進行三敗淘汰賽。",
+      "why_it_matters": null,
+      "original_title": "VCT Americas 2027 Kickoff keeps all eight sponsors as São Paulo opens Jan. 14",
+      "published_at": "2026-12-15T18:04:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sN3FiemdxRDZiLVgwa3dlc21ubC1jUmxaWmFyNUFTaG9TTXh5N0llclppSDZwUm9EUHJBRU1RVXdLeGZIYUx1bTJJOVczdnU4LS1VOXUyNFF4VkUzbzBtYVlWV2N4Q3lpR2pnRE9GQ0V5RGotVmJJ?oc=5",
+          "published_at": "2026-12-15T18:04:26Z",
+          "language": "en"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/valorant/vct-americas-2027-kickoff-sponsors/",
+          "published_at": "2026-12-15T18:04:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LCK 官方 2026 年度總結將 S16 全球總決賽第一陣容評給 BLG 五人組",
+      "summary_zh": "LCK 官方公布 2026 年度總結，將 S16 全球總決賽的第一陣容評給了 BLG 的冠軍五人組。",
+      "why_it_matters": null,
+      "original_title": "LCK官方2026年度總結：將S16全球總決賽第一陣容評給了BLG冠軍五人組",
+      "published_at": "2026-12-15T13:37:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51OWJ3TURNSThJaTJrazJJTzNsckpuNzlZd0UzWHEzbVdFbElfN3poN050dmFIazMwNTJqZ21XVUlPT0V4UWUzUzV6TnJYZw?oc=5",
+          "published_at": "2026-12-15T13:37:39Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "知名評論員 neL 議論新加坡 2026 CS2 Major 是否為史上最差",
+      "summary_zh": "知名評論員 neL 針對新加坡 2026 CS2 Major 賽事提出議論，探討其是否為史上最差的一屆 Major。",
+      "why_it_matters": null,
+      "original_title": "neL: Was Singapore 2026 the Worst CS2 Major?",
+      "published_at": "2026-12-16T00:28:42Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnU2a3FzYjBpaEVrVlJEajMyNGZLQzJrckxZT2luaGM4QVpJWC0xYmFfLVMtSkJYTlNZQk1wcjVnU2tpbzQtc25QamhPbWV0aDIyZVRoNDBlQnE5Nl9WNTlqTzVfNU1GTG5talpQakVWblNyZE1XYXFjam9yT0k2QmtzRmc?oc=5",
+          "published_at": "2026-12-16T00:28:42Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52368,
+    "output_tokens": 23058,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52368,
+        "output_tokens": 23058
+      }
+    ],
+    "errors": [
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
