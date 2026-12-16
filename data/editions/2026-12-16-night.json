@@ -1,0 +1,997 @@
+{
+  "edition_id": "2026-12-16-night",
+  "edition_type": "night",
+  "published_at": "2026-12-16T20:50:32.332362+08:00",
+  "window": {
+    "from": "2026-12-16T11:50:29.541832+08:00",
+    "to": "2026-12-16T20:50:32.332362+08:00"
+  },
+  "briefing": [
+    "台灣與日本今天在東京正式簽署台日經濟架構協議，聚焦供應鏈韌性與創新合作。",
+    "中信金控宣布將以新台幣310億元取得安泰銀行全數股權，預計明年3月召開股東臨時會。",
+    "南韓軍方表示北韓今天朝西部外海黃海方向發射數枚短程彈道飛彈。",
+    "2026 LCK Awards於16日舉行，Chovy奪下五冠王，Faker無緣獎項。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_005",
+    "evt_004",
+    "evt_007"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 36866.52,
+      "change": 764.46,
+      "change_pct": 2.12,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2020.0,
+      "change": 20.0,
+      "change_pct": 1.0,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 47713.51,
+      "change": -786.04,
+      "change_pct": -1.62,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 6893.46,
+      "change": -91.12,
+      "change_pct": -1.3,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:04:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23106.427,
+      "change": -202.32,
+      "change_pct": -0.87,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 8840.186,
+      "change": -45.9,
+      "change_pct": -0.52,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.098,
+      "change": -0.02,
+      "change_pct": -0.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-16T08:00:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.865,
+      "change": 0.034211,
+      "change_pct": 0.7082,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-16T12:57:43Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3658.56,
+      "change": -46.97,
+      "change_pct": -1.27,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T12:58:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 84.21,
+      "change": 0.63,
+      "change_pct": 0.7538,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-08T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 44155.88,
+      "change": -1694.06,
+      "change_pct": -3.695,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-16T12:58:20Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台日簽署經濟架構協議　聚焦供應鏈韌性與創新",
+      "summary_zh": "台灣與日本今天在東京正式簽署「台日經濟架構協議」，外交部表示期盼建立更優化諮商機制。雙方未來將儘速就半導體及人工智慧等領域展開實質合作，強化印太供應鏈韌性。",
+      "why_it_matters": "有助於深化台日半導體與人工智慧合作，強化印太供應鏈韌性並建立制度化經貿機制。",
+      "original_title": "台日簽署經濟架構協議 外交部盼建立更優化諮商機制",
+      "published_at": "2026-12-16T03:51:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E6%97%A5%E7%B6%93%E6%BF%9F%E6%9E%B6%E6%A7%8B%E5%8D%94%E8%AD%B0%E6%AD%A3%E5%BC%8F%E7%B0%BD%E7%BD%B2-%E7%B6%93%E8%B2%BF%E8%BE%A6-%E6%B7%B1%E5%8C%96%E5%8D%8A%E5%B0%8E%E9%AB%94-ai%E5%90%88%E4%BD%9C-115102613.html",
+          "published_at": "2026-12-16T03:51:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-16/1077364",
+          "published_at": "2026-12-16T09:25:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261216/3289917.htm",
+          "published_at": "2026-12-16T17:43:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612160299.aspx",
+          "published_at": "2026-12-16T10:14:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612160318.aspx",
+          "published_at": "2026-12-16T10:58:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160331.aspx",
+          "published_at": "2026-12-16T11:32:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9944460",
+          "published_at": "2026-12-16T11:37:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2026 LCK Awards：Chovy奪下五冠王，Faker無緣獎項",
+      "summary_zh": "2026 LCK Awards於16日舉行，Chovy奪下包括年度選手在內的五冠王。Faker則在2021年獎項開辦以來，首次遭遇全年無獎項的紀錄。",
+      "why_it_matters": "反映出韓國英雄聯盟職業聯賽的選手實力板塊與年度榮譽歸屬的重大變化。",
+      "original_title": "[2026 LCK 어워즈] '페이커' 어워즈 출범 이래 첫 무관.. '쵸비'는 5관왕",
+      "published_at": "2026-12-16T07:38:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "이투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uNWpRVHpqcTRzdm9McXVfbGhocU9rMEVYN0hZa2JGS3p5X2c0S2VOLUM2LUlMMC0xeXl4TVhJZVFpOW4yMVVlTFZuUXJxTk9GX2NsRA?oc=5",
+          "published_at": "2026-12-16T07:38:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRmlHUm0tVDFIUTktNElqSWZoZms4V0NVYWpFb0I2TE9VYlJvang5Q2ZUaEx2TGFZb3ZSZE1zVGJhUEVfRXJLUWJWQQ?oc=5",
+          "published_at": "2026-12-16T10:49:51Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324655",
+          "published_at": "2026-12-16T11:46:02Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92NFc2U1M2UnZVZ2s3WjlmRXhmbUNjS1NnWnNYZ0lWMHRjb2Q3YjJJQ3BUdXZLcVJsSWQwSFVyb3k3VkVnWEpmb0EweGsxSHRfSy1oMlFaOEtYY0w0NWc?oc=5",
+          "published_at": "2026-12-16T11:46:02Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠서울（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vemV1bkRSSjQ1bW12dVdIZXFHWWJZLUxMTGFPTmp0MVl2VEwteFN3TldfMGd6QnNGN2Z2Z1VjdGEtT3VkM0M2eFNvUEJaWFc1V3dnWEdna1g?oc=5",
+          "published_at": "2026-12-16T11:48:51Z",
+          "language": "ko"
+        },
+        {
+          "name": "경향게임스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwanQtUnpKQUpJaWVJTXVrOF9TVVhqa2hrc1BPOXhFUnFTWFk4RWZJMXYzVUtfXzZjTzZFTzVxUXRCbDJGMkZhMFRYYmkzSnhOck9KajFWR0FOZHJBY19LVUlaZjdIeVJhTEVwNQ?oc=5",
+          "published_at": "2026-12-16T11:58:48Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠경향（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBULTd5UHRJZEh1UExFWTVUZlBMT0VJenpMVUFOZjNaYlMtLXdDV2dHcTg5N3NUZ05UNG9PeUJseVJGYjNwMld1cFViRXdtYXJRYkZIbFA5OHFOQWZWS1otMHB3?oc=5",
+          "published_at": "2026-12-16T11:59:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "MHN스포츠（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3M2kyd2pUeHgwRE5Odm1jN3VjWFFTMGlVdDJ4X1V5R0l6LUttRmZlYVFqV3R6djBXMjFacFNnUW53WHZNY3BrbzBkTE9IMVBJdXVGQTg4a3V4dmFrM0pvZUFidw?oc=5",
+          "published_at": "2026-12-16T12:00:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "매일경제 마켓（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYcVYyMVlEQVFQNHZCWXMzNExuY2swWlhDNWdGOHFDTHhVZWJEWllPSkNXMkRRak0tQzhuSGhCWEgzSmVMamdBN3NVbWdrbTd6Z3c?oc=5",
+          "published_at": "2026-12-16T12:07:48Z",
+          "language": "ko"
+        },
+        {
+          "name": "데일리안（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHpvV3FKZGwtTVBqZFRkMzRpVDdrZFVRX2NRMDZNRkdrd3d3WG5VT0ROT1B6WW1nRnFhYW5pUUFiWEE2RDVsZURsS1pkTDNFenVfczkwbjQ3d3R0SjNWMjAxQkYwY3pYUlFyQVJkQkpxTTdWajI1dG9DMHo0RURUaGt0VlhWRlRuY0hVZWMzNTFMY1pEektpVHFJV3c0NVVpMWZfcXFCWnNqYlB6WmtZUGRsVGRwMjlublRjOXdXQ1poSFREUkVNUnkwSGMwQQ?oc=5",
+          "published_at": "2026-12-16T12:09:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "이투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GektFdVl5Q1pXUEs4RnZLLW5nRkJUZ1R3TGhxeF9XVVJDMW9fRnBlTlV2OWFPOERFNHhuOGxFTG85UjJjcEFyTjNQR3ViUXRkbDFCSg?oc=5",
+          "published_at": "2026-12-16T12:25:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45U0tIWXZZN2Z4SGt6aU5xeGZwVGo5dFBVSlpZNXFtZGtfaHpmT01WbHpZX3gzaUNnbExEYjhaWExYT2hjV0lkT080UQ?oc=5",
+          "published_at": "2026-12-16T12:27:25Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠한국（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jNWQzMU94UWowbkxpZzZqOURZMGR0THF4UmVCN19TR2Z6bTVESlpWWGlTeDdDVVA2S0pBbXlrWVJqNjd6bjJjbjJQVzg1V0VralQ5THB4dXg2MmdLMDFLWThOUkh2TFlsOG45eVA4Tl_SAXRBVV95cUxPM0ZKMThseXFlNzBRc01YaHdoSzlkclVQZ1hEUGhRYkFPX0dWajRUNnpZejgybk8tMERNM3BWZjFyREROcW05bW1NRHFqUktXLVdKRmpqSzhMelgyUThubHNIQWVDM21kNDZLMzBrWUxENkwzVQ?oc=5",
+          "published_at": "2026-12-16T12:27:44Z",
+          "language": "ko"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324656",
+          "published_at": "2026-12-16T12:32:19Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠월드（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ReW1GV1ZWQUp1UFBtbHFDZDl2Qk1NakVoUUR5N2xPQnF0RWtzTm9HUWY4RFVYYW5sdjlQb1AtQ3BIa09aZGhtU0tDSkxTNnF3YVhHeXMyMExmOGpKV09CTmpn?oc=5",
+          "published_at": "2026-12-16T12:32:55Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠경향（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10V2tUNDlPM1hQRlpzQ1hPTV9PMXFiOGJxSFVtVFdlTnZXcHdCRXR1MFRxaU5IWkVTQ3lwcUIyVlp4aGVQNkoxSjUybzFZam1oaVZLUEpNV3A5bkxNR2fSAWNBVV95cUxQU2dZdkdCRDNUM0lsRGdHcWFvU1A4emZwbnVKZUFtbkpBMjI3cktnd0tNbTBfZE5kWWZsX2huQkl1Ym1XTF9WelAxQ0dzdmxWRFhodGN6RFVNNG1GM2lOajRLcEE?oc=5",
+          "published_at": "2026-12-16T12:35:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠경향（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WMVppc1FxS3FoeUN6ck8tRDFZeVZzbEE2TzJNRndZNFhlWmpFbkszSjFiRUpfc2ZrUmtsd2NZeFF5dlJEMHViSHBRakY3bE53T29GNW1Dc21fbFl1SmE3ZHZn?oc=5",
+          "published_at": "2026-12-16T12:35:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "연합뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTFZiWUNtODM5WWFLSzd2cjd6MU5nS1NWZVRpdXVuWUFJSXJHazR5UEt2bHZJT29NTm05UWhZSTRtOGVJVXpVYzQ3LTdkZkF0c24yNXRXaUhmc03SAWBBVV95cUxOVnlnUVdsbVF5T012UU5yRl9QdXFzQlRLY1FHR0tYRFp2cXI1ZlgxbFF4aXc4c2Ryd2JIWURhby1QRzlNN09VNk03d3J0bDM0RF80OEtZMTFnMklGaWE5THA?oc=5",
+          "published_at": "2026-12-16T12:36:23Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠월드（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vMFVidGdaUzhjdnB3dllISDJQZENOR1NrV2VQUjgzcThPa1psd0dSeTBsTGxReVlVdUh5ZEptR3dEa3JrN1Aydko2dmpkM0lvVFN6OFNnNkExTjR2WG5lXzFR?oc=5",
+          "published_at": "2026-12-16T12:40:29Z",
+          "language": "ko"
+        },
+        {
+          "name": "스페셜타임스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZEV0X2k2ZUVMRGZrRkFENThlZ2FtQlJEeVliLWx2LVB0ZXJqNHNjOGZQcTEyQ1NTZmtBN1A1VEdJNkl4WUpGbExiTkxEMUNHaW4xdXA2cVNNNnJ2c2p0clhaWGdaMHRIRFhqYzBDem51Zw?oc=5",
+          "published_at": "2026-12-16T12:41:21Z",
+          "language": "ko"
+        },
+        {
+          "name": "게임뷰（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FeWpFWXl0Ui1oU2N2T3dYa1lkWkRHOG8tNmRTOXZ4bG55elpCUENhTlFic3VpWC1GMXgyRWJHQUZXbnNBSUVHV3pEUVlpeHV4OFRYdDZTWm1lMnloc0hldUxQNXJReTdXRXc?oc=5",
+          "published_at": "2026-12-16T12:46:55Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "115年下半年電價不調整 經濟部支持民生電價凍漲",
+      "summary_zh": "經濟部今天召開電價費率審議會，考量立法院日前已通過台電撥補711億元，決議115年下半年電價不調整。經濟部並承諾支持民生電價凍漲至117年1月。",
+      "why_it_matters": "保障民生用電在117年1月前不漲價，直接影響民眾的生活開支與國內物價穩定。",
+      "original_title": "115年下半年電價不調整 經部支持民生電價凍漲至117年1月",
+      "published_at": "2026-12-16T11:59:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160338.aspx",
+          "published_at": "2026-12-16T11:59:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9944508",
+          "published_at": "2026-12-16T12:07:33Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中信金宣布以310億元併購安泰銀 明年3月召開股東會",
+      "summary_zh": "中信金控與安泰銀行今天舉行記者會宣布，中信金將以新台幣310億元取得安泰銀全數股權。全案預計於明年3月12日召開股東臨時會審議。",
+      "why_it_matters": "這起金控併購案將對台灣金融市場的版圖與同業競爭產生實質影響。",
+      "original_title": "中信金宣布310億併購安泰銀 明年3/12召開股東會通過",
+      "published_at": "2026-12-16T11:40:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160335.aspx",
+          "published_at": "2026-12-16T11:40:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9944484",
+          "published_at": "2026-12-16T11:54:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6695148",
+          "published_at": "2026-12-16T12:10:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6695159",
+          "published_at": "2026-12-16T12:25:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "北韓朝黃海發射數枚短程彈道飛彈",
+      "summary_zh": "南韓軍方表示，北韓今天朝西部外海黃海方向發射數枚短程彈道飛彈。這是平壤當局連續第二週進行飛彈試射。",
+      "why_it_matters": "顯示北韓半島區域安全情勢持續緊張，引發周邊國家高度關注。",
+      "original_title": "南韓：北韓朝黃海發射數枚短程彈道飛彈",
+      "published_at": "2026-12-16T08:29:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160215.aspx",
+          "published_at": "2026-12-16T08:29:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/朝鲜一周多来三次发射导弹-意欲何为？/a-80238665?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-16T10:08:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E6%9C%9D%E9%AE%AE%E5%86%8D%E6%AC%A1%E7%99%BC%E5%B0%84%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%EF%BC%8C%E5%88%86%E6%9E%90%E4%BA%BA%E5%A3%AB%E7%A8%B1%E8%B6%81g20%E5%B3%B0%E6%9C%83%E5%B0%8B%E6%B1%82%E9%97%9C%E6%B3%A8",
+          "published_at": "2026-12-16T10:10:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160344.aspx",
+          "published_at": "2026-12-16T12:18:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9944565",
+          "published_at": "2026-12-16T12:30:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英國相柏南示警AI網攻恐癱瘓金融系統",
+      "summary_zh": "英國首相柏南示警指出，未來幾個月或幾週內可能發生危險的人工智慧事件。他特別提到金融體系可能遭網路攻擊，導致民眾無法提領存款，呼籲及早防範。",
+      "why_it_matters": "凸顯AI技術在金融資安上帶來的潛在威脅，促使各國加速推動AI安全立法防範。",
+      "original_title": "英相柏南示警AI網攻恐癱瘓金融 籲及早防範",
+      "published_at": "2026-12-16T11:24:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160329.aspx",
+          "published_at": "2026-12-16T11:24:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9944456",
+          "published_at": "2026-12-16T11:36:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美特使赴白俄羅斯監督俄烏最大規模換俘",
+      "summary_zh": "美國特使魏科夫與庫許納今天抵達白俄羅斯，監督由美國斡旋的俄烏換俘行動。這是俄烏開戰以來規模最大的一次戰俘交換，預計將有3400多名軍人獲釋返國。",
+      "why_it_matters": "為近5年戰爭中規模最大的一次戰俘交換，對交戰雙方的人道與政治局勢具重大意義。",
+      "original_title": "美特使抵白俄羅斯 監督俄烏開戰來最大規模換俘",
+      "published_at": "2026-12-16T11:22:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160327.aspx",
+          "published_at": "2026-12-16T11:22:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9944450",
+          "published_at": "2026-12-16T11:30:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T12:45:48Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "從2比3到首冠：BLG終結LPL的五年等待",
+      "summary_zh": "BLG在決賽中擊敗對手，從先前的落後逆轉奪下首座冠軍。這項勝利終結了LPL長達五年的等待。",
+      "why_it_matters": "結束了賽區多年的冠軍荒，對戰隊及所屬賽區具有歷史性意義。",
+      "original_title": "從2:3到首冠，BLG結束LPL五年等待",
+      "published_at": "2026-12-16T07:53:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Annenberg Media（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnRHV29tTmsydDBCQ1ZkOGFpMEdZcDRWbzUtc3ZxS3BBbEJ3dERoSkJMdS1Wa1YzSkZZb3NzSFNuZ3dyOU9BMXV6WVdKZWFwWkpXRFA4OURQUUpVUnhHdFNaMVJhTnREMmlaLThobWkwOHdVYzBSRVBxVFJfVjVORWRKM1lzemp3X3hVVzNoUHVxLUtpWGJLR09JUUk?oc=5",
+          "published_at": "2026-12-16T07:53:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "G20峰會落幕：聚焦烏戰、美中關係與AI監管",
+      "summary_zh": "為期兩天的G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點。各國在人工智慧監管方面的討論則僅取得有限進展。",
+      "why_it_matters": "影響全球主要經濟體對區域衝突、國際貿易及AI監管政策的走向。",
+      "original_title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "published_at": "2026-12-16T06:17:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T06:17:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
+          "published_at": "2026-12-16T06:23:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T10:02:36Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "九合一落幕 賴清德：密切掌握境外勢力訊息操作",
+      "summary_zh": "總統賴清德今天表示，九合一選後境外訊息操弄並未停歇，仍透過假帳號反串製造內部矛盾。他呼籲政府將密切掌握情勢，黨公職也應保持高度警覺。",
+      "why_it_matters": "影響台灣社會對選舉結果後續輿論及國家安全的防範意識。",
+      "original_title": "九合一落幕 賴清德：密切掌握境外勢力訊息操作",
+      "published_at": "2026-12-16T08:20:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612160208.aspx",
+          "published_at": "2026-12-16T08:20:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "大摩預估台灣2027年GDP成長8.7% 提醒留意AI投資放緩",
+      "summary_zh": "摩根士丹利發布經濟展望，將台灣2026年實質GDP成長率上修至13.5%、2027年上修至8.7%。該機構指出AI硬體需求將支撐出口，但也提醒須留意AI投資放緩的風險。",
+      "why_it_matters": "提供外界對台灣未來幾年總體經濟與科技產業發展的重要參考指標。",
+      "original_title": "大摩估台灣2027年GDP成長8.7% 留意AI投資放緩",
+      "published_at": "2026-12-16T10:30:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160308.aspx",
+          "published_at": "2026-12-16T10:30:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台北上海雙城論壇落幕 王世堅評交流目前順利",
+      "summary_zh": "台北上海雙城論壇今天落幕，民進黨立委王世堅受訪表示交流至今狀況順利。但他同時強調兩岸交流應建立在對等與互相尊重上，中共必須停止軍機軍艦擾台。",
+      "why_it_matters": "反映出台灣政界對兩岸城市交流與對等尊嚴立場的關注與角力。",
+      "original_title": "台北上海雙城論壇今落幕 王世堅：So far so good啦",
+      "published_at": "2026-12-16T14:10:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261216/3289741.htm",
+          "published_at": "2026-12-16T14:10:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-16/1077294",
+          "published_at": "2026-12-16T06:14:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "高市早苗與習近平G20短暫交談 中國外交部未多說明",
+      "summary_zh": "日本首相高市早苗於G20峰會場邊主動與中國國家主席習近平交談約90秒至數分鐘，並就甘肅地震表示慰問。這是雙方自「台灣有事」說以來交談時間最長的一次，中國外交部則未多說明交談內容。",
+      "why_it_matters": "顯示中日元首在關係緊繃一年多後出現罕見互動，對兩國外交關係走向具有指標意義。",
+      "original_title": "中日元首G20峰會場邊短暫交談 中國外交部未多說明",
+      "published_at": "2026-12-16T09:39:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612160279.aspx",
+          "published_at": "2026-12-16T09:39:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-g20%E5%B3%B0%E6%9C%83-%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%BB%E5%8B%95%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E6%8F%A1%E6%89%8B%E4%B8%A6%E4%BA%A4%E8%AB%87%E6%95%B8%E5%88%86%E9%90%98%EF%BC%8C%E5%B0%B1%E7%94%98%E8%82%85%E5%9C%B0%E9%9C%87%E8%A1%A8%E7%A4%BA%E6%85%B0%E5%95%8F",
+          "published_at": "2026-12-16T09:57:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/高市早苗g20与习近平罕见互动-中日关系有望解冻？/a-80239482?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-16T11:53:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳遭美黑名單浪潮仍供貨 字節跳動取得40億美元運算設備",
+      "summary_zh": "出貨資料顯示，儘管美國將中國伺服器製造商浪潮集團列入黑名單並緊縮先進晶片出口限制，浪潮相關企業仍向中國AI開發商字節跳動運送至少價值40億美元的運算科技設備。",
+      "why_it_matters": "反映出美國對中制裁與出口管制的實際執行漏洞，以及中國企業透過相關管道取得關鍵AI硬體的能力。",
+      "original_title": "路透：浪潮遭美列黑名單仍供貨 字節跳動取得40億美元運算設備",
+      "published_at": "2026-12-16T09:24:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612160268.aspx",
+          "published_at": "2026-12-16T09:24:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美股回吐今年漲幅分析師仍樂觀看待標普500明年走勢",
+      "summary_zh": "美股幾乎已回吐2026年漲幅，但分析師指出標普500未來一年目標價為9,045點，隱含約27%上漲空間。分析師預估標普500成分股2027年盈餘成長16.3%，由科技股領軍，對2027年美股展望偏樂觀。",
+      "why_it_matters": "提供市場對於美股經歷回檔後的明年走勢與企業盈餘預期，有助於評估全球股市與科技股後市。",
+      "original_title": "美股幾乎已回吐2026年漲幅 分析師仍樂觀看待標普500明年走勢",
+      "published_at": "2026-12-16T12:50:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6695120",
+          "published_at": "2026-12-16T12:50:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國民黨徵召前金門縣長楊鎮浯參加立委補選",
+      "summary_zh": "國民黨將徵召前金門縣長楊鎮浯投入立委補選。楊鎮浯表示責無旁擔、當仁不讓，並強調這席立委須具備為地方發聲以及與中央溝通、爭取資源的能力。",
+      "why_it_matters": null,
+      "original_title": "國民黨將徵召補選金門立委 楊鎮浯：責無旁貸、當仁不讓",
+      "published_at": "2026-12-16T08:09:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612160205.aspx",
+          "published_at": "2026-12-16T08:09:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261216/3289843.htm",
+          "published_at": "2026-12-16T16:17:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674670",
+          "published_at": "2026-12-16T08:51:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國稱川普不支持台灣領導人　外交部批其扭曲事實",
+      "summary_zh": "國民黨台北市議員汪志冰被控自98年至115年間詐領助理費約1100萬元，涉犯貪汙等罪。士林地檢署聲押禁見後，士林地方法院於16日下午裁定羈押禁見。",
+      "why_it_matters": null,
+      "original_title": "汪志冰涉詐領助理費1100萬元 士院裁准羈押禁見",
+      "published_at": "2026-12-16T08:54:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674721",
+          "published_at": "2026-12-16T08:54:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-16/1077329",
+          "published_at": "2026-12-16T08:56:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612160247.aspx",
+          "published_at": "2026-12-16T09:10:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Keria 奪下 LCK 年度最佳輔助",
+      "summary_zh": "Keria 奪下 LCK 年度最佳輔助獎項。",
+      "why_it_matters": null,
+      "original_title": "[LCK 어워드] 6년째 최고의 서포터는 ‘케리아’…대기록에도 “내년에는 떳떳하게 받을 수 있도록”",
+      "published_at": "2026-12-16T11:46:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "MHN스포츠（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fMlg2ZnAzdkRBdDhnNmgzQVpqVEhMMGs2cTZCTG5SdWhZalNZakZZLVdLMWg2NjM2aUZoQWFhSGlWWEVUZWhVMlBDQjZqcjJacThBdGQ0elFHVC01Q0x0eGdOZw?oc=5",
+          "published_at": "2026-12-16T11:46:27Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Kiin 連續兩年拿下 LCK 年度最佳上路獎",
+      "summary_zh": "Kiin 김기인拿下 LCK 年度最佳上路獎，連續兩年獲得此榮譽。",
+      "why_it_matters": null,
+      "original_title": "[LCK 어워드] 제우스 올해도 제쳤다…’기인’ 김기인, 2년 연속 올해의 탑 선수상",
+      "published_at": "2026-12-16T11:20:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "MHN스포츠（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03UmZJNUJNQ0IxZUNVR1RuNDY3SHpwTWM1eDY2aFYwbVdPc0I4aERyTlk3cnJYeXl6ODdYSlZPaW43N0tpSkl6cW1HZHNDbzFlTHZrdFVYQXdkN09ST3NmbW9Dcw?oc=5",
+          "published_at": "2026-12-16T11:20:51Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Sentinels 宣布將舉辦 SEN City Classic 邀請賽",
+      "summary_zh": "Sentinels 宣布將舉辦 SEN City Classic 邀請賽，並邀請 LOUD、100 Thieves 和 Fnatic 參賽。",
+      "why_it_matters": null,
+      "original_title": "Sentinels announce SEN City Classic 2026 with LOUD, 100 Thieves and Fnatic",
+      "published_at": "2026-12-16T10:57:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjdIeXJhRGwxS2k1T1JvbHgzcTREdUo1b3RRMkg1a0lTY3RpSTI3alZhTmFEQkQxRUtYN29feWwyZEQwRFRIZW5RcUM4Tzk0MWFJcmhBalN6OHJCYVo3RjBoTlBGV21hbDlNcXZvU0Q4SGs2UTY0a2ZzcDE4MTNGWFlqRVBsSFk2Qk52LWdZS1U1dzg4V1RyclBfS3lLNWZMcXc1Nm4wTG1XcVoxZDVKSDJpREV6aWYx?oc=5",
+          "published_at": "2026-12-16T10:57:51Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 55821,
+    "output_tokens": 22441,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 12,
+        "input_tokens": 49112,
+        "output_tokens": 19753
+      },
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 6709,
+        "output_tokens": 2688
+      }
+    ],
+    "errors": [
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 3 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
