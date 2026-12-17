@@ -1,0 +1,945 @@
+{
+  "edition_id": "2026-12-17-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-17T11:50:27.428350+08:00",
+  "window": {
+    "from": "2026-12-16T20:50:32.332362+08:00",
+    "to": "2026-12-17T11:50:27.428350+08:00"
+  },
+  "briefing": [
+    "美國眾議院通過旨在強化台灣防衛能力的豪豬法案，全案將送交總統川普簽署。",
+    "以色列軍隊砲擊敘利亞南部聯合國設施造成4名尼泊爾維和人員喪生，以軍宣稱係誤擊。",
+    "美國海關暨邊境保護局撤除暫扣令，自行車廠巨大台灣廠區產品恢復輸美。",
+    "在2026 LCK頒獎典禮中，選手Chovy拿下年度選手與五冠，Faker首度無緣獎項。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_013",
+    "evt_006",
+    "evt_003"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38141.22,
+      "change": 1274.7,
+      "change_pct": 3.46,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T03:52:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2085.0,
+      "change": 65.0,
+      "change_pct": 3.22,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T03:52:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 47916.42,
+      "change": 202.91,
+      "change_pct": 0.43,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 6974.08,
+      "change": 80.62,
+      "change_pct": 1.17,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:04:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23448.499,
+      "change": 342.07,
+      "change_pct": 1.48,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9369.93,
+      "change": 529.74,
+      "change_pct": 5.99,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.121,
+      "change": 0.023,
+      "change_pct": 0.069,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-17T03:50:38Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.929,
+      "change": 0.04,
+      "change_pct": 0.8182,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-17T03:49:52Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3676.849,
+      "change": 18.4,
+      "change_pct": 0.5,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T03:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 77.73,
+      "change": -1.46,
+      "change_pct": -1.8437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 45066.09,
+      "change": 206.03,
+      "change_pct": 0.459,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-17T03:52:19Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以軍稱誤擊敘利亞聯合國設施 4名尼泊爾維和人員喪生",
+      "summary_zh": "以色列軍隊發射砲彈擊中敘利亞南部一處聯合國設施，造成至少4名尼泊爾維和人員喪生、多人受傷。以軍宣稱這是誤擊事件。",
+      "why_it_matters": "涉及聯合國維和人員死傷及以軍行動失誤，引發國際社會對中東衝突人道設施安全的關注。",
+      "original_title": "以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生",
+      "published_at": "2026-12-17T00:23:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+          "published_at": "2026-12-17T00:23:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T01:00:52Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片",
+      "summary_zh": "美國總統川普表示，他與中國國家主席習近平討論了AI監管、晶片合作及伊朗問題，並透露美方可能出售非頂級AI晶片給中國。",
+      "why_it_matters": "牽動美中科技戰走向與高階晶片出口管制政策的重大調整，影響全球半導體供應鏈格局。",
+      "original_title": "川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片",
+      "published_at": "2026-12-17T00:14:40Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170021.aspx",
+          "published_at": "2026-12-17T00:14:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黃國昌證實與盧秀燕會面，歡迎管中閔加入民眾黨",
+      "summary_zh": "民眾黨主席黃國昌證實上週與台中市長盧秀燕會面，表示2028年實現政黨輪替是共同目標，未來不排除與國民黨合作，但也透露兩黨聯繫窗口目前處於歇業狀態。此外，他表態非常歡迎前台大校長管中閔加入民眾黨。",
+      "why_it_matters": "牽動2028年總統大選在野陣營的合作佈局與政黨板塊重組。",
+      "original_title": "黃國昌證實與盧秀燕見面 歡迎管中閔加入民眾黨",
+      "published_at": "2026-12-16T13:20:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612160356.aspx",
+          "published_at": "2026-12-16T13:20:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84OEdEblRlampsNGdmbkJaU1Z1XzdYMjktSzBpanNDNHBFLXNMNDRtS3h1LU5IMVZCQzNzenU5emhMejRGYmpJY2VqdER5VXBzT1Br?oc=5",
+          "published_at": "2026-12-16T13:46:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261216/3290015.htm",
+          "published_at": "2026-12-16T22:41:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%BB%83%E5%9C%8B%E6%98%8C%E5%B7%B2%E6%9C%83%E7%9B%A7%E7%A7%80%E7%87%95-%E9%80%8F%E9%9C%B2%E6%AD%A1%E8%BF%8E%E7%AE%A1%E4%B8%AD%E9%96%94%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8-010306816.html",
+          "published_at": "2026-12-16T19:16:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國眾議院通過豪豬法案將送川普簽署，加速對台軍售",
+      "summary_zh": "美國聯邦眾議院通過旨在強化台灣防衛能力的「豪豬法案」，參院版先前已過關，全案將送交白宮由總統川普簽署。",
+      "why_it_matters": "將加速美國對台軍售流程，對台灣國防自主與台美安全合作具實質影響。",
+      "original_title": "美國國會通過豪豬法案加速對台軍售流程 將送川普簽署",
+      "published_at": "2026-12-17T00:46:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaUFVybnd2T3JrNHZORXpOa0UwMklLQU92QjlxS0VDb1IwUUZ6anpJMXZvUENLbUVXZjhrcGMyNHAwMTZCbDdJZ2I0WE5OdHBURFp6QVh5U2hIcERVcmc4?oc=5",
+          "published_at": "2026-12-17T00:46:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612170029.aspx",
+          "published_at": "2026-12-17T00:46:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-17/1077447",
+          "published_at": "2026-12-17T03:21:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳Anthropic洽籌170億美元資金 用於採購輝達晶片",
+      "summary_zh": "知情人士透露，Anthropic正在洽談籌措約170億美元資金，用於購買輝達晶片，這是輝達規模5000億美元融資平台的一環。",
+      "why_it_matters": "反映AI大廠對高階運算硬體的龐大需求，並帶動相關半導體供應鏈的資金與訂單流向。",
+      "original_title": "路透：Anthropic洽籌170億美元資金 採購輝達晶片",
+      "published_at": "2026-12-17T01:32:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170038.aspx",
+          "published_at": "2026-12-17T01:32:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9945273",
+          "published_at": "2026-12-17T01:45:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RVmhXMDhIV1MyLTFfbHFVOUdEU3A1ai1YYzZhRXBIZVZ0VWpCa3d1X0ZKRFZqVWM4VkpfclZiZFZTYkp5bU9EN0syUTB2OWgzc2NLakRZMVdlRUJ2ZEhB?oc=5",
+          "published_at": "2026-12-17T01:51:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國撤除暫扣令 巨大台灣廠區產品恢復輸美",
+      "summary_zh": "美國海關暨邊境保護局撤除先前發布的暫扣令，自行車廠巨大台灣廠區產品即日起可全面恢復輸美，帶動巨大早盤股價直奔漲停。",
+      "why_it_matters": "解除巨大赴美出口限制，直接消弭營運不確定性並激勵其股價表現。",
+      "original_title": "巨大輸美暫扣令撤除 股價早盤漲停",
+      "published_at": "2026-12-16T15:05:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612160373.aspx",
+          "published_at": "2026-12-16T15:05:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuWFJEZGprb1BlSXJXQmZMSm5PNHp4TmZ5WjRkVlVIa2lVR19LWkRmZ3drdTRER2tOWmpQQ3czcFRISzhfaXVBOEswSnNkWm5PaUZuQmhqcjBnYTRReUtB0gFkQVVfeXFMTzZhem9iZW9BSnFiX0FNdnlkYVEwanlkNWQ0UHp2ZUtzRjdLYmw2T0RlY0lnZDIyekx6Mmo4OFRNNUpYZzZ0MnBJUS1ZQ0JiMkNOZGxpYkctejJfT1k4MUl0VWMwNg?oc=5",
+          "published_at": "2026-12-16T18:19:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170037.aspx",
+          "published_at": "2026-12-17T01:32:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9945271",
+          "published_at": "2026-12-17T01:45:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6696407",
+          "published_at": "2026-12-17T02:51:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股開高漲逾千點 挑戰38000點關卡",
+      "summary_zh": "在科技股領軍與美股反彈收紅下，台股今天開高漲逾千點，最高觸及37953.77點，逼近38000點關卡，電子、半導體及櫃買指數皆有顯著漲幅。",
+      "why_it_matters": "反映台股隨國際科技股強彈，短線資金動能與指數高點變化備受市場關注。",
+      "original_title": "台股開高漲逾千點挑戰38000點 台積電漲近3%",
+      "published_at": "2026-12-17T01:12:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170032.aspx",
+          "published_at": "2026-12-17T01:12:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9945227",
+          "published_at": "2026-12-17T01:21:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美司法部緊急通報系統遭襲 AI駭客利用微軟漏洞入侵",
+      "summary_zh": "美國司法部緊急通報系統日前遭AI驅動的駭客利用微軟系統漏洞入侵，目前這類攻擊已影響約80個政府機構，司法部已將舊系統下線並展開調查。",
+      "why_it_matters": "突顯美國政府機關面臨的資安風險加劇，特別是AI工具遭用於漏洞攻擊的威脅。",
+      "original_title": "美司法部緊急通報系統遭襲 AI駭客利用微軟漏洞入侵",
+      "published_at": "2026-12-17T01:49:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170043.aspx",
+          "published_at": "2026-12-17T01:49:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9945315",
+          "published_at": "2026-12-17T02:01:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Google支付10億美元和解 允許學校控制AI搜尋功能",
+      "summary_zh": "針對違反兒童隱私法規的指控，Google同意支付10億美元和解，並將在未來幾個月提供選項，讓學校與家長可關閉或限制學生帳戶搜尋工具中的AI功能。",
+      "why_it_matters": "對大型科技企業在教育市場的AI功能應用與兒童隱私保護設下重要合規先例。",
+      "original_title": "Google支付10億美元和解 學校可控制AI搜尋功能",
+      "published_at": "2026-12-16T23:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6696050",
+          "published_at": "2026-12-16T23:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170025.aspx",
+          "published_at": "2026-12-17T00:25:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "蔣萬安雙城論壇喊減少軍事對峙，學者質疑對和平無助益",
+      "summary_zh": "台北市長蔣萬安在雙城論壇中呼籲減少兩岸飛機與船艦對峙，以增進和平對話。學者葉耀元則提出三點批評，質疑對峙局面由何而來，並認為和平對話不見得美好。",
+      "why_it_matters": "牽動兩岸城市交流論述及台灣內部對國防安全與對話立場の政治辯論。",
+      "original_title": "蔣萬安雙城論壇喊「減少軍事對峙」！葉耀元3點開轟：可能是賣國",
+      "published_at": "2026-12-16T19:21:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E9%9B%99%E5%9F%8E%E8%AB%96%E5%A3%87%E5%96%8A-%E6%B8%9B%E5%B0%91%E8%BB%8D%E4%BA%8B%E5%B0%8D%E5%B3%99-%E8%91%89%E8%80%80%E5%85%833%E9%BB%9E%E9%96%8B%E8%BD%9F-%E5%8F%AF%E8%83%BD%E6%98%AF%E8%B3%A3%E5%9C%8B-032100164.html",
+          "published_at": "2026-12-16T19:21:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675227",
+          "published_at": "2026-12-17T01:05:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "老農與國民年金等6大社福津貼調增，預計28日起補發",
+      "summary_zh": "立法院日前三讀通過總預算追加預算案，攸關老農津貼、國民年金與6大社福津貼的調增金額將於28日起陸續補發，老農津貼將補足至每月1萬元，整體受益人數達318萬人。",
+      "why_it_matters": "直接關係到國內318萬名經濟弱勢及中高齡族群的實質所得與社會福利發放。",
+      "original_title": "老農津貼補足至1萬、6大社福津貼等調增 28日起補發",
+      "published_at": "2026-12-17T01:04:07Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675251",
+          "published_at": "2026-12-17T01:04:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612170039.aspx",
+          "published_at": "2026-12-17T01:40:20Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "費半勁揚近6% 法人提醒台股留意5日線反壓",
+      "summary_zh": "美股反彈收紅帶動費城半導體指數勁揚近6%，輝達與台積電ADR分別收漲3.41%與5.04%，但法人提醒台股短線仍須留意月季線空頭格局及5日線反壓。",
+      "why_it_matters": "美股半導體走勢直接牽動台股電子權值股表現及大盤技術面反壓壓力。",
+      "original_title": "費半勁揚近6% 法人：台股留意5日線反壓",
+      "published_at": "2026-12-16T23:53:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170018.aspx",
+          "published_at": "2026-12-16T23:53:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2026 LCK頒獎典禮：Chovy獲五冠與年度選手，Faker首度無緣獎項",
+      "summary_zh": "在2026 LCK頒獎典禮中，Chovy（정지훈）拿下年度選手並獲得五冠，成為最大贏家。同時，Faker在本次頒獎典禮中首度無緣獎項。",
+      "why_it_matters": "反映了LCK賽區選手勢力的交替，對下個賽季各隊實力評估與粉絲關注焦點具有指標意義。",
+      "original_title": "[LCK 어워드] '올해의 선수' 쵸비 5관왕, 케리아는 6년 연속 올해의 서포터…페이커는 첫 무관(종합)",
+      "published_at": "2026-12-16T13:09:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ac283S1doNFNkRUo4bXl3ZmJ4N0tIVXIwZmVYa2laTUxvVWN4MFZBcXNLTDNDWFR4cWlXNjBnc2dISFNYLW1UeGpTWQ?oc=5",
+          "published_at": "2026-12-16T13:09:52Z",
+          "language": "ko"
+        },
+        {
+          "name": "이투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5feHRPRmszUUNmYUtHS2FPRnNVRV9mazVtUmRPVkVYSlVVQnVOdE56X1lQVUlCSE9XNWM5QXMtQ1FBVy1EeExYNVJ5LTA0Znh4OE1GWA?oc=5",
+          "published_at": "2026-12-16T13:12:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53em5aaTI5YVpSbFpvb2VsSDRRZnBjM1VNNWtETVU5TmpydDhvWlpHQWdPVWpLLUEwODlOZ05rdTVEVVRSRUt0WmVLVEpON0E2Q3RvZW5OSTJjNGtJdWl1U01pNjl4STg4Z25LaXpmY3laOVJ3cTV0RFlqbw?oc=5",
+          "published_at": "2026-12-16T14:20:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeXJKZlkwUkZqeGkwTmhvWE91UUxfVnhnMzZ0TDJiaUFVVkpQRURZS0Fsc3VCR1diR0x6U1gwT2p0UDZieFBnUlJzTFNUQml6Y0stUG4tclJkUS1aakdoU0F5RmNua2djNl9jNnh3eXIycmpFSzU4ZjZNdw?oc=5",
+          "published_at": "2026-12-16T14:20:00Z",
+          "language": "en"
+        },
+        {
+          "name": "테크M（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNUUF3T19PbHlBNVQxcTFveThZbjItVURpWV9pc3hEWGZOeHNkSmhFQ1FOR3dKRU04dzc1akVoX25ZT0Utc3lncHBvVTN2U0FQWl91SGQzdW9URUZ2b1kyQ08tMGF3QdIBakFVX3lxTE1aS1NzSUdQemRfU1c2VU5FekVLbG84dmZERHFuQ081MkpHZEFMNnZwY0Q1WmVtei1iMlVpMEpJbHJKNWNDcjZRRFEtNHVFUG82Umg2cXZQVGZna0ZLTHdRd2l5dW45cXZBcGc?oc=5",
+          "published_at": "2026-12-16T14:20:03Z",
+          "language": "ko"
+        },
+        {
+          "name": "테크M（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtZHNMY25od3RvWF9CT2RrMkRXNFZTRHpIY0Fja2FxdG1LWkZUUHBfdmR3cnBkZ0JSeW9va0RvZlBHTmZWX25jSU8wSjB5R3VqLWs1c3pyNGZCY3VJVHNsWlhNYkFZUdIBakFVX3lxTE1MUkd3WGIwUGZLY1VZNEd6UXQtNmxJT2Nuek1JcTlTTXRIekFEVEE0VHgtTkNzVzJxSGFjNkN2MUlJSlZza3hqX3R2RXpwUkVPeFFBOTJQdjZOelQ5M21EeDVhakhIRTdMOXc?oc=5",
+          "published_at": "2026-12-16T14:21:06Z",
+          "language": "ko"
+        },
+        {
+          "name": "테크M（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4MTlPUzg1akJmVzNVdmlwMXlabVNBSzZqY0QzRFZIb1Q3WndHaFduTnFRdExyZHdjQzRJRml6ejBMQzJ5QVpoY3ZaN2wzSk1wLUhEeXpBSlNZSUlGX3BmX1hyUTFkQdIBakFVX3lxTE1fQlNBbXdjcm5EQ3Z3dFRDM21QZFhPcTZNeTZmRFR2dGE1bFMxbEZ0LVpfZENzczZBd2EtYU5vTHlTS2hUYXdoZ0syVmhJem42UF8zZndqMjVidTRydDhMdmpmSTN1VWJ1RGc?oc=5",
+          "published_at": "2026-12-16T14:21:58Z",
+          "language": "ko"
+        },
+        {
+          "name": "테크M（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pem1ud3ZZdkRaMGI0MWdhQTFXQWFRT2JqQ3BDaExJLUtPcUlEYXB6aGlUUDBrQjM5SE44QzZvNTlZSnN5YlpxUkdOX1NQbVlPX2ozaG5WMUhDU2NfVzd6OU84dWdyUdIBakFVX3lxTE5Fb0hxTkJKdnV3dEMxZWtHRlVxWEptZU9CQ2JYQldyYWxROE5nLUZkaHlEaWxfbl9xalNIZE9WWXJCRV9RbHQ2bU1NY1pXNl8tdmZhdlBqcnJmX0hwcTFKY0QtVlFRdEV5cUE?oc=5",
+          "published_at": "2026-12-16T14:28:44Z",
+          "language": "ko"
+        },
+        {
+          "name": "디스이즈게임（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QMnQ1MDNwMXVfQmdSVVFUc0J2cDg3WEItUlhSdjRDUTZZcVZYUVVIRjcweUdUNjJBaTFJY0NRaGNsR29lNXNTSzJqQm5SYmJHVnBBMQ?oc=5",
+          "published_at": "2026-12-16T14:29:43Z",
+          "language": "ko"
+        },
+        {
+          "name": "https://www.asportstv.kr/（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ud3lBc3N5aEdKV3Jpd19hVmVMSnFncVNaMmJQVzlfNlhOaUNwaUUtRHhwdGtUMlpUOThiOTRMZGxnVm1vYS1SUm50VkpSSFQtZU40Q1hrQkJPVWFwLWJNTnVaUXBDNmYx?oc=5",
+          "published_at": "2026-12-16T14:48:36Z",
+          "language": "ko"
+        },
+        {
+          "name": "MHN스포츠（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BMEJtSlhvMkc4c1dyWmZTejVOaHg5UVI5YmU2TnlaLW4yNVFrM1BIZW9yYmpPdFFST2I3dE5vQ0pGcmNSZWJhY0JoN1B6UXgzcTd5Vm1SNDEzZ2FHdzJVeVZDOA?oc=5",
+          "published_at": "2026-12-16T15:02:05Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sportskeeda（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmtrckdzaG11MkdRaF83eF9mcmh2ay1RVmxJT2VTNTZEWWRlYUlWMUdGQnYyeGdwUktFaWJnVU5ocmV6emJEMU85UG5md2huS19XMy1xTExLSmdOX0thRmFPVmhxYXlJenhBbFVkaS1mdlZ6UElGSVRNR2J0UXJNYTlKQUg?oc=5",
+          "published_at": "2026-12-16T17:00:00Z",
+          "language": "en"
+        },
+        {
+          "name": "OSEN（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VX00yY20tY0d0emZVbFVydE9xcTBFdVM2Y2RfcUtWMnZRUGd0MGQtQ09yWjdkSXZaT0h2clE0YWhwb0E3cFRIRk80OWhrSlY4ekRBRQ?oc=5",
+          "published_at": "2026-12-16T17:27:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "Insider Gaming（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWxEdk1NWHhXMGJhc3dWd3dlaDk1TERIaUJkUlBYYjJGUjBTRW5PdzF2SXoxWktJWDZsaWRYR0dpZTBmdUREWFZTdXBEWTcxUGVRbUpGX3FETlJ4WF9KS3RXSDFOcXctOFpySm9jVlVsMnozX0txbXFWUGxTZVkyVE1nMlJTeEFrMTRRTWZR?oc=5",
+          "published_at": "2026-12-16T17:43:02Z",
+          "language": "en"
+        },
+        {
+          "name": "연합뉴스TV（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ydk5DbVVObkdVNWZVYnZYSXBjTm5MR3ZjTHItd2piVUxQeEM3aWxnY2RLR092RUgxaTI2dWxzYWltVDg1dzhmMWJjQWxsaXZPcURTdjZqYmxwd0puV3huSWNDT1hEUkU?oc=5",
+          "published_at": "2026-12-16T23:51:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "이지경제（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRktqMUFDc0Jxb09ac1U1UTl6cWQzSGNUaXM5emZteFFKMXVRMjROb1ZpeVdlR3k3R1VjM25XUzRfNGpJQkpVNE1WUGdCMXVQSHdMTzc0XzREazNVTlRKUy1QN0JDODJnQ3I3UWFR?oc=5",
+          "published_at": "2026-12-17T01:46:39Z",
+          "language": "ko"
+        },
+        {
+          "name": "데일리스포츠한국（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpRFplQ1kxSkhINXVTNXE0bEE2S0NFbnJ2OVZyRUFEQVFIelQ5ckpEenJIUFh2eEJpRkxYSkd4U3BjZFNlUDJNWkVrbm5QNGNhcW9fNVB6R3RsMml1a196d2xFVnRWSzFhNU51RkppV19jX0p3N0w2U3BvNNIBf0FVX3lxTFBXd1FzTUhZcWNjVGd0LXBnTVhEejZRMVlad09ySUdYUnFYR0tQei1uMTQ3d0JHLWo3dHFXVmhMMmEwSWI0ZVN0U3VoTGQtZldDSmd5a3ZOeHU2LXhyT1RWWE5GUG8xbzFNQUxHRVJQUVhIU3hGcGZra3BqaW5CZ1E?oc=5",
+          "published_at": "2026-12-17T01:56:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "경향게임스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzeGpZcF9JUU5uaHRhYzRQUk0zb2tzR015WnVUcnNEVUNTeWJQY0NhYzl2QVoxMUJCQ1hURFpTTHlXd1pPOEJxcVRvdDRDLXFoeVhiR1ZHZ3R4a3N6dlh5aE8xN2wtZFNzYk5WcA?oc=5",
+          "published_at": "2026-12-17T02:03:10Z",
+          "language": "ko"
+        },
+        {
+          "name": "조선일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXNKYS1FRUtra3VybFJwTk16UjE4ZkkzcThqM21iUEw3dV9GV0R5Q0pnNTkxY0Z2UW45bzBJSFlUNy01TWFKR1ZYNXYxYzFOWnNPY3diVjdkOWxaV1FySzU0aDhtWWM5czYtRUtkeGs3UlE5QkMtbkQzcTktTmFsX3dsbG9JVnJzeUxJ?oc=5",
+          "published_at": "2026-12-17T02:34:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "한국정경신문（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHX3FVVE9CeTJuV0NuQVc2ZEh4M0MtdFJLYWdKSEJPRGkzcmE5ZFNzeXNYbWhUM2F6V1lYeEFuYmROZWhHaW9sV21iWkx4XzBoLVE?oc=5",
+          "published_at": "2026-12-17T03:19:17Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳SpaceX與博通合作開發AI晶片 減少對輝達依賴",
+      "summary_zh": "路透社報導指出SpaceX與博通合作開發AI晶片並擬交由台積電代工，藉此減少對輝達的依賴。不過，馬斯克隨後在社群平台上發文否認此項傳聞。",
+      "why_it_matters": "若屬實將牽動AI晶片市場格局與台積電的訂單動向，但目前因當事人否認，實際發展仍待觀察。",
+      "original_title": "路透：SpaceX與博通合作開發AI晶片 減少依賴輝達",
+      "published_at": "2026-12-16T21:27:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170012.aspx",
+          "published_at": "2026-12-16T21:27:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Ec3RYV0NsckZoX190RnNPRTgzY1pnZW9HN05hblZzcHBoOU9odVhnSHFlLWptWWhYdjdMMzFrRFZYY2lRVExfMENPdjFwaDg?oc=5",
+          "published_at": "2026-12-16T22:21:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9945545",
+          "published_at": "2026-12-17T03:08:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國官媒涉台敘事引發關注，學者解析北京意圖",
+      "summary_zh": "中國官媒新華社報導川習會時聲稱美國總統川普表示不支持台灣地區領導人的想法和舉動。學者分析指出，北京此舉是藉由率先發布訊息來操作認知作戰並引導疑美論。",
+      "why_it_matters": "凸顯北京對台輿論戰與認知作戰的操作手法，影響外界對美台關係與區域局勢的解讀。",
+      "original_title": "中國官媒涉台敘事升級矛頭指向賴清德 他揭北京真正意圖",
+      "published_at": "2026-12-17T01:17:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612170034.aspx",
+          "published_at": "2026-12-17T01:17:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675258",
+          "published_at": "2026-12-17T01:38:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "古巴在美國壓力下宣布特赦 超過700名囚犯獲釋",
+      "summary_zh": "面對來自美國日益增加的政治壓力和軍事威脅，古巴政府宣布特赦並釋放超過700名囚犯。反對派媒體指出，獲釋名單中包含少數政治犯。",
+      "why_it_matters": "顯示古巴在美國持續施壓下做出的政策調整，可能影響美古兩國後續的外交互動與區域情勢。",
+      "original_title": "Cuba frees 700 prisoners as Trump turns up pressure",
+      "published_at": "2026-12-16T17:45:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T17:45:34Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "published_at": "2026-12-16T23:35:16Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "利用AI語音指令進行英雄聯盟對戰，RIOT採取停權措施",
+      "summary_zh": "有使用者宣稱利用OpenAI的新功能進行英雄聯盟對戰並獲得勝利。對此，萊爾特遊戲公司（Riot Games）安티치트負責人表示，任何非人為的輸入皆屬於帳號停權對象。",
+      "why_it_matters": null,
+      "original_title": "AI한테 \"해줘\" 했더니 승리? 현실판 '입롤'에 라이엇 \"정지\"",
+      "published_at": "2026-12-16T22:30:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324660",
+          "published_at": "2026-12-16T22:30:01Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FUT Esports對陣Eternal Fire：土耳其盃賽事報導",
+      "summary_zh": "報導指出TESFED土耳其盃賽事中由FUT Esports對陣Eternal Fire。",
+      "why_it_matters": null,
+      "original_title": "FUT Esports vs Eternal Fire — TESFED Turkish Cup 2026",
+      "published_at": "2026-12-17T00:15:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports News UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0d1dlpYLWhBWlJZY3ZiejRKUFNuTXNCcE8wNGNWSTFEdm1FcncyZUY2QTc4dmQ0SEF1UXc5MUMzTEdFdjBKeS11TzZkd21QdmkwaTlxODhTZDFmeFVybGVYa1JtbUExYTdJdkV4M0RDRk95WXdTTTZQQ29Qa09fTk1wUmR2Y3IwRkFTeWFQX2E?oc=5",
+          "published_at": "2026-12-17T00:15:41Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "9z Globant擊敗LEONES取得VCT美洲區參賽資格",
+      "summary_zh": "9z Globant在比賽中擊敗LEONES，順利取得VCT美洲區參賽資格。",
+      "why_it_matters": null,
+      "original_title": "9z Globant sweep LEONES to secure VCT Americas Kickoff spot",
+      "published_at": "2026-12-16T23:53:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWWFhN0JyRnNfNDNwS1k4V1d3VTB4djItd1hoaFJkQnFfTXE4NDRqeUt2c1o5OTc4OGh1VGt3OHpfWEVuLUlYOTl3TjZQNmdHS2k5U2VfNS00RVhuZW9tUmVDRUVnb01PRXEyUEdYQ1k0a01wbWlFU1RySU1HX3BFTjF0QV9adzM3YUNucjdaTGo3TlBoOEE5UGs0aw?oc=5",
+          "published_at": "2026-12-16T23:53:19Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2更新推出新加坡Major冠軍戰隊貼紙",
+      "summary_zh": "CS2發布最新遊戲更新，正式推出新加坡Major冠軍戰隊的相關貼紙。",
+      "why_it_matters": null,
+      "original_title": "Singapore Major Champions Stickers Released In New CS2 Update",
+      "published_at": "2026-12-16T23:27:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GSGpYTVo5VjVrZzZkemx6d3JFTExGS0VoUzExRTNmbnlzTFpXMkJNUzBnNGg4emxpaUhwZkhuc3FwejdwRzBWUVFXRUVMOHpTbVNmWmJXd2o5S0RPZ1lTaDdpQVRIRHNrR2dLWjBjSTM5dmNkM2xsMzZVTTA?oc=5",
+          "published_at": "2026-12-16T23:27:48Z",
+          "language": "en"
+        },
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemlmUUlCSFdOT1RmUGVXbmdtQ2dmZXZmbWdHVmg2X0JSTzNmUm1fN1dZemh5SUlyczIxXzczVm9LaHJ1NE5jRGotb21EX2ZtZ3JzVmxFaThCZFFsMGwyVGt4aGZFMkw4X2lHT3N6MUdoZTB3Z0FWWGdQbXBEQWFnNndVV0oxR2t2VmZCa1FMQ2M1WjE3cFRSMUZubm13RTdnVVBIemFSbU1lZw?oc=5",
+          "published_at": "2026-12-17T01:13:48Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52153,
+    "output_tokens": 21786,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52153,
+        "output_tokens": 21786
+      }
+    ],
+    "errors": [
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
