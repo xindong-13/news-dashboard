@@ -1,0 +1,913 @@
+{
+  "edition_id": "2026-12-17-night",
+  "edition_type": "night",
+  "published_at": "2026-12-17T20:50:25.938284+08:00",
+  "window": {
+    "from": "2026-12-17T11:50:27.428350+08:00",
+    "to": "2026-12-17T20:50:25.938284+08:00"
+  },
+  "briefing": [
+    "菲律賓參議院以十五票贊成通過副總統薩拉彈劾案，判定其定罪解職並終身喪失公職資格。",
+    "美國總統川普否決迫使司法部公開艾普斯坦相關檔案的新法案，國會預計於週四投票推翻。",
+    "英國央行意外維持基準利率百分之四不變，並將明年通膨高峰預估下修至約百分之四。",
+    "鴻海旗下鴻佰科技新竹湖口廠傳出輝達半成品晶片失竊案，涉案十二人已遭解僱並收押。",
+    "選手 Tarzan 結束在 AL 戰隊兩年的效力，隨後宣布正式加入北京 JDG 戰隊。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_004",
+    "evt_009",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38267.23,
+      "change": 1400.71,
+      "change_pct": 3.8,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2090.0,
+      "change": 70.0,
+      "change_pct": 3.47,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 47916.42,
+      "change": 202.91,
+      "change_pct": 0.43,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 6974.08,
+      "change": 80.62,
+      "change_pct": 1.17,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:04:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 23448.499,
+      "change": 342.07,
+      "change_pct": 1.48,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9369.93,
+      "change": 529.74,
+      "change_pct": 5.99,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-16T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.12,
+      "change": 0.022,
+      "change_pct": 0.066,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-17T08:00:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.953,
+      "change": 0.064,
+      "change_pct": 1.3091,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-17T12:55:12Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3684.65,
+      "change": 26.2,
+      "change_pct": 0.72,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T12:55:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 77.73,
+      "change": -1.46,
+      "change_pct": -1.8437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 45675.5,
+      "change": 1523.05,
+      "change_pct": 3.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-17T12:55:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "央行公布115年12月理監事會後記者會參考資料",
+      "summary_zh": "中央銀行於12月17日召開理監事會後記者會，會中討論國際經濟金融情勢、國內通膨與經濟展望、不動產選擇性信用管制執行情形，以及近期新台幣匯率走勢與AI發展等議題。央行指出，人工智慧相關投資持續增加，帶動全球製造業景氣續呈擴張，全球經濟維持溫和成長。",
+      "why_it_matters": "央行的政策走向與不動產信用管制措施，將直接影響國內資金動能、房市走向與整體經濟發展。",
+      "original_title": "115年12月17日央行理監事會後記者會參考資料",
+      "published_at": "2026-12-17T08:48:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+          "published_at": "2026-12-17T08:48:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197350-43673-1.html",
+          "published_at": "2026-12-17T08:50:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197374-51b32-1.html",
+          "published_at": "2026-12-17T10:12:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英國央行意外維持利率4%未變",
+      "summary_zh": "英國央行以5比4的投票結果，意外維持基準利率4%不變，總裁貝利投下關鍵一票。央行同時將明年通膨高峰預估由4.9%下修至約4%，並在聲明中暗示最快可能在明年2月再度升息。",
+      "why_it_matters": "英國央行維持利率不變且暗示明年可能再度升息，影響英國公債殖利率與英鎊走勢。",
+      "original_title": "Bank of England holds interest rates at 4%, against expectations",
+      "published_at": "2026-12-17T12:28:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697167",
+          "published_at": "2026-12-17T12:28:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "published_at": "2026-12-17T12:34:42Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "貝森特：輝達H200為美銷中最高階晶片 未來門檻將提高",
+      "summary_zh": "美國財政部長貝森特表示，美國不會向中國出售比輝達H200更先進的人工智慧晶片。不過他也指出，隨著輝達與超微未來推出新一代處理器，相關出口限制的技術門檻將逐步提高。",
+      "why_it_matters": "美國財政部長對晶片出口限制的表態，將直接牽動全球半導體大廠的對中銷售策略與AI晶片市場版圖。",
+      "original_title": "貝森特：輝達H200是美國銷中最先進晶片 未來門檻將提高",
+      "published_at": "2026-12-17T09:42:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B2%A1%E9%95%B7-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%B0%8D%E8%8F%AF%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E4%BE%86%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AF%AC",
+          "published_at": "2026-12-17T09:42:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170306.aspx",
+          "published_at": "2026-12-17T10:49:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9946887",
+          "published_at": "2026-12-17T11:01:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "菲律賓副總統薩拉．杜特蒂彈劾案通過 遭定罪解職",
+      "summary_zh": "菲律賓參議院對副總統薩拉．杜特蒂的彈劾案進行表決，以15票贊成、4票反對、1票棄權通過，判定薩拉涉及擁有來源不明財富的指控成立。此結果使薩拉遭到定罪解職，並終身失去擔任公職的資格。",
+      "why_it_matters": "菲律賓副總統遭到彈劾定罪解職，將對該國政局及權力結構產生重大影響。",
+      "original_title": "菲律賓副總統薩拉．杜特蒂遭彈劾定罪 終身失去擔任公職資格",
+      "published_at": "2026-12-17T09:11:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wWjdtWW43X2dyQlFsNFdGNDdWLWtGSm81TzRGdFRIdEx4cjdxcGV5M3ItMl9MWGViWC15NWd6bmlzNTNKY3F0d1hBbkpJOVlr0gFWQVVfeXFMUEV6U3hqY01KWDUwUHVWejNFMlhndlRGcGh4UmtiS3JBN3RkaGhZLWgwN3pRMTF3bVc4Ukw4cVhJQXlpZm5Vd0NFZUxIS2FTUnBCbFo2R3c?oc=5",
+          "published_at": "2026-12-17T09:11:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9946597",
+          "published_at": "2026-12-17T09:11:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170255.aspx",
+          "published_at": "2026-12-17T09:18:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9946656",
+          "published_at": "2026-12-17T09:30:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170266.aspx",
+          "published_at": "2026-12-17T09:41:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9946723",
+          "published_at": "2026-12-17T09:54:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "published_at": "2026-12-17T10:22:33Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTdEdEI0WmpsSlRxMjNYRXZHYm1QSnhhbG1Qb2VaanZHa1FmaWJiUDAxRFdsM1RpNHRNRzIzby1NMFJRekVqanVlUkE0aHhoaHIwclFyZEMtRUFraklPdWtZMW1MS2ttR0lmWXBLVXRhbnVCUnVwQ00zZ3NzVzU5c2kwaU1Db1MwbExucGM5ZkpmaEt4RW9HWXNn?oc=5",
+          "published_at": "2026-12-17T10:22:33Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T11:20:14Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "Tarzan 離開 AL：兩冠兩亞、三次決賽 FMVP 與年度 MVP",
+      "summary_zh": "Tarzan 結束了在 AL 戰隊兩年的效力，期間拿下兩座冠軍、兩座亞軍，三度獲得決賽 FMVP 以及一座年度MVP。他隨後宣布加入北京 JDG，表示會努力成長並享受賽場。",
+      "why_it_matters": null,
+      "original_title": "好聚好散！Tarzan的AL兩年：兩冠兩亞、三獲決賽FMVP/一座年度MVP",
+      "published_at": "2026-12-17T09:41:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzazhvSzV0c2tldkdnd2dmUENBMFJ1LVc4WERRc3B6VXZOVjVEMmU5Z3phb3A1UUJxcUt4OW5CcTZMbEE5LWRIbkd5MA?oc=5",
+          "published_at": "2026-12-17T09:41:02Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "直播吧（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lSGN5T3RvWVJFVHh4OWFxcTFzVkd6TXhwdDg5bEx3cUJaZnQtc0w2SVhURDRvLUYtSmlvOW5EV2JnNV9TUzNocl94aDdjbGE5TEF1ZDhhQks5WllieFdJLWxjNTlxZkNwdTVacGt2Mjd6bEFWWkw4Zg?oc=5",
+          "published_at": "2026-12-17T09:49:02Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSnZIdlJlNUI1NzRrRVIxSzV0U25JaGdubkI2dzBDTlhWT0NEeTVFLVFIaUd5QllDYm5hXzV5RTVlMk1HVUpwZ1lNMA?oc=5",
+          "published_at": "2026-12-17T09:55:24Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GRnM2RUIwQ0s1REZ0ZDhyUGtOaFcwNFJhZ19KYjFYeWtIWDlJZnJ5VWkxd09wOWszcEV1VWgyTjl4Yzd2bFZCaEpSZw?oc=5",
+          "published_at": "2026-12-17T10:13:02Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1F1b0FfMnVIX25vaTBfSnpZTkotVU1iNlNpdndmeWhhU2EwLUpiS2hkaTR6cFJBLXNVX1dMWmF1dzhLYjZzQUdhYW9YV0tPWmtzWjFWWWNKYS15MkFIUC1jUGRpRUxfSnBQdUJEcDBIdU1UVFQxSkNwSTVGaDloYUNBeWNlNjBkTy1EUEtCdlZhcTJZcHdWTXhNX2VMOWNXM09z?oc=5",
+          "published_at": "2026-12-17T11:26:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "鴻海子公司爆內鬼 涉竊輝達晶片銷中逾10人收押",
+      "summary_zh": "鴻海集團旗下鴻佰科技新竹湖口廠傳出晶片失竊案，近百片輝達GPU半成品晶片疑遭轉售香港及中國大陸，損失恐逾2000萬元。鴻海表示第一時間已主動報案並將涉案的產線主管與作業員共12人解僱，檢警目前持續追查。",
+      "why_it_matters": "鴻海子公司發生內部員工竊取高階AI晶片轉售中國的案件，凸顯供應鏈資安與內部管理的漏洞。",
+      "original_title": "鴻海子公司爆內鬼！產線主管、作業員涉竊輝達晶片銷陸 逾10人收押",
+      "published_at": "2026-12-17T10:11:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170280.aspx",
+          "published_at": "2026-12-17T10:11:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697056",
+          "published_at": "2026-12-17T11:18:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UQ213ZFBPSzRfWndsV0UyeGVvRS12UzJManZjVDdWWVRLYmFVQW9ZaE1aM0NBZGRHZDhaVnBHemQ5bTV1aWpBU245dEVrZlR10gFWQVVfeXFMTlpZYWFzdjlpNDlxUGZCTzZhWC1yUFRsLWlYSjhuSnh3S0Y1UTFXdk9ubnVSXzZQRUNpR1VHNGxobzdXLWxFSlY1ODI0cWoyUnZsTElMQWc?oc=5",
+          "published_at": "2026-12-17T11:31:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9946926",
+          "published_at": "2026-12-17T11:38:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "transfer"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "JDG 官方宣布上單選手 YiNova 正式加盟",
+      "summary_zh": "JDG 官方發布人員變動公告，宣布 LPL 新生試煉場的上單選手 YiNova 即日起正式加入隊伍。JDG 迎新陣容調整，為接下來的賽季布局。",
+      "why_it_matters": null,
+      "original_title": "JDG官方：LPL新生試煉場的上單選手YiNova將正式加入",
+      "published_at": "2026-12-17T05:04:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "直播吧（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMaFZNWVhBWE56R1FOOUxSTENtMi1JQzN6RjFnZGc4RWx2VjRxdmdoNS1fVFVheE9XdGxUX2FEMElsWVczZ29PRG5WUUhVU0MyRVZhaUxrUXRqOUh0Q0sxUkw1TkxMNXA5TXd2NnY0ME5RTVBRY0s5Qg?oc=5",
+          "published_at": "2026-12-17T05:04:33Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IeTdPMnBobEoyYzF2MlRpYjloUmc4WHI4dEtZdGE1WmlETFgweVJTQnRjbGtoQ2dLVGxkc2F6OXNnc1R3MnVqNkthZw?oc=5",
+          "published_at": "2026-12-17T05:57:59Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "TikTok遭罰款19億歐元 並被要求停止成癮功能",
+      "summary_zh": "歐盟委員會對社群媒體平台 TikTok 開罰 19 歐元（約 20 億美元），並要求其停止使用有害的成癮功能。歐盟指責 TikTok 忽略了成癮設計對使用者福祉帶來的負面影響，而 TikTok 則表示強烈反對並將提出上訴。",
+      "why_it_matters": "歐盟對 TikTok 重罰並要求停用成癮功能，將對大型科技公司在歐洲市場的產品設計與合規標準產生指標性影響。",
+      "original_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "published_at": "2026-12-17T12:17:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+          "published_at": "2026-12-17T12:17:23Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T12:29:05Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普否決愛波斯坦案新法案 國會準備投票推翻",
+      "summary_zh": "美國總統川普在法案生效大限前幾分鐘，否決了一項迫使司法部公開更多已故性犯罪者艾普斯坦相關檔案的新法案。此舉隨即引發國會反彈，眾議院預計將於週四進行緊急投票，試圖推翻總統的否決。",
+      "why_it_matters": "川普壓線否決艾普斯坦檔案透明法案並遭到國會強力反撲，可能點燃白宮與國會之間的政治衝突。",
+      "original_title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "published_at": "2026-12-17T07:10:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612170180.aspx",
+          "published_at": "2026-12-17T07:10:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+          "published_at": "2026-12-17T07:29:23Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T07:52:54Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9C%8B%E6%9C%83%E5%B0%87%E7%B7%8A%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%90%A6%E6%B1%BA",
+          "published_at": "2026-12-17T10:05:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T12:13:04Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "published_at": "2026-12-17T12:13:24Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "澤倫斯基反駁川普稱烏克蘭不想要和平協議的說法",
+      "summary_zh": "烏克蘭總統澤倫斯基反駁美國總統川普指烏克蘭不想要和平協議的說法，批評這是無稽之談。澤倫斯基表示，川普在邁阿密 G20 峰會上的言論顯示其正在「站在俄羅斯那一邊」。",
+      "why_it_matters": "烏克蘭總統公開指責美國前總統的言論偏向俄羅斯，凸顯美烏關係與國際調停立場的分歧。",
+      "original_title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "published_at": "2026-12-17T10:58:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T10:58:14Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股注意股標準18日再放寬 金管會估權值股落入次數減九成",
+      "summary_zh": "金管會與證交所宣布自12月18日起再度放寬台股注意股與處置規定，將最近6個營業日累積漲跌幅標準由32%放寬至35%，相對大盤漲跌幅差幅門檻由20%提高至30%，並刪除特定收盤價差標準。金管會估計，新制實施後權值股落入注意股的次數將減少九成。",
+      "why_it_matters": "金管會與證交所放寬台股注意股標準，將大幅降低權值股因波動觸發注意機率，改變台股短線交易監理環境。",
+      "original_title": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "published_at": "2026-12-17T10:15:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+          "published_at": "2026-12-17T10:15:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612170310.aspx",
+          "published_at": "2026-12-17T10:59:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9946896",
+          "published_at": "2026-12-17T11:08:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697198",
+          "published_at": "2026-12-17T12:33:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外媒指晶片經台灣流入中國 政院：台美保持密切溝通打擊不法",
+      "summary_zh": "針對外媒報導指有價值至少 12 億美元的晶片等硬體經由以台灣及其周邊地區為據點的網路流入中國，行政院發言人李慧芝表示，台美就出口管制合作保持密切溝通。經濟部也將持續協助檢調打擊不法行為，以落實出口管制目標。",
+      "why_it_matters": null,
+      "original_title": "政院：台美就出口管制保持密切溝通 持續協助打擊不法",
+      "published_at": "2026-12-17T06:42:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612170169.aspx",
+          "published_at": "2026-12-17T06:42:58Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黃國昌擬推動總統提名公開徵才 管中閔同意任遴選召集人",
+      "summary_zh": "民眾黨主席黃國昌表示，將在明年1月中旬全國黨代表大會提案，把2028年總統提名門票捐給台灣社會並公開徵才。前台大校長管中閔已同意出任遴選委員會召集人，預計最遲於3月完成遴選。",
+      "why_it_matters": "民眾黨提前佈局2028年總統大選並引入非黨內人士參與遴選，將牽動在野陣營的政治整合與選戰動向。",
+      "original_title": "黃國昌：總統提名擬公開徵才 管中閔同意任遴選召集人",
+      "published_at": "2026-12-17T06:04:16Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612170149.aspx",
+          "published_at": "2026-12-17T06:04:16Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川習會新華社通稿稱美不支持台獨 陸委會：曲解或超譯",
+      "summary_zh": "中國官媒新華社在川習四會後發布通稿，聲稱美國總統川普指不支持台灣地區領導人的想法和舉動。陸委會發言人梁文傑回應表示，新華社通稿是曲解或是超譯，放入了不存在的事實。",
+      "why_it_matters": "美中高層會談後的涉台表述與各方解讀，直接影響美中台三邊關係及台灣對外政策評估。",
+      "original_title": "川習四會 陸委會：新華社通稿是曲解",
+      "published_at": "2026-12-17T10:49:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612170307.aspx",
+          "published_at": "2026-12-17T10:49:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "G20峰會後中美戰略定位確立 東南亞對美關稅政策現分化",
+      "summary_zh": "G20峰會後中美確立戰略穩定新定位，但東南亞國家面對美國的301關稅政策出現劇烈分化。越南砸下近1400億美元訂單換取降稅，印尼與泰國跟進磋商，新加坡則公開反對單邊經濟脅迫。",
+      "why_it_matters": "東南亞國家在美中經貿博弈中的不同應對策略，反映出亞太經貿秩序正面臨重組與壓力。",
+      "original_title": "中美鬥而不破，東南亞分化突圍",
+      "published_at": "2026-12-17T12:28:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E5%B0%88%E6%AC%84/20261217-%E4%B8%AD%E7%BE%8E%E9%AC%A5%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E6%9D%B1%E5%8D%97%E4%BA%9E%E5%88%86%E5%8C%96%E7%AA%81%E5%9C%8D",
+          "published_at": "2026-12-17T12:28:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台海雙方就廈門翔安機場達成協議以確保飛行安全",
+      "summary_zh": "台灣方面表示，已與中方就即將於1月啟用的廈門翔安機場達成協議，確保周邊空域飛行安全。陸委會副主委梁文傑說明，雙方是透過海峽兩岸空運協議中的補充協議與聯繫機制進行技術性溝通。",
+      "why_it_matters": "兩岸透過既有協議與聯繫機制解決新機場帶來的空安疑慮，有助於維持金馬地區周邊航班的營運與飛航安全。",
+      "original_title": "台灣：已與中方就廈門新機場達成協議，確保飛行安全",
+      "published_at": "2026-12-17T09:01:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261217-%E5%8F%B0%E7%81%A3-%E5%B7%B2%E8%88%87%E4%B8%AD%E6%96%B9%E5%B0%B1%E5%BB%88%E9%96%80%E6%96%B0%E6%A9%9F%E5%A0%B4%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0%EF%BC%8C%E7%A2%BA%E4%BF%9D%E9%A3%9B%E8%A1%8C%E5%AE%89%E5%85%A8",
+          "published_at": "2026-12-17T09:01:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612170281.aspx",
+          "published_at": "2026-12-17T10:12:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "吳克群與明道參加中國活動 陸委會將依法開罰",
+      "summary_zh": "台灣藝人吳克群與明道以正式代表身分參加中國文聯全國代表大會，陸委會將依法開罰最高新台幣50萬元。陸委會發言人梁文傑批評，參加文聯大會具有主動性質，跟加入共青團差不多。",
+      "why_it_matters": null,
+      "original_title": "陸委會將開罰吳克群、明道 梁文傑痛批：跟加入共青團差不多",
+      "published_at": "2026-12-17T09:42:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-17/1077585",
+          "published_at": "2026-12-17T09:42:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676028",
+          "published_at": "2026-12-17T09:43:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "LPL 金融：AI 投資放緩或利好債市 中期美債有望受益",
+      "summary_zh": "LPL金融指出，人工智慧（AI）投資放緩可能利好債市，中期美債有望受益。",
+      "why_it_matters": null,
+      "original_title": "LPL金融：AI投資放緩或利好債市，中期美債有望受益",
+      "published_at": "2026-12-17T06:13:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "富途牛牛（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2VCcDEtWGxaMXNUYXZla3pkUzBhcnpwaGVQOGNKRW1IRHFIOU5qd19VOXUwY1NURUpaa1N4N2o2UnpQY2d0dkVvT2FUSjFhR2RyZEc1a0pWRHVubktWTE45WU9GekZBNGZVNHAydlp4aGg4M3FkVU5URnZDZ1UtMkVGOHhoMVI1bzVaTmVzVFhpRTVuSHNVdWNPOXNndjRyS2hEUTNn?oc=5",
+          "published_at": "2026-12-17T06:13:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BlockBeats（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hMkpEbUF4SUxhanJwal8zWXhVbnZYMUwwWnJjaGdDVzctQkRMREtKTXN5N1NJdDduTXE4YWJ2d2xaYWZGU2xvRGlpTzJ3X1BnZEs0d2Fn?oc=5",
+          "published_at": "2026-12-17T06:15:36Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvZUZRUlRYVnhPcmFZb1EtSjhCNWNQVndIYjQ2akZGOS1tSnhfYUJZVkQza0VsY1UtMkxSTFRmSVQwX3JaUUplS2gteTlJMVk?oc=5",
+          "published_at": "2026-12-17T08:05:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "國內電競聯賽贊助商統計：LPL 贊助較少，KPL 高達 13 家",
+      "summary_zh": "根據國內主流電競聯賽贊助商統計顯示，LPL的贊助商數量偏低，而KPL的贊助商數量高達13家。",
+      "why_it_matters": null,
+      "original_title": "國內主流電競聯賽贊助商統計：LPL贊助商數量偏低 KPL最多達13家",
+      "published_at": "2026-12-17T08:57:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "直播吧（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yQlZfSm10TUp6cUduZ2c1YXFwal9XenY5OWFqMVpoQW9LbF9xMmJnUGRWa3NuM2VRRVE4OGthWUhRbVZNeUh2UjAtZVBIaTlsSXc4NHVfUjRmdTV2cUY2VmY4UVN1Qkx0Zzd6SWlfMk9SRjZSbUt1YQ?oc=5",
+          "published_at": "2026-12-17T08:57:50Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027 特戰英豪冠軍賽資格取得方式解析",
+      "summary_zh": "相關報導解析了2027年特戰英豪冠軍賽的各項資格取得方式與路線。",
+      "why_it_matters": null,
+      "original_title": "How to Qualify for VALORANT Champions 2027: All Qualification Routes Explained",
+      "published_at": "2026-12-17T09:30:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Chase Your Sport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHVSZ0w4QkR3eHBWXzBxaC1tRUZVZWk5Z3NOX0cwakt2MEF2bGsxRTlHOVM0V2xhbFpzdHp2WlhaTUpTNW5aT2FOdl9jeWtlWXdIUW9TNnY1U2xJOHlyZDBtSWxsa2haTnpfWEVhLTYtN0MyYXJacnhZZWRhd2Z1NEpuendCRDJ3VVAzdnByVjdSSlU?oc=5",
+          "published_at": "2026-12-17T09:30:22Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54973,
+    "output_tokens": 23717,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 4178,
+        "output_tokens": 2891
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 12,
+        "input_tokens": 50795,
+        "output_tokens": 20826
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 1 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 1 批 / groq：groq 400：{\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/items/12/esports_tags/0' does not vali",
+      "分類第 1 批 / groq：groq 429（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 2 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "導讀 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
