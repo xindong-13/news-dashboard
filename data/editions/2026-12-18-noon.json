@@ -1,0 +1,920 @@
+{
+  "edition_id": "2026-12-18-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-18T11:50:29.759335+08:00",
+  "window": {
+    "from": "2026-12-17T20:50:25.938284+08:00",
+    "to": "2026-12-18T11:50:29.759335+08:00"
+  },
+  "briefing": [
+    "明德外役監逃犯林信吾殺警奪槍案二審逆轉，台南高分院改判無期徒刑。",
+    "美國國會參眾兩院跨黨派推翻總統川普對公開愛潑斯坦檔案法案的否決。",
+    "日本銀行宣布升息1碼至1.5%，創下1995年以來的最高水準。",
+    "台股受台積電與聯發科等權值股帶動，盤中大漲超過1000點。",
+    "效力於Gen.G的選手Chovy在2026 LCK頒獎典禮囊括5項大獎並奪下年度選手。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_004",
+    "evt_006",
+    "evt_003"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38376.75,
+      "change": 109.52,
+      "change_pct": 0.29,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T03:53:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 30.0,
+      "change_pct": 1.44,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T03:53:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T21:11:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T21:04:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24420.175,
+      "change": 971.68,
+      "change_pct": 4.14,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10180.034,
+      "change": 810.1,
+      "change_pct": 8.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-17T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.147,
+      "change": 0.027,
+      "change_pct": 0.082,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-18T03:52:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.983,
+      "change": -0.007832,
+      "change_pct": -0.1569,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-18T03:52:07Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3678.27,
+      "change": -16.64,
+      "change_pct": -0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T03:53:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 77.73,
+      "change": -1.46,
+      "change_pct": -1.8437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 44771.38,
+      "change": -342.32,
+      "change_pct": -0.759,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-18T03:53:07Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "殺警奪槍案二審逆轉 台南高分院改判無期徒刑",
+      "summary_zh": "明德外役監逃犯林信吾在2022年8月殺害2名警員，一審被台南地院判處死刑。台南高分院於18日二審宣判，改判林信吾無期徒刑，全案仍可上訴。",
+      "why_it_matters": "此案為近年社會關注的重大殺警死刑案二審逆轉改判無期徒刑，引發台南市長黃偉哲公開表示難以接受，再度觸動台灣對於司法量刑與死刑存廢的敏感神經。",
+      "original_title": "林信吾殺警奪槍 台南高分院改判無期徒刑",
+      "published_at": "2026-12-17T18:54:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%AE%BA%E5%B9%BE%E4%BA%BA%E6%89%8D%E5%88%A4%E6%AD%BB-2%E6%AE%89%E8%81%B7%E8%AD%A6%E6%99%82%E4%BB%BB%E6%89%80%E9%95%B7%E6%80%92%E8%BD%9F-%E5%82%B7%E5%AE%B3%E5%9C%8B%E6%B0%91%E6%84%9F%E6%83%85-025432174.html",
+          "published_at": "2026-12-17T18:54:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%AE%BA%E8%AD%A6%E6%A1%88%E4%BA%8C%E5%AF%A9%E9%80%86%E8%BD%89-%E9%BB%83%E5%81%89%E5%93%B2-%E9%9B%A3%E4%BB%A5%E6%8E%A5%E5%8F%97-033206332.html",
+          "published_at": "2026-12-17T19:32:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/55%E5%88%80%E7%A0%8D%E6%AD%BB%E5%8F%B0%E5%8D%97%E9%9B%99%E8%AD%A6-%E6%9E%97%E4%BF%A1%E5%90%BE%E4%BA%8C%E5%AF%A9-%E9%80%83%E6%AD%BB%E7%90%86%E7%94%B1-%E6%9B%9D%E5%85%89-034000567.html",
+          "published_at": "2026-12-17T19:40:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612180038.aspx",
+          "published_at": "2026-12-18T01:40:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WbmtUcnBSLVVmVGVvSk5YWVFFSVF5YTBsbGhKZ0k0OGw4SFowbmhuYk5FcFJQWGJ0TWxmY3VKVERNMlVDNTYzR2EyNEp2MUpr0gFWQVVfeXFMUE0yOGx2LU83TXBIdXpCdHRqcFNCYTJyMmpQTzdOM1dyNGlMUmJRVXpkTWxaWmxTTHd1Q0dfaVVHOFR4d3JRYjRnMGtWSmd4MUdnMmctOEE?oc=5",
+          "published_at": "2026-12-18T01:44:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676523",
+          "published_at": "2026-12-18T02:05:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNX05VZElJaVFBM3FpTXF0OEJtSFEwOWtVQUpxUG5iRzhyX29BQlJaU1BmUnNSVlJnRmpuVlRVSXdJM29Dbi10NFlmQm1LcHptRjgwZ3kxcHc1ZHZXUlRtV1AxRmJsR2lqalJ4RTBHMTNyM2FaaHBsWnM2UU4tV3luaFQ4emJZYWx0c3pxR2hESHJiNE9xZFczbnFOaDJvRlpId3hxTGxrY2ZNY044eC05Mml6VTRrUHNsSWV2clJOZW5zOWlvZ2IxaGRyUmk1c0N3WDJLTUxDSWFFYVl5LW55aDZZbVVYNGRzdWhnZ3huOHdwZW1od0NrQ1ZNSmpDZHBmM3MwOXdNV19mckxBSlhRZmR4Y0lwRDljanlTc1FsWW9fcDZQeDg1ZndBT3JSMEtzX2tkdnVCU1N5MWE0bkV1NGF4OUVTTlN6MUVYYkc5R2tvenBORldsa2NDczc1SVhKQi1teHRYUUVxTG9nMWRza2xHZHhodXlxdURucmhkUzJBTVJOdXc?oc=5",
+          "published_at": "2026-12-18T02:06:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676542",
+          "published_at": "2026-12-18T02:14:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676590",
+          "published_at": "2026-12-18T02:54:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676634",
+          "published_at": "2026-12-18T03:32:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國會跨黨派推翻川普否決 愛潑斯坦檔案案重挫總統權威",
+      "summary_zh": "美國國會參眾兩院跨黨派以絕對多數，聯手推翻總統川普對公開愛潑斯坦檔案法案的否決，使該法案正式成法。川普此前曾以隱憂官員隱私與法律攻擊為由否決該法案。",
+      "why_it_matters": "此事件凸顯美國國會跨黨派對抗總統權威的力道，並預告未來總統與國會之間將面臨更多對立與挑戰。",
+      "original_title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+      "published_at": "2026-12-17T21:37:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E6%84%9B%E6%BD%91%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E6%B1%BA-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E6%95%97",
+          "published_at": "2026-12-17T21:37:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612180012.aspx",
+          "published_at": "2026-12-17T22:00:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E6%B1%BA%E8%A2%AB%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E6%8E%A8%E7%BF%BB%E4%BA%86",
+          "published_at": "2026-12-17T22:30:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T23:57:19Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T02:38:57Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "published_at": "2026-12-18T02:51:37Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T03:35:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "歐洲議會通過決議 呼籲協調支持台海和平穩定並譴責中國脅迫",
+      "summary_zh": "歐洲議會通過歐盟與澳洲戰略關係決議文，呼籲歐盟與澳洲協調合作支持台海和平穩定。決議中同時拒絕任何透過武力或脅迫單方面改變區域現狀的企圖，並譴責中國的脅迫行為。",
+      "why_it_matters": "歐洲議會再度透過決議展現對台海和平的支持，並對中國脅迫行為表達譴責，有助於提升國際社會對台灣安全的關注。",
+      "original_title": "歐洲議會通過對澳洲關係決議 強調支持台海和平穩定",
+      "published_at": "2026-12-18T00:47:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612180023.aspx",
+          "published_at": "2026-12-18T00:47:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本銀行升息1碼至1.5% 創多年來新高水準",
+      "summary_zh": "日本銀行於18日宣布升息1碼至1.5%，這是自1989年以來首度在一年內三度升息，利率並達到1995年以來的最高水準。決議以7票贊成、2票反對通過。",
+      "why_it_matters": "日本央行維持貨幣政策正常化步伐並創多年來利率新高，影響全球資本流動與日圓匯率走勢。",
+      "original_title": "日銀升息1碼至1.5%！37年來首度一年升息三次 日元卻收斂漲幅",
+      "published_at": "2026-12-18T00:52:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697669",
+          "published_at": "2026-12-18T00:52:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697876",
+          "published_at": "2026-12-18T03:24:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published_at": "2026-12-18T03:26:30Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "高盛警告通膨未降溫前聯準會難以降息 須防範市場風險",
+      "summary_zh": "高盛警告指出，在通膨未明顯降溫前，聯準會不會因美股下跌而降息，並預估通膨恐要到2027年春季才會明顯降溫。高盛同時將美國2027年第四季GDP成長率下調至2%。",
+      "why_it_matters": "高盛的警告修正了市場對聯準會可能因股市下跌而降息的預期，若通膨持續膠著可能對美股及全球金融市場帶來下行壓力。",
+      "original_title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+      "published_at": "2026-12-18T03:20:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697870",
+          "published_at": "2026-12-18T03:20:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股盤中大漲逾千點！權值股與營建股強勢吸人氣",
+      "summary_zh": "台股在台積電與聯發科等權值股帶動下，早盤大漲超過1000點，台積電一度上漲75元。同時受央行鬆綁房市管制激勵，營建股如國建、冠德、永信建早盤攻上漲停。",
+      "why_it_matters": "台股盤中大漲逾千點且權值與營建股強勢，反映市場受到美股與半導體表現激勵，並帶動台股反彈動能。",
+      "original_title": "〈台股開盤〉權值股走升+營建股雀躍吸人氣 大盤一度譜千點漲點",
+      "published_at": "2026-12-18T01:00:25Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697688",
+          "published_at": "2026-12-18T01:00:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697736",
+          "published_at": "2026-12-18T01:31:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Chovy 奪下生涯首座 LCK 年度選手，在 2026 LCK 頒獎典禮囊括 5 項大獎",
+      "summary_zh": "在2026 LCK頒獎典禮中，效力於Gen.G的選手Chovy（正地훈）奪下生涯首座年度選手大獎，並在本次典禮總計囊括5項大獎。同時帶領Gen.G在多個部門獲得肯定。",
+      "why_it_matters": null,
+      "original_title": "'쵸비' 정지훈, 데뷔 첫 LCK '올해의 선수' 수상…2026 LCK 어워드 5관왕 달성",
+      "published_at": "2026-12-17T13:58:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNET Korea（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IZGVCZ3hGa2lacVlubzBoTFIxRGxEMXpDcndKWEtwcXZkRDFuNFRJd2wxdmlnN05QRlJuS2otWkE4UTVKakx4OGg3MmZINS01LUtHLXVXbw?oc=5",
+          "published_at": "2026-12-17T13:58:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "STN SPORTS（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wWW1uYm9MeW95UmpwcWFXZDZtajNMWHZYYmdrcVBqY2FUUFdWeWV5c0QyWFdHSFRrS0NHV1BtZ0dUUldaSUxzMTFSdzhxRFpaRDNRdlBQRmR3Si1XQ3c5a0NZVDZJcUZOV0p2N0dONA?oc=5",
+          "published_at": "2026-12-17T16:53:54Z",
+          "language": "ko"
+        },
+        {
+          "name": "EarlyGame（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXBwVFdrU3NUZ1gwSnRBZjRZeG0xdF9oSl9nTlZTNTNkQnZ4aVpDck9ZMFVhU3Y0VjZRLUd5WVpfQmRNS1labU9UeFdsZGwxeHVUemszMEc1SEdsV1IxdE9LMU9LN0ctd05BMThuSzF4RVMtS2Jvb0VWdHdBcHJnOTRGTm05MlhpaFVmVElmSF8xWXc?oc=5",
+          "published_at": "2026-12-17T22:00:00Z",
+          "language": "en"
+        },
+        {
+          "name": "워크투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nM01LSWlBbWgzcWRJeTVRbnF3bTRoajVsTFV0YzJVSmdqdHdLVS1ERl9QdzhsTll4cE1ybDZCckpmczI2eUlzaWEwVDdsQ2xqcENSQVJURXhiSjkxeVJXNHBYY1hvZmYwRHpOdw?oc=5",
+          "published_at": "2026-12-17T23:30:04Z",
+          "language": "ko"
+        },
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XNy1NekxWY3d3RDNIV09HS0g0X1F5c0lWV1BRMGE1Q1VIdENOZjd2U25SNVVzUklvYXBNMkdDY1daSVlNS0tURWtBVQ?oc=5",
+          "published_at": "2026-12-18T02:01:05Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "柯文哲聲請二審法庭即時公開播送 高院裁定駁回",
+      "summary_zh": "前台北市長柯文哲涉京華城及政治獻金等案，一審被判刑17年，其二審聲請法庭即時公開播送。高等法院審理後認為即時播送恐有隱私外洩等疑慮，且相關修法尚未完成立法程序，裁定予以駁回。",
+      "why_it_matters": "此裁定確立了目前高等法院對於重大矚目案件審理不進行即時直播的司法原則，牽動司法透明度與訴訟當事人權益的辯論。",
+      "original_title": "柯文哲聲請二審法庭即時公開播送 高院裁定駁回",
+      "published_at": "2026-12-18T01:33:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612180035.aspx",
+          "published_at": "2026-12-18T01:33:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676510",
+          "published_at": "2026-12-18T01:45:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股強彈與費半大漲 助推台股多頭續攻",
+      "summary_zh": "美股科技股強勢反彈，其中輝達股價飆漲近12%，費半指數勁揚逾8%，台積電ADR也大漲超過7%。受此激勵，台股多頭獲得支撐，投顧看好後續有望收復月線並挑戰4萬點關卡。",
+      "why_it_matters": "美股科技與半導體股的大漲直接激勵台股多頭信心，為台股短線續攻提供外部動能。",
+      "original_title": "美股費半飆8%、台積電ADR漲7% 台股吹響續攻號角",
+      "published_at": "2026-12-17T23:58:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612180016.aspx",
+          "published_at": "2026-12-17T23:58:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9947601",
+          "published_at": "2026-12-18T00:06:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "埃及與和平委員會簽署協議 協助訓練加薩新警察部隊",
+      "summary_zh": "埃及與和平委員會簽署協議，將在埃及協助訓練加薩的新警察部隊。這支新的平民警察部隊是未來轉移加薩統治權、取代哈瑪斯統治的安全安排步驟之一。",
+      "why_it_matters": "此協議標誌著加薩戰後治理與安全權力交接跨出實質一步，有助於推動建立取代哈瑪斯的管理架構。",
+      "original_title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "published_at": "2026-12-17T21:58:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "published_at": "2026-12-17T21:58:47Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T02:02:10Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "藍委共同聲明主張藍白合作 媒體人稱形同架空黨中央",
+      "summary_zh": "國民黨立法院黨團40名立委於17日發表共同聲明，主張政黨輪替與藍白合作，並希望在2027年3月中旬完成總統候選人提名。有資深媒體人認為此聲明形同架空黨中央。",
+      "why_it_matters": "國民黨立委集體發聲明定調藍白合作與提名時程，牽動在野黨內部權力結構及2028年大選佈局。",
+      "original_title": "40藍委架空鄭麗文？ 資深媒體人揭三大問題「若2028再敗誰負責」",
+      "published_at": "2026-12-17T14:32:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DUVF5ZHFub0R4MlFEanp4LXp1bC11amZvRF9iMmZua2thWF80UkZWT0tzam9QaEhwdnItN1dxTUxiUG13bmdvYVprdEszVnFEendj?oc=5",
+          "published_at": "2026-12-17T14:32:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/40%E8%97%8D%E5%A7%94%E8%81%B2%E6%98%8E%E9%80%BC%E5%AE%AE%E9%84%AD%E9%BA%97%E6%96%87-%E5%AA%92%E9%AB%94%E4%BA%BA%E6%8F%AD-3%E5%A4%A7%E9%9A%B1%E6%86%82-2028%E5%B9%B4%E9%81%B8%E8%BC%B8%E8%AA%B0%E8%B2%A0%E8%B2%AC-025800395.html",
+          "published_at": "2026-12-17T18:58:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美眾院委員會提10項建議 籲強化台灣防衛能力",
+      "summary_zh": "美國聯邦眾議院「美國與中國共產黨戰略競爭特別委員會」主席穆勒納爾公布一份新報告，提出10項建議。內容主張強化台灣自我防衛能力、重振美國國防工業基礎，並擴大美國在該區域的安全夥伴關係。",
+      "why_it_matters": "美國眾議院委員會提出的具體建議，將作為美國國會未來審議友台法案及強化印太防衛部署的重要政策參考。",
+      "original_title": "美眾院委員會提10項建議 籲深化美台合作、強化台灣防衛能力",
+      "published_at": "2026-12-17T17:48:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612180003.aspx",
+          "published_at": "2026-12-17T17:48:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美商務部長出席參院聽證會 強硬反駁指控並預告走私案將起訴",
+      "summary_zh": "美國商務部長盧特尼克赴聯邦參議院就輝達晶片出口議題作證，面對兩黨議員質問時語氣強硬反駁，並預告中國籍女商人黃樂涉嫌走私輝達晶片案很快會遭到起訴。",
+      "why_it_matters": "涉及美中科技戰核心的晶片出口管制與走私查緝動向，對相關科技供應鏈與美中貿易關係具指標意義。",
+      "original_title": "美商務部長稱黃樂很快被起訴 參院作證5大重點一次看",
+      "published_at": "2026-12-17T23:22:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T23:22:33Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612180021.aspx",
+          "published_at": "2026-12-18T00:45:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美光上季財報與財測皆亮眼並擴大庫藏股 股價仍受景氣疑慮影響下跌",
+      "summary_zh": "美光公布上季營收636億美元、每股盈餘39.93美元皆優於預期，並預估第2季營收將勝過華爾街預估，同時擴大庫藏股計畫；不過盤後股價仍因市場對景氣見頂的疑慮而下跌超過6%。",
+      "why_it_matters": "反映出即便AI資料中心帶動記憶體需求強勁，投資人對於晶片產業景氣循環與高峰是否已至仍存有高度疑慮。",
+      "original_title": "美光財報優股價仍跌！大幅庫藏股買回難消景氣見頂疑慮",
+      "published_at": "2026-12-17T22:56:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612180014.aspx",
+          "published_at": "2026-12-17T22:56:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "published_at": "2026-12-17T23:21:06Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+          "published_at": "2026-12-18T01:48:52Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6697597",
+          "published_at": "2026-12-18T03:00:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "BLAST 宣布 2028 年將於拉斯維加斯舉辦 CS2 Major 賽事",
+      "summary_zh": "BLAST 官方宣布，將於 2028 年在拉斯維加斯舉辦反恐精英 2 (CS2) Major 賽事，決賽場地選在奧克蘭運動家隊的新球場。",
+      "why_it_matters": "確立了未來大型電競賽事的指標地點與日程，對CS2電競生態系及當地活動經濟帶來影響。",
+      "original_title": "BLAST Announces 2028 ‘Counter-Strike 2’ Las Vegas Major",
+      "published_at": "2026-12-18T03:30:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Forbes（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1ZVdFpFd1JFckZ5djhkNXhFbVhSeEpGemtRRUYxbkkwODNvQ2ZNMnYwNDdnYnBoM1FvOGFwNWNwZW9ud3F6ZHMzNXFMZ3hORC12M0FhS09QZm5CN21neGFXY19kcXBDV0xLMUlXdER0bnpYQU0weDdqV0dEZENZaHZ4Vk1VR0F1X2lOMGQyV2MyY2tod3l3bWdkZ0t5enBSWHVMNUxjR0c?oc=5",
+          "published_at": "2026-12-18T03:30:00Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUU5LYXdrX0RPazhsNFdaUl9nVVFsYXFWWDM3MkxCdlF0WjBNdFVUVElFbXRsR09tQ0EwSVM2TEY3SXdJTkJfcnp3TUVDeEp6YnBQWG1QZ3JUd1hLZ0hrTVhUejhUU3JWb2FHWHZ5bWZaVUY0VVhVTWZfUXRGXzVjQ2cxMi1LZTFveHBSa3lCaw?oc=5",
+          "published_at": "2026-12-18T03:41:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國國會通過法案 禁止中國汽車進口至 2042 年",
+      "summary_zh": "美國聯邦眾議院以壓倒性多數通過法案，禁止中國聯網汽車進入美國市場至少至2042年，目前正等待總統川普簽署。此舉獲得國會議員與汽車製造商支持，但因高額關稅已讓中國汽車實際上無法輸美，該禁令主要具象徵意義。",
+      "why_it_matters": "為美國數十年來最重大的汽車行業監管立法，確立長期封鎖中國車企進入美國市場的法律架構。",
+      "original_title": "美國國會通過法案 禁止中國汽車進入美國市場至少至2042年",
+      "published_at": "2026-12-17T21:40:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%B3%95%E6%A1%88-%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E9%80%B2%E5%85%A5%E7%BE%8E%E5%9C%8B%E5%B8%82%E5%A0%B4%E8%87%B3%E5%B0%91%E8%87%B32042%E5%B9%B4",
+          "published_at": "2026-12-17T21:40:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54T3VnWDMyYXA4T1c5UU00VWN2dkZ3MWR1a0Q3T3RiaWpITXdDSHVlSDlFVjdBcm9sZ1J1ZWhFYUZ6dW1Zam8xWDdvNW0tUlRt?oc=5",
+          "published_at": "2026-12-18T01:49:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9947746",
+          "published_at": "2026-12-18T01:49:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "政院拍板中正紀念堂轉型為民主教育園區",
+      "summary_zh": "行政院長卓榮泰主持推動轉型正義會報，拍板通過中正紀念堂轉型為「民主教育園區空間計畫」。期盼此舉能讓園區成為台灣人民反思威權統治與補課人權思潮的教室。",
+      "why_it_matters": null,
+      "original_title": "拍板！ 中正紀念堂轉型「民主教育園區」",
+      "published_at": "2026-12-17T14:46:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612170375.aspx",
+          "published_at": "2026-12-17T14:46:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261218/3290750.htm",
+          "published_at": "2026-12-18T06:50:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "LINE TODAY（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EMDNxX1RteXhkcGhlTDlUUFFHN1Y2NnNYdHl3S2huQzBtZUNKNnRoUE5oLWNMU0lsNUx2ek9aX1NsUmw2WTRRRlNybV96bUV2ZkZPcjVR?oc=5",
+          "published_at": "2026-12-17T22:54:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-18/1077613",
+          "published_at": "2026-12-18T00:17:01Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "OpenAI AI 玩家 Skydive 完成一場英雄聯盟對局後遭到 Riot 封鎖帳號",
+      "summary_zh": "OpenAI 的人工智慧玩家 Skydive 在完成一場《英雄聯盟》對局後，遭到開發商 Riot 封鎖帳號。",
+      "why_it_matters": null,
+      "original_title": "OpenAI 的 Skydive 打完一整場《英雄聯盟》，Riot 封鎖該帳號",
+      "published_at": "2026-12-17T21:25:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BigGo 財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14dkxnX2ZlbjUyOFZKMUJEOUhLd0ZweGFMVUJPVElVR2xORGktSnotR0t5ZzlQZkkwTzF1S0NKVWdfRUF3a1pXcmhDalZzOG82bHVSTVpZaTNkOEQ2RnFFLTJTVG9kaENvRGhfSzljMXJxMkJQWWZ3U2RR?oc=5",
+          "published_at": "2026-12-17T21:25:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "Riot 透露正開發 3 至 4 款新作，英雄聯盟 MMO 尚無推出時程",
+      "summary_zh": "Riot 透露目前正在開發 3 至 4 款新作，但《英雄聯盟》MMO 尚無推出時程。",
+      "why_it_matters": null,
+      "original_title": "Riot透露3～4款新作開發中，害怕重蹈《2XKO》覆轍、《英雄聯盟》MMO 仍遙遙無期",
+      "published_at": "2026-12-17T17:27:07Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "4Gamers（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2lWeXAzVVNCLW9JcWhfUDBFOE9BVHhoSEVtUms4WjdMVURfM1VRYUdxM2pBWTRicEgwSWdUNHJZSjhVQVJuLWh0VTZTWXpnYU5tY09FWWNnbnNhM2IzbGhsdGtvNHdUNlZkbFRHaWQ5ZmlKQ29YLU05UlhTT3o3YlNId0xCUkhUQkFITUNIMA?oc=5",
+          "published_at": "2026-12-17T17:27:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪 Project Blender 2026 第三階段賽程",
+      "summary_zh": "公布了《特戰英豪》Project Blender 2026 第三階段的賽程與對戰組合。",
+      "why_it_matters": null,
+      "original_title": "VALORANT Project Blender 2026: Phase 3 Bracket",
+      "published_at": "2026-12-18T02:28:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMGltc3FxWXVkR05aaFhlemlVbkkwQzk0UkV4NjhMNEdCc1RPeGFOelVZbHlkMHlveTZTdzV3WXdEVHBpNnE4OGthTlAwekZBelQtV3FYT2hjS2FuWTMxU1p1cmdMdDFaVnlnVXNzSHp0bWhfbXR3LVJoWkdmNHBXUTI1MGY0S3hUUGkxaVI3bnBCUEk?oc=5",
+          "published_at": "2026-12-18T02:28:09Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52916,
+    "output_tokens": 22917,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52916,
+        "output_tokens": 22917
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
