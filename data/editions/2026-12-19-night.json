@@ -1,0 +1,833 @@
+{
+  "edition_id": "2026-12-19-night",
+  "edition_type": "night",
+  "published_at": "2026-12-19T20:50:32.534390+08:00",
+  "window": {
+    "from": "2026-12-19T11:50:31.350519+08:00",
+    "to": "2026-12-19T20:50:32.534390+08:00"
+  },
+  "briefing": [
+    "準新北市長李四川公布小內閣名單，將延攬民眾黨秘書長周榆修出任副市長。",
+    "副總統蕭美琴表示，國家安全涵蓋軍事與資通安全，目前政府每天面臨超過200萬次資通安全攻擊。",
+    "費城半導體指數兩日累計大漲15%，創下2002年以來最大漲幅，分析師警告切勿急著抄底。",
+    "美國總統川普談及晶片出口管制時，一度稱台灣生產的先進晶片是在中國製造，隨後改口在台灣製造。"
+  ],
+  "headlines": [
+    "evt_003",
+    "evt_005",
+    "evt_001",
+    "evt_010",
+    "evt_011"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38437.38,
+      "change": 170.15,
+      "change_pct": 0.44,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2125.0,
+      "change": 35.0,
+      "change_pct": 1.67,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:05:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24888.179,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10194.412,
+      "change": 14.38,
+      "change_pct": 0.14,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.105,
+      "change": -0.015,
+      "change_pct": -0.045,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-18T08:00:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.985,
+      "change": -0.005832,
+      "change_pct": -0.1169,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-18T22:05:05Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3648.29,
+      "change": -46.62,
+      "change_pct": -1.26,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47230.91,
+      "change": 2835.89,
+      "change_pct": 6.388,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-19T12:52:34Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "紐時：黃仁勳曾施壓拜登政府要求放寬晶片管制",
+      "summary_zh": "紐約時報引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳曾強烈反對實施晶片出口管制。他在與華府官員討論相關國安疑慮時，展現相當強硬的態度。",
+      "why_it_matters": "反映輝達高層早期對美國出口管制的強硬立場，對後續AI晶片政策走向與地緣政治具有參考價值。",
+      "original_title": "紐時：黃仁勳曾施壓拜登政府 要求放寬晶片出口管制",
+      "published_at": "2026-12-19T11:24:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612190165.aspx",
+          "published_at": "2026-12-19T11:24:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9950602",
+          "published_at": "2026-12-19T11:36:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中東衝突以來荷莫茲海峽商船遇襲逾200起",
+      "summary_zh": "法新社彙整的事故通報資料顯示，自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起經確認的商船遇襲事件。",
+      "why_it_matters": "突顯中東衝突對全球重要航運要道及國際供應鏈安全造成的持續衝擊。",
+      "original_title": "中東戰爭爆發以來 荷莫茲海峽周邊發生逾200起商船遇襲事件",
+      "published_at": "2026-12-19T07:53:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612190119.aspx",
+          "published_at": "2026-12-19T07:53:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9950453",
+          "published_at": "2026-12-19T08:01:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "李四川公布新北小內閣 周榆修出任副市長",
+      "summary_zh": "準新北市長李四川公布新北市府小內閣名單，其中副市長一職將延攬民眾黨秘書長周榆修出任。原副市長劉和然則轉任新北捷運公司董事長。",
+      "why_it_matters": "新北市府小內閣納入民眾黨籍人士，牽動地方政治佈局與跨黨派合作動向。",
+      "original_title": "李四川公布新北小內閣！民眾黨周榆修出任副市長、楊智伃入閣最受矚目",
+      "published_at": "2026-12-19T04:02:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%85%AC%E5%B8%83%E6%96%B0%E5%8C%97%E5%B0%8F%E5%85%A7%E9%96%A3-%E6%B0%91%E7%9C%BE%E9%BB%A8%E5%91%A8%E6%A6%86%E4%BF%AE%E5%87%BA%E4%BB%BB%E5%89%AF%E5%B8%82%E9%95%B7-%E6%A5%8A%E6%99%BA%E4%BC%83%E5%85%A5%E9%96%A3%E6%9C%80%E5%8F%97%E7%9F%9A%E7%9B%AE-120214475.html",
+          "published_at": "2026-12-19T04:02:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677874",
+          "published_at": "2026-12-19T07:16:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-19/1077839",
+          "published_at": "2026-12-19T07:16:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677710",
+          "published_at": "2026-12-19T07:30:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677889",
+          "published_at": "2026-12-19T07:52:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678056",
+          "published_at": "2026-12-19T10:42:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "日台貿易協議惹怒北京 專家指中日關係難解凍",
+      "summary_zh": "中日關係自2025年11月以來持續冰冷，新簽署的日台貿易協議再度令緊張局勢升溫。分析人士指出，北京雖態度強硬，但受制於自身經濟困境，反制空間有限。",
+      "why_it_matters": "日台貿易協議加深中日外交摩擦，牽動東亞地緣政治與區域經貿互動。",
+      "original_title": "日台協議激怒北京 中日關係短期難解凍",
+      "published_at": "2026-12-19T12:29:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/日台协议激怒北京-中日关系短期难解冻/a-80266151?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-19T12:29:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普稱台灣晶片為中國製造 美官員重申對台政策不變",
+      "summary_zh": "美國總統川普談及晶片出口管制時，稱台灣生產的先進晶片是在中國製造，隨後又改口在台灣製造。台灣外交部對此駁斥為錯誤論述，美方官員則重申晶片出口與對台政策沒有改變。",
+      "why_it_matters": "美國政要對台灣晶片產地的發言引發爭議，直接關係到台灣高科技產業定位與美台官方互動。",
+      "original_title": "特朗普：台灣製造的芯片是“中國製造” 對台立場出現轉變？",
+      "published_at": "2026-12-19T05:39:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-19/1077825",
+          "published_at": "2026-12-19T05:39:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677783",
+          "published_at": "2026-12-19T05:42:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B0%E7%81%A3%E8%A3%BD%E9%80%A0%E7%9A%84%E8%8A%AF%E7%89%87%E6%98%AF-%E4%B8%AD%E5%9C%8B%E8%A3%BD%E9%80%A0-%E5%B0%8D%E5%8F%B0%E7%AB%8B%E5%A0%B4%E6%98%AF%E5%90%A6%E5%87%BA%E7%8F%BE%E8%BD%89%E8%AE%8A",
+          "published_at": "2026-12-19T08:04:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-19T10:15:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261219/3291658.htm",
+          "published_at": "2026-12-19T18:33:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "希拉蕊示警習近平欲任內解決台灣 中共二十一大後是關鍵",
+      "summary_zh": "美國前國務卿希拉蕊接受專訪時示警，中國國家主席習近平希望在任內解決台灣問題，並指出中共二十一大結束後將是關鍵時間點。",
+      "why_it_matters": "美國前高層對台海局勢的時間點提出明確示警，影響國際社會對台海安全風險的評估。",
+      "original_title": "希拉蕊示警習欲任內解決台灣！揭2大牽制 中共二十一大後是關鍵",
+      "published_at": "2026-12-19T07:32:59Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677851",
+          "published_at": "2026-12-19T07:32:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50V0FjZUxMUzNDUTBzWklCQ3FQcG5fbVhwcXdzbHpZMFJibUltaE42cmVybUdmLWN6SndQZzVGNm1HSDhzWmVKU3hUSDR1akF6aklVZi1XeHExMHVyNC1mYU9VSTc5ay1VSUHSAW9BVV95cUxPQm1ud3VDZEcydE5aaXViYkFrZTFrc1hPNmF4U0pDNXF0aFRMWFNaemZUbzh1RndVRF9CRC1odS13bXBZTjl0TENaZ2xJRHZhcWVBME5kQllIbjl2eXI2MzFNbi1ERHNFQXZkc1pnb3M?oc=5",
+          "published_at": "2026-12-19T07:32:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聯準會決心繼續升息對抗通膨，引發華爾街投資機構關注與動盪",
+      "summary_zh": "美國聯準會主席華許與決策官員發出決心對抗通膨、不惜冒著股市動盪風險的訊號。面對人工智慧行情激烈震盪，聯準會仍準備繼續升息。",
+      "why_it_matters": "聯準會持續升息的決心加劇金融市場與投資機構的動盪，對全球資本市場資金流向產生重大影響。",
+      "original_title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措",
+      "published_at": "2026-12-19T11:43:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9950604",
+          "published_at": "2026-12-19T11:43:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "從AI狂熱到焦慮，輝達的2026年震撼回顧",
+      "summary_zh": "市場回顧了輝達在2026年間從AI狂熱到焦慮的過程，引發投資機構與分析師對相關產業前景的關注。",
+      "why_it_matters": null,
+      "original_title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
+      "published_at": "2026-12-19T09:54:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TradingView（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR09zeUZPRURuNjJ1LXhPWEZWOW9rUS1SUzdjZ3VTZ2dkSDNvZ2x1ZjBaZmhDZGJjQmo3YzRrTWY3czBqTG1nZFNkcTRwVHhVVHhjMzI4dkw4S3BJM3VsVGF1ZlZFNUhDdnc?oc=5",
+          "published_at": "2026-12-19T09:54:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美銀點出美股四大熊市警訊，預期2027年開局艱困",
+      "summary_zh": "美國銀行點出標普500逼近死亡交叉、跨資產波動升溫、高收益債利差擴大及融資餘額下降等四大熊市警訊，預期2027年開局恐迎來艱困考驗。",
+      "why_it_matters": "美銀的熊市警訊顯示市場流動性可能收緊，提醒投資人注意美股後續的下行與流動性風險。",
+      "original_title": "美股反彈藏危機！美銀揪出四大熊市警訊：2027年恐迎艱困開局",
+      "published_at": "2026-12-19T06:50:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6698441",
+          "published_at": "2026-12-19T06:50:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳輝達考慮轉型出租AI算力，研擬以租代售分潤模式",
+      "summary_zh": "傳出輝達考慮從販售晶片轉為出租AI算力，保留硬體所有權並向雲端業者分潤。分析機構估算，此模式的潛在現金流可能高於直接出售，但也讓輝達須承擔重資產與折舊風險。",
+      "why_it_matters": "若輝達轉型以租代售，將徹底改變AI硬體銷售與雲端運算產業的商業模式及監管機制。",
+      "original_title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+      "published_at": "2026-12-19T05:33:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6698443",
+          "published_at": "2026-12-19T05:33:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699124",
+          "published_at": "2026-12-19T06:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "費半兩日暴漲15%，分析師警告恐為熊市反彈切勿急著抄底",
+      "summary_zh": "費城半導體指數兩日累計大漲15%，創下2002年以來最大漲幅。分析師警告此走勢酷似網路泡沫時期的熊市反彈，提醒投資人切勿急著抄底。",
+      "why_it_matters": "費半指數短線劇烈波動，若為熊市反彈恐隱含進一步下行風險，影響科技股投資人信心。",
+      "original_title": "晶片兩日暴漲15% BTIG：別急著抄底！走勢酷似網路泡沫熊市反彈",
+      "published_at": "2026-12-19T04:20:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699025",
+          "published_at": "2026-12-19T04:20:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699128",
+          "published_at": "2026-12-19T06:00:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "蕭副總統談國安挑戰 政府每天面臨逾200萬次資安攻擊",
+      "summary_zh": "副總統蕭美琴表示，國家安全涵蓋軍事、天然災害防救及資通安全，目前政府每天面臨超過200萬次資通安全攻擊。她強調必須同步推動國安與經濟社會發展以提升台灣韌性。",
+      "why_it_matters": null,
+      "original_title": "蕭副總統談國安挑戰 政府每天面臨逾200萬次資安攻擊",
+      "published_at": "2026-12-19T07:06:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612190109.aspx",
+          "published_at": "2026-12-19T07:06:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677911",
+          "published_at": "2026-12-19T08:07:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-19/1077854",
+          "published_at": "2026-12-19T11:00:41Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "新北幼兒園拍畢業照涉猥褻幼童 攝影師遭聲押獲準",
+      "summary_zh": "新北市某國小附設幼兒園在拍攝畢業照時，受委託的攝影師涉嫌不當碰觸多名幼童私密部位。經教師察覺異狀並通報家長及警方後，檢方已依妨害性自主罪嫌聲請羈押攝影師獲準。",
+      "why_it_matters": null,
+      "original_title": "新北某幼兒園拍畢業照遭伸狼爪 攝影師涉猥褻已羈押【獨家】",
+      "published_at": "2026-12-19T04:56:37Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612190079.aspx",
+          "published_at": "2026-12-19T04:56:37Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677762",
+          "published_at": "2026-12-19T07:22:53Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國民黨彰化感恩茶會 鄭麗文坦言提名太晚須檢討",
+      "summary_zh": "國民黨主席鄭麗文在彰化市舉辦的檢討與感恩茶會中表示，這次縣長選舉失利，提名人選太晚定案是敗選原因之一。相關失敗教訓將作為未來提名作業的參考。",
+      "why_it_matters": null,
+      "original_title": "太晚提名失江山！出席國民黨彰化感恩茶會 鄭麗文認要檢討",
+      "published_at": "2026-12-19T04:40:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%A4%AA%E6%99%9A%E6%8F%90%E5%90%8D%E5%A4%B1%E6%B1%9F%E5%B1%B1-%E5%87%BA%E5%B8%AD%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%BD%B0%E5%8C%96%E6%84%9F%E6%81%A9%E8%8C%B6%E6%9C%83-%E9%84%AD%E9%BA%97%E6%96%87%E8%AA%8D%E8%A6%81%E6%AA%A2%E8%A8%8E-124036759.html",
+          "published_at": "2026-12-19T04:40:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678108",
+          "published_at": "2026-12-19T12:40:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民進黨佈局立委補選 提名小組23日討論人選",
+      "summary_zh": "民進黨為備戰明年初的8席立委補選，提名協調小組預計於23日召開首次會議，並力拚在元旦前完成提名。兼任黨主席的總統賴清德曾向小組成員表示，盡量避免尋找剛當選且尚未就職的議員參選。",
+      "why_it_matters": null,
+      "original_title": "布局立委補選 民進黨提名小組23日討論",
+      "published_at": "2026-12-19T07:53:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612190120.aspx",
+          "published_at": "2026-12-19T07:53:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677953",
+          "published_at": "2026-12-19T08:46:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9odzVTMzhwZjA5VTZDZm9OYlB5dFR0U2VOc3ZJODhHdGExbG9nSUt2ZGNRTThXejU4TzhJdmx4c19NYmNNeE5wXzVUamRJWWVEZnZqNTJ6V2lrUDk2a3lGTV9CbzY2amh4MlHSAW9BVV95cUxOeGtFNnF1Wlo5eFVSMTZWeDdsVGpERnJic3pjZnc4NUI3aXBPTzg1amgxOHdiOXFDNUFlWVVZa1U3ZFZUb3kwR2wxNmdpeTM1andjMlhxYmNYeG1zQ1lydXdScF9yRzVndWQ5VzJlZkE?oc=5",
+          "published_at": "2026-12-19T08:46:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261219/3291668.htm",
+          "published_at": "2026-12-19T19:31:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "英雄聯盟玩家使用AI代打遭官方封號",
+      "summary_zh": "一名英雄聯盟玩家使用 OpenAI 的 Skydive 功能讓人工智慧代打完成一場對局，隨後遭官方封鎖帳號。",
+      "why_it_matters": null,
+      "original_title": "League of Legends player banned after letting AI win a match for him",
+      "published_at": "2026-12-19T10:34:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131/",
+          "published_at": "2026-12-19T10:34:09Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "YFP Gaming擊敗Leones取得美洲區Kickoff資格",
+      "summary_zh": "YFP Gaming 在比賽中以 3 比 1 擊敗 Leones，順利取得美洲區 Kickoff 的最後一個參賽資格。",
+      "why_it_matters": null,
+      "original_title": "YFP Gaming beat Leones 3-1 with saadhak to take final VCT Americas Kickoff 2027 place",
+      "published_at": "2026-12-19T04:49:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3lOUXJjTjVZLXQ3R0FFLW0waEVsSGR4SGo4SzFDZ0hubmJQODROWG1ERnhranI1azRjbVRlRXNWNXJpMjFyWTlvbV8wZXdrSEJXR1ZqV0N5ZHVSSHFVR0I1SnNuVC1vMElHbHJ4VFpKaUtkTXZqTTUzR2tQaFN3VEN5SDZlRTdEOEYyeDlTakdDQlU2cFEyNVNsR2NKYjI0MGJkQy13?oc=5",
+          "published_at": "2026-12-19T04:49:03Z",
+          "language": "en"
+        },
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0Fib2pWZzZUb3ZOMW5XaDJuRnFhQW13Z1J0MkUzR0lsMjk5bnVhSnEyc2RyVzZLcDJraHA5enhEMVV4cjhvWnp3STlfVXVLUWlyS2d6YUtzR2J5SFdGcEM2U19WMFFqZENqR09BQ1I1NlY2WXVlbzNNSjEtOW1LWTBLUGNjdExpc0pFWGdjRGwxQUx5UkRuOW9EVEVLcE53VzlmazZHMG8taVlEZ280aTlqZw?oc=5",
+          "published_at": "2026-12-19T07:14:34Z",
+          "language": "en"
+        },
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclNvaXYzZEVOaWZjc001cmxGWWRkQUlaSHFkYXBQM3FJUkQ2bTdoVmstVTFlbFk5SnZsR1QwQXVrUzFrcTJaUDB3VG5uOU9kM2VBd3IwVTR2MTlsSlBPMlNPTWRDZm91UF9tdnl3czgtdTFuZ0kyLUc1ekdJX2VkaQ?oc=5",
+          "published_at": "2026-12-19T09:12:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Mauisnake評論m0NESY的2026年：這是明星選手歷來最浪費的一年之一",
+      "summary_zh": "評論員 Mauisnake 針對選手 m0NESY 在 2026 年的表現發表看法，認為這是明星選手歷來最浪費的一年之一。",
+      "why_it_matters": null,
+      "original_title": "Mauisnake on m0NESY’s 2026: “One of the most wasted years we’ve seen from a star player ever”",
+      "published_at": "2026-12-19T12:30:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSF92TldmWFJGcTE5ZFJHSEpyZ2cwN0JSdno3R1ZFcFlBWjdXUFY3b05SOW5Qc1h3Q0tWVjlpYUE2Umo2SndfbzFSRDM2Mk5YcGp0eXV2OExEWVFWdmVKZE16eVJpMW15VWlnZFpkNHlabkhmeUpRb0UxQkJWT0FpRTdpUXJDVlhLWjBGTGg2MVUyQl9nWEtWX1ZvUmpZSTRXcDVoVXJSNWRleVJYUFE?oc=5",
+          "published_at": "2026-12-19T12:30:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FURIA是2026年觀看時數最高的CS2戰隊，達1.107億小時",
+      "summary_zh": "根據統計，FURIA 成為 2026 年觀看時數最高的 CS2 戰隊，總觀看時數達到 1.107 億小時。",
+      "why_it_matters": null,
+      "original_title": "FURIA were the most-watched CS2 team of 2026 with 110.7 million viewing hours",
+      "published_at": "2026-12-19T11:24:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZG8tQWJ2X3Rkc0FNbHJSLTBoTjVDNTV4ZHRpbVNMWjczYlV5QVdJdEFtSHVBaUtDZU5GWWw3QVF5WUpLdThGLTRyUmJLYUtMa1FSSG9fRW11OWtfMnllOVdQTGFFVFVYVmxveHE1X3pFcnR3SFpQbGR5SzZnUlNxcHZkemhrRjhrNVVES28yTnpIVE5yV0FEeHRRSnJ0Njg5NmFiOUdhajdPenhrTG5BWWxDbw?oc=5",
+          "published_at": "2026-12-19T11:24:23Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "Bin自曝決賽前非常緊張，上廁所時腿都在發抖",
+      "summary_zh": "選手 Bin 自曝在決賽開始前感到非常緊張，甚至在上廁所時腿都在發抖。",
+      "why_it_matters": null,
+      "original_title": "Bin自曝決賽前非常緊張，上廁所時腿都在發抖",
+      "published_at": "2026-12-19T12:12:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WaDdfUk1RMHcyXzZUZ3lhM2puRURNTmtzMGRwSE9YYXhQQkd0NEJ0QnVQRmpOVHp4cUVtUzRLdGpuekpMVW10VUVHYw?oc=5",
+          "published_at": "2026-12-19T12:12:11Z",
+          "language": "zh-CN"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 55758,
+    "output_tokens": 23001,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 55758,
+        "output_tokens": 23001
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
