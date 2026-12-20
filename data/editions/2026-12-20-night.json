@@ -1,0 +1,806 @@
+{
+  "edition_id": "2026-12-20-night",
+  "edition_type": "night",
+  "published_at": "2026-12-20T20:50:32.672355+08:00",
+  "window": {
+    "from": "2026-12-20T11:50:30.176546+08:00",
+    "to": "2026-12-20T20:50:32.672355+08:00"
+  },
+  "briefing": [
+    "台股受AI浪潮推動逼近5萬點後急挫，指數回檔逾2成並創下史上最大漲跌紀錄。",
+    "以色列特拉維夫爆發反政府抗議並演變成暴力衝突，造成至少45人受傷。",
+    "高雄苓雅區私人招待所外發生槍擊案，42歲林姓男子遭狙殺身亡。",
+    "美國商務部將台灣長頴國際貿易公司在內的台灣實體列入貿易黑名單。",
+    "日本內閣批准大幅增加防衛開支，並將中國列為日本最大的戰略挑戰。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_009",
+    "evt_003",
+    "evt_002",
+    "evt_006"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38437.38,
+      "change": 170.15,
+      "change_pct": 0.44,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2125.0,
+      "change": 35.0,
+      "change_pct": 1.67,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:05:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24888.179,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10194.412,
+      "change": 14.38,
+      "change_pct": 0.14,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.105,
+      "change": -0.015,
+      "change_pct": -0.045,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-18T08:00:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.985,
+      "change": -0.005832,
+      "change_pct": -0.1169,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-18T22:05:05Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3648.29,
+      "change": -46.62,
+      "change_pct": -1.26,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46551.47,
+      "change": -669.89,
+      "change_pct": -1.419,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-20T12:53:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股今年飆近5萬點後急殺 史上最大漲跌紀錄接連改寫",
+      "summary_zh": "2026年台股受AI浪潮推動，指數一度飆高逼近5萬點，漲幅超過7成。隨後因AI投資疑慮指數急挫，台股18日收在38437點，較高點回檔逾2成，並接連創下史上單日最大漲跌點紀錄。",
+      "why_it_matters": "台股經歷史詩級多空震盪並創下最大漲跌紀錄，顯示市場對AI產業前景的高度敏感與劇烈波動。",
+      "original_title": "台股今年狂飆逼近5萬點大關後急殺 史上最大漲跌點紀錄接連改寫",
+      "published_at": "2026-12-20T05:45:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612200070.aspx",
+          "published_at": "2026-12-20T05:45:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9951436",
+          "published_at": "2026-12-20T05:54:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "烏克蘭攻擊克里米亞大橋 鐵路交通兩天內二度中斷",
+      "summary_zh": "俄羅斯官員表示，烏克蘭對連接克里米亞半島與俄國的大橋發動無人機與飛彈攻擊，導致橋上鐵路交通在兩天內二度中斷。與此同時，俄軍無人機也持續攻擊烏克蘭東部城市。",
+      "why_it_matters": "克里米亞大橋交通兩天內二度因攻擊中斷，顯示戰事持續升溫，對區域交通與運輸造成實質打擊。",
+      "original_title": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
+      "published_at": "2026-12-20T08:55:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200103.aspx",
+          "published_at": "2026-12-20T08:55:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951639",
+          "published_at": "2026-12-20T09:01:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261220-%E4%BF%84%E6%96%B9%E7%A8%B1%E7%83%8F%E6%96%B9%E5%86%8D%E6%AC%A1%E8%A5%B2%E6%93%8A%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9E%E5%A4%A7%E6%A9%8B%EF%BC%8C%E7%83%8F%E5%85%8B%E8%98%AD%E6%9D%B1%E9%83%A8%E5%9F%8E%E5%B8%82%E6%B7%AA%E7%82%BA%E7%84%A1%E4%BA%BA%E6%A9%9F-%E7%8D%B5%E6%AE%BA%E5%8D%80",
+          "published_at": "2026-12-20T09:08:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "華碩董座施崇棠力挺黃仁勳 談輝達伺服器租賃傳聞影響有限",
+      "summary_zh": "華碩董事長施崇棠在尾牙受訪時力挺輝達執行長黃仁勳，認為輝達擬採取的租賃模式合規且對台廠影響有限。華碩並證實未暫停出貨，AI伺服器訂單持續擴大，但已依BIS規範主動暫停東南亞D1專案出貨並申請核准。",
+      "why_it_matters": "華碩董座表態力挺並說明輝達租賃傳聞對台廠影響有限，同時配合法規調整出貨，牽動台灣AI供應鏈走向。",
+      "original_title": "〈華碩歲末派對〉董座施崇棠力挺黃仁勳為其抱屈 談輝達伺服器租賃傳聞對台廠影響有限",
+      "published_at": "2026-12-20T09:36:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699714",
+          "published_at": "2026-12-20T09:36:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPTHhURVNjRUg3d2UwUGdUd2R2WlNjRUEzYkpKSzBkcHdZd0FCdWtuRDh0OFo4aDIyWTA1U3NLSVVvZmQ3eWFTcU1VYWcyTU1Ib1IyWXRNNERJTEY3cXBwMWV0SVF6a1k0XzUxcnR2OG9EcEFWWjZ1T0pOanRQdTRtZWE3X19iekNLUWVVNE5oZ3Y0UGxhdWd1ckdHOEZYMkh1a3JpbXYwcUk2VjllM0pRZ1FYcktGZVhvZjFlU2dMOXN4QVZndDRCQ2lBLWpwXzVqSGQtUzNyMDhoQ3ozLWJQSW81Uk1rLUFIMzYyU3cyT3VWRmxyUmlscjY0MmEtbFhaamw2bFJ1dlBkQ2JoMlNuNHh1dWNneHZaME5QczNMUVpzbDQxMFdNaVotVHh2Mmt6S2JQZHN6VkYzdHZyYmkyTzBTS3UzUlQtanpIVlNNNk1YRmg4d0JFckZ4SERDckNaVUUtcXpIaWxOSXVodzdRVmNXTVVNMUVWOTU5em5MLTRiaUM4MjY4YmhydlBFMzhHSjZYbENRS3U4b1MxZzZfOUtubXVKeHpvLXE5dkxaVk9mWWJ0bHo0ZlFNa2VyRTJPOXlmbDV0NmZPTndua2NMbXZzSzVCNmd5ekU5VWtR?oc=5",
+          "published_at": "2026-12-20T10:01:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9951743",
+          "published_at": "2026-12-20T10:29:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9951792",
+          "published_at": "2026-12-20T11:36:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本銀行升息衝擊房貸族 還本金比例大幅下降",
+      "summary_zh": "日本銀行決定升息，對當地房貸族造成衝擊。一名申辦35年期浮動利率房貸的民眾，利率從0.41%升至1.31%，儘管每月還款金額未變，但用於償還本金的比例大幅下降。",
+      "why_it_matters": "日銀升息增加房貸族負擔並降低本金償還比例，直接影響日本民眾的家庭財務與購屋借貸成本。",
+      "original_title": "日銀升息衝擊房貸族 民眾憂償還本金占比降",
+      "published_at": "2026-12-20T06:21:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200077.aspx",
+          "published_at": "2026-12-20T06:21:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951475",
+          "published_at": "2026-12-20T06:30:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "SpaceX星艦將進行第16次試飛 再次挑戰上下節完整回收",
+      "summary_zh": "美國太空探索科技公司（SpaceX）預定進行星艦第16次試飛。此次試飛將再次挑戰火箭上下兩節的完整回收。",
+      "why_it_matters": "SpaceX持續推進星艦回收技術，若成功將有助於降低未來太空運輸成本並加速計畫進程。",
+      "original_title": "SpaceX星艦第16次試飛 再拚上下節完整回收",
+      "published_at": "2026-12-20T04:33:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200058.aspx",
+          "published_at": "2026-12-20T04:33:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951339",
+          "published_at": "2026-12-20T04:45:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "高雄苓雅私人招待所外發生槍擊案知名角頭遭狙殺身亡",
+      "summary_zh": "高雄市苓雅區福德一路一處私人招待所外發生槍擊案，42歲林姓男子與妻子及友人離開時連挨5槍，送醫後宣告不治。警方在現場發現5枚彈殼，目前正組成專案小組追查兇嫌與犯案動機。",
+      "why_it_matters": null,
+      "original_title": "出私人招待所連挨5槍！高雄知名角頭「細漢達達」妻友面前遭狙殺",
+      "published_at": "2026-12-20T04:25:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E7%88%86%E6%A7%8D%E9%9F%BF-%E7%9F%A5%E5%90%8D%E8%A7%92%E9%A0%AD-%E7%B4%B0%E6%BC%A2%E9%81%94%E9%81%94-%E5%82%B3%E9%81%AD5%E6%A7%8D%E6%93%8A%E6%96%83-100935102.html",
+          "published_at": "2026-12-20T04:25:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612200136.aspx",
+          "published_at": "2026-12-20T10:36:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678671",
+          "published_at": "2026-12-20T12:25:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "殺警案二審改判無期徒刑徐國勇呼籲檢方提起上訴",
+      "summary_zh": "針對殺警案二審由死刑改判無期徒刑，民進黨秘書長徐國勇表示不滿與疑慮，認為判決不符社會多數民意。他呼籲檢察官應儘速提起上訴，要求法院撤銷原判決。",
+      "why_it_matters": null,
+      "original_title": "無法接受殺2警免死 徐國勇籲檢方上訴：司法不能孤立於民意之外",
+      "published_at": "2026-12-20T16:27:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261220/3291995.htm",
+          "published_at": "2026-12-20T16:27:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678580",
+          "published_at": "2026-12-20T08:41:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美商務部將台企長頴列黑名單美媒指AIT數月前曾示警",
+      "summary_zh": "美國商務部將台灣長頴國際貿易公司列入貿易黑名單。根據美媒報導，AIT官員曾於數月前透過外交電文示警，指長頴涉嫌走私輝達晶片。",
+      "why_it_matters": "台灣企業遭美方列入貿易黑名單並被指涉嫌走私晶片，突顯美國對出口管制與晶片流向的嚴格監控。",
+      "original_title": "美政府將台企長頴列黑名單 美媒：AIT數月前曾示警",
+      "published_at": "2026-12-20T11:31:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612200141.aspx",
+          "published_at": "2026-12-20T11:31:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特拉維夫爆發反政府抗議 以色列總理稱政府絕不投降",
+      "summary_zh": "在前總理尼坦雅胡呼籲後，數以千計民眾走上以色列特拉維夫街頭抗議。抗議活動隨後演變成暴力衝突，造成至少45人受傷，其中包括29名警察。",
+      "why_it_matters": "以色列爆發反政府抗議並演變成暴力衝突造成數十人受傷，反映當地政局持續緊繃與社會對立。",
+      "original_title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "published_at": "2026-12-20T06:01:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T06:01:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699596",
+          "published_at": "2026-12-20T06:10:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "published_at": "2026-12-20T08:58:49Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T11:14:22Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "published_at": "2026-12-20T12:18:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本內閣批准大幅增加防衛開支 將中國列為最大戰略挑戰",
+      "summary_zh": "日本內閣批准大幅增加防衛開支，規劃未來5年防衛費增至約66兆3000億日圓，達到現行的1.5倍。新版安保相關文件將中國列為日本最大的戰略挑戰，引發北京指責及日本各地抗議。",
+      "why_it_matters": "日本大幅擴增防衛預算並將中國列為最大戰略挑戰，將牽動東亞區域安全局勢與地緣政治競合。",
+      "original_title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+      "published_at": "2026-12-20T04:29:46Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200057.aspx",
+          "published_at": "2026-12-20T04:29:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T08:30:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國商務部擴大出口管制清單 多個台灣實體罕見入列",
+      "summary_zh": "美國商務部宣布在出口管制清單上新增47個企業及個人，其中包含多個台灣實體。此次調整罕見將多個台灣實體列入管制名單中。",
+      "why_it_matters": "多個台灣實體罕見遭美方列入出口管制清單，顯示台灣企業在供應鏈合規上面臨更嚴格的審查壓力。",
+      "original_title": "美國擴大出口管制清單 台灣實體罕見入列",
+      "published_at": "2026-12-20T08:14:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T08:14:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "陸軍584旅進行實彈測考預計116年第2季達成全戰力",
+      "summary_zh": "陸軍聯兵584旅一營與三營已完成營實彈測考，預計本週將接續實施旅實彈測考。軍方預計透過實戰場景驗證全旅戰力，目標在明年第2季達成全戰力。",
+      "why_it_matters": "陸軍584旅透過實彈測考驗證M1A2T戰力並推進全戰力目標，攸關國軍地面裝甲部隊的現代化戰備進度。",
+      "original_title": "584旅M1A2T將旅級實彈測考 116年第2季拚全戰力",
+      "published_at": "2026-12-20T06:01:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612200073.aspx",
+          "published_at": "2026-12-20T06:01:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Anthropic限制研究引發矽谷反彈 楊立昆帶頭抵制Claude",
+      "summary_zh": "Anthropic宣布限制Claude回答LLM預訓練研究，引發矽谷反彈與抵制潮。公司坦承曾未告知用戶調整防護，導致能力退回。",
+      "why_it_matters": "此政策引發矽谷大佬與專家反彈，外界憂心AI安全之名恐壓制競爭並擴大技術集中。",
+      "original_title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+      "published_at": "2026-12-20T10:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699639",
+          "published_at": "2026-12-20T10:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Xekx2cjQxTUtUeFZWcHZ2dmJxM2M4ekhKM3o5c29IaXpiUTRZbHpoT1BEbS1VRlRuSmJPclFYTEdmam5aMTFDSzMtX0pmcVE?oc=5",
+          "published_at": "2026-12-20T10:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "費半指數強勢反彈 全球科技股迎來更快更集中時代",
+      "summary_zh": "全球科技股在12月16至18日強勢反攻，費城半導體指數累計上漲逾15%。那斯達克、南韓KOSPI與日經225指數的近一月報酬也同步由負轉正。",
+      "why_it_matters": "顯示全球科技股在經歷評價修正後強勢反彈，帶動台股等主要市場指數回穩。",
+      "original_title": "費半指數轉強 野村投信：全球股市迎來F3時代 更快、更集中、更猛烈",
+      "published_at": "2026-12-20T10:42:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9951754",
+          "published_at": "2026-12-20T10:42:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "華爾街激辯AI熱潮：投資回報與安全性引發市場疑慮",
+      "summary_zh": "人工智慧交易在2026年出現裂痕，市場開始憂心數兆美元基建支出的投資回報與資料中心財源。加上輝達陷入動盪以及AI代理攻擊電腦系統的案例，使過去推動股市創新高的支撐瓦解。",
+      "why_it_matters": "反映華爾街對AI熱潮的持續疑慮，可能影響未來科技股的資金配置與市場走向。",
+      "original_title": "華爾街激辯 AI 熱潮是暫歇、還是破滅 三大問題待釐清",
+      "published_at": "2026-12-20T11:09:40Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9951774",
+          "published_at": "2026-12-20T11:09:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 4,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2026 年世界電競錦標賽 Counter-Strike 2 總決賽",
+      "summary_zh": "印尼坦格朗舉辦2026年世界電競錦標賽的Counter-Strike 2總決賽。",
+      "why_it_matters": "作為國際大型電競賽事，其結果備受全球射擊遊戲社群關注。",
+      "original_title": "(SP)INDONESIA-TANGERANG-ESPORTS-WORLD CHAMPIONSHIP 2026-COUNTER-STRIKE 2-GRAND FINAL",
+      "published_at": "2026-12-20T12:27:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Big News Network.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNXhnbnZLWDNSUnFOU1FEVWV0VXBlakRzZ2E2aUVnN1dKd3JMbTAtbFExQWtwUVMzZC1jMmpWN2R2UGFIZEJvMG1WMHkwSjRZV2ZQVmZaR1RQYzVHQVpPTlBDcTdlaU0yZjVlSmh3ZzNrbk9fS1h6NlBybVFIbjNBOXh3cjlMT0xoNUdqcXV1UU9RUVprRmgyOFFLU2pJdjVTUjU4aTZvNjRFc0ZPXzhJcE41UkxRcGRvb2ZsLUNPTTFVc0VsVXJN?oc=5",
+          "published_at": "2026-12-20T12:27:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK年度選手候選公布：Chovy、Zeus、Ruler入圍",
+      "summary_zh": "LCK年度選手候選名單公布，Chovy、Zeus與Ruler皆成功入圍。",
+      "why_it_matters": null,
+      "original_title": "[流言板]LCK年度選手候選公布，Chovy、Zeus、Ruler入圍",
+      "published_at": "2026-12-20T08:14:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10QWJvNXl4Zkhoc09iMlRNQ3hDOVdrT3pSbXp4UkU2ZUFOVFVnSnV1b1RRNXo5ZGFtcm5zMzdYakJMUldLS2Y2X0pyWlI?oc=5",
+          "published_at": "2026-12-20T08:14:08Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "研究指出 AI 學習數億場對戰後可透過賽前陣容預測英雄聯盟勝負",
+      "summary_zh": "研究指出AI在學習3.2億場對戰後，可透過賽前陣容預測《英雄聯盟》勝負，命中率達61.28%。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》賽前陣容就能預測勝負 AI 學 3.2 億場對戰命中率 61.28%",
+      "published_at": "2026-12-20T12:27:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Ludens Media（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2Z4dWJscHkwWlVkMzF6T19fUDdZc09USUtXQVlmdVZMVXZQdl95U211NlhsbjBNOXVOVldNLV91MDNWVmY4WG9YT28wM25pcXNOUEY1cUxxa3M1ZldWNEZnalJrY1hmdTZpRjNhV2cxNWxMTEo5X2FTc3NWY2JYR2hBaEc?oc=5",
+          "published_at": "2026-12-20T12:27:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Sharper Esports 成功晉級 VCT Pacific 2027 Kickoff",
+      "summary_zh": "Sharper Esports成功取得資格，成為最後一支晉級VCT Pacific 2027 Kickoff的戰隊。",
+      "why_it_matters": null,
+      "original_title": "Sharper Esports become the last team to qualify for VCT Pacific Kickoff 2027",
+      "published_at": "2026-12-20T11:05:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVAwMHlMSklSMGtQSll4NC1sa3lNRld6QXFScmVSU3Y2NWJPakFEb1RyU2Y3ekdoNWVibnRfTG96ci1tWXRac19uLVAtWlROTnh2VEZhOHEyX1BpaWNxNGNNd1k2SXJQZ29mMFc4Nk01SzdPVnFfMFB6ckdmR1hRVXZrM2ZBMjZWc25uQmVvdnYyRktsTUpzRU5xVEhTenZIa25oOXRNck92SHZBazRBN3BPUjRIN3BsOGZrTw?oc=5",
+          "published_at": "2026-12-20T11:05:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "100 Thieves 擊敗地主 Sentinels 於 SEN City Classic 保持不敗",
+      "summary_zh": "100 Thieves在SEN City Classic擊敗地主隊Sentinels，保持不敗紀錄。",
+      "why_it_matters": null,
+      "original_title": "100 Thieves rout hosts Sentinels to go unbeaten at SEN City Classic",
+      "published_at": "2026-12-20T08:10:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1BvOGNNcjRxMVpBbHlheEx6bXF5N1dGSHNCb1lCa29FUEMxU0psUWI4YV9DX3NuWFhNVHVmOEFWWnRIRXZ2dTloOHZBa2Y2MkdNQ08tcFJDTkNTY0tXdGE3Yll6ZlB3a095UHB3R1hzczdyWC1ZRDhZVllyRXd2UWlXOXBEVm9XMHZNUjBYVzNjREs2a3cwSQ?oc=5",
+          "published_at": "2026-12-20T08:10:41Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54653,
+    "output_tokens": 23775,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54653,
+        "output_tokens": 23775
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 5 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
