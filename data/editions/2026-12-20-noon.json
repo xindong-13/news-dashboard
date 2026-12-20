@@ -1,0 +1,846 @@
+{
+  "edition_id": "2026-12-20-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-20T11:50:30.176546+08:00",
+  "window": {
+    "from": "2026-12-19T20:50:32.534390+08:00",
+    "to": "2026-12-20T11:50:30.176546+08:00"
+  },
+  "briefing": [
+    "美國商務部將涉嫌走私逾2億美元輝達晶片至中國的台灣長頴國際貿易公司等十家企業與兩名個人列入實體清單。",
+    "美國國會通過授權法案，要求相關單位尋求與台灣擴大民用太空領域合作。",
+    "經濟部統計顯示台灣114年電動機車產量與產值較前一年減少超過4成。",
+    "分析師認為AI熱潮僅為降溫並預估標普500指數未來上看9000點。",
+    "塞爾維亞一座炸藥工廠發生大爆炸造成16死，美國情報圈指控由俄羅斯情報局策動。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_007",
+    "evt_002",
+    "evt_006",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38437.38,
+      "change": 170.15,
+      "change_pct": 0.44,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2125.0,
+      "change": 35.0,
+      "change_pct": 1.67,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:05:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24888.179,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10194.412,
+      "change": 14.38,
+      "change_pct": 0.14,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.105,
+      "change": -0.015,
+      "change_pct": -0.045,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-18T08:00:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 4.985,
+      "change": -0.005832,
+      "change_pct": -0.1169,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-18T22:05:05Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3648.29,
+      "change": -46.62,
+      "change_pct": -1.26,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-18T21:00:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": null,
+      "change": null,
+      "change_pct": null,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": null,
+      "date_only": false,
+      "source": null
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 46437.24,
+      "change": -472.66,
+      "change_pct": -1.008,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-20T03:52:28Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美媒揭露AIT電文：台企涉嫌走私逾2億美元輝達晶片至中國",
+      "summary_zh": "美媒揭露美國在台協會今年6月的電文指出，台灣長頴國際貿易公司涉嫌位居輝達晶片走私網路核心，涉及金額超過2億美元。美國商務部已於18日將該公司及其他共十家台灣企業與兩名個人列入實體清單。",
+      "why_it_matters": "台灣多家企業遭美方列入出口管制實體清單，凸顯先進半導體與AI晶片轉供中國的合規風險升高，恐對台灣科技供應鏈與企業信譽造成衝擊。",
+      "original_title": "美媒：AIT 電文點名這家台灣公司 涉逾2億美元輝達晶片走私",
+      "published_at": "2026-12-19T17:22:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9950772",
+          "published_at": "2026-12-19T17:22:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9950771",
+          "published_at": "2026-12-19T17:23:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9950769",
+          "published_at": "2026-12-19T17:30:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9950775",
+          "published_at": "2026-12-19T17:33:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YMkZ0LXh3SHhwRF9XVTBqQ2Rwa0Q3MWRnbEJZcGZOeDZ2TVlwOUZWeng0WlowemdTU2UyRld0NlIxeVJla3Rxamlqbkh3bWJD0gFWQVVfeXFMTkdaeFJPaG55ckRoMF9Na1VVTkNMLWoxa0Ztdy1xSjVvem94a0hhbHEwRV9xN3FySFFjRjBQM3dSZTVHczRtYnZVMktkSlBLdXYzMC1GQ1E?oc=5",
+          "published_at": "2026-12-20T01:09:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951037",
+          "published_at": "2026-12-20T01:10:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國會通過NASA授權法案 促擴大美台太空合作",
+      "summary_zh": "美國國會通過「2026年美國國家航空暨太空總署授權法案」，要求相關單位尋求與台灣擴大民用太空領域合作。外交部表示將密切關注法案進展，以拓展台美實質合作。",
+      "why_it_matters": "此法案有助於強化台灣在先進製造領域的優勢，並進一步深化台美在民用太空科技與相關供應鏈的實質合作。",
+      "original_title": "美國會通過NASA授權法案 促擴大美台太空合作",
+      "published_at": "2026-12-19T23:37:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612200009.aspx",
+          "published_at": "2026-12-19T23:37:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-20/1077873",
+          "published_at": "2026-12-20T00:28:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261220/3291803.htm",
+          "published_at": "2026-12-20T10:41:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "三艘商船黑海遇襲 羅馬尼亞總統譴責俄羅斯",
+      "summary_zh": "羅馬尼亞總統達恩表示，三艘商船在黑海羅馬尼亞領海內或附近遭無人機攻擊，指控俄羅斯為幕後黑手。歐盟理事會主席柯斯塔對此表達嚴厲譴責。",
+      "why_it_matters": "攻擊事件發生在北約成員國領海水域，加劇了歐洲各國對於俄羅斯針對烏克蘭支持國行動的安全擔憂。",
+      "original_title": "三艘商船黑海遇襲 羅馬尼亞譴責俄羅斯",
+      "published_at": "2026-12-19T17:22:40Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T17:22:40Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
+          "published_at": "2026-12-19T18:02:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A5%B2-%E7%BE%85%E9%A6%AC%E5%B0%BC%E4%BA%9E%E8%AD%B4%E8%B2%AC%E4%BF%84%E7%BE%85%E6%96%AF",
+          "published_at": "2026-12-19T22:52:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國片面宣稱川普表態不支持台灣遭美方駁斥 國安人士指美早關切北京扭曲手法",
+      "summary_zh": "中國外交部日前宣稱美國總統川普在川習會中表態不支持台灣，隨即遭到川普本人駁斥。國安人士指出，美方早已關切中國官方扭曲美方立場的手法。",
+      "why_it_matters": "凸顯美中高層互動後，北京對外詮釋台灣議題常與美方實際立場出現落差，牽動台海及印太安全局勢。",
+      "original_title": "中國扯「不挺賴清德想法」遭川普打臉 國安人士：美早關切北京扭曲手法",
+      "published_at": "2026-12-20T02:52:10Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678319",
+          "published_at": "2026-12-20T02:52:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678333",
+          "published_at": "2026-12-20T03:26:16Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國僅準12.7萬顆H200銷中 輝達面臨華為與生態系挑戰",
+      "summary_zh": "美國核准12.7萬顆輝達H200晶片出口中國，輝達已於11月暫停出貨，且面臨中國市場審批限制。華為則喊出2027年AI晶片出貨量超過200萬顆，但面臨HBM3E供應與良率不足的挑戰。",
+      "why_it_matters": "美中晶片管制與本土替代競爭持續加劇，影響輝達在中國市場的市佔率與全球AI供應鏈的動態。",
+      "original_title": "美國僅准12.7萬顆H200銷中！華為喊2027年出貨200萬顆、輝達面臨CUDA生態系挑戰",
+      "published_at": "2026-12-20T00:00:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699159",
+          "published_at": "2026-12-20T00:00:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "分析師看好AI熱潮僅降溫 未來標普500指數上看9000點",
+      "summary_zh": "分析師亞德尼認為AI熱潮僅為降溫而非破裂，預估標普500指數在2027年底可達8500點、最高9000點，並預測聯準會可能在2027年1月進行最後一次升息。同時他也示警通膨與私人信貸等風險。",
+      "why_it_matters": "提供市場對未來總體經濟、升息走向及AI產業估值的評估，作為投資人佈局全球市場的重要參考。",
+      "original_title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+      "published_at": "2026-12-19T23:00:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6699125",
+          "published_at": "2026-12-19T23:00:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
+          "published_at": "2026-12-19T23:01:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "塞爾維亞炸藥工廠大爆炸釀16死 美情資指控俄羅斯情報局策動",
+      "summary_zh": "塞爾維亞一座炸藥工廠於12日發生大規模爆炸，造成至少16人死亡、逾1700人受傷。美國情報圈評估這起爆炸由俄羅斯軍事情報局策動，塞爾維亞代總統則表示將尋求國際專家協助調查。",
+      "why_it_matters": "若爆炸被證實為俄羅斯蓄意破壞，可能升高塞爾維亞與盟友之間的緊張情勢，甚至被視為戰爭行為。",
+      "original_title": "普丁對盟友下手？塞爾維亞工廠爆炸16死逾1700傷 美情資指向俄羅斯",
+      "published_at": "2026-12-19T19:08:42Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
+          "published_at": "2026-12-19T19:08:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261219-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%82%B8%E8%97%A5%E5%B7%A5%E5%BB%A0%E7%88%86%E7%82%B8-%E7%BE%8E%E6%83%85%E5%A0%B1%E9%83%A8%E9%96%80%E6%8C%87%E4%BF%84%E8%BB%8D%E4%BA%8B%E6%83%85%E5%A0%B1%E6%A9%9F%E6%A7%8B%E6%B6%89%E5%AB%8C%E5%B9%95%E5%BE%8C%E7%AD%96%E7%95%AB",
+          "published_at": "2026-12-19T21:35:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oVVgxZzhQNlhNRXVacHdnMW9YcVB0V1hWbWo4czF0cFFXdEczeHR6eGR6ejk0UmpYc056TjVBUUlfajNDUy1xTHVvMkRrN1pHWnNIdHF4TzVWUEJSMThDUU5tVFVNd9IBa0FVX3lxTE9YaVN4ZjBMT09jRi1WSVp1RVFyck4tc21vVVpVcFZsclNYZlBMS3RsOGlXelhPVzFaWkVGMmNJRG84SDRSLTFMT1BHcnhqOHlWTDNDdmREM3dBVkZyN0NlMm1vdmVaUkxkWGQ0?oc=5",
+          "published_at": "2026-12-19T23:59:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951049",
+          "published_at": "2026-12-20T01:35:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列數千人示威反對新政府，尼坦雅胡誓言抗爭到底",
+      "summary_zh": "以色列前總理尼坦雅胡的支持者在特拉維夫舉行示威，抗議艾森科特領導的新政府，並與警方發生衝突造成29名警察受傷。尼坦雅胡誓言將在街頭與其他地方抗爭到底。",
+      "why_it_matters": "以色列國內政治動盪與反對派的抗爭，恐進一步加劇該國面臨的內部安全與社會對立風險。",
+      "original_title": "以色列數千人示威反對新政府 內塔尼亞胡誓言“抗爭到底”",
+      "published_at": "2026-12-19T21:26:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261219-%E4%BB%A5%E8%89%B2%E5%88%97%E6%95%B8%E5%8D%83%E4%BA%BA%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%B0%8D%E6%96%B0%E6%94%BF%E5%BA%9C-%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E8%AA%93%E8%A8%80-%E6%8A%97%E7%88%AD%E5%88%B0%E5%BA%95",
+          "published_at": "2026-12-19T21:26:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "published_at": "2026-12-19T22:46:48Z",
+          "language": "en"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNLVp5TjNNMlBicnkwanhOWEg1eEdOOE9iQ213U0FFNzBEd2plbE5fNEN2TW53ZlNFUGZVWnFfUUNpMC1LX3VhS0VETHpES1hkRmV4MXhhWG5kTjdoSlYwendzVWxjSWFmbE1lNFJOQ05KWVhVQ0dTYndIclJvV1NsNjl3WDRiZ3FqN0JSbEd1T3dOeFFGVGo0a1UtTUladmVHZFp1SWUzR2ZXMHU5bkZfdzdaMmZaX1pnQ3ZpV0NsWUZDRVJmXzNUNWJYalZVUkd1SEFsblhHek9vN0dIdzFiWUZqN2ZiTTFOclNySFMyWXRPODVfVmd6RE0wakR3S3otVXFKUy1SZVpkWG5YUHNCWFZaT0lzRy1KTnBUWGZhMFpJQ2tKQlFJcm5XV00?oc=5",
+          "published_at": "2026-12-19T23:22:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "學者分析川普關於台灣晶片產地發言背後的戰略意涵",
+      "summary_zh": "美國總統川普在與南韓總統李在明會談時提及台灣晶片產地相關發言，引發台灣外交部發文反駁。學者認為此舉反映出美中互動下的戰略退卻與模糊微妙的雙邊關係定位。",
+      "why_it_matters": "美國領導人對台灣地位與產業定位的公開表述，直接影響我國外交政策與國際對台關係的戰略判斷。",
+      "original_title": "台灣學者侍建宇看特朗普台灣芯片產地說背後的“戰略退卻”",
+      "published_at": "2026-12-19T17:33:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E8%A7%A3%E8%AA%AA/20261219-%E5%8F%B0%E7%81%A3%E5%AD%B8%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E7%81%A3%E8%8A%AF%E7%89%87%E7%94%A2%E5%9C%B0%E8%AA%AA%E8%83%8C%E5%BE%8C%E7%9A%84-%E6%88%B0%E7%95%A5%E9%80%80%E5%8D%BB",
+          "published_at": "2026-12-19T17:33:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Anthropic上市一個月市值突破2兆美元，工程師憂AI安全辭職",
+      "summary_zh": "人工智慧公司Anthropic在上市一個月後，市值首次突破2兆美元，位居全球第七。然而同日傳出有一名谷歌工程師因擔憂AI安全問題而辭職。",
+      "why_it_matters": "反映出資本市場對生成式AI商業化的高度追捧，同時也突顯科技巨頭內部對AI快速發展帶來的安全與倫理隱憂未減。",
+      "original_title": "上市僅一個月，Anthropic市值突破2萬億美元，位居全球第七",
+      "published_at": "2026-12-19T16:04:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E5%80%8B%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E8%90%AC%E5%84%84%E7%BE%8E%E5%85%83",
+          "published_at": "2026-12-19T16:04:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "需求趨緩！台灣114年電動機車產量、產值年減逾4成",
+      "summary_zh": "根據經濟部統計，114年台灣電動機車產量約5.32萬輛、產值約32.18億元，雙雙較前一年減少超過4成。經濟部規劃於116年至119年推出新一期補助計畫，提高汰舊換購金額以強化使用環境。",
+      "why_it_matters": null,
+      "original_title": "電動機車市場需求趨緩 114年產量產值雙雙年減逾4成",
+      "published_at": "2026-12-20T02:16:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612200023.aspx",
+          "published_at": "2026-12-20T02:16:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612200024.aspx",
+          "published_at": "2026-12-20T02:16:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9951118",
+          "published_at": "2026-12-20T02:30:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "不追AI熱潮！台灣青年靠食品與美妝創意登上富比世榜單",
+      "summary_zh": "富比世公布2027年「30歲以下30位傑出人士」榜單，多位具有台灣背景的青年創業者入選。他們未投入熱門的AI領域，而是透過食品與美妝創意在美國市場開拓版圖。",
+      "why_it_matters": null,
+      "original_title": "當資金湧向AI 台灣青年靠食品、美妝登富比世榜單",
+      "published_at": "2026-12-20T02:09:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612200020.aspx",
+          "published_at": "2026-12-20T02:09:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9951104",
+          "published_at": "2026-12-20T02:21:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "英雄聯盟LPL紀錄片《風起今朝》今日播出",
+      "summary_zh": "BLG在賽事中連斬4支韓國隊奪冠。《英雄聯盟》S16中國LPL紀錄片《風起今朝》於今日正式播出。",
+      "why_it_matters": null,
+      "original_title": "BLG 連斬 4 支韓國隊奪冠，《英雄聯盟》S16 中國 LPL 紀錄片《風起今朝》今日播出",
+      "published_at": "2026-12-19T14:39:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新浪财经（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HRTZNUmFnLTUxRkRHb3YzRW1LRXB1N1hweWxzaDRORzZxNWZjRk1HcFQyUWc2MGxxUU9rTzZzNTh0UF9VdUpXSW1RbFl0Q3pPb3hHdnJHd1BpMm5ZN01wLVMzcGlUa2s4VEI0cDVLcHlheFJIemx0LTYyZUU2UzA?oc=5",
+          "published_at": "2026-12-19T14:39:27Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "凤凰网科技（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sUm1DZ0pqby1ablItUnpqTUlOWUl2WmVuNDN4S3RmU1g4UFFuaVo3V0RHVUdLdmZndTQ0OGtsMVRLVHlpallaTFNKUk8?oc=5",
+          "published_at": "2026-12-19T14:51:20Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Dosya Haber（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5R2s5RmJZSWpieE56ZHZXUkNQVmxWYm01d3oxWHNxdThvM09fVkZtZjEtcU1scFZTS0lxXzM0OURpR0s5cHFPb0liQXE5SFpYcEp5V05PMjF3cUZrQ2w4QXJacFU?oc=5",
+          "published_at": "2026-12-19T15:44:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "綠委提修法：選舉公報照片須6個月內拍攝、禁AI生成",
+      "summary_zh": "針對九合一選舉期間部分候選人照片與本人落差太大或涉及AI修圖的爭議，民進黨立委邱議瑩提案修改選罷法。草案明定選舉公報及選舉票應採用登記日前6個月內拍攝的同一張本人近照，且禁止使用AI生成。",
+      "why_it_matters": null,
+      "original_title": "防選舉公報「有照騙」 綠委提修法：登記日前六月內拍攝、禁AI生成",
+      "published_at": "2026-12-19T19:36:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%98%B2%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%9C%89%E7%85%A7%E9%A8%99-%E7%B6%A0%E5%A7%94%E6%8F%90%E4%BF%AE%E6%B3%95-%E7%99%BB%E8%A8%98%E6%97%A5%E5%89%8D%E5%85%AD%E6%9C%88%E5%85%A7%E6%8B%8D%E6%94%9D-%E7%A6%81ai%E7%94%9F%E6%88%90-033647423.html",
+          "published_at": "2026-12-19T19:36:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678331",
+          "published_at": "2026-12-20T03:36:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "屏東新園鄉田洋村長選舉票數相同 21日抽籤決定",
+      "summary_zh": "屏東地方法院公布重新計票結果，新園鄉田洋村長選舉原本差3票變成票數相同。屏東縣政府預定於12月21日上午9時委由新園鄉公所進行抽籤決定結果。",
+      "why_it_matters": null,
+      "original_title": "就是明天！九合一選舉「季後賽」 屏東這村靠抽籤決定",
+      "published_at": "2026-12-19T19:10:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%B0%B1%E6%98%AF%E6%98%8E%E5%A4%A9-%E4%B9%9D%E5%90%88-%E9%81%B8%E8%88%89-%E5%AD%A3%E5%BE%8C%E8%B3%BD-%E5%B1%8F%E6%9D%B1%E9%80%99%E6%9D%91%E9%9D%A0%E6%8A%BD%E7%B1%A4%E6%B1%BA%E5%AE%9A-031034304.html",
+          "published_at": "2026-12-19T19:10:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678288",
+          "published_at": "2026-12-20T03:10:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "李四川公布新北市府小內閣 綠營議員批評換湯不換藥",
+      "summary_zh": "新北市長當選人李四川公布小內閣名單，其中民眾黨秘書長周榆修將出任副市長，且有一半局處首長留用原團隊。民進黨議員批評此人事案換湯不換藥，難以期待新氣象。",
+      "why_it_matters": null,
+      "original_title": "李四川小內閣「侯規李隨」？ 綠營議員：換湯不換藥",
+      "published_at": "2026-12-19T18:48:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9D%8E%E5%9B%9B%E5%B7%9D%E5%B0%8F%E5%85%A7%E9%96%A3-%E4%BE%AF%E8%A6%8F%E6%9D%8E%E9%9A%A8-%E7%B6%A0%E7%87%9F%E8%AD%B0%E5%93%A1-%E6%8F%9B%E6%B9%AF%E4%B8%8D%E6%8F%9B%E8%97%A5-024829794.html",
+          "published_at": "2026-12-19T18:48:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678283",
+          "published_at": "2026-12-20T02:48:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "年僅 21 歲來自波哥大：專訪哥倫比亞首位特戰英豪世界冠軍",
+      "summary_zh": "年僅21歲、來自波哥大的選手成為哥倫比亞首位特戰英豪世界冠軍。",
+      "why_it_matters": null,
+      "original_title": "He’s Only 21 and From Bogota — Meet Colombia’s First Valorant World Champion",
+      "published_at": "2026-12-19T13:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ColombiaOne.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFdYRWxoNUpCdEMtOTJhMU5xcDlhSXVmTzVZTW9ydEJNWDlZOWVaQ0VhbEJkVkgwM0xjenFLcmdBZ0xhOUp4ZllsMExiVk5Vak1LdU5LNXotRzRrU0tqZFNObkRHekY4VU9waUhldThteVdZRExpTGgxYjZYU2tCQlZvZmVyWW16bHhuOHNnb0l3VjRBb09J?oc=5",
+          "published_at": "2026-12-19T13:00:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "other",
+      "region_tags": [],
+      "title_zh": "2026 年近半數英雄聯盟對局為 ARAM 混戰模式",
+      "summary_zh": "在2026年期間，英雄聯盟的所有對局中將近有半數為ARAM混戰模式。",
+      "why_it_matters": null,
+      "original_title": "Almost 50% of all League of Legends games in 2026 was ARAM Mayhem",
+      "published_at": "2026-12-19T17:06:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/news/league-of-legends/almost-50-of-all-league-of-legends-games-in-2026-was-aram-mayhem/",
+          "published_at": "2026-12-19T17:06:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "XigN目標帶領南韓國防重返CS2一級賽事",
+      "summary_zh": "XigN的目標是帶領南韓國防重返CS2的一級賽事。",
+      "why_it_matters": null,
+      "original_title": "XigN to Bring South Korea Back to the Tier-1 CS2 Scene",
+      "published_at": "2026-12-19T22:27:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYXpPcFVnY2FiRjk3M01FMHFKWnpKRC15V08zMnFyRHdqcVdTZVhETG55NGNGcUU1VV9jVld2QVBNZWhJR2h0Mk5YU2V2bjdwbkQ4alhRZ3lUSXFHRE5UUzVJWWxTQ1RTWmZSOWE3STRjRGNoMUFrcHVqM2hCcU9WSm56OW0xRnVBUUZHamh3YlE4N0F0?oc=5",
+          "published_at": "2026-12-19T22:27:02Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Sharper Esport 逆轉首局擊敗 Kryon Esports",
+      "summary_zh": "在VCT Pacific LCQ賽事中，Sharper Esport成功逆轉首局，擊敗了Kryon Esports。",
+      "why_it_matters": null,
+      "original_title": "Sharper Esport overturn opening map to see off Kryon Esports in VCT Pacific LCQ",
+      "published_at": "2026-12-19T15:16:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports News UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRnY3OUJESFRMVTFHaGNwRVNtQ0Vwa1RkSnlrRXUyQURIbzhuYjZtbTBYeXdpQ0RFTzNTZl80dzlvWTFTT3JnUWdtX09DSU5uQm1NWkpWa3Q5NHI1cmQwaTJIdEVYdmZNSnR2TzNjbUZCdW9aUU1kanZZOHYta2dUMjhTQ3BYek95QjZ6SllNemxxWnhyZ0cwWDVocmJDM3lYLUpOX3hPVGNxYTdLcEdyNlE4Z182S0lLa1E?oc=5",
+          "published_at": "2026-12-19T15:16:29Z",
+          "language": "en"
+        },
+        {
+          "name": "destroy all fanboys!（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU1UOWdnX0VVTEVVUGFCZ0tmeVp4ZkhPXzg4SUpzYU10QTRwUEMtTzJlRFV1Tlk1SWdvRjlZS1FhZjJSYnlmRVlPVWlDTkNwajlBZmVHbHBZU19zNnFHTWFTS2FXaVVtWHZWTXlzR3ZDT29zZG5VOWdDZm4xVjMwdlpoWGVocUk0MlVWTy1vVWdselJl?oc=5",
+          "published_at": "2026-12-19T18:01:50Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52820,
+    "output_tokens": 23041,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 52820,
+        "output_tokens": 23041
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
