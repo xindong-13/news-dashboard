@@ -1,0 +1,921 @@
+{
+  "edition_id": "2026-12-22-night",
+  "edition_type": "night",
+  "published_at": "2026-12-22T20:49:01.802071+08:00",
+  "window": {
+    "from": "2026-12-22T11:50:30.289124+08:00",
+    "to": "2026-12-22T20:49:01.802071+08:00"
+  },
+  "briefing": [
+    "受美國晶片出口管制法案影響，台股終場大跌853.20點，新台幣貶值8.8分終止連2升。",
+    "中國發布的聯合聲明重申一個中國原則，我國外交部對此發表譴責並批評損害台灣主權。",
+    "LCK官方宣布主導Dplus KIA席位出售程序，售款將優先用於償還選手與教練欠薪。",
+    "美國總統川普將在海湖莊園會見以色列新總理艾森科特，中東局勢為討論重點。",
+    "BBC數據分析指出，霍爾木茲海峽及波斯灣北部的船舶襲擊密度創下新高。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_016",
+    "evt_005",
+    "evt_015",
+    "evt_013"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38667.49,
+      "change": -853.2,
+      "change_pct": -2.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2145.0,
+      "change": -50.0,
+      "change_pct": -2.28,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49799.83,
+      "change": 225.2,
+      "change_pct": 0.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-21T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7349.16,
+      "change": 47.83,
+      "change_pct": 0.66,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-21T21:04:09Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25017.284,
+      "change": 129.1,
+      "change_pct": 0.52,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-21T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 10125.616,
+      "change": -68.8,
+      "change_pct": -0.67,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-21T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.12,
+      "change": 0.088,
+      "change_pct": 0.266,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-22T08:00:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.02,
+      "change": -0.00008,
+      "change_pct": -0.0016,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-22T12:50:49Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3579.46,
+      "change": -38.3,
+      "change_pct": -1.06,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T12:52:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 77.73,
+      "change": -1.46,
+      "change_pct": -1.8437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 45274.46,
+      "change": 189.49,
+      "change_pct": 0.42,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-22T12:52:11Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美晶片管制衝擊信心，台股大跌853點、新台幣終止連2升",
+      "summary_zh": "受美國晶片出口管制法案與費半指數下跌影響，台股終場大跌853.20點，收在38667.49點，失守月線與39000點。新台幣兌美元收盤收33.12元，貶值8.8分，終止連續2個交易日升勢。",
+      "why_it_matters": "美國晶片出口管制與台股重挫853點，反映半導體產業鏈與外資信心受到直接衝擊，牽動台股後續走勢與匯市表現。",
+      "original_title": "美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升",
+      "published_at": "2026-12-22T10:06:31Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6701663",
+          "published_at": "2026-12-22T10:06:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612220249.aspx",
+          "published_at": "2026-12-22T10:18:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6701687",
+          "published_at": "2026-12-22T10:22:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6701690",
+          "published_at": "2026-12-22T10:29:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6701707",
+          "published_at": "2026-12-22T10:56:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612220267.aspx",
+          "published_at": "2026-12-22T11:12:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國中亞聯合聲明重申一中 外交部批損害台灣主權",
+      "summary_zh": "中國發布的「中國－中亞外長第7次會晤聯合聲明」重申一個中國原則，我國外交部對此表示譴責，指該聲明嚴重損害台灣主權，並惡意曲解聯合國大會第2758號決議。",
+      "why_it_matters": "中國透過外交聲明重申一中原則並涉及台灣主權定位，影響台灣的國際生存空間與外交應對。",
+      "original_title": "外交部：中國中亞聯合聲明混淆國際視聽 損害台灣主權",
+      "published_at": "2026-12-22T12:17:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612220286.aspx",
+          "published_at": "2026-12-22T12:17:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680828",
+          "published_at": "2026-12-22T12:30:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "立院財委會將審查國安基金條例 討論擴大資金規模",
+      "summary_zh": "立法院財政委員會將於23日審查朝野立委所提的「國家金融安定基金設置及管理條例」修正草案，討論擴大資金規模。財政部建議可用資金調高至新台幣1兆元，行政院長卓榮泰則表示若立委認為要提高到2兆元願與立法院討論。",
+      "why_it_matters": "國安基金條例修法若通過並擴大資金規模，將影響政府因應金融市場波動的調節能力與資源配置。",
+      "original_title": "立委修法盼擴大國安基金規模 立院財委會12/23將排審",
+      "published_at": "2026-12-22T09:26:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612220209.aspx",
+          "published_at": "2026-12-22T09:26:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680655",
+          "published_at": "2026-12-22T09:36:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "路透：英特爾AI晶片獲中國大額採購承諾，搶攻市場",
+      "summary_zh": "根據路透社引述知情人士報導，英特爾已獲得中國客戶對其新款人工智慧晶片的大額採購承諾。這讓英特爾有機會在競爭對手輝達於中國面臨困境之際，搶攻當地市場。",
+      "why_it_matters": "美國晶片管制下英特爾獲得中國訂單，顯示AI晶片市場競爭格局與供應鏈版圖正快速重組。",
+      "original_title": "路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場",
+      "published_at": "2026-12-22T10:40:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612220258.aspx",
+          "published_at": "2026-12-22T10:40:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9956130",
+          "published_at": "2026-12-22T10:54:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "roster",
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK針對Dplus KIA相關事件發布官方立場聲明",
+      "summary_zh": "LCK針對Dplus Kia相關事件發布官方立場聲明，表示將推動確保Dplus Kia的 매각(出售) 價款優先用於解決選手及教練團的未支付薪資等問題，並將直接主導相關席位出售程序。",
+      "why_it_matters": "LCK官方直接介入戰隊席位出售與選手薪資未付問題，攸關聯賽穩定性與選手權益保障。",
+      "original_title": "디플러스 기아 관련 LCK 공식 입장",
+      "published_at": "2026-12-22T08:07:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "www.xportsnews.com（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TVk3bGhORld3VzF0SWl6dElKMkk4QlhoYUMxMENjTFpjZC1xVzhXNUtXNjFzNnFWYURGS1pLT0J6TnJEeC1DaGVCRXdlYUd1bnRNcA?oc=5",
+          "published_at": "2026-12-22T08:07:01Z",
+          "language": "ko"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324868",
+          "published_at": "2026-12-22T08:11:05Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OcmdjT08tSzJhbkpxeENvVTRpZVd5ZE1RZkktUFhVazV0YU8xUTcyVW04R2NaeWJrZFQ5eTROWVVsRFhrOFNDQlVQRjJDTERzYm8xMDVXaUxnUXc2dktveGpnWXFyZlNKa3VB?oc=5",
+          "published_at": "2026-12-22T08:11:05Z",
+          "language": "ko"
+        },
+        {
+          "name": "국민일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uTDJmODhDLWFZS1dzSUFJV3M0VHNYWHgtaVJXd2JKZUJqbXEydUFab2hNcWRtVEhwTUNuM09FaU5ORlpPWVN6VFM5UnUxeXVQTlNsRHpvT3U?oc=5",
+          "published_at": "2026-12-22T08:51:29Z",
+          "language": "ko"
+        },
+        {
+          "name": "국민일보（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4c3IzdG1FSFZlZUM3MTFVekpZTGRsWEJYdmpyYVl5WE5LUW1nRk82aWQ0a0NjcWpuemh1dmUybWdtMjZkeUlWR1ZWNkltNmhVWWpiR0Y0bVE3TlFw?oc=5",
+          "published_at": "2026-12-22T08:51:29Z",
+          "language": "en"
+        },
+        {
+          "name": "LoL Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qY0pZVkRXakRON01NOExpOHpWdVY1ZFZ1SkYzLU5WdmpIRlBocHYza2FOZW1SdzdjMlJPMlc0Q1Q1ZlFLLWxPdlFSaGtKc2lHNEE4WlJTVnV3OGZmV0NSbS1RTUY4Smp6VzBaWQ?oc=5",
+          "published_at": "2026-12-22T09:06:53Z",
+          "language": "ko"
+        },
+        {
+          "name": "쿠키뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BU010NWFFNlRGQ1pHcGJEZGs0d1BoWXBvMkNDRC1NU01IVWNVRmVfTjg3VF93ci16bnFLSlhmZXZxSzA5VHA3bEd3a085YlBoMWg2TDY2dVBxUmZ5VWdWQzQtcw?oc=5",
+          "published_at": "2026-12-22T09:14:35Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中共多架次軍機越過中線擾台 國軍嚴密監控應處",
+      "summary_zh": "國防部表示，自22日上午11時22分起，陸續偵獲中共各型軍機14架次出海活動，其中11架次逾越海峽中線，並配合共艦執行聯合戰備警巡，國軍已嚴密掌握並進行應處。",
+      "why_it_matters": "中共軍機頻繁越過中線擾台，直接影響台海安全情勢與國軍防衛部署。",
+      "original_title": "11架次共機越中線配合共艦擾台 國軍嚴密監控應處",
+      "published_at": "2026-12-22T08:32:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612220193.aspx",
+          "published_at": "2026-12-22T08:32:34Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "癌症新藥基金是否入法 卓榮泰表示將朝此大方向努力",
+      "summary_zh": "針對癌症防治法部分條文修正草案卡在癌症新藥基金是否入法，行政院長卓榮泰表示，設立基金需要專款使用、法律依據與長期穩定的新財源，未來將朝向以基金方式運作的大方向努力。",
+      "why_it_matters": "癌症新藥基金是否入法及財源規劃，牽涉國內癌症病友的用藥權益與國家醫療資源分配。",
+      "original_title": "癌症新藥基金入法？卓榮泰：朝此大方向努力",
+      "published_at": "2026-12-22T08:27:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612220188.aspx",
+          "published_at": "2026-12-22T08:27:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "勞工育兒減工時不減薪 卓榮泰表態公教應一體適用",
+      "summary_zh": "全國育有12歲以下子女的勞工自明年起享有每天減少1小時工時且薪資照給的措施，政府將予以補貼。行政院長卓榮泰表示，公教人員也應一體適用，並允諾朝此方向處理。",
+      "why_it_matters": "育兒減工時措施擴大至公教人員，影響全體軍公教勞工的家庭照顧假別與職場工作型態。",
+      "original_title": "勞工育兒減工時不減薪 卓榮泰：公教應一體適用",
+      "published_at": "2026-12-22T08:16:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612220185.aspx",
+          "published_at": "2026-12-22T08:16:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+      "summary_zh": "根據BBC數據分析指出，在12月14日至20日期間，共有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分為運油輪，使得該區域的船舶襲擊密度創下新高。",
+      "why_it_matters": "荷莫茲海峽運油輪遇襲密度創新高，對全球能源運輸安全及國際油價可能造成直接衝擊。",
+      "original_title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+      "published_at": "2026-12-22T08:47:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T08:47:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "青安2.0撥款潮落幕，11月新增房貸量縮、利率創新高",
+      "summary_zh": "中央銀行公布11月5大銀行新承做房貸為新台幣525.67億元，較10月大減202.22億元並下探半年新低。央行官員說明，主因是10月青安2.0末班車集中撥款效應落幕，導致11月房貸量能明顯回落。",
+      "why_it_matters": "青安2.0撥款潮結束使11月新增房貸量縮，反映房市政策效應消退後的實際資金需求與市場動向。",
+      "original_title": "青安2.0撥款潮落幕 11月新增房貸量縮、利率近18年新高",
+      "published_at": "2026-12-22T11:02:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612220265.aspx",
+          "published_at": "2026-12-22T11:02:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "人權團體指伊朗加劇對遭拘留者的酷刑與處決",
+      "summary_zh": "人權團體表示，自1月的鎮壓行動以來，伊朗已經加劇對遭拘留者的酷刑與處決。受害者家屬與相關團體指出，此舉意在對整個世代造成心理創傷。",
+      "why_it_matters": "伊朗加劇酷刑與處決引發人權團體關注，凸顯當地政治壓迫惡化與人道危機。",
+      "original_title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "published_at": "2026-12-22T06:00:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T06:00:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "金融時報：中國發改委召集晶片商 評估美出口管制影響",
+      "summary_zh": "根據英國金融時報引述知情人士報導，中國國家發展和改革委員會上週召集國內兩大存儲晶片製造商開會。此次會議主要目的為評估美國針對晶片設備祭出新一輪出口管制所造成的影響。",
+      "why_it_matters": "中國發改委召集晶片商評估美方管制影響，顯示美中科技戰持續升溫，可能牽動全球半導體供應鏈調整。",
+      "original_title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+      "published_at": "2026-12-22T07:29:40Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612220168.aspx",
+          "published_at": "2026-12-22T07:29:40Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普首次會見以色列新總理 中東議題成焦點",
+      "summary_zh": "美國總統川普星期二將在佛羅裡達州海湖莊園會見以色列新總理艾森科特，這是兩人首次面對面會談。外界預料伊朗、加薩、敘利亞和黎巴嫩局勢將成為討論重點。",
+      "why_it_matters": "美以領導人首次會面將為新總理上任後的雙邊關係定調，並牽動中東敏感局勢走向。",
+      "original_title": "特朗普首次會見以色列新總理 中東議題成焦點",
+      "published_at": "2026-12-22T09:00:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+          "published_at": "2026-12-22T09:00:01Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E6%9C%83%E8%A6%8B%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86-%E4%B8%AD%E6%9D%B1%E8%AD%B0%E9%A1%8C%E6%88%90%E7%84%A6%E9%BB%9E",
+          "published_at": "2026-12-22T10:03:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+          "published_at": "2026-12-22T11:41:12Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T12:11:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "伊朗指責美國空襲伊拉克造成死傷 並誓言展開報復",
+      "summary_zh": "伊朗於星期二指責美國在伊拉克發動無人機襲擊，造成三名伊朗公民和一名伊拉克親伊朗武裝組織真主旅指揮官死亡。伊朗並為此誓言展開報復。",
+      "why_it_matters": "美軍在伊拉克空襲造成伊朗公民與親伊武裝指揮官身亡，恐進一步加劇中東地區的緊張局勢與報復衝突。",
+      "original_title": "伊朗指責美國空襲伊拉克 誓言展開報復",
+      "published_at": "2026-12-22T09:28:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261222-%E4%BC%8A%E6%9C%97%E6%8C%87%E8%B2%AC%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%AA%93%E8%A8%80%E5%B1%95%E9%96%8B%E5%A0%B1%E5%BE%A9",
+          "published_at": "2026-12-22T09:28:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "眾議院通過收緊AI出口管制法案 晶片股應聲下挫",
+      "summary_zh": "美國國會通過晶片出口管制法案，試圖限制中國取得美國敏感技術。受此影響，標普500與那斯達克指數期貨走跌，晶片股行情面臨壓力。",
+      "why_it_matters": "美國國會收緊AI與晶片出口管制，再度引發市場對AI概念股行情的疑慮並導致期貨指數下跌。",
+      "original_title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "published_at": "2026-12-22T09:04:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612220198.aspx",
+          "published_at": "2026-12-22T09:04:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612220240.aspx",
+          "published_at": "2026-12-22T10:01:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9956068",
+          "published_at": "2026-12-22T10:12:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261222-%E5%9C%8B%E6%9C%83%E4%B8%8D%E5%86%8D%E5%AE%B9%E5%BF%8D%E7%99%BD%E5%AE%AE%E8%88%87%E5%8C%97%E4%BA%AC%E8%AB%87%E5%88%A4%E4%BB%A5%E8%8A%AF%E7%89%87%E7%82%BA%E7%B1%8C%E7%A2%BC%EF%BC%8C%E6%9B%BF%E5%B0%8D%E8%8F%AF-%E9%B7%B9%E6%B4%BE-%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8B%95%E5%8A%9B",
+          "published_at": "2026-12-22T10:16:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612220264.aspx",
+          "published_at": "2026-12-22T11:02:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9956154",
+          "published_at": "2026-12-22T11:12:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "published_at": "2026-12-22T12:26:53Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "transfer",
+        "roster"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK官方宣布主導Dplus KIA席位出售，售款優先償還選手教練欠薪",
+      "summary_zh": "LCK官方宣布主導Dplus KIA的席位出售程序。相關售款將優先用於償還選手與教練的欠薪。",
+      "why_it_matters": "聯賽官方直接介入隊伍席位出售與薪資償還，顯示戰隊面臨財務危機，將影響選手權益與聯賽穩定度。",
+      "original_title": "LCK官方宣布主導Dplus KIA席位出售 售款優先償還選手教練欠薪",
+      "published_at": "2026-12-22T06:00:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324857",
+          "published_at": "2026-12-22T06:00:15Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FdW00MlJkQnpGT0o1WUdkcThUcVBmQ0pseXJ0R3FPMGNwOUhKWWlaMHF2c2hQZVZ4X08yTTNZWUVsOW45aE5aNFpiQXd0dHRhcFZWa2dISGstcEdBckQ0UA?oc=5",
+          "published_at": "2026-12-22T06:00:15Z",
+          "language": "ko"
+        },
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHk5ZjhucTZ3V0JPekFlT19mTGh3OFE0OFkzQUdna0RFZUFsX1hkRTk3OV9HODlNcEFBNVZyQmVEUU9CVjVRZ1JFUWNEQTRhekRFbkc0TWJ6aW0tYXRmWTZHSHZFOThkaTVvbEdqNjV5RGFUMWVwYnlncm1Hb3VvYzJkcWZ4S0J6cnc3N2xwWURyZWNrZzlGLW9KeXRSWHpXUmRqMzA2U0NxYzQ?oc=5",
+          "published_at": "2026-12-22T08:11:05Z",
+          "language": "en"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Fc2RPYlpWLXdMX2FacmczRG1SZEhFOERxWFMxVTVHR3U1VWpjNEJIaTQ0LXBKNldNdEgxYTg0MzdjQUFyMW8w?oc=5",
+          "published_at": "2026-12-22T08:15:51Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1Zva3FUT1NqYUY1a3RYaXEtc1prekdhT0ZBWS1SYWl0aW5sYzZicUQ3WVBvSFNDeGF2OG12NEwweVNBNVNWUE5YT3EtS2R4MXNHNlRvQnZySng0Vk1kSE4ybHV3S2EzUU00UmJmUUl6N1RQTGNjcXQ5VlZzcTg3UVFPYXZ0OTNITHd4TTE1Wm9vdE9sOTZuWEp2TVZpR0ZzaGVBcjZoNVFWTmtveTQyS2ltaFB5QQ?oc=5",
+          "published_at": "2026-12-22T08:45:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnVQSHMtYlNoZTAtQ2RNMG41RGdTd0dxTl9yTTZIOWU5VlNZeWhfN295Ymk2OEM0OWZsN1lCczFJRkJEa0RVV012eDRjeFJEVXZWUXNkRUM4LU5iN0Q3MlVXNEhkUnV2QjRFaHAzQW4za1otWE5LOVUtVm0yQkVPN1FtX0p6RmZWNkdqR2NqWFVObWJNamF5dWduaDZ6dWVpbGcxbTRCYy0zM3Fmd0JnWDlTRXlMZw?oc=5",
+          "published_at": "2026-12-22T08:45:00Z",
+          "language": "en"
+        },
+        {
+          "name": "STN SPORTS（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FcWFYN0hOODF2Ym14anpOZjNYMURJRENySjEyVnhlQnFhcTV4OGt1dHZXOW15WUtoSjdheGNyN2l4STdxeFdCMXA5dnRCVlpJczVkOTZyWFpWaE8xcV8zY0wwSzFQaDg4Nks3RmZ0aw?oc=5",
+          "published_at": "2026-12-22T10:09:40Z",
+          "language": "ko"
+        },
+        {
+          "name": "品傳媒（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEN1RZREM5SUZtbXhVQzNZSFIzMDRIbnBBR0U2Z0xlQVRmQUVZT21pTzhDMEtBZWw1UjNCVzcybElQVWFoZ3NCSVUtS0FHN3c?oc=5",
+          "published_at": "2026-12-22T10:26:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Insider Gaming（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyOTBFVUxpTzlvNGMwUW56ZFJVa2g0WVpLR2hib0tCQktvaGp1SGNhVlByU3o4WUg5TXZ4eFRiYlFWUDdUQmNaWnI1aF9IQWlWWFRucGI2VHBsSXE5VmNualZHZkVYUU5ad0dGRHhHTVV5dw?oc=5",
+          "published_at": "2026-12-22T11:09:21Z",
+          "language": "en"
+        },
+        {
+          "name": "Hotspawn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTS1pbm5idTdveTdXREttY0YzODd0MXBWMVQwNGY0WG5tVWNMRk9ab01aWDFjRW5pR3BLQWN0c0RaNUotWTQ0WjNPZWtvTE9vNFh2NVpiZ1RfclFwQU5VbXBaend6Zl9Gb2RTYWw3VmhmdGdTNWJIdkJPX3k4YTlWWmlQYWNuVFUw?oc=5",
+          "published_at": "2026-12-22T11:48:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "AI資料中心用電引發危機，美國立法強制業者自付基建費用",
+      "summary_zh": "美國針對AI資料中心用電引發的電網危機，通過立法強制業者自行負擔基礎設施費用。",
+      "why_it_matters": "新規將增加AI資料中心營運者的基礎設施建置成本，對相關產業投資與電力規劃產生實質影響。",
+      "original_title": "AI資料中心用電引發電網危機 美國立法強制業者自付基建費",
+      "published_at": "2026-12-22T10:18:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "品傳媒（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12NGpTaTlnUlluNW1Tci1YSnJBNWVidUlEa25WQjBOd24ybGFmdFV6azVKNnZ0NllIR1lSR0JyMGxGcTBXT3M5UGxFZlhodjg?oc=5",
+          "published_at": "2026-12-22T10:18:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "LCK與LPL聯賽盃陣容平均年齡一覽：BLG與TES並列最年輕",
+      "summary_zh": "LCK與LPL聯賽盃陣容平均年齡出爐，其中BLG與TES的平均年齡皆為21歲，並列為最年輕的陣容。",
+      "why_it_matters": null,
+      "original_title": "LCK&LPL聯賽盃陣容平均年齡一覽：BLG僅21歲與TES並列最年輕",
+      "published_at": "2026-12-22T08:25:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Zhibo8（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmX2pvQjBvNUlRZVdJdXpqMlFQTDZCVGdzNkMwWHc4ckVkdUtJci15SFhLekFmU3ZDZW8tYjBnQjRvRHdISTJVRUtPaHgxNF9DVEtYQndWVEtqWGlKYlgzM1BWWE9WVzROcjNvbEJhSUc?oc=5",
+          "published_at": "2026-12-22T08:25:19Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "英雄聯盟新模式對戰突破1.4億場，南韓伺服器為統計地區中最高",
+      "summary_zh": "英雄聯盟新模式對戰場次已突破1.4億場，其中南韓伺服器為所有統計地區中最高。",
+      "why_it_matters": null,
+      "original_title": "‘아수라장’ 1억4천만 판…한국 서버가 집계 지역 중 최다",
+      "published_at": "2026-12-22T08:53:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "매일경제 마켓（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bVNiUi1sSlZ3RHNqdVJpSzRqOFpFS25jU3plVEh1NWFxV1NPdVU1bGZoQmgwYWRTdDlfMXJYQ3ZvblJKVldsZk1MWU5ZV0N5WGc?oc=5",
+          "published_at": "2026-12-22T08:53:11Z",
+          "language": "ko"
+        },
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14emhEZVpNX3I0aFMtSEpxVVFEQjY0U0JDQVNEaVROYnZJYlpTYjZCbnVvZDY3M3V4TjZSazRLZzJROUhJMjZDeEc5Zw?oc=5",
+          "published_at": "2026-12-22T09:16:02Z",
+          "language": "ko"
+        },
+        {
+          "name": "CWN（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdWVWcDIxSFJ4VjI3MzNqaHlwTnJvdWg5NGNZTUgwa2k2QXVPeDF4bnhFVjFDQjdqbEp1Qkp0WlNEQUxOTDZiTlAzZUc1LXhzMGpzc0lndmt2N2puTXRJV2Rn?oc=5",
+          "published_at": "2026-12-22T09:18:05Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK觀眾數突破71萬，海外粉絲成主要成長動力",
+      "summary_zh": "LCK觀眾數突破71萬，其中86%的觀眾增加量來自海外，且中文轉播的觀看人數已超越國內。",
+      "why_it_matters": null,
+      "original_title": "LCK 시청자 71만명 시대…해외 팬이 성장 이끌었다",
+      "published_at": "2026-12-22T08:08:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "매일경제 마켓（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Z3VvLWZWOW5CZHhqLVpaRkhCMmdkU2hmdlBEaVFVbmJLbXJTYTRNUFFOM3VsU1o4ZXc0X0g1NjNxOGJkcGVMRlZYc2lNX0hXbVE?oc=5",
+          "published_at": "2026-12-22T08:08:31Z",
+          "language": "ko"
+        },
+        {
+          "name": "CWN（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xRXdRdVJSRE9tUjMtTGlHYnlkeE56WWhNaVBydnd2ZkhZYjVRMWhVaHZxMk52Tmd6Z3JsWnV2WWxCekdZTFJmbzRmRlpaUE1TZm9acWh0ZE9FcXNVcGlVcC1n?oc=5",
+          "published_at": "2026-12-22T08:34:06Z",
+          "language": "ko"
+        },
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZMjhTTkNEbnRYNFZfY2lRaENJdkNzRTFqRlIzV2M3TlRLdjRNbWREUk5mb2NVbFp4cy1WcTBvREgyd2JsY0ZqTkpqTQ?oc=5",
+          "published_at": "2026-12-22T08:39:59Z",
+          "language": "ko"
+        },
+        {
+          "name": "위키트리（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yZ3huTFJaYUZVeDBVZGNQbTFWazhId2VQV3VBb1NJeFRrREt4blJKTjFwQy1WQmpqMnpYd1RpQnJOWmxxUGREal91eFZHZG9vazNhWVJR?oc=5",
+          "published_at": "2026-12-22T11:00:00Z",
+          "language": "ko"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53579,
+    "output_tokens": 25996,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 53579,
+        "output_tokens": 25996
+      }
+    ],
+    "errors": [
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "導讀 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}

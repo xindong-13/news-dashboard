@@ -1,6 +1,13 @@
 {
   "editions": [
     {
+      "edition_id": "2026-12-22-night",
+      "edition_type": "night",
+      "published_at": "2026-12-22T20:49:01.802071+08:00",
+      "event_count": 20,
+      "degraded": false
+    },
+    {
       "edition_id": "2026-12-22-noon",
       "edition_type": "noon",
       "published_at": "2026-12-22T11:50:30.289124+08:00",
