@@ -1,0 +1,1044 @@
+{
+  "edition_id": "2026-12-23-night",
+  "edition_type": "night",
+  "published_at": "2026-12-23T20:50:27.939166+08:00",
+  "window": {
+    "from": "2026-12-23T11:50:30.042543+08:00",
+    "to": "2026-12-23T20:50:27.939166+08:00"
+  },
+  "briefing": [
+    "受晶片管制與輝達遭降評衝擊，台股重挫1396點失守38000點，新台幣則由貶轉升收33.096元。",
+    "俄軍在耶誕停火前夕空襲烏克蘭造成至少10人死亡，並導致首都基輔逾33萬人無電可用。",
+    "總統賴清德表示行政團隊已做好準備，讓民眾可在農曆年前領取普發1萬元現金。",
+    "總統賴清德指出複合式威脅已成常態，期勉將領跳脫單一軍種思維以整合三軍戰力與國防資源。",
+    "LPL聯盟年度獎項揭曉，BLG創下五人全數入選最佳陣容紀錄，選手Knight當選年度MVP。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_003",
+    "evt_009",
+    "evt_014",
+    "evt_011"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 37271.13,
+      "change": -1396.36,
+      "change_pct": -3.61,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2065.0,
+      "change": -80.0,
+      "change_pct": -3.73,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49781.23,
+      "change": -18.6,
+      "change_pct": -0.04,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7318.07,
+      "change": -31.09,
+      "change_pct": -0.42,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:03:29Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:05:58Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9662.635,
+      "change": -462.98,
+      "change_pct": -4.57,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.096,
+      "change": -0.024,
+      "change_pct": -0.072,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-23T08:00:27Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.011977,
+      "change_pct": 0.2388,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-23T12:53:40Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3598.4533,
+      "change": 0.9,
+      "change_pct": 0.03,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T12:54:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 77.73,
+      "change": -1.46,
+      "change_pct": -1.8437,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-15T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47285.4,
+      "change": 2037.2,
+      "change_pct": 4.502,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-23T12:54:34Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國核心PCE數據將出爐 牽動聯準會升息是否接近尾聲",
+      "summary_zh": "美國11月核心PCE數據將於今晚公布，市場預估月增0.2%、年增約3.3%。高盛與花旗等機構預估核心PCE落在0.21%至0.25%之間，這項數據將牽動聯準會升息是否接近尾聲。",
+      "why_it_matters": "核心PCE為聯準會最關注的通膨指標，其公布結果將直接影響全球金融市場對利率政策的預期與短債殖利率走勢。",
+      "original_title": "多頭空頭都在等！美核心PCE今晚出爐 小數點後第二位將決定Fed升息是否接近尾聲",
+      "published_at": "2026-12-23T11:00:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702718",
+          "published_at": "2026-12-23T11:00:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股重挫近1400點失守38000點 新台幣由貶轉升收33.096元",
+      "summary_zh": "受美國晶片出口管制法案及輝達遭降評衝擊，台股重挫1396.36點，以37271.13點作收，失守38000點大關。不過外資反手買超103.9億元，新台幣則由貶轉升，終場收在33.096元。",
+      "why_it_matters": "台股單日大跌逾1400點並失守重要關卡，反映科技股與半導體供應鏈受美國政策面與評等調整的劇烈波動。",
+      "original_title": "〈台幣〉股匯脫鉤！台股失守3萬8外資反手買超103億 台幣由貶轉升收33.096",
+      "published_at": "2026-12-23T10:07:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702880",
+          "published_at": "2026-12-23T10:07:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702921",
+          "published_at": "2026-12-23T10:50:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6703083",
+          "published_at": "2026-12-23T12:13:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美升級晶片管制 傳中國正考慮全面禁運稀土進行反制",
+      "summary_zh": "美國升級對中國的先進AI晶片出口管制法案，川普警告此舉恐引發大規模貿易戰。傳出中國正考慮進行新一輪稀土出口限制甚至全面禁運作為反制，川普將有10天時間決定是否簽署該法案。",
+      "why_it_matters": "美中晶片與稀土管制升級可能進一步衝擊全球半導體供應鏈，並牽動國際貿易局勢。",
+      "original_title": "美升級晶片管制 傳中國正考慮全面禁運稀土進行反制",
+      "published_at": "2026-12-23T10:16:07Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702865",
+          "published_at": "2026-12-23T10:16:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6702995",
+          "published_at": "2026-12-23T11:21:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "複合式威脅成常態 賴總統籲整合三軍戰力",
+      "summary_zh": "總統賴清德今天主持國軍高階幹部授勳授階典禮時指出，複合式威脅已成常態。他期勉將領跳脫單一軍種思維，以整體防衛需求為核心來整合三軍戰力與國防資源。",
+      "why_it_matters": "此為國家元首針對當前區域情勢與戰爭型態轉變，對國軍轉型與整體防衛戰力整合所作出的重要政策指示。",
+      "original_title": "複合式威脅成常態 賴總統籲整合三軍戰力",
+      "published_at": "2026-12-23T10:54:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612230306.aspx",
+          "published_at": "2026-12-23T10:54:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681938",
+          "published_at": "2026-12-23T11:00:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "18架次共機逾中線配合共艦戰備警巡 國軍嚴密監控",
+      "summary_zh": "國防部表示，自今日中午12時15分起，陸續偵獲18架次共機逾越海峽中線，配合共艦以聯合戰備警巡名義騷擾台灣周邊空海域。國防部對此已採取嚴密監控。",
+      "why_it_matters": "共機大舉越線並配合共艦進行戰備警巡，直接影響台灣周邊海空域安全與國防應處。",
+      "original_title": "18架次共機越中線配合共艦戰備警巡 國軍嚴密監控",
+      "published_at": "2026-12-23T09:51:25Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612230276.aspx",
+          "published_at": "2026-12-23T09:51:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681862",
+          "published_at": "2026-12-23T10:00:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "普發1萬時程出爐 財政部：5管道領取、1/20起分流登記",
+      "summary_zh": "財政部公布普發現金1萬元時程，規劃於明年1月20日至1月24日開放登記網站預登記，依身分證或居留證尾數分流。1月25日起全面開放登記入帳，首批入帳日為1月26日，ATM及郵局領現則分別於2月15日與2月22日開放。",
+      "why_it_matters": "明確的普發時程與管道將攸關全台民眾領取現金的時效與後續行政作業安排。",
+      "original_title": "普發1萬時程出爐 財部：5管道領取、1/20起分流登記",
+      "published_at": "2026-12-23T10:57:35Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
+          "published_at": "2026-12-23T10:57:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9958575",
+          "published_at": "2026-12-23T11:07:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月股災震撼市場 證券劃撥存款餘額失守4兆創今年新低",
+      "summary_zh": "央行公布11月證券劃撥存款月底餘額大減4391億元至3.7兆元，失守4兆元大關並創今年新低，旬平均月減6099億元更創史上最大減量。央行指出11月台股劇烈修正打擊了散戶信心。",
+      "why_it_matters": "證券劃撥存款餘額大幅下滑反映散戶投資信心受11月股災顯著衝擊，為觀察台股資金動能的重要指標。",
+      "original_title": "11月股災震撼市場 證券劃撥存款餘額失守4兆改寫今年新低",
+      "published_at": "2026-12-23T10:09:46Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612230286.aspx",
+          "published_at": "2026-12-23T10:09:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9958500",
+          "published_at": "2026-12-23T10:21:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6703082",
+          "published_at": "2026-12-23T12:16:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國重罰兩家日資企業25億元 指違規出口金屬鎵",
+      "summary_zh": "中國商務部宣布，兩家在中國的日資企業因未經許可擅自大量出口管制物項金屬鎵，違反中國出口管制法，分別遭到重罰約人民幣4.45億元與7355.18萬元。商務部並表示此舉不影響中日正常經貿往來。",
+      "why_it_matters": "中國對日企處以鉅額罰款凸顯其對關鍵金屬出口管制的嚴格執行，可能影響日資企業在中國的營運與中日經貿互動。",
+      "original_title": "中國重罰兩家日資企業25億元 指違規出口金屬鎵",
+      "published_at": "2026-12-23T06:06:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612230154.aspx",
+          "published_at": "2026-12-23T06:06:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5",
+          "published_at": "2026-12-23T08:38:19Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL 年度獎項揭曉：BLG 五人入選最佳陣容，Knight 當選年度 MVP",
+      "summary_zh": "LPL聯盟年度獎項揭曉，BLG戰隊創下歷史首次同隊五人全數入選年度最佳陣容的紀錄。同時，隊中選手 Knight 則當選為年度MVP。",
+      "why_it_matters": null,
+      "original_title": "LPL年度獎項：BLG五人最佳陣，Knight當選年度MVP",
+      "published_at": "2026-12-23T06:49:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSDBQZDdrR2h4Y2UzYi1FcEozREdla3JjUjlXVG5PTWI1RDF4Tkkzajd6STF4UGRBMG40aE8zTGF1eHhBWWx6ZVRQMA?oc=5",
+          "published_at": "2026-12-23T06:49:31Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XMDdfUDRiOGt5Qk5SQ0swSWNtWHRrS1BmNjhIdnNYbkMwc1RyU1NBVC1RRTZZWkJxWFQxVG9XYjhaZk9aNGs5VjVlcw?oc=5",
+          "published_at": "2026-12-23T09:31:09Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tZ1RsRWxsSEVERjFNTGdRWjlOczVxVUdnZURENTM5Mm50eDdqMEJKUVNJWVFscWZDSnV1VW0zcGxKWUNfTDRjano4cw?oc=5",
+          "published_at": "2026-12-23T09:33:08Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "直播吧手机版（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlcGhYMThrMTU4MFRWZGxNdEptRGxieF8wMm4zemhLV3htSlBYa1FDN042X2RuaHBwZ2dvV0lHUTVZTC1uU0JuZEZPNDdvSHJ6c1dmTmRLX0NaVjhzRzFOYTdYRk11eENhMHdqeldZdU1pak5VbTZlRw?oc=5",
+          "published_at": "2026-12-23T09:48:48Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Sa0F1akF3S0V2WFZ1NUJsalZ5WW5kaHFabVM2WTJ4ZXpJVVZLSVZseTQ2SndkUDRyTzlyZ1NWZHJDNGxoVWNaT1BqRQ?oc=5",
+          "published_at": "2026-12-23T09:50:14Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aeE84WUc0SzlZUU1PNGlXVXVNclF5MjJkZy1sVGdLUWY0UDVqS01qSEtsazJnanZzV3VHUmFUeV84VHphaGNReXZfOUNnQQ?oc=5",
+          "published_at": "2026-12-23T09:55:45Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81ZFVKQTVzdlBwZ2l5UjdJT3ZkQ2Z5Sk96ODAxdzE0Qi1xZ3BzRG4xNVFsbnNFVEozZS1BV1U3OXl4WGVvUTNiYjFSbWxsSk5CeWhQd2h5bjFRWVFYSjN0R2Vocw?oc=5",
+          "published_at": "2026-12-23T10:03:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yMVFtT1pfQk9RSVVaX0xCa3hjdHFva3NzaFVHdmJfeVlycjdxMDNEZDZzdm5QbFI1TVROWF9KUUt5bGtzbWtv?oc=5",
+          "published_at": "2026-12-23T10:06:44Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SM0dEcTRmVzNleHJGUFRjXzFQYi1Oa1BIWUJ3QlJFVzZlTEZ0TERQTktZQnAxdnI5VTFYbl9wRHgyQURkSmVVVWVGVQ?oc=5",
+          "published_at": "2026-12-23T10:15:02Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QNHJYRkx5eVVyNVJESVNzTlhadlFFekJ3ZkdkU09helhheWRlMTZacDNtclc0YUJ1TllxNlhTUHBtc3A1cXNlQWFEaw?oc=5",
+          "published_at": "2026-12-23T10:20:47Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QeDQtWXM0TVhKcXhvOTBDQ21BeGVld3pEOEUydHp5NG94SEFCOE5iWHo2dC1Yc0s4ckpqblo2US1DV3ZCaGtF?oc=5",
+          "published_at": "2026-12-23T11:09:48Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "懂球帝（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Zm5IRUY2ZV9xRU9QN2RCRVFrbVdGWTNValBxMV82WTZ1NVhfUDMzVGg0UnUzREo4aGRSUGJPUWNDWXlVWUdwaU1MWFNIMnVRQlhkQlN1LTJSZDQ?oc=5",
+          "published_at": "2026-12-23T11:35:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "TechRitual（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKRUNqekpZbFppajkyR3dFSXlQNDJsZ1Nabzkxc2JfUEZXcWh0OGpYUUIzTWkwNEJsMEtMMDQyMjZHdm1uTGp0TlIxZ0V0OURCMjB1YngybG4?oc=5",
+          "published_at": "2026-12-23T12:30:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "搜狐网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXU0MVh0VHZ1QWw5VlpLX3JqcGkyaHVUcEd1RTdtR1h6NU85ZEczTmhRQTVVTmJtWk94OUpOV1hKX2Z6azJocU91eVJJX0VjUkJVLTROdTZvN0xadDBGdFJ5TnFlSEJwc3V6WTJsMlB4R0dNTFVZdFNTalZleUZveUM5YVdsbGYx?oc=5",
+          "published_at": "2026-12-23T12:33:02Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德：行政團隊做好準備，讓民眾農曆年前領取普發1萬元",
+      "summary_zh": "總統賴清德表示，隨著立法院通過AI紅利全民共享預算先行動支，行政團隊已做好準備讓民眾在農曆年前領取普發1萬元。他同時期盼朝野加快總預算案審查進度以避免施政停滯。",
+      "why_it_matters": "元首公開表態敦促總預算審查並確認普發1萬元的發放時程，將影響民眾過年前的資金取得與國家施政進展。",
+      "original_title": "賴清德：行政團隊做好準備 讓民眾農曆年前領取普發1萬",
+      "published_at": "2026-12-23T07:53:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612230204.aspx",
+          "published_at": "2026-12-23T07:53:50Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄軍空襲烏克蘭釀死傷 耶誕停火前夕基輔斷電",
+      "summary_zh": "俄羅斯在耶誕節停火前夕向烏克蘭發射近30枚彈道飛彈，造成首都基輔超過33萬人無電可用，並在札波羅熱造成包含母親與兩名女兒在內的至少10人死亡。這波攻擊發生在停火生效前數小時。",
+      "why_it_matters": "停火前夕的大規模空襲導致重大平民傷亡與基礎設施癱瘓，顯示戰事在特定節日節點前夕依然劇烈。",
+      "original_title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "published_at": "2026-12-23T09:21:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612230250.aspx",
+          "published_at": "2026-12-23T09:21:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9958364",
+          "published_at": "2026-12-23T09:31:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T12:40:43Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "好萊塢傳奇影星克林特·伊斯特伍德辭世 享年96歲",
+      "summary_zh": "好萊塢傳奇影星兼導演克林特·伊斯特伍德在加州農場逝世，享年96歲。外界紛紛對這位影壇巨星辭世表達哀悼。",
+      "why_it_matters": null,
+      "original_title": "好萊塢巨星克林特·伊斯特伍德辭世 享年九十六歲",
+      "published_at": "2026-12-23T08:25:23Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261223-%E5%A5%BD%E8%90%8A%E5%A1%A2%E5%B7%A8%E6%98%9F%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E8%BE%AD%E4%B8%96",
+          "published_at": "2026-12-23T08:25:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
+          "published_at": "2026-12-23T12:25:40Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "國際貨幣基金組織警告烏克蘭債務不可持續 呼籲進一步重組",
+      "summary_zh": "國際貨幣基金組織（IMF）批准向烏克蘭撥款 16 億美元，並警告在俄羅斯攻擊持續對經濟造成壓力下，烏克蘭債務若不進一步重組將不可持續。",
+      "why_it_matters": "顯示烏克蘭在戰事持續下的財政壓力與國際援助動態，對其國家經濟穩定具關鍵影響。",
+      "original_title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+      "published_at": "2026-12-23T09:44:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+          "published_at": "2026-12-23T09:44:20Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "roster"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "NIP 與 OMG 宣布退出 LPL 賽事",
+      "summary_zh": "NIP 與 OMG 宣布退出或暫停參與 LPL 賽事，其中 OMG 在經歷 14 個賽季後暫停英雄聯盟分部，聯盟已批准 NIP 暫停 2027 年賽季的申請。",
+      "why_it_matters": "代表 LPL 戰隊版圖與老牌俱樂部出現重大變動，對賽事生態與戰隊長期營運產生影響。",
+      "original_title": "Ninjas in Pyjamas and Oh My God announce their departure of LPL",
+      "published_at": "2026-12-23T05:28:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "直播吧手机版（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jaWc1eld1Q1BhQUFfRjR0WGdrY3FEakJYal9pY0NodkgtU0Nod1JkVjJET1JtVDFaalZiZXJrSlR3LXBWVEhQS1Z6aFlDWVplMzJIUW91aTk1ZHFrMVRyYms4bmpxOVI2SmpyRWt2ajFkazRXYjZqNA?oc=5",
+          "published_at": "2026-12-23T05:28:04Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXbUdudnMyOVRIZXpCYlJyNVlvUm1Sa0JhN3VQQTlUWlJRT0hUSGhOVW5POVNBWGJjQ2V0VkFNem9Ud0VDaVlZ?oc=5",
+          "published_at": "2026-12-23T05:37:53Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WVjdpd1RxV21GOW9zMHFUQnlCSUhjWWpzYmVyeVQtR29uTjNPNGRwTm5ydk1lekROUVVGUVF4SVRUdlA5eEZKZWN0WG84YlktTGFneUx5Sm9uV0NGMVlTM0N3aw?oc=5",
+          "published_at": "2026-12-23T08:02:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "直播吧手机版（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DQmJuTmgtU1hDWDR4RWg1YloxLUJ0RTdRUkQ0T0pZcDUtOTRqb2lKYW4teWQ3WXB0dEZydG5RWkc0RnNyV2hzYXNxaTY3RFJxY2g2bk9RZGRnN3M1Y1hoc2JDMExIdVBGYVNkdFNHcFZIdVdsUVBURw?oc=5",
+          "published_at": "2026-12-23T08:04:17Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KX0xHNndVOFJ4X3pMQl81NW9TYVhPanRHbVdSb0Q0MkdzemFzeTZFOVQxOEtjRWJCT3hleHdQTDdvbkhISlZUZ00wREFwMzF2Y2VOUHRhME9FUFhqTTh6dDNiOA?oc=5",
+          "published_at": "2026-12-23T08:06:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XaXB6ZWt2VnhuUkNUTUJpOXZTajcyUHppNjRKdDRzUlphX2VXTmh2RFp5eVNBZVlsOWd3WUxnN2ZwUGRkRmhEVXBxUGlzclZuSmFueVJhZ3dSalhVbi1JS25vdw?oc=5",
+          "published_at": "2026-12-23T08:25:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "中安在线（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tU2NFVXAydUIyTkYwTWZaS01MVF9mVWs5RWpYcHlBdWk1SDZhZ0JjNzB6aGFtZVFodzhmREgtb0hWWEg5bVBIcWJtdVRILUdscWJsVjFxaU5Fdw?oc=5",
+          "published_at": "2026-12-23T08:26:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNVk2ZEpOUi1iVW9PakRRamI0dHctZUpWVVU3VFRRdjJrTjBqMVFjZXRFNEFUNTBfS083XzMxeWlkVVk2Q28yNUdzSQ?oc=5",
+          "published_at": "2026-12-23T08:32:52Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "直播吧手机版（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpdlVGMml3MEppSGFMOHk2eEt0WGlMa3VwdHBUaGdUeVRnd2xmMHJwZDZzZEZxaWZ0bEhma3lvTFFPQ25RNUdQVGRWckxfektTcWR2czBWcUJpLV9BZUJEVjVBcU11ZFdrWGFrc2VHTmlnTTF4aEJURA?oc=5",
+          "published_at": "2026-12-23T09:17:33Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQalZsUHI2b1RRaVJKNFZVVkl0R2hHVTRBWFN0MzNoR3llZGJra0Z3b0VIZXNDR2xhaTMtN0pHZk1xZXg2b1VsVGk0V0NHbXpPQUpTYk9vMWpOUVdYeFhJMUt3cE5mRjlPN3U4UndjelFJZmNLZERxYm1Ta3JtSS1DRklzS3h2dnRjTGxBOENWaFU1Y2VfcG1RQTZ4OTlDZWxONHh3a2lUb3RleW8?oc=5",
+          "published_at": "2026-12-23T10:35:00Z",
+          "language": "en"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Od0paNnBvb1ZfVGxiZnJma2p6MWE3ZzhobnRxQlhXWFJnYzd1d1podC1FM3djU3YzOXo5WjNqOUEzaEdSbnBpMVUyUnV3R2tiM3N6dkR3S1ZaRTljcTZsaE94WDViamNLOXd0bTVvWXlCd1RvLXc?oc=5",
+          "published_at": "2026-12-23T10:47:45Z",
+          "language": "en"
+        },
+        {
+          "name": "懂球帝（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zMmFSQ0JKWmVWVkl0SWdDaXVlQjdoa3Z0YzRwWlpFejhJVmVpc3JDdTJWSVRyODMyZXUzN2dKenRiNFU0V3VrRXJnTWpNQUtNRm9Xa0pNOA?oc=5",
+          "published_at": "2026-12-23T11:05:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "傳黎智英因病住院 陸委會呼籲港府對外說明",
+      "summary_zh": "傳出被判刑 20 年的香港壹傳媒創辦人黎智英因病住院，陸委會對此呼籲港府保障人權並適時對外說明，同時敦促中共與港府立即釋放黎智英。",
+      "why_it_matters": null,
+      "original_title": "傳黎智英因病住院 陸委會呼籲港府對外說明",
+      "published_at": "2026-12-23T04:35:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcF83bGxXSVE1VWlKVkRYN3ZBUkNuVWx5bTNUb3gtMkRSRExmbXRMVGtTeGxmUmtHUFlSWnRZZG9jMlVjTjZBV2NaVGtsRmZqUFNYM3NPNjdUckh1SXA4OVZiOGVoV0XSAWxBVV95cUxOeENOVG9xMjJmemhwVXFWcWZvMzY2YzhkdWhsamdZMkZ3RElmelAzYUNhMFVwSUtMZ1dtbExEbHR4Z0pHV2dxZk5KNktQdkljVFNLSEZJUHVLdmJaM2hMdjk2d2kteDBieUh0OXU?oc=5",
+          "published_at": "2026-12-23T04:35:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T04:53:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T08:04:26Z",
+          "language": "en"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-23/1078482",
+          "published_at": "2026-12-23T09:53:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612230292.aspx",
+          "published_at": "2026-12-23T10:16:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5681785",
+          "published_at": "2026-12-23T10:44:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/美英呼吁释放黎智英-北京称外部势力-炒作/a-80286305?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-23T11:35:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "2027 LPL 聯賽盃分組名單揭曉",
+      "summary_zh": "2027 年 LPL 聯賽盃分組抽籤結果出爐，上海組包含 IG、TES、UP；蘇州組有 LNG、BLG、TT；北京組與西安組則分別納入 JDG、LGD、WBG、WE、AL、EDG 及城市爭霸賽席位。",
+      "why_it_matters": null,
+      "original_title": "頒獎禮落幕，最期待的LPL 聯賽盃分組即將揭曉|LPL 聯賽盃|北京 JDG|蘇州 LNG|西安 WE|上海 iG",
+      "published_at": "2026-12-23T10:25:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sVllSeEFDM25uN1RER2dNcW9ReW1RdE1kQnhJYUF0ZE1UQjVzX01oNlpMVjVQSVJ6YkxKY3RrTmNMUkFoSXp1MElTd1k0a2MwdlJta1RkRkp2aTFwTTdSaWFzbw?oc=5",
+          "published_at": "2026-12-23T10:25:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "手机新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10VkpNT0FMTzAzbGUtM01MVzJkM1g3ZU9WSU51UC05VVZGcTBJQm1LYl9QMXZvb1dTRHR0MG5sWXgxQzg0d3RCR0VWclFhSG9BM1pCU0Z0ZFpkTFhmUDBrWTRsQQ?oc=5",
+          "published_at": "2026-12-23T10:45:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "藍營抗議殺警案改判，街頭獻花悼念並爆發宣傳車爭議",
+      "summary_zh": "不滿高等法院台南分院將殺警案嫌犯改判無期徒刑，藍營市議員發起走上街頭悼念員警。抗議過程中因宣傳車鑰匙被警方扣留引發爭議，議員隨後在街頭靜坐至晚間。",
+      "why_it_matters": null,
+      "original_title": "藍營率眾抗議殺警案改判 爆警扣宣傳車鑰匙 改手機燈海、街頭獻花悼念",
+      "published_at": "2026-12-23T04:18:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%93%80%E6%82%BC%E8%AD%A6%E5%93%A1%E9%81%AD%E8%AD%A6%E7%AA%81%E8%A5%B2%E6%8B%94%E9%91%B0%E5%8C%99-%E8%94%A1%E8%82%B2%E8%BC%9D%E6%80%92%E9%9D%9C%E5%9D%90%E5%88%B0%E5%85%AB%E9%BB%9E-121818756.html",
+          "published_at": "2026-12-23T04:18:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%97%8D%E7%87%9F%E7%8E%87%E7%9C%BE%E6%8A%97%E8%AD%B0%E6%AE%BA%E8%AD%A6%E6%A1%88%E6%94%B9%E5%88%A4-%E7%88%86%E8%AD%A6%E6%89%A3%E5%AE%A3%E5%82%B3%E8%BB%8A%E9%91%B0%E5%8C%99-%E6%94%B9%E6%89%8B%E6%A9%9F%E7%87%88%E6%B5%B7-%E8%A1%97%E9%A0%AD%E7%8D%BB%E8%8A%B1%E6%82%BC%E5%BF%B5-122700371.html",
+          "published_at": "2026-12-23T04:27:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612230185.aspx",
+          "published_at": "2026-12-23T07:19:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5681996",
+          "published_at": "2026-12-23T12:18:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5681908",
+          "published_at": "2026-12-23T12:27:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "韓國 LCK 海外觀眾五年內成長 193%，全球粉絲規模擴大",
+      "summary_zh": "韓國電子競技 LCK 公布數據顯示，其海外觀眾在過去五年內成長了 193%，全球粉絲規模持續擴大。",
+      "why_it_matters": null,
+      "original_title": "한국 e스포츠 LCK, 해외 시청자 5년 새 193% 증가…글로벌 팬덤 확대",
+      "published_at": "2026-12-23T06:08:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "뉴스코리아（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55eDR5WXpWMjBULVlYa2g5Y0Nydmd6YzNaekV4VW4wNzBUTFRSY2U2S3hjeWdWWlExWks3ZWxRRUlhdGMyZnJfeDlacTZCOWZKa3ZJQURwd3RYYTNpcHl4WUpXM2R1dUtjVENid1dB?oc=5",
+          "published_at": "2026-12-23T06:08:10Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普會晤以色列總理 稱目前無計畫對伊朗採取進一步軍事行動",
+      "summary_zh": "美國總統川普會晤以色列總理，表示目前沒有計畫對伊朗採取進一步軍事行動。以色列總理則在會中稱川普為以色列的最佳朋友。",
+      "why_it_matters": null,
+      "original_title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "published_at": "2026-12-23T10:59:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T10:59:03Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "published_at": "2026-12-23T11:55:29Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "published_at": "2026-12-23T12:14:37Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "韓國造幣公社捐贈 LCK 紀念產品收益支援遊戲文化",
+      "summary_zh": "韓國造幣公社捐贈 LCK 紀念產品的銷售收益，共計 1000 萬韓元給遊戲文化財團，以支持健全的遊戲文化發展。",
+      "why_it_matters": null,
+      "original_title": "조폐공사, LCK 기념제품 수익금 기부…건전한 게임문화 지원",
+      "published_at": "2026-12-23T05:20:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "충청매일（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfOFI2dEdqTHVRcGtyNE9VSGtrbUQweHVROEhaTWVQeHgyQjJzXy1WSWUxLVVMUXJhd1dHVUM5VHB4bmR0bUpQeWhYODZGclNuaHJIblNhU3JldWdUZXY2bncxRlVYdnRtdFE?oc=5",
+          "published_at": "2026-12-23T05:20:35Z",
+          "language": "ko"
+        },
+        {
+          "name": "스포츠조선（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUdLVzVLdXlBcll1bzJkVzBXTmJXenZlZFRiVXZaTzhQSk0wYmVFV3M5NFBmTVY3VUpZSnJIak9zUFZjYmJvQlRhUkJvNmp4bDBTbDBIYzl3T3V3SUlTM3lGT1E4NWtvNlJhNWxpWUE4bTR0czU5cjVScXJLMlhrTk1yVjY?oc=5",
+          "published_at": "2026-12-23T05:42:16Z",
+          "language": "ko"
+        },
+        {
+          "name": "파이낸셜포스트（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZEJ6ZFpOci1zVzJwSzg4ZnJ2MS1mTkRCWXBaUlNPX0lJbUE2a3BrV3d2YTVNaGtQZEEyZTg1cnR0OU5pLXphVXZsbmR2ZzIzRjJlR01Vbm10WF94WjdNZmoyVDY0RUl3cVBYMTFLX3c5QWVQ?oc=5",
+          "published_at": "2026-12-23T05:43:18Z",
+          "language": "ko"
+        },
+        {
+          "name": "충남일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TRTdCOV92UG5ZWW0yb1pvd1EwWWJwM1JaLVZWWUt5Qjd1S2RMRFR1d2J3NzFlZmY3NW5NbllRWDVsS2paei1ZLUd1Sl9RNnJscTlFNi1NWmJQa0MxU0VPZ3MyS1F5WnNHakgxSHBza2R0eUk?oc=5",
+          "published_at": "2026-12-23T05:46:42Z",
+          "language": "ko"
+        },
+        {
+          "name": "뉴스밴드（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LdU1zbTMzbEp6d0J1Qkk5ejNQSnJoV1pzUmFMcVFTNHVjMEI0djlWeFd2RlVvVl84cVEzVDNmQ0JvT2dieDBRb3JSM0hFWXFuNlQ5MzRYT1dfYVZNakR5ejdDb0o4dzE3?oc=5",
+          "published_at": "2026-12-23T05:47:42Z",
+          "language": "ko"
+        },
+        {
+          "name": "아이러브PC방（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YUFJRNWlYZ3N5d0pZaXFrSWM2NThBcklVSDJib1VQajBwczJWeklLZzRocVhweTdQaWJZUS11bGNCQmFyWWJfVDZncmdWekhKVjZvUVIwVms3YlhoVEk0NTYxNEVvMFcyaEN2NjJtNA?oc=5",
+          "published_at": "2026-12-23T07:13:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "에너지경제신문（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wbEd4UERLQmdnbFNibks0anc4bVJ5TWkwbFhDTU9GdWlUNWc4aUQ1azJ0LTBHOE1rMElPWU1ScktqOHhTakkwU3QxWjlzYmhaY3BleGIta19LQWc?oc=5",
+          "published_at": "2026-12-23T07:56:23Z",
+          "language": "ko"
+        },
+        {
+          "name": "더퍼블릭（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FT2VSUHk5QkJaLVFKbkEwSWN5V1l1MkRRaXBOeHBNV1QxNkhuS3BmeVdURDBvOUlJS0tNaDZ0dms3N2tfdjJkUTJBeXBNX2RreWZzSEFwNUJ2WmhsbExYdHctSGppSHVjZ0Fn0gFvQVVfeXFMTVN5eW1wbnJsWkpLd2R4ZjlGMGpMdXdOM0VxN3YyWmlGRGRpeFQxYjJyeVZhcGxBSE9FRXVKYXdLaHZpSUtZYklkdFBFRlJpWW8wMVN4RXJEUFRFUUNFbXJ6OXRmUm1OaWdSQzBuem1v?oc=5",
+          "published_at": "2026-12-23T08:48:25Z",
+          "language": "ko"
+        },
+        {
+          "name": "비즈트리뷴（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GQ3FTRS0tdEdQVWVxUUJQMW8zNWJHeVlPQ1FZUWdzaHBGS1puc3RtUVZMTmNUZmhUMnM1S0psUXhfcENlT1ktZFVmVGx4NGkwaU1zeWwyZGpLdWctZmhqZzdmVF9sdU9hcGcxQ2JYWko?oc=5",
+          "published_at": "2026-12-23T10:27:34Z",
+          "language": "ko"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 55151,
+    "output_tokens": 24398,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 55151,
+        "output_tokens": 24398
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
