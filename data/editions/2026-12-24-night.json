@@ -1,0 +1,890 @@
+{
+  "edition_id": "2026-12-24-night",
+  "edition_type": "night",
+  "published_at": "2026-12-24T20:50:28.117359+08:00",
+  "window": {
+    "from": "2026-12-24T11:50:29.940959+08:00",
+    "to": "2026-12-24T20:50:28.117359+08:00"
+  },
+  "briefing": [
+    "總統賴清德主持全社會防衛韌性委員會議時表示，境外勢力已將破壞金融穩定作為脅迫手段。",
+    "巴基斯坦西北部的一場葬禮發生自殺炸彈攻擊，造成死亡人數上升至27人，另有37人受傷。",
+    "五屆LPL冠軍與2026世界賽冠軍Bin正式續約Bilibili Gaming至2028年。",
+    "台股在費城半導體指數上漲帶動下反彈768.89點，外資買超新台幣252.99億元。"
+  ],
+  "headlines": [
+    "evt_008",
+    "evt_003",
+    "evt_007",
+    "evt_013",
+    "evt_016"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50106.46,
+      "change": 325.23,
+      "change_pct": 0.65,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T21:11:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7378.44,
+      "change": 60.37,
+      "change_pct": 0.82,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T21:04:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25028.962,
+      "change": 282.98,
+      "change_pct": 1.14,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9831.265,
+      "change": 168.63,
+      "change_pct": 1.75,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-23T21:06:03Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T12:53:16Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3637.09,
+      "change": 13.85,
+      "change_pct": 0.38,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T12:54:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 48473.08,
+      "change": 1144.16,
+      "change_pct": 2.417,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-24T12:53:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德邀請韓國瑜擔任特使 1月率跨黨派訪團赴馬紹爾",
+      "summary_zh": "總統府宣布，總統賴清德邀請立法院長韓國瑜擔任總統特使，於2027年1月14日至16日率領跨黨派訪團訪問友邦馬紹爾群島，出席該國新國會大樓啟用典禮。賴清德期盼朝野攜手合作，拓展台灣國際空間。",
+      "why_it_matters": "立法院長受邀擔任總統特使出訪友邦，象徵朝野在外交事務上有跨黨派合作的指標意義。",
+      "original_title": "賴總統邀韓國瑜任特使 明年1月率跨黨派訪團赴馬紹爾",
+      "published_at": "2026-12-24T17:39:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261224/3294385.htm",
+          "published_at": "2026-12-24T17:39:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612240271.aspx",
+          "published_at": "2026-12-24T09:45:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682993",
+          "published_at": "2026-12-24T10:13:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "涉信大水泥交易弊案 林姿妙遭檢方聲押禁見",
+      "summary_zh": "宜蘭檢方偵辦信大水泥交易弊案，傳喚已遭停職的宜蘭縣長林姿妙到案說明。檢方認定林姿妙涉犯貪汙治罪條例罪嫌重大，有羈押原因及必要，已向法院聲請羈押禁見。",
+      "why_it_matters": "現任縣長遭檢方聲押禁見，對地方政治政局與司法動向具重大影響。",
+      "original_title": "涉信大水泥交易弊案 林姿妙遭聲押",
+      "published_at": "2026-12-24T10:02:01Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612240278.aspx",
+          "published_at": "2026-12-24T10:02:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "三立新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fMEYyMlA3MEFPdE1LQV9JQTBHbUJZWkVDelBLMzhvR0JvQW8zbmxfUHRfRXRhbTZMM0kxUkstWlVTMTRLaEZMLdIBTEFVX3lxTE4ydHYyZHIwd0Z3Q0FKS0EyNE5JdWRwbTljUjFjOHk1Y1huX2JHQUFDYzdFQVVLSDRPY0RybjRsLU1yRFl1US1MUGhINC0?oc=5",
+          "published_at": "2026-12-24T10:12:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683006",
+          "published_at": "2026-12-24T10:12:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德主持全社會防衛韌性會議 示警境外勢力破壞金融穩定",
+      "summary_zh": "總統賴清德主持全社會防衛韌性委員會議時表示，境外勢力已將破壞金融穩定作為脅迫手段，金管會必須與金融機構攜手強化備援能力。此外，委員會設置要點本月已修正，新增4個部會代表並將交通運輸持續運作獨立列為主軸。",
+      "why_it_matters": "政府調整防衛韌性架構並示警金融與資安威脅，影響國內金融機構與關鍵基礎設施的應變部署。",
+      "original_title": "強化社會防衛韌性新增4部會！賴清德：境外勢力破壞金融穩定",
+      "published_at": "2026-12-24T04:07:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BC%B7%E5%8C%96%E7%A4%BE%E6%9C%83%E9%98%B2%E8%A1%9B%E9%9F%8C%E6%80%A7%E6%96%B0%E5%A2%9E4%E9%83%A8%E6%9C%83-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E5%A2%83%E5%A4%96%E5%8B%A2%E5%8A%9B%E7%A0%B4%E5%A3%9E%E9%87%91%E8%9E%8D%E7%A9%A9%E5%AE%9A-120700850.html",
+          "published_at": "2026-12-24T04:07:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612240226.aspx",
+          "published_at": "2026-12-24T08:30:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-24/1078692",
+          "published_at": "2026-12-24T09:56:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261224/3294414.htm",
+          "published_at": "2026-12-24T18:12:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704304",
+          "published_at": "2026-12-24T11:51:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國擴大晶片出口管制，輝達中國業務添變數",
+      "summary_zh": "隨著美國擴大晶片出口管制，輝達執行長黃仁勳面臨是否能繼續向中國市場銷售人工智慧晶片的挑戰。這項管制使得輝達的中國業務增添變數。",
+      "why_it_matters": "美國晶片管制升級直接衝擊全球AI晶片龍頭的中國市場營收與供應鏈佈局。",
+      "original_title": "美國擴大晶片出口管制 輝達中國業務添變數",
+      "published_at": "2026-12-24T10:06:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+          "published_at": "2026-12-24T10:06:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9960949",
+          "published_at": "2026-12-24T10:14:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股反彈外資買超252億元，加碼華南金居冠",
+      "summary_zh": "台股在費城半導體指數上漲帶動下反彈768.89點，外資買超新台幣252.99億元。其中外資買超華南金12萬7255張居冠，中信金與兆豐金分居二、三名。",
+      "why_it_matters": "台股大幅反彈與外資大量加碼金融股，反映市場短暫消化晶片法案疑慮後的資金動向。",
+      "original_title": "台股反彈外資買超252億元 加碼華南金12萬餘張居冠",
+      "published_at": "2026-12-24T10:43:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612240300.aspx",
+          "published_at": "2026-12-24T10:43:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9961011",
+          "published_at": "2026-12-24T10:54:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "耶誕前夕科技股反彈，亞股隨美股漲勢多收紅",
+      "summary_zh": "美國總統川普正考慮是否否決國會通過的晶片出口管制法案，引發中國揚言報復和貿易戰疑慮。在投資人消化相關消息之際，科技股跌深反彈，亞股多數收紅。",
+      "why_it_matters": "美國晶片法案動向牽動美中貿易關係與亞股科技類股的走勢。",
+      "original_title": "耶誕前夕科技股反彈 亞股隨美股漲勢多收紅",
+      "published_at": "2026-12-24T10:05:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612240284.aspx",
+          "published_at": "2026-12-24T10:05:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9960945",
+          "published_at": "2026-12-24T10:14:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "4艘中國海警船侵擾金門水域 海巡署派艇併航監控",
+      "summary_zh": "4艘中國海警船於行憲紀念日連假前夕侵擾金門限制水域，海巡署派遣巡防艇前往，採取1對1併航模式監控並透過廣播要求離開。4艘中國海警船隨後全數離開限制水域。",
+      "why_it_matters": "中國海警船常態性侵擾離島水域，考驗海巡署前線即時應處與捍衛海域安全的應變能力。",
+      "original_title": "4中國海警船侵擾金門水域 海巡巡防艇併航監控",
+      "published_at": "2026-12-24T18:12:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261224/3294411.htm",
+          "published_at": "2026-12-24T18:12:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-24/1078698",
+          "published_at": "2026-12-24T10:35:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612240299.aspx",
+          "published_at": "2026-12-24T10:41:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683056",
+          "published_at": "2026-12-24T10:54:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "巴基斯坦葬禮自殺炸彈攻擊 增至27死37傷",
+      "summary_zh": "巴基斯坦西北部開柏普赫圖瓦省的一場葬禮發生自殺炸彈攻擊，造成死亡人數上升至27人，另有37人受傷。",
+      "why_it_matters": "巴基斯坦安全情勢惡化與恐怖攻擊事件頻傳，加劇當地社會動盪。",
+      "original_title": "巴基斯坦自殺炸彈攻擊增至27死 另37人受傷",
+      "published_at": "2026-12-24T08:11:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240217.aspx",
+          "published_at": "2026-12-24T08:11:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9960657",
+          "published_at": "2026-12-24T08:21:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "AP News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
+          "published_at": "2026-12-24T11:02:00Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "published_at": "2026-12-24T11:13:06Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+          "published_at": "2026-12-24T11:29:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961072",
+          "published_at": "2026-12-24T11:37:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "殺警案二審改判無期徒刑 殉職警家屬高分院前默哀祈福",
+      "summary_zh": "明德外役監逃犯林信吾殺害2名警員，一審被判處死刑，二審改判無期徒刑。國民黨台南市議員與殉職警員家屬在台南高分院前默哀獻花，立委則對判決書內容提出批評。",
+      "why_it_matters": "殺警案二審改判無期徒刑引發社會對司法量刑與死刑存廢的強烈討論。",
+      "original_title": "林信吾殺警二審逃死 民代及警員家屬台南高分院默哀",
+      "published_at": "2026-12-24T05:33:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-24/1078621",
+          "published_at": "2026-12-24T05:33:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261224/3294183.htm",
+          "published_at": "2026-12-24T13:54:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612240202.aspx",
+          "published_at": "2026-12-24T07:43:17Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "網路攻擊威脅增加 歐洲央行籲民眾儲備適量現金",
+      "summary_zh": "隨著人工智慧技術助長網路犯罪，歐洲中央銀行罕見呼籲民眾在家中儲備適量現金。此舉是為了在電子支付系統因網路攻擊中斷時，民眾仍有支付工具可用。",
+      "why_it_matters": "歐洲央行罕見呼籲儲備現金，突顯跨國金融體系對AI資安威脅與數位支付中斷風險的警惕。",
+      "original_title": "網路攻擊倍增 歐洲央行籲民眾在家儲備現金",
+      "published_at": "2026-12-24T10:17:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/网络攻击倍增　欧洲央行吁民众在家储备现金/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-24T10:17:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "香港民主派47人初選案 終審法院明年4月審理國安爭議",
+      "summary_zh": "香港民主派47人初選案中，11名不服裁決的被告獲終審法院批出上訴許可，將針對顛覆國家政權罪的「非法手段」是否只限於武力等四項法律爭議進行審理，排定於明年4月7日開庭。",
+      "why_it_matters": "香港終審法院將審理國安法關鍵法律爭議，牽動民主派案被告最終司法救濟結果。",
+      "original_title": "終審法院明年4月審理煽覆是否須涉武力等國安爭議",
+      "published_at": "2026-12-24T09:20:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261224-%E7%B5%82%E5%AF%A9%E6%B3%95%E9%99%A2%E6%98%8E%E5%B9%B44%E6%9C%88%E5%AF%A9%E7%90%86%E7%85%BD%E8%A6%86%E6%98%AF%E5%90%A6%E9%A0%88%E6%B6%89%E6%AD%A6%E5%8A%9B%E7%AD%89%E5%9C%8B%E5%AE%89%E7%88%AD%E8%AD%B0",
+          "published_at": "2026-12-24T09:20:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "涉嫌轉運輝達AI晶片至中國 新加坡將起訴雲端公司超速國際",
+      "summary_zh": "新加坡當局將起訴雲計算公司超速國際，指控該公司涉嫌處理犯罪所得，案件涉及先進人工智慧晶片交易。這是新加坡就涉嫌協助將美國限制出口的輝達高端晶片轉運至中國一案採取的法律行動。",
+      "why_it_matters": "新加坡起訴涉嫌轉運晶片的企業，顯示美國出口管制的跨國司法防線正在收緊。",
+      "original_title": "新加坡擴大芯片案調查 將起訴Megaspeed",
+      "published_at": "2026-12-24T08:45:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261224-%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%93%B4%E5%A4%A7%E8%8A%AF%E7%89%87%E6%A1%88%E8%AA%BF%E6%9F%A5-%E5%B0%87%E8%B5%B7%E8%A8%B4megaspeed",
+          "published_at": "2026-12-24T08:45:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄烏聖誕停火生效 澤倫斯基呼籲延長兩週",
+      "summary_zh": "俄烏雙方實施48小時聖誕停火，烏克蘭總統澤倫斯基呼籲將停火延長至明年1月7日東正教聖誕節，並希望三輪節日停火後不要恢復戰事。不過俄羅斯則聲稱基輔已用無人機與砲擊破壞首次停火。",
+      "why_it_matters": "俄烏短暫停火與是否延長牽動區域戰事發展與地緣政治局勢。",
+      "original_title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+      "published_at": "2026-12-24T08:32:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261224-%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E7%94%9F%E6%95%88-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E7%B1%B2%E5%BB%B6%E9%95%B7%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%887%E6%97%A5",
+          "published_at": "2026-12-24T08:32:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "published_at": "2026-12-24T10:10:38Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "published_at": "2026-12-24T11:30:18Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "published_at": "2026-12-24T12:42:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "阿特曼呼籲設立美國AI專責監管機構 OpenAI放緩模型開發提升安全性",
+      "summary_zh": "OpenAI執行長阿特曼呼籲美國成立聯邦AI專責監管機構，對極先進模型設置統一能力上限，並指出OpenAI已放緩模型能力提升以優先確保安全性。微軟、Anthropic、Meta與Google也提出相關方案，但川普政府傾向沿用現行法律。",
+      "why_it_matters": "美國未來是否設立AI專責監管機構將直接影響全球人工智慧技術的發展速度與合規標準。",
+      "original_title": "阿特曼呼籲設立美國AI專責監管機構 OpenAI放緩模型開發以提升安全性",
+      "published_at": "2026-12-24T11:40:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704162",
+          "published_at": "2026-12-24T11:40:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2026年標普500企業回購規模達1.2兆美元 創歷史新高",
+      "summary_zh": "隨著晶片製造商與工程業者在AI熱潮中獲得收益並大量買回自家股票，2026年標普500企業的庫藏股規模預估將達1.2兆美元創下歷史新高。其中輝達加碼1,500億美元回購，亞馬遜等五家企業則將資金轉向AI供應鏈使回購額年減近75%。",
+      "why_it_matters": "美企庫藏股規模創新高反映AI熱潮帶動的企業資金流向與科技巨頭的資本配置轉變。",
+      "original_title": "2026年標普500回購規模1.2兆美元 創歷史新高",
+      "published_at": "2026-12-24T07:46:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612240203.aspx",
+          "published_at": "2026-12-24T07:46:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9960578",
+          "published_at": "2026-12-24T07:55:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704117",
+          "published_at": "2026-12-24T11:00:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "transfer"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "五屆LPL冠軍與2026世界賽冠軍Bin續約Bilibili Gaming至2028年",
+      "summary_zh": "五屆LPL冠軍與2026世界賽冠軍Bin正式續約Bilibili Gaming至2028年。Bin在續約儀式中表示希望戰隊能拿下兩個世界賽冠軍。",
+      "why_it_matters": "頂尖選手Bin續約BLG至2028年，對戰隊未來幾個賽季的競爭力與陣容穩定度具關鍵影響。",
+      "original_title": "Five-Time LPL Champion and Worlds 2026 Winner Bin Extends Bilibili Gaming Contract Through 2028",
+      "published_at": "2026-12-24T08:58:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCX1JuQks4Z05xY1l5MjRRZWdNcV9vbjh5V24zZ1gtN0YxN190X2x6YjZJVHpXTWZXTll6d0o1cXdObFRGUmQ2WUpsVQ?oc=5",
+          "published_at": "2026-12-24T08:58:22Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXQ3ZGpPamZZbDM5VVo2MThBVHpQYmxqRl9nblhOWHJvLWs4YzVQd0pKUDg4dVV2eHlndnNyN01IVC1BdlR4UlhvSS1QaEJJNHE0WlVYc1RieEtqNnEtdG53R2VyRkZNNFo5eWNBZXdkSkJBWHljOHBpb3ZMeno2NG96LVJDY29IZ25mZEJjUEs1aHFZUFgyRmFkMlJaNm1MU2t2cg?oc=5",
+          "published_at": "2026-12-24T10:31:50Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2oxSzVsakdDWkE3cHNnNC15SEZtTmdtaDBSYTd5cURuaWpYRHFONzU1ZmpGWWdnNDJjdm50MzB6amZwajVBeFNaNGhqNXB4X3BYOFRCU21QUFFPM1padFB0MmZObWlBUGMxVDhmTDk5SGpablVuTk9XSGhla0t3TDRWM0pYMkh6T0ZoMzZKSUxBa0RyMjhkVHpxQURVTTlDUVE?oc=5",
+          "published_at": "2026-12-24T10:43:52Z",
+          "language": "en"
+        },
+        {
+          "name": "虎扑（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaY3lwOTJFdk9RNlJ5Q18zMkZvVTZZM2pOTldrbEN3WEwxdFZoNDg1UGlIczBNVlc5dFo2NUlNU3ZWWHI4azZPNVpobw?oc=5",
+          "published_at": "2026-12-24T12:29:46Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "SOOP 舉辦 2026 SLL Winter 決賽：Khan 對決 Nuguri",
+      "summary_zh": "SOOP將於27日舉辦2026 SLL Winter決賽，由Khan與Nuguri進行對決。",
+      "why_it_matters": null,
+      "original_title": "SOOP, 칸·너구리 결승서 격돌…‘2026 SLL WINTER’ 27일 개최",
+      "published_at": "2026-12-24T07:22:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "파이낸셜포스트（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwakVNZEc0a0RUM3ZnNElWbzVIekVaTXd2amNMNkI1ODd3X05IcjlCcUs0OHNRWVdnVnhYdFh2QzVITDcyaTdoZWY5ZFZCZVhkM21PcXNRYWpFVV91QW0wakd0X1dWXzdlZzJwR0FDemlJQTc2?oc=5",
+          "published_at": "2026-12-24T07:22:54Z",
+          "language": "ko"
+        },
+        {
+          "name": "www.ppss.kr（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DLU1zN1IxcmV5eGtjbGhESzFHNDFncVI3cWEtQ3l0TDdlY09sa0xObS04YVNvcFR4WG9mY2ZaZHZmWnl3amlHRVVpcFpZRDB6NUMweE4tTThhbXFEMVlzdUc0TXc?oc=5",
+          "published_at": "2026-12-24T08:55:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "중앙이코노미뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hd1pyajhsLWVMcGRQTTlRT2R0NXdtM2tMQWE2ZlAxNnhMOE9ZbFE4VmxINUtyQWFSLXRsNHpjTk8wN29QcnprY0tSNVlENUNHUjl4Y1BXQTVYaHRGc3dybmNlR1VBVzVOczFzcjBRNW9sZw?oc=5",
+          "published_at": "2026-12-24T09:00:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "게임메카（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WR2x3Q0l3OW02cTU0ck1jRzJhaE9ZZ2pmS2FlMkotamUyT2cwNW5OcHJPbldsYXRoTUQ5Zy1QelNQUnE3SVNGZ3FNdWtXVDFzVkhuQWpTbVfSAVtBVV95cUxQOUgyMjZRcGVDakNyM3p0ZElOOWVGeGlJZzZ2akVYNjZtV1I3OE5yTlB3QVJXcGN0TXNiOTJ2VmE3MFN4RXAzVTM3WkNSZk8yYmhneU1kVV91ZzJr?oc=5",
+          "published_at": "2026-12-24T09:00:24Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK 辦公室將積極應對 DK 近期風波",
+      "summary_zh": "LCK辦公室表示將針對DK近期發生的風波採取積極應對措施。",
+      "why_it_matters": null,
+      "original_title": "LCK 사무국,DK 사태 적극 대응키로",
+      "published_at": "2026-12-24T05:40:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "더게임스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISTJrUlBUWmNXQ3lta1JJNGZXYzg4N0I1eVVuQ3lRM0YxeTJuUXp2dkRFUVdyWE5BWEQxT2dRRjVwamtmc045ZnpsRFpaNVlrUGtjTGpRWEs0WHQxM1I2ZTd3V2pQMHBpc095dw?oc=5",
+          "published_at": "2026-12-24T05:40:36Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": "lck",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "ShowMaker 親曝兵役將至：2027 年恐是生涯最後一年",
+      "summary_zh": "DK選手ShowMaker透露兵役即將到來，並坦言2027年恐將是自己職業生涯的最後一年，同時表示DK就是他的家。",
+      "why_it_matters": null,
+      "original_title": "LCK／ShowMaker 親曝兵役將至！2027年恐是生涯最後一年，坦言：「DK 就是我的家」",
+      "published_at": "2026-12-24T07:03:59Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "JUKSY 街星（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSWEZJalBOM2RqZUc0SXBScXBvUG0zRndDQXB1WnEtRFB5TTVkbi1KYldNZk9acDRuUnNfNFY3S2ttY3RzYm9tcHFWOF8?oc=5",
+          "published_at": "2026-12-24T07:03:59Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "主持人Tech Girl稱Falcons要求主辦單位阻止其玩笑",
+      "summary_zh": "主持人Tech Girl宣稱Falcons曾要求主辦單位阻止其開玩笑。",
+      "why_it_matters": null,
+      "original_title": "Tech Girl claims Falcons asked organiser to stop her joke",
+      "published_at": "2026-12-24T11:19:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNek9rTC11SE1qdVdIYk1vLXFJMzZzQmZGZGdrdGFwSGppSFdMUmZiNmxVY2VSV2F5V21UOEo3WDQ2RG5qWVQxbko4ZURpa1lGeFA2N0tRNW1aY1BYNW0zdlphdDBJd09OYkpYaU92YWtGZnZfN3I4RzQ5QVduMWcxRjBpd3c?oc=5",
+          "published_at": "2026-12-24T11:19:31Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 56995,
+    "output_tokens": 24473,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 56995,
+        "output_tokens": 24473
+      }
+    ],
+    "errors": [
+      "分類第 5 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
