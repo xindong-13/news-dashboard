@@ -1,0 +1,873 @@
+{
+  "edition_id": "2026-12-25-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-25T11:50:31.623025+08:00",
+  "window": {
+    "from": "2026-12-24T20:50:28.117359+08:00",
+    "to": "2026-12-25T11:50:31.623025+08:00"
+  },
+  "briefing": [
+    "美國總統川普將簽署法案加強管制中國取得敏感晶片技術，北京當局警告將採取反制措施。",
+    "前宜蘭縣長林姿妙因涉入信大水泥交易弊案，遭宜蘭地方法院裁定羈押禁見。",
+    "韓國電競戰隊Dplus KIA傳出年底前發不出薪資，目前正在考慮出售LCK參賽權席位。",
+    "美國總統川普表示台積電除了在亞利桑那州投資外，還可能斥資4,500億美元在德州設廠。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_003",
+    "evt_007",
+    "evt_009",
+    "evt_010"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49418.4,
+      "change": 2311.32,
+      "change_pct": 4.907,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-25T03:53:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普將簽署法案 加強管制中國取得敏感晶片技術",
+      "summary_zh": "美國總統川普表示，他將很快簽署一項加強管制中國取得敏感晶片技術與改革出口管制的法案。北京當局則警告將採取反制措施，引發外界對美中貿易緊張情勢升溫的擔憂。",
+      "why_it_matters": "美國升級對中國的晶片出口管制並引發貿易反制，將牽動全球半導體供應鏈與地緣政治局勢。",
+      "original_title": "川普：很快會簽署晶片出口管制法案",
+      "published_at": "2026-12-24T18:38:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+          "published_at": "2026-12-24T18:38:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E6%9C%83%E5%8B%95%E7%94%A8%E7%B8%BD%E7%B5%B1%E5%90%A6%E6%B1%BA%E6%AC%8A",
+          "published_at": "2026-12-24T21:20:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+          "published_at": "2026-12-24T22:18:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+          "published_at": "2026-12-25T00:18:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961628",
+          "published_at": "2026-12-25T00:30:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704640",
+          "published_at": "2026-12-25T00:31:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "published_at": "2026-12-25T00:33:24Z",
+          "language": "en"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961908",
+          "published_at": "2026-12-25T03:30:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台中市議會正副議長選舉結果出爐 張清照當選議長",
+      "summary_zh": "台中市議會進行正副議長選舉，國民黨籍市議員張清照獲得35票當選議長，完成議員4連霸及議長3連霸。新北市議長選舉則由國民黨現任議長蔣根煌以37票成功連任，完成4連霸。",
+      "why_it_matters": "地方議長選舉結果底定，反映各黨派在地方議會的政治版圖與合縱連橫動態。",
+      "original_title": "最新／台中市議會選舉結果出爐！「4連霸議員」當選議長",
+      "published_at": "2026-12-24T19:17:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9C%80%E6%96%B0-%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%AD%B0%E6%9C%83%E9%81%B8%E8%88%89%E7%B5%90%E6%9E%9C%E5%87%BA%E7%88%90-4%E9%80%A3%E9%9C%B8%E8%AD%B0%E5%93%A1-%E7%95%B6%E9%81%B8%E8%AD%B0%E9%95%B7-031754993.html",
+          "published_at": "2026-12-24T19:17:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683442",
+          "published_at": "2026-12-25T02:54:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261225/3294630.htm",
+          "published_at": "2026-12-25T10:57:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "涉信大水泥交易弊案 前宜蘭縣長林姿妙遭法院裁定羈押禁見",
+      "summary_zh": "前宜蘭縣長林姿妙因涉入信大水泥交易弊案，被檢方認為涉犯貪汙治罪條例罪嫌重大且有羈押必要。宜蘭地方法院於25日上午裁定將其羈押禁見。",
+      "why_it_matters": "前地方首長因弊案遭羈押禁見，對地方政壇與司法案件進展具指標性影響。",
+      "original_title": "涉信大水泥交易弊案 林姿妙遭羈押",
+      "published_at": "2026-12-24T19:07:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%A7%BF%E5%A6%99%E7%BE%88%E6%8A%BC%E7%A6%81%E8%A6%8B-%E7%A2%BA%E5%AE%9A%E7%BC%BA%E5%B8%AD%E6%96%B0%E7%A7%91%E8%AD%B0%E5%93%A1%E5%85%92%E5%B0%B1%E8%81%B7%E5%85%B8%E7%A6%AE-030700754.html",
+          "published_at": "2026-12-24T19:07:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYVEZuY0hiZTY4TjhWQmxzWXlDLUk5dGJ2YjRRbWxDQzhnRkh3NW1IMl9RR1V2WGNSZjlZeFlVR1RhbEVtQzdESjBzZlN5VzM5N1Zsb3VrWmFibTV1ZDB2ZWxGLUVmbm5DUWfSAW9BVV95cUxQNmR0OXBPMUNiVFRNbDZBdEstbnhsdmM5bTlxa1ZpaWFrWERmeWpFeFZnajFNUGNUYzd4SEZyeTdOVGMwRHptOE82SXF1aWN4U1E1RWxjaGhlZE1ab05XeEVBaGVnbkd5VmdoREhyckU?oc=5",
+          "published_at": "2026-12-25T01:55:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612250027.aspx",
+          "published_at": "2026-12-25T02:06:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683387",
+          "published_at": "2026-12-25T02:12:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydEYxQzQyUWNKZzlNWW5WblJQTjZKMkM1WlA2S1VLZFJsM1hwSnprUU1MbzN0YUVFVUNXM2lKMTZoS1l1SWYyaWdTbHB0Wm9x0gFWQVVfeXFMTXpka08xaWN1ZnVYYy1hOGhhcExnaEoybFZ4am1xRmd4a1pvMzN0dlNOWjlyV0twSWx5bGZ5LXRsbnBjekJTZExLYnV6dldQTGp0ZjZId1E?oc=5",
+          "published_at": "2026-12-25T02:13:16Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "分析：美國晶片管制對台積電影響有限",
+      "summary_zh": "分析師指出，美國即將簽署的晶片出口管制法案對以美系客戶為主的台積電直接影響有限。不過，市場應關注中國、東南亞客戶及高階產品佔比較高的台廠表現。",
+      "why_it_matters": "評估美國晶片新法對台灣半導體產業鏈的實際衝擊與後續客戶結構調整方向。",
+      "original_title": "分析：美晶片管制對台積電影響有限 留意台廠客戶結構",
+      "published_at": "2026-12-25T02:33:43Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+          "published_at": "2026-12-25T02:33:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9961833",
+          "published_at": "2026-12-25T02:45:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "roster",
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Dplus KIA奪下EWC冠軍卻傳年底前發不出薪資，考慮出售LCK席位",
+      "summary_zh": "韓國電競戰隊Dplus KIA雖然奪下EWC冠軍，但卻傳出在年底前發不出薪資，目前正在討論出售LCK參賽權席位。相關財務危機引發社群與業界關注。",
+      "why_it_matters": "知名電競戰隊傳出財務危機並考慮出售頂級聯賽席位，凸顯戰隊營運成本與資金鏈的壓力。",
+      "original_title": "EWC 우승했는데 연말까지 급여 못준 DK…LCK 참가권 팔까",
+      "published_at": "2026-12-24T22:00:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "연합뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYXlNTW53enBTVHMxRm4yQnJPTlZ5UnRWYzBEWGNnUGcyel9xX2gzcnduem14OWJSUU9ieHBCTGw0UGZHZnZXNHc0Y2c2VkNxUHRuTkdqRlA3eVXSAWBBVV95cUxPc0RiRmlkdTFiT3JVc05PS0Jld3RUYkcyamZlcFhQRWtUOTZiN2Q3dVkzcWNIV0FQQkhZcThIeXI2emYyaUcyR2h2N1dwMjVvRFgxLUtQczNfcnBVUG1tZGI?oc=5",
+          "published_at": "2026-12-24T22:00:02Z",
+          "language": "ko"
+        },
+        {
+          "name": "CWN（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yVzhndnlYOWlfRGxJZXRadVFKcmpWYTVnM0dpclRpcFdIaEdTM1kxTG1qRXJrZklpeDNKRzNHMS1XNXlzU2pGcHdkVE16eWJkdFVJR0NCN0RQSkNDUHY5TFd3?oc=5",
+          "published_at": "2026-12-24T22:15:49Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台北市議會議長選舉 國民黨陳炳甫當選",
+      "summary_zh": "台北市議會第15屆議員就職並進行正副議長選舉，國民黨議員陳炳甫獲得36票當選議長。該票數包含國民黨27票、民眾黨6票、新黨1票及無黨籍2票。",
+      "why_it_matters": "台北市議會議長選舉結果揭曉，牽動首都議會的法案審查與跨黨派合作生態。",
+      "original_title": "台北市議長選舉 國民黨陳炳甫36票當選",
+      "published_at": "2026-12-25T11:29:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261225/3294646.htm",
+          "published_at": "2026-12-25T11:29:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683490",
+          "published_at": "2026-12-25T03:31:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683522",
+          "published_at": "2026-12-25T03:45:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "新北市副議長首輪投票未過半 將進行第二輪投票",
+      "summary_zh": "新北市副議長選舉在首輪投票中無人過半，國民黨陳鴻源獲32票、民進黨張錦豪獲31票、民眾黨陳世軒獲5票。由於未達過半的35票，將進行第二輪投票決定勝負。",
+      "why_it_matters": "新北市副議長選舉進入第二輪投票，攸關新北市議會正副議長領導高層的最終組合。",
+      "original_title": "快訊／陳明義跑票投陳世軒！新北副議長藍綠32：31票 首輪投票沒過",
+      "published_at": "2026-12-24T19:21:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%97%E5%89%AF%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%893%E4%BA%BA%E5%BE%97%E7%A5%A8%E5%9D%87%E6%9C%AA%E9%81%8E%E5%8D%8A%E5%95%9F%E5%8B%95%E7%AC%AC%E4%BA%8C%E8%BC%AA%E6%8A%95%E7%A5%A8-%E9%99%B3%E6%98%8E%E7%BE%A9%E8%B7%91%E7%A5%A8%E6%8C%BA%E5%85%92%E5%AD%90%E9%99%B3%E4%B8%96%E8%BB%92-032124024.html",
+          "published_at": "2026-12-24T19:21:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%99%B3%E6%98%8E%E7%BE%A9%E8%B7%91%E7%A5%A8%E6%8A%95%E9%99%B3%E4%B8%96%E8%BB%92-%E6%96%B0%E5%8C%97%E5%89%AF%E8%AD%B0%E9%95%B7%E8%97%8D%E7%B6%A032-31%E7%A5%A8-%E9%A6%96%E8%BC%AA%E6%8A%95%E7%A5%A8%E6%B2%92%E9%81%8E-032300468.html",
+          "published_at": "2026-12-24T19:23:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683479",
+          "published_at": "2026-12-25T03:21:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOTC14TUd6bkNXS19MUWI4NGdJUDFzRUxERVJrRndIdlZBdFo3VDc3TzQyRFdWcUZCME1mR3lIOWNmYXNGaGlJdmNBYzExdmtUTWFnQkRFNnpBWUZIbEcwYXk5ZVFqWFJJa1RkdE91OFVNdGJEc0d1NHhIS0lzRFhENFhNZWJ3d1BNVFV0VmFtTlp2WTd2VHBBMUZxZHFFQzRMLUtJVVZ0a19DWlRZSnY1M2p0M3FKWm1MN2NGbTd5cTRtS0NLR0wxWEtTT21GWlM4cl80Y2tuSWdhM1RNU3haeTVMeFQ3dUZOXzNQdHhPNFROU2FiVk9mUjdEbEtqTVRnUlRMVkZSOWZ5b1lvM3QtcjBHdXVIdmdscWdLYkxVZm5DMUk5NXRDdUpEZ0x3QzRwSHk2VXc0SE1GeXBrZWliSVhGckFFUVFYVEliZGptcVBpbkVPd3U4Z0tVb1BDeDdVWXZaRzAyZGptRE52SUZNME9CSDd0NDVEYXVFZTRJVExQM244X0xHRm1B?oc=5",
+          "published_at": "2026-12-25T03:28:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普稱台積電可能斥資4,500億美元在德州設廠",
+      "summary_zh": "美國總統川普表示，台積電董事長暨總裁魏哲家掌握全球近100%晶片市場。他並聲稱，台積電除了在亞利桑那州投資3,650億美元外，還可能斥資4,500億美元在德州設廠。",
+      "why_it_matters": "美國領導人對台積電美國廠投資規模的公開表態，牽動台灣半導體企業的全球佈局與資本支出策略。",
+      "original_title": "川普又替台積加碼 喊斥資4,500億美元在德州設廠",
+      "published_at": "2026-12-24T20:11:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9961337",
+          "published_at": "2026-12-24T20:11:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObEx6cG9UbngyLV84UnFMVWx6RkVhYURUaFRkeGRtQzVIbmp1aUJwWUJzQXZ2enFKdko2eFptdDNtendONGl0YmJEVXJwNk02dktQeWFVZnAzVjAzaTFMNkFlZEVjcG5Vd0IwOW1uNnlNYlJpRnY5WWIxcTEyOFUwR0JfVEVrY3h0T3poenBockFNTlNfQnhzZklwZDlqZG5BbTEzYUVuVHVLQUdxZG9VSmhnQ2d4cXJpbHA5R28yQ1o0YzNOZ2F6d3dOZHJDUUtpQ19Ka2c3MWhmbEh2SThxQndzSjNhcWY4VDZfNFRpUjl4ajVHLWJjZE1Wa3dWc2t6RWk2R2pCanlpUWNmYWdTcDFfNFA0Y3J6ZGRiV1pkRWxtMjhNY1dEaDFkcVNya0FSc1o2c3hjZDBfcVdaSzdz?oc=5",
+          "published_at": "2026-12-24T22:51:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "報導指美超微涉晶片走私 輝達仍持續供貨",
+      "summary_zh": "根據《紐約時報》報導，AI晶片大廠輝達的長期夥伴美超微電腦員工涉嫌利用職務之便，透過東南亞掩護公司協助中國買家取得受管制的輝達晶片，兩年內交易規模達25億美元，但輝達目前仍持續供貨。",
+      "why_it_matters": "供應鏈涉及晶片走私漏洞，凸顯美國對中國出口管制政策在執行上面臨的挑戰與地緣經濟風險。",
+      "original_title": "30年盟友成隱患！紐時揭美超微涉晶片走私 輝達仍供貨",
+      "published_at": "2026-12-25T01:47:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DMENBLWU5ZkxXNXdFamNvREZnZ2tQSlRTUWlJNFlMbXRhOU9KczByTG15T2NHY1FVVzduRVptSnN4QWpQS3FlVERBQlNabGsy0gFWQVVfeXFMUFp0bGtCS01qZF9xZUhTbTFnemJpaFg2RFI1ei00UXFsT3hPYy1GN3VPTkI3UFpSMlRQaHR1alFFNXd2OXpySkE2ejljRzNoeXRIbXdxMFE?oc=5",
+          "published_at": "2026-12-25T01:47:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961713",
+          "published_at": "2026-12-25T01:47:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
+          "published_at": "2026-12-25T01:52:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961726",
+          "published_at": "2026-12-25T02:00:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普稱數週內將決定是否對古巴採取軍事行動",
+      "summary_zh": "美國總統川普表示，他將在未來幾週內決定是否對古巴採取軍事行動。這顯示華府正加大對古巴的壓力，且川普預期不會在年底前發動軍事幹預。",
+      "why_it_matters": "美國對古巴的下一步動向涉及拉丁美洲地緣政治與區域安全穩定。",
+      "original_title": "川普接受NBC訪問 稱數週內決定是否對古巴動武",
+      "published_at": "2026-12-24T21:11:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%87%E6%9C%83%E7%99%BC%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AF%E8%A7%80%E7%9A%84%E4%BA%8B%E6%83%85",
+          "published_at": "2026-12-24T21:11:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250009.aspx",
+          "published_at": "2026-12-24T21:40:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNYUtNaXppWDJZWkN6VDl1UjMzN1BtcXh2Rm5OV2NNTE1KOU9mQnJtSDV5VTVpaDl3WXBHMWdfSzZSbFZjQUV0cVRwb0xPQVlFSElYZHZkZVRsc21fZkdEY1hIMWRWVGdydTRKNFFNYTdZMUtjZmZxS25jc3BXN3RkX25iXzN0S21nM0JzVXg5bDlYM3ZJTURYV1dqaWpidjRzc1hQekxqSzAxVndxUlR0Sm9TMDZxbmxsNVowa19meGR0NThoUzJnMm05R0FFaU1tVTl6ekVkdDdEQzE4UzdJcmNEektIcWNja2RQMWtBd1VHNXBTdDU4Mk1sSVV4ZG1DUmxmbHFxVi1OTGtkNFRqQTF5T1FEMmxMQm5XSkpYTUxnVjBMaGJwUHBVdkp6YVRuRXhxdVF1Z29Ocmh6?oc=5",
+          "published_at": "2026-12-24T21:40:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴瑞隆就任高雄市長 宣示四大願景面對挑戰無蜜月期",
+      "summary_zh": "新任高雄市長賴瑞隆於25日宣誓就職，並提出打造高雄為世界級產業聚落等四大願景及四項團隊要求。他強調面對挑戰沒有蜜月期與空窗期。",
+      "why_it_matters": "高雄市新舊市長交接與新團隊上任，將直接影響地方施政方向及產業發展推動。",
+      "original_title": "賴瑞隆就任高雄市長 宣示四大願景面對挑戰無蜜月期",
+      "published_at": "2026-12-24T19:01:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E8%B3%B4%E7%91%9E%E9%9A%86%E5%B0%B1%E4%BB%BB%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7-%E5%AE%A3%E7%A4%BA%E5%9B%9B%E5%A4%A7%E9%A1%98%E6%99%AF%E9%9D%A2%E5%B0%8D%E6%8C%91%E6%88%B0%E7%84%A1%E8%9C%9C%E6%9C%88%E6%9C%9F-030100446.html",
+          "published_at": "2026-12-24T19:01:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683448",
+          "published_at": "2026-12-25T02:58:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683472",
+          "published_at": "2026-12-25T03:12:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄烏雙方表示停火大致遵守 盟友呼籲延長期限",
+      "summary_zh": "俄烏雙方實施耶誕停火，烏克蘭領導人與俄羅斯領導人皆表示停火大致遵守，雖有小型違規但無重大攻擊。烏克蘭與盟友則呼籲延長停火期限。",
+      "why_it_matters": "俄烏假期停火的執行狀況與各界對延長停火的呼籲，是觀察區域衝突走向的重要指標。",
+      "original_title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "published_at": "2026-12-24T17:14:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T17:14:35Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+          "published_at": "2026-12-24T18:49:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "世衛指出中國通報2015年以來首起MERS病例 3人確診1人死亡",
+      "summary_zh": "世界衛生組織指出，中國已分享針對3起人類感染中東呼吸症候群冠狀病毒病例的實驗室檢測結果，其中3人確診、1人死亡。這是中國自2015年以來首次通報MERS病例。",
+      "why_it_matters": "這是中國自2015年以來首次通報MERS病例，相關疫情與檢測結果受到世界衛生組織關注。",
+      "original_title": "世衛：中國2015以來首度通報MERS病例 3人確診1人死亡",
+      "published_at": "2026-12-25T01:17:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250022.aspx",
+          "published_at": "2026-12-25T01:17:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "前亞運英雄聯盟代表隊教練姜東훈首度公開曾罹患血癌與經歷6個月生死關頭",
+      "summary_zh": "曾帶領亞運英雄聯盟代表隊拿下金牌的教練姜東훈，首度公開自己曾在2022年被診斷出罹患血癌並面臨6個月生死關頭的抗病過程。",
+      "why_it_matters": "前亞運英雄聯盟金牌教練首度公開曾罹患血癌與6個月生死關頭的經歷，引發電競界關注。",
+      "original_title": "시한부 6개월에서 금메달까지, 강동훈 감독이 혈액암 투병을 숨긴 이유",
+      "published_at": "2026-12-24T14:47:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324953",
+          "published_at": "2026-12-24T14:47:39Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "華爾街對聯準會利率走向預測分歧擴大",
+      "summary_zh": "華爾街對聯準會2027年利率走向的分歧擴大，最鷹派與最鴿派對年底利率預測相差125個基點。同時，核心PCE年增率升至3.4%創近3年高，市場估計明年1月升息1碼機率約85%。",
+      "why_it_matters": "華爾街對聯準會未來利率路徑的分歧擴大，將直接影響市場對美國升息機率與債市走向的預期。",
+      "original_title": "華爾街押注聯準會2027年利率走向分歧擴大！最鷹派與最鴿派預測差125個基點",
+      "published_at": "2026-12-25T03:50:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704637",
+          "published_at": "2026-12-25T03:50:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聯準會升息、美債還能買嗎？銀行建議分批鎖利",
+      "summary_zh": "面對聯準會官員態度偏鷹及美國10年期公債殖利率重回5%以上，台灣的銀行業者分析指出，考量升息幅度與緊縮空間相對有限，投資人可採取分批佈局與逢高鎖利策略。",
+      "why_it_matters": "美國公債殖利率重回5%以上，銀行建議的分批鎖利策略提供投資人面對升息與債市波動的參考方向。",
+      "original_title": "聯準會升息、美債還能買嗎？ 國銀：可分批鎖利",
+      "published_at": "2026-12-25T02:32:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9961813",
+          "published_at": "2026-12-25T02:32:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美中貿易休兵延長 港媒曝談判一度瀕臨瓦解內幕",
+      "summary_zh": "美國與中國大陸於23日宣布，將美中貿易休兵期限延長6個月至2027年7月10日。港媒報導指出，雙方先前在邁阿密談判時曾因中方要求而險些談崩，協議一度瀕臨瓦解。",
+      "why_it_matters": "美中貿易休兵延長6個月有助於維持雙邊戰略穩定，但晶片出口管制等變數仍持續牽動經貿關係。",
+      "original_title": "美中貿易休兵差點談崩？港媒曝內幕：中方一要求讓美官員措手不及",
+      "published_at": "2026-12-24T23:31:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+          "published_at": "2026-12-24T23:31:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9961627",
+          "published_at": "2026-12-25T00:28:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL頒獎典禮BLG成最大贏家，新賽季分組名單出爐",
+      "summary_zh": "LPL頒獎典禮上BLG成為最大贏家，新賽季分組名單也隨之出爐。",
+      "why_it_matters": null,
+      "original_title": "LPL頒獎典禮BLG成最大贏家，新賽季分組出爐，徹底沒對手了！",
+      "published_at": "2026-12-24T13:52:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "QQ News（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ibzF1TWJwaFRUekpEMEdEVWdnZ3djZlZVSUVVY2xuNllfSk9QOWNGWXhwMkZLUThTdjhmWEEwMHhTdGI0ak1pX3MxMGplejR5bWl4TXdn?oc=5",
+          "published_at": "2026-12-24T13:52:31Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "YEKINDAR 獲選 HLTV 2026 年度選手第 19 名",
+      "summary_zh": "選手 YEKINDAR 獲選為 HLTV 2026 年度選手第 19 名。",
+      "why_it_matters": null,
+      "original_title": "YEKINDAR Ranks 19th in HLTV's Top 20 Players of 2026",
+      "published_at": "2026-12-24T17:53:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUhsOERURzdvUUVOaWlwRzFlbnFzZUJUSnpWZFZKR1hJZDc3ajFWdXVGUEE3MXNJQWVlcmp3Q2NHMFMxRVVjSC1hZUEwRUhQT19sZDUtUmttdDFkZFlwNklhS3dWWVVtMGVEYW1ITUpHcUM4ZEdLeXRia2hOSXdPODVZYmdvSmhlNWlLZnJIU1Z5eXduMjQxSG0zNjR0S1hvRTJkYV9zdERvYnRiUXBB?oc=5",
+          "published_at": "2026-12-24T17:53:32Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027特戰英豪VCT Kickoff賽程公布：48支隊伍爭奪首爾大師賽門票",
+      "summary_zh": "2027年特戰英豪VCT Kickoff賽程已公布，將由48支隊伍爭奪首爾大師賽的門票。",
+      "why_it_matters": null,
+      "original_title": "VCT Kickoff 2027: Dates, Match Times and All 48 Teams Chasing Masters Seoul – Esports News Network",
+      "published_at": "2026-12-24T18:56:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ESTNN（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBndVBJMnBCOUdKdU9vNzZtN3hQY3QybHE0S1dyZzJjM285QmR5U25ISTRyQy1pUzhteFVRYkRLN1Z3MGJLVkNmdEpCV3lUWHIwNGtsT25QV0lxblFiWlRmMzc2VUIwZnJZ?oc=5",
+          "published_at": "2026-12-24T18:56:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 57418,
+    "output_tokens": 23932,
+    "calls": 15,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 15,
+        "input_tokens": 57418,
+        "output_tokens": 23932
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
