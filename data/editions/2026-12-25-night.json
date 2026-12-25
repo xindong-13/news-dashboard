@@ -1,0 +1,868 @@
+{
+  "edition_id": "2026-12-25-night",
+  "edition_type": "night",
+  "published_at": "2026-12-25T20:50:29.871662+08:00",
+  "window": {
+    "from": "2026-12-25T11:50:31.623025+08:00",
+    "to": "2026-12-25T20:50:29.871662+08:00"
+  },
+  "briefing": [
+    "美國總統川普將簽署晶片出口管制法案限制中國取得先進AI晶片，中國外交部對此敦促美方停止將經貿與科技問題武器化。",
+    "經濟部長龔明鑫表示台灣2026年經濟成長率有可能達13.54%，並指出部分高科技產業訂單能見度已看到2029年。",
+    "全台22縣市正副議長選舉落幕，議長部分由國民黨拿下14席、民進黨3席、無黨籍5席，國民黨重申違紀跑票一律開除黨籍。",
+    "南韓最高法院院長曹喜大遭國會彈劾引發約5000名南韓大學生遊行抗議，批評彈劾威脅民主與法治。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_003",
+    "evt_008",
+    "evt_002",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 50274.91,
+      "change": 1797.78,
+      "change_pct": 3.709,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-25T12:53:50Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普表示將簽署法案 限制中國取得美國先進運算晶片",
+      "summary_zh": "美國總統川普表示將簽署國會一致通過的晶片出口管制法案，進一步限制中國獲取先進AI晶片，同時保留總統裁量權。中國外交部對此敦促美方停止將經貿與科技問題武器化，否則必將堅決反制。",
+      "why_it_matters": "美中雖同意將貿易休戰延長半年，但晶片出口管制法案與中方的反制威脅顯示科技對抗持續升溫，將影響全球半導體供應鏈走向。",
+      "original_title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "published_at": "2026-12-25T07:58:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612250151.aspx",
+          "published_at": "2026-12-25T07:58:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E7%BE%8E%E5%9C%8B%E5%B0%88%E6%AC%84/20261225-%E7%BE%8E%E4%B8%AD%E9%97%9C%E7%A8%85%E6%88%B0%E6%9A%AB%E7%B7%A9%E9%9B%A3%E8%A7%A3%E7%A7%91%E6%8A%80%E5%B0%8D%E6%8A%97",
+          "published_at": "2026-12-25T10:55:24Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "published_at": "2026-12-25T10:56:42Z",
+          "language": "en"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/特朗普改口称将签芯片法案-中国回应-必将坚决反制/a-80295500?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-25T11:29:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704881",
+          "published_at": "2026-12-25T12:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "宏都拉斯完成與台復交評估 外交部：持開放態度",
+      "summary_zh": "外媒報導宏都拉斯已完成與台灣恢復外交關係的可能性評估。對此，外交部表示尊重宏國政府的決策，台灣對與宏國各領域關係持開放態度，願在此基礎上續推交流合作。",
+      "why_it_matters": "若宏都拉斯與台灣恢復外交關係，將牽動我國拉丁美洲外交佈局與區域外交動態。",
+      "original_title": "宏都拉斯完成與台復交評估 外交部：願續推動交流合作",
+      "published_at": "2026-12-25T04:37:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%AE%8F%E9%83%BD%E6%8B%89%E6%96%AF%E5%AE%8C%E6%88%90%E8%88%87%E5%8F%B0%E6%81%A2%E5%BE%A9%E5%A4%96%E4%BA%A4%E8%A9%95%E4%BC%B0-%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E6%A8%82%E8%A6%8B%E5%AE%8F%E5%9C%8B%E6%94%AF%E6%8C%81%E7%9A%84%E6%AD%A3%E9%9D%A2%E8%81%B2%E9%9F%B3-%E9%A1%98%E7%BA%8C%E6%8E%A8%E5%8B%95%E4%BA%A4%E6%B5%81%E5%90%88%E4%BD%9C-123708723.html",
+          "published_at": "2026-12-25T04:37:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250167.aspx",
+          "published_at": "2026-12-25T08:43:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250226.aspx",
+          "published_at": "2026-12-25T12:27:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684038",
+          "published_at": "2026-12-25T12:36:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "正副議長選舉傳跑票 國民黨重申違紀一律開除黨籍",
+      "summary_zh": "各縣市議會舉行正副議長選舉，國民黨在基隆市、新北市等地傳出議員跑票。國民黨文傳會主委陳以信表示，凡違反正副議長選舉紀律者，一律依規定開除黨籍。",
+      "why_it_matters": "國民黨強調嚴明黨紀並祭出開除黨籍處分，將影響地方議會黨團的凝聚力及未來政治佈局。",
+      "original_title": "正副議長選舉 國民黨：違紀一律開除黨籍",
+      "published_at": "2026-12-25T06:59:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-25/1078779",
+          "published_at": "2026-12-25T06:59:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "三立新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ybXFQNkVLc1YzcXlITml5OVIzNXFXVm5PUHVqQm9EY1JjbWtweWpaY0U1UW0wb2RPMmROQVdqMG05ZmdZSzQzcg?oc=5",
+          "published_at": "2026-12-25T07:06:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261225/3294769.htm",
+          "published_at": "2026-12-25T15:14:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250170.aspx",
+          "published_at": "2026-12-25T08:58:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683876",
+          "published_at": "2026-12-25T09:03:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國涉透過間諜與人頭公司竊取台灣晶片技術",
+      "summary_zh": "美國紐約時報報導，中國為取得台灣先進半導體技術，將情報活動目標擴大至晶片產業。其手法包含吸收間諜、設立人頭公司挖角工程師，以及走私AI晶片與伺服器等。",
+      "why_it_matters": "中國持續透過間諜與人頭公司竊取台灣晶片技術，凸顯台灣高科技產業面臨嚴峻的資安與營業秘密保護挑戰。",
+      "original_title": "中國獵取台灣晶片技術 紐時揭間諜、人頭公司與走私手法",
+      "published_at": "2026-12-25T09:37:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250191.aspx",
+          "published_at": "2026-12-25T09:37:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962542",
+          "published_at": "2026-12-25T09:45:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zRlhNcVBidmhzVl85N29TOFNfZkVhT2tiMGNtc2M3YVBqRjgyNFV0SzNkckV4aHpibnJRbHJhV1BTaWJSRXRZckUxcVZXSE02?oc=5",
+          "published_at": "2026-12-25T10:01:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國宣稱台灣東部海域執法 吳釗燮批赤裸擴張主義",
+      "summary_zh": "中國宣布在台灣東部海域展開海上交通執法專項行動。國安會秘書長吳釗燮透過社群平台發文批評，北京以一個中國為依據聲稱台灣一切屬於中華人民共和國，這是赤裸裸的擴張主義。",
+      "why_it_matters": "中國宣稱在台灣東部海域執法及台灣高層的強烈回應，加劇了台海周邊的海域安全與地緣政治緊張。",
+      "original_title": "中國宣稱台灣東部海域執法 吳釗燮批擴張主義",
+      "published_at": "2026-12-25T10:22:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
+          "published_at": "2026-12-25T10:22:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683973",
+          "published_at": "2026-12-25T10:30:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684011",
+          "published_at": "2026-12-25T11:43:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "22縣市議長選舉落幕 國民黨拿下14席、民進黨3席",
+      "summary_zh": "全台22縣市舉行正副議長選舉，議長部分由國民黨拿下14席、民進黨3席、無黨籍5席。其中高雄議會由議長康裕成連任，創下高雄縣市合併後首例。",
+      "why_it_matters": "地方正副議長選舉結果底定，藍綠及無黨籍的席次分佈將直接牽動地方政治生態與府會互動。",
+      "original_title": "22縣市議長選舉結果出爐 藍14席綠3席無黨籍5席",
+      "published_at": "2026-12-25T10:01:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250199.aspx",
+          "published_at": "2026-12-25T10:01:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683955",
+          "published_at": "2026-12-25T10:12:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "經濟部：看好台灣今年經濟成長率不看淡AI長線發展",
+      "summary_zh": "經濟部長龔明鑫表示，觀察9與10月出口維持高成長，台灣2026年經濟成長率有可能達13.54%。他強調不擔心AI短期風雨，並指出部分高科技產業訂單能見度已看到2029年。",
+      "why_it_matters": "經濟部長對AI長線發展與全年經濟成長的樂觀預估，有助於提振市場對台灣高科技出口與總體經濟表現的信心。",
+      "original_title": "龔明鑫：不擔心AI短期風雨 有廠商預定2030年後土地",
+      "published_at": "2026-12-25T11:35:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612250222.aspx",
+          "published_at": "2026-12-25T11:35:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9962652",
+          "published_at": "2026-12-25T11:45:54Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄烏耶誕停火進入尾聲 雙方互控違反協議",
+      "summary_zh": "俄羅斯與烏克蘭為期48小時的耶誕停火進入尾聲，雙方在停火倒數時互通報對方違反停火情事。莫斯科目前並不打算延長此次停火。",
+      "why_it_matters": "俄烏短暫停火協議未能順利延長且雙方互控違約，顯示戰事短期內難以緩解，持續牽動國際能源與地緣政治局勢。",
+      "original_title": "俄烏48小時耶誕停火進入尾聲 雙方互控違反協議",
+      "published_at": "2026-12-25T11:58:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "published_at": "2026-12-25T11:58:39Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250224.aspx",
+          "published_at": "2026-12-25T11:59:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB%E7%AC%AC%E4%B8%80%E9%9A%8E%E6%AE%B5%E6%8E%A5%E8%BF%91%E5%B0%BE%E8%81%B2-%E9%9B%99%E6%96%B9%E4%BA%92%E6%8C%87%E5%B0%8D%E6%96%B9%E9%81%95%E5%8F%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0",
+          "published_at": "2026-12-25T12:03:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962674",
+          "published_at": "2026-12-25T12:06:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T12:09:52Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本My Number系統遭駭 恐30萬人個資外洩",
+      "summary_zh": "日本政府的行政服務線上平台My Number入口網站相關系統遭駭客入侵，恐有30萬人個資外洩。其中包含約1萬1000人的金融機構帳戶資料與9000人的個人編號，部分線上服務已暫停。",
+      "why_it_matters": "日本重要行政數位平台遭大規模駭客入侵並外洩個資，凸顯政府數位基礎設施的資安防護漏洞。",
+      "original_title": "日本行政系統My Number遭駭 恐30萬人個資外洩",
+      "published_at": "2026-12-25T07:04:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250133.aspx",
+          "published_at": "2026-12-25T07:04:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962359",
+          "published_at": "2026-12-25T07:12:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德籲立院審查總預算案 讓地方建設順利推動",
+      "summary_zh": "總統賴清德在台東縣表示，長照3.0及每人每月發放5000元的0至18歲成長津貼將開跑，並呼籲立法院依法審查中央政府總預算案。他指出這能讓地方建設順利推動。",
+      "why_it_matters": "總統公開呼籲立法院審查總預算案，牽動中央與地方財政分配及各項社會福利政策的推動時程。",
+      "original_title": "賴總統籲立院依法審總預算案 讓地方建設順利推動",
+      "published_at": "2026-12-25T08:16:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612250157.aspx",
+          "published_at": "2026-12-25T08:16:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "南韓最高法院院長遭彈劾 引發大規模學生遊行抗議",
+      "summary_zh": "南韓最高法院院長曹喜大遭國會彈劾，執政的共同民主黨指其在前總統尹錫悅戒嚴案中未能維護司法權威。此舉引發約5000名南韓大學生遊行抗議，批評彈劾威脅民主與法治。",
+      "why_it_matters": "南韓司法首長遭彈劾引發大規模學生抗議，反映出政壇動盪已進一步衝擊司法獨立與社會穩定。",
+      "original_title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
+      "published_at": "2026-12-25T08:59:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T08:59:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "記憶體供需訊號分歧 NAND Flash與DDR5價格走跌",
+      "summary_zh": "全球記憶體供需訊號分歧，TrendForce數據顯示DDR4 16Gb跌29%、DDR5 16Gb跌18%，NAND Flash近兩月近腰斬。市調機構預估，2027年記憶體恐提早面臨供過於求。",
+      "why_it_matters": "記憶體現貨價走弱與未來供過於求的預期，將對台灣相關記憶體大廠與供應鏈的營運表現產生潛在影響。",
+      "original_title": "記憶體價格反轉？NAND Flash高點崩跌59%、DDR5跌了18%",
+      "published_at": "2026-12-25T07:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704636",
+          "published_at": "2026-12-25T07:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zYXZZRE50V1dDdVR2Y0ZMSzY3d0R4bk1XdWFyYll2OXU4ZmYwd25aUDVVU0t2QjVDNGRzOWg5dU1YWndHb1V0M1kzMklFek0?oc=5",
+          "published_at": "2026-12-25T07:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "戰爭推升全球能源帳單 歐亞負擔最重美俄成大贏家",
+      "summary_zh": "受美伊和俄烏兩場戰爭影響，今年全球能源價格飆漲，能源進口國因此多付出6,800億美元。其中歐盟、中國大陸和印度負擔最重，美國和俄羅斯則成為最大受益國。",
+      "why_it_matters": "全球能源帳單大增6,800億美元並由歐亞負擔最重，反映地緣政治衝突對全球經濟與能源成本造成顯著衝擊。",
+      "original_title": "兩場戰爭讓全球今年多付6,800億美元能源帳單 美俄成大贏家",
+      "published_at": "2026-12-25T07:11:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962356",
+          "published_at": "2026-12-25T07:11:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本內閣會議敲定2027年度預算 總額與防衛費皆創歷史新高",
+      "summary_zh": "日本政府在內閣會議上敲定2027年度預算案，一般會計歲出總額達151兆6587億日圓，創下歷史新高。其中防衛費達到13兆3891億日元，幾乎增加至2026年度初始預算的1.5倍。",
+      "why_it_matters": "日本2027年度預算總額與防衛費雙雙創下歷史新高，顯示其積極擴大財政支出與強化國防反擊能力的政策轉向。",
+      "original_title": "日本2027年度預算近31兆創新高 防衛費大增48%",
+      "published_at": "2026-12-25T05:50:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612250109.aspx",
+          "published_at": "2026-12-25T05:50:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E8%A1%9B%E8%B2%BB%E7%8C%9B%E5%A2%9E-%E9%81%94%E6%AD%B7%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+          "published_at": "2026-12-25T09:07:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國半導體法案引發歐洲盟友反彈 日本恐遭中美夾擊",
+      "summary_zh": "美國國會通過《MATCH法案》限縮中國半導體設備取得，引發歐洲盟友強烈批評侵犯經貿自主權。日本若配合美國管制，前段設備業者營業利益率恐下滑20%至25%。",
+      "why_it_matters": "美國半導體新規引發歐洲反彈並使日本面臨中美夾擊與潛在利益受損，將對全球半導體供應鏈與跨國經貿關係產生重大影響。",
+      "original_title": "美國《MATCH法案》引爆盟友反彈！歐洲痛批霸權行徑、日本半導體業恐遭中美夾擊",
+      "published_at": "2026-12-25T06:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704679",
+          "published_at": "2026-12-25T06:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZVlZ2S09mMWJZclpfUlJLWEZ2dk9ScE9mcXlJaVlfb05EQW8yOVNXTGc5R3A2emV5eno3MEJPSW1kVy10aXJVZGhlYUFXLXc?oc=5",
+          "published_at": "2026-12-25T06:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK收視觀眾增長有86%來自海外，中文觀眾超越韓國國內",
+      "summary_zh": "LCK收視觀眾的增長中有86%來自海外，其中中文觀眾的數量更超越韓國國內。",
+      "why_it_matters": null,
+      "original_title": "LCK 시청자 증가분 86% 해외 유입…중국어가 국내 추월",
+      "published_at": "2026-12-25T05:21:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "재경일보（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vUGk4TFRRSUJSckNEcHBXODNvTmxQYmtPakpHekVaSklZZk9aWHZiN1E5cjFMZURfM2U0M1FzdkdRQUJRSHhLZ1FOaw?oc=5",
+          "published_at": "2026-12-25T05:21:38Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Dplus KIA再爆多個電競項目欠薪，傳出負責人失聯",
+      "summary_zh": "Dplus KIA繼英雄聯盟後，再被爆出在PUBG Mobile、VALORANT與R6等4個電競項目欠薪，且戰隊目前聯絡不上負責人。",
+      "why_it_matters": null,
+      "original_title": "不只《英雄聯盟》！DK再爆4個電競項目欠薪 現在竟連戰隊都聯絡不上負責人",
+      "published_at": "2026-12-25T07:37:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "RG.org（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWpoakZqTzdfTnN2cXhHZExzbkx1Qk8xSzBoWDlYaUN4RWhtd3JYYUxjT080LW9udldqbWktUXBzZld5XzhIdjUydW03VFg3YlVIT2FHcVprVnVZSU1nOF8xVm5jb1NxbHZzQkF0Q1laM3FheXI4c3h2UUJkU3o1eDYyRXpULVFyTUpTMWZQM3Y0NG1SUE1YSA?oc=5",
+          "published_at": "2026-12-25T07:37:22Z",
+          "language": "en"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOX0pNM3VPZC1hOTJKNDdFTDJGWm50Nm00VzZRVVFqdm4taUVxUlBZdWRFOFI3Y0JVemNCaUFDcTVwc3ZBcjRqYlFxbUZUb1AyaDdzeU0xRnRPZTMwSmpweGtRNjRwbGJmVkc5Z2xtWE1jRENTcTZpazFMOUZ3bU85SGhzVDdRb0lDMG55UnNERzdSWHRabm9zREFXOXRBMHI0cDQ4UEg5bXMwakVQdG40Q3N2Y0t5TWpNeVlEVFhTOGU3a3BVZl9hRGtyckVud2t6VnFrLXp3VVFsaWVGRWpBVHRORlRXMC1MeW1oTHZRcnZWeU44NVR6bDVtV2Vqa1kzNnFSTmt4Tmk3aUR0ZWxQWlc5bTRZSzFDNDhSYUxhZ3lNMW43UTJqdFAtdTVNMWRxMUV6MUtyRThLd2RPdVNXQTZueEhHSGdEcm9YcjZTZjZOMTBHNmVzRWp2dGVZLV82RW02ZTVkMkNOOHZiX3RRSDIyY19oQWdwanJkZVl2b2J2ZjFpN1BXZGMweFlpOWtsNk5oS1YzZ3NFTkdxdTJPWk1Jb0NnZ3EzZVIyb3NpM2E1eFhIbjdzOVFUejROYUlYY01FQmZRai1iYWF6aVJxV0FLdkMxcjlX?oc=5",
+          "published_at": "2026-12-25T09:02:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Sports Tiger（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHdrMHlrMVU3eTRMa2dCUUpmZnpEb0ZudUVQQm1WNHI3ZEZtVGZxTVFRSDJoWTBQQWxWMmY3cExJV0lEeEdFWERheDVDLTFUdHgzdU1LZUIzV0ZIUkthODk3aEdsZk0wMlJTeU1XR1VJSk9oYUhySTdtZDBZUGRhNXBWd2tHRFo2ZFRZWGp6ZFRaS2I3SVg2Y0N1U3k2dw?oc=5",
+          "published_at": "2026-12-25T11:24:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Team Vitality登上2026年電競組織觀看時數排行榜首位",
+      "summary_zh": "Team Vitality在2026年登上Esports Charts電競組織觀看時數排行榜首位，結束了T1長達四年的榜首衛冕。",
+      "why_it_matters": null,
+      "original_title": "Team Vitality tops Esports Charts' most-watched esports organizations of 2026",
+      "published_at": "2026-12-25T08:30:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVRSbi1MczQ3R1NWbm04RTZGWkQ5RkpOd0xzUS1YbGZJb2hiMUhFZkhvWE92TGlZSVVTUjlocmpMbDhLVU0wS090OXNiNEYyQXFOMTFSM0lOeVA3THJTeUpMdHo5UTVzUzNIQUhUZGpDbkF1ZndBU0xYM25HeTcyWDZWOVlVSTdoaGhoZUY2RmpJU3VkVjZRdW1vdlVQVE5wTkFiRGFhTGwzS1lWMnlnRGxrOVhFS08zZlpHMA?oc=5",
+          "published_at": "2026-12-25T08:30:00Z",
+          "language": "en"
+        },
+        {
+          "name": "escorenews.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmlCbGFuZnZ4S1VsN0FKTzFrQzNtQmFaOWlBV2NMV3RxLXhGTVd6aUZQc1owMXo3YW5LXzVSTTR5MUxDTWptU3doY1VVc0RUeTdXOWF5TUVWSVV1REFBT1BRblJxWDlId3ZsNC1jMGpGU3NLTVhsU2hCVnd3dXVwTTgwYVk0bFpHMUNXbzU1eVhIaEdjTWUzYTF1NGotX3FoUzlhSFBIQldqSVNVb09aa25nemI5eGJNeTYtZkd6WFg0RkpJNVZSVTEzcHg?oc=5",
+          "published_at": "2026-12-25T10:24:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Gaules重啟g3x青訓隊投入CS2賽場，不阻礙選手轉會至更大戰隊",
+      "summary_zh": "Gaules重啟g3x青訓隊投入CS2賽場，並表示此舉不會阻礙選手轉會至更大戰隊。",
+      "why_it_matters": null,
+      "original_title": "Gaules brings g3x back to CS2 as an academy that won’t block moves to bigger teams",
+      "published_at": "2026-12-25T07:20:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1dYcEc1RnQ5UXV4SGpjdXZZNExCMldXLWNCQnMyeHJFS0g4NThIeU5KYjczTGhjSUFQTGxGbFZodHRXYTI5OW15M1FLNEQtcE05YTZnTnVHbjZvelloT2k5T3F6UGtiY01QdmsyYVItblhFZnI4QVlyMk94bDllV18xWDBkbXQ0U0tMRnl0azhGZEYta0VkNzdFS25uVU1Xbl8tenFkenVjR08tWDBNaGMyMW5jWTQ?oc=5",
+          "published_at": "2026-12-25T07:20:53Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "2026年電競年度數據出爐，M7收視峰值超越英雄聯盟世界賽",
+      "summary_zh": "2026年電競年度數據顯示，M7的收視峰值達到568萬，超越了英雄聯盟世界賽。",
+      "why_it_matters": null,
+      "original_title": "2026電競年度數據出爐 M7收視峰值568萬超車英雄聯盟世界賽",
+      "published_at": "2026-12-25T04:29:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "品傳媒（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZLXh0MzdGbHZXaGtvdzJ3b1cyZkozNlFWdU9PTEc0LWpYclRicEh2LWJfelhkeHhuOGFqMmM4U2UzYWpkb19BdzBlTXZ5UHM?oc=5",
+          "published_at": "2026-12-25T04:29:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 55542,
+    "output_tokens": 23872,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 55542,
+        "output_tokens": 23872
+      }
+    ],
+    "errors": [
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 7 批 / gemini：gemini HTTP 503（第 1 次）",
+      "最後檢查 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
