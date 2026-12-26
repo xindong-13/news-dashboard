@@ -1,0 +1,892 @@
+{
+  "edition_id": "2026-12-26-night",
+  "edition_type": "night",
+  "published_at": "2026-12-26T20:50:34.591854+08:00",
+  "window": {
+    "from": "2026-12-26T11:50:29.583463+08:00",
+    "to": "2026-12-26T20:50:34.591854+08:00"
+  },
+  "briefing": [
+    "台88線萬丹段發生遊覽車與砂石車等3車追撞事故，造成1死8傷。",
+    "台鐵EMU3000型新自強號在台南柳營站發生第9車廂轉向架出軌事故。",
+    "美國總統川普擬簽署晶片出口管制法案，中國警告恐引發全球經濟混亂。",
+    "台積電2026年第一季全球晶圓代工市佔率達72.3%，遠甩三星的6.6%。",
+    "LCK調查發現Dplus KIA營運商違反規定涉及欠薪，將著手出售其參賽席位。"
+  ],
+  "headlines": [
+    "evt_008",
+    "evt_003",
+    "evt_007",
+    "evt_006",
+    "evt_001"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49250.43,
+      "change": -1037.75,
+      "change_pct": -2.064,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-26T12:53:27Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "巴西南部安養院耶誕夜大火，釀至少14死8傷",
+      "summary_zh": "巴西南部一間安養院在耶誕夜發生火災，造成至少14人死亡、8人受傷。當地官員指出，另有多人從該設施中獲救。",
+      "why_it_matters": "安養機構的耶誕夜火災造成重大傷亡，凸顯高齡照護機構的消防安全與緊急應變機制備受關注。",
+      "original_title": "巴西南部安養院耶誕夜大火 至少14死8傷",
+      "published_at": "2026-12-26T07:06:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260079.aspx",
+          "published_at": "2026-12-26T07:06:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:10:29Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普擬簽署晶片出口管制法案，中國警告恐引發全球經濟混亂",
+      "summary_zh": "美國總統川普計劃簽署晶片出口管制法案，他並坦言該法案很可能引發大規模貿易戰或更嚴重的後果。中國對此警告，此舉將引發全球經濟混亂。",
+      "why_it_matters": "美中之間的晶片出口管制若進一步升級並引發貿易戰，將對全球半導體供應鏈及國際經濟秩序造成強烈衝擊。",
+      "original_title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "published_at": "2026-12-26T05:51:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T05:51:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "查德軍隊巡邏隊遭博科聖地襲擊釀56死，軍方稱擊斃逾200名激進份子",
+      "summary_zh": "查德軍方表示，武裝組織博科聖地在查德湖地區發動攻擊，造成56名官兵喪生、145人受傷。軍方深夜發布聲明指出，在隨後的衝突中已擊斃超過200名激進份子。",
+      "why_it_matters": "西非洲國家面臨日益嚴峻的激進團體跨國暴力威脅，查德軍方與武裝組織的嚴重衝突凸顯該地區的安全危機加劇。",
+      "original_title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "published_at": "2026-12-26T07:12:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260081.aspx",
+          "published_at": "2026-12-26T07:12:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T08:34:20Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "published_at": "2026-12-26T11:32:03Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電全球晶圓代工市佔達72.3% 遠甩三星",
+      "summary_zh": "外媒分析指出，台積電2026年第一季全球晶圓代工市佔率達72.3%，遠甩三星的6.6%。在AI晶片需求推升下，台積電在2奈米及3奈米製程的市佔率約達90%，產線長期保持滿載。",
+      "why_it_matters": "台積電在先進製程與全球晶圓代工市佔率持續拉開差距，鞏固其在全球AI硬體供應鏈中的絕對主導地位。",
+      "original_title": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點",
+      "published_at": "2026-12-26T12:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705440",
+          "published_at": "2026-12-26T12:10:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "三大科學園區廠房佔比不到1% 創造全台近七成營業利益",
+      "summary_zh": "經濟部統計顯示，2025年三大科學園區的工廠佔全台家數不到1%、從業員工人數約佔一成，卻創造全台約四分之一的工廠營收及近七成營業利益。園區整體利潤率達33.1%，遠高於全體工廠平均的12.4%。",
+      "why_it_matters": "三大科學園區是台灣製造業獲利的核心支柱，其高利潤率對台灣整體經濟與出口表現具有決定性影響。",
+      "original_title": "三大科學園區不到1%工廠 創造全台近七成營業利益",
+      "published_at": "2026-12-26T09:09:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963690",
+          "published_at": "2026-12-26T09:09:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "roster",
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK調查發現Dplus KIA營運商欠薪違規，將著手出售其參賽席位",
+      "summary_zh": "LCK調查發現Dplus KIA營運商違反規定涉及欠薪，將著手出售其參賽席位。其欠薪問題已擴及多個部門，包含手遊隊數月未領薪及虹彩六號隊遭解散。",
+      "why_it_matters": "知名電競戰隊營運商因財務與欠薪違規面臨出售席位，對職業電競聯賽的營運規範與選手權益保障產生重大影響。",
+      "original_title": "LCK finds Dplus KIA operator in breach over unpaid wages and moves to sell its slot",
+      "published_at": "2026-12-26T07:26:07Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "蕃新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZGg1YzRiYUxfVDBtQTNHeExBRXljVk9yZjVwZjVHengyc2NudmgwUG9rTE5ETEFQOTFDRDYtbzluMlNKaEJ0cVlnQ1ZzMmRuWGc?oc=5",
+          "published_at": "2026-12-26T07:26:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "게임와이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWXNFWXMxNGZwY0IxSnRodXA0ZFN3bm5mMTV6dWdubGNpejFSRzlQb2pXX0VHUVZIRjBrYVAzNU1XOGxicU1BbFBTRWNKSmh4WFRSTzlKdU1XTXVYZ3VZcGtxelhtaE3SAWtBVV95cUxQQ2N2OWhmZHkzQzlFMmtKS1d2NU9KdDJwYUhEb0xCb3J5bzlkMi1BYXpqU2xJeUNpOFJ3bEYyZkg3SndSeXNoWU1GOWI2VWlKejh0VE5RUFpkTGZBUkFKd1EwY29aYi12YUgxRQ?oc=5",
+          "published_at": "2026-12-26T09:10:36Z",
+          "language": "ko"
+        },
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEFLU01FRDVHWHdQT1ZrNUc4TjJCNXdQSC1zbDdRUTdubFRpTzZkM3NMQW11ZlRpbEh1NVJHYTdGcWFUQUpZeU1ZbkVUYXFRUUxaOHJseFNtUXFMSHBkSXIxelVNU3FVdFduelNGb2dCMGdXd0xyZGNPZHFYc1ZLWlU0ejdwZnk3V095MVhIVERmQ2NjcnhCeEx0Y2h1QmNOQVJqeDVEa2hCZHRBU3FSVl9HV0lSVkpVanc?oc=5",
+          "published_at": "2026-12-26T09:28:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台鐵EMU3000型新自強號台南柳營站出軌 無人傷亡",
+      "summary_zh": "台鐵132次EMU3000型新自強號下午在台南柳營站發生第9車廂轉向架出軌事故，造成列車採單線雙向行車。車上1名65歲女性因左下肋骨疼痛送醫，所幸無人死亡。",
+      "why_it_matters": "台鐵新自強號發生出軌事故並導致人員受傷及班次受阻，再次引發大眾對鐵路運輸安全與車輛檢修機制的檢視。",
+      "original_title": "以為要死了！新自強號出軌 出事車廂乘客現場恐怖畫面曝光",
+      "published_at": "2026-12-26T07:49:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyX2RBZDctdmRRQUJlcU1pS3VPbjBwTjhHOHd4T3IwMFJpcG5VdUFLczdfYjJENW96TUNZWTloeW1WVFVxZXRSaG9oaHFldDNSbkRNREZFYW45VUJTUnJz?oc=5",
+          "published_at": "2026-12-26T07:49:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612260097.aspx",
+          "published_at": "2026-12-26T08:26:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684488",
+          "published_at": "2026-12-26T08:36:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684589",
+          "published_at": "2026-12-26T11:16:12Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台88線萬丹段遊覽車與砂石車追撞 釀1死多傷",
+      "summary_zh": "屏東台88線快速道路東向車道發生遊覽車與砂石車等3車追撞事故，台灣好行遊覽車52歲盧姓司機受困車內，送醫搶救後宣告不治，另有8名乘客輕傷。",
+      "why_it_matters": "高屏地區重要快速道路發生客運與大型車輛追撞致死事故，影響交通並凸顯營業大客車的行車安全問題。",
+      "original_title": "台88線萬丹段3車追撞11傷！遊覽車撞砂石車 駕駛送醫不治",
+      "published_at": "2026-12-26T03:54:32Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E5%A5%BD%E8%A1%8C%E9%81%8A%E8%A6%BD%E8%BB%8A%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85-%E5%8F%B8%E6%A9%9F%E9%80%81%E9%86%AB%E4%B8%8D%E6%B2%BB8%E4%B9%98%E5%AE%A2%E8%BC%95%E5%82%B7-115432626.html",
+          "published_at": "2026-12-26T03:54:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612260099.aspx",
+          "published_at": "2026-12-26T08:36:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684493",
+          "published_at": "2026-12-26T08:45:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684489",
+          "published_at": "2026-12-26T11:05:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612260154.aspx",
+          "published_at": "2026-12-26T11:54:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684634",
+          "published_at": "2026-12-26T12:00:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "伊朗揚言將美國中東AI資料中心與能源設施列為打擊目標",
+      "summary_zh": "伊朗官員揚言，若美國再度發動攻擊，將把美國在中東的AI基礎設施、航空母艦以及每天2500萬桶石油與20億立方公尺天然氣產能列為打擊目標。此前，伊拉克民兵組織已襲擊科威特境內美軍基地。",
+      "why_it_matters": "中東地緣政治衝突擴大至美軍基地與關鍵AI、能源基礎設施，恐對全球能源供應與科技基礎建設安全造成直接威脅。",
+      "original_title": "伊朗揚言摧毀美國中東AI資料中心！航母、油氣設施列打擊目標 伊拉克民兵襲擊美軍基地",
+      "published_at": "2026-12-26T04:01:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705345",
+          "published_at": "2026-12-26T04:01:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WQXpGS21LRUN1Nl80WExLRWJBTXJfOFBMdHlxZWZkYW1WckExWU9GNFQ0TnR5cUI3VnRrSTJMX1VWdGVScERhSUJuenNNbUU?oc=5",
+          "published_at": "2026-12-26T04:01:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "軟銀暫停SB Energy上市計畫，引發資料中心融資疑慮",
+      "summary_zh": "軟銀宣布無限期暫停旗下SB Energy的IPO計畫，導致OpenAI位於俄亥俄州的資料中心面臨融資危機，其2028年投運目標面臨挑戰。該資料中心園區投資規模達5000億美元，且相關投資與信貸額度均與該IPO掛鉤。",
+      "why_it_matters": "大型資料中心融資計畫因軟銀暫停上市而受阻，對龐大AI基礎建設的資金鏈與建設進度帶來不確定性。",
+      "original_title": "軟銀SB Energy IPO無限期喊停！OpenAI星際之門5000億美元資料中心面臨融資危機",
+      "published_at": "2026-12-26T06:10:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705341",
+          "published_at": "2026-12-26T06:10:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "行政院力推無人機產業，規劃多年採購打造國家隊",
+      "summary_zh": "行政院官員表示，台灣無人機產值在3年內翻倍，今年預估突破200億元。經濟部規劃未來5年編列超過440億元，結合公部門約5萬架採購需求，並投入逾100億元研發及建立20餘處場域，打造非紅供應鏈國家隊。",
+      "why_it_matters": "政府大規模投入資金與採購計畫推動無人機產業，有助於台灣建構自主防衛供應鏈並搶佔亞太市場。",
+      "original_title": "國家隊成形！無人機產值3年翻4倍 龔明鑫揭5年砸逾440億元採購5萬架",
+      "published_at": "2026-12-26T04:18:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705389",
+          "published_at": "2026-12-26T04:18:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "彰化縣議員張雪如跑票遭民眾黨中評會除名",
+      "summary_zh": "彰化縣議員張雪如在正副議長選舉中，未遵守參選切結書承諾將票投給國民黨推派人選，違反黨紀。民眾黨中評會召開臨時會議，決議將其予以除名處分。",
+      "why_it_matters": null,
+      "original_title": "彰化縣議員張雪如跑票 民眾黨中評會決議予以除名",
+      "published_at": "2026-12-26T08:08:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684456",
+          "published_at": "2026-12-26T08:08:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPMnRodzVUQ1dqZXU4dVdtQWdGMDQ3UURLSFNWWU5GTUctSFBjYjd0NkkzM09OMkVuYTRDdnhNZXk4NU5uelBBZktxamZ3NXdqR2hESnlKYTFOd2JSNzlCTDBWQ1Q5VDZVTGIzeE9HVzhZSGVCNTZ4ckdtZi1kdUpLMU1DNGlGREVEdUs1cnEzMXZidDRsR2ozRy0zSmdsUWVyTlg2NGF5empJVWFra2hXNnU3SFRpeG9ZdzZaNEVMaG9HVUdJWGxyb3V2bnBzeWNLU0Y5ZlJOQ0w2WWtJeVdGMHVVSUliSGtURmdiYUpELXdFYnhKMm5UNkIyd1ptNGg5elhIUi1fdS1JR3BJajdMLVZrNy1HdEwwZXlRTkhKck9XMkxyTTl6c1cybk5UVHpNV0pVVU1tT3RvUzVFekktWWFad05Ubmp2V0IxRTBoaU9fMTZ1LWJlZFZSeTNTVzQ?oc=5",
+          "published_at": "2026-12-26T08:18:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612260096.aspx",
+          "published_at": "2026-12-26T08:23:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684475",
+          "published_at": "2026-12-26T08:27:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684541",
+          "published_at": "2026-12-26T09:49:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "藍委洪孟楷籲反廢死應列總統參選人首要政見",
+      "summary_zh": "針對殺警案二審改判無期徒刑引發議論，國民黨立委洪孟楷表示，國民黨總統參選人應將堅定反對廢死、依法執行死刑列為首要政見。他並主張，候選人應宣示在就職後一個月內，將符合法定執行要件的死刑定讞案件全數執行。",
+      "why_it_matters": null,
+      "original_title": "藍委籲回應人民期待 反廢死應列總統參選人首要政見",
+      "published_at": "2026-12-26T09:27:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "壹蘋新聞網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFJYSWhsVWRRWUd3cUNBN1Q0SEJpSE9odUVmV0RNUW1BUUFiX2xsd2RvS2Q2Szc3eVJleEZKellJRXVFV3pzN0czWThBWkg5cjk0ZklvcGNIbklCZU81S19OTFkyNXpidHFwbGc3cTdhbDlWdkJMbGdxTGlhRktPZlltQQ?oc=5",
+          "published_at": "2026-12-26T09:27:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261226/3295212.htm",
+          "published_at": "2026-12-26T17:48:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612260144.aspx",
+          "published_at": "2026-12-26T11:16:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684613",
+          "published_at": "2026-12-26T11:30:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "北海道暴雪交通癱瘓 新千歲機場管制抵達航班",
+      "summary_zh": "日本北海道遭遇猛烈風雪，多地降雪量刷新12月觀測紀錄，其中札幌24小時降雪量達44公分，路面電車更是10年來首度因大雪全線停駛。由於鐵路持續停駛，新千歲機場宣布下午3時55分至晚間8時暫時限制抵達航班數量，以避免旅客受困。",
+      "why_it_matters": null,
+      "original_title": "北海道暴雪交通癱瘓 新千歲機場管制抵達航班數量",
+      "published_at": "2026-12-26T08:14:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260093.aspx",
+          "published_at": "2026-12-26T08:14:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963649",
+          "published_at": "2026-12-26T08:21:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260125.aspx",
+          "published_at": "2026-12-26T09:56:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963743",
+          "published_at": "2026-12-26T10:06:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260153.aspx",
+          "published_at": "2026-12-26T11:53:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963829",
+          "published_at": "2026-12-26T12:01:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "專家建議以300億資本起步 打造台灣主權財富基金",
+      "summary_zh": "因應全球地緣政治與供應鏈重組，台灣智庫發布主權財富基金政策白皮書，建議以新台幣300億元國家自有資本起步。專家指出，此舉可透過海外投資取得關鍵資源與技術，強化經濟安全並累積產業發展資源。",
+      "why_it_matters": null,
+      "original_title": "打造主權基金強化經濟安全 專家建議：300億國家自有資本起步",
+      "published_at": "2026-12-26T06:26:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260072.aspx",
+          "published_at": "2026-12-26T06:26:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963564",
+          "published_at": "2026-12-26T06:36:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "晶豪科發布資安事件公告 已採取必要防護措施",
+      "summary_zh": "晶豪科發布資安事件公告，證實部分資訊系統遭受攻擊，駭客組織並在暗網宣稱取得部分資料。公司表示已採取必要防護及風險控管措施，並將持續強化網路安全與備份復原機制以維護營運穩定。",
+      "why_it_matters": null,
+      "original_title": "晶豪科網路資訊安全事件 已採取必要防護及風險控管措施",
+      "published_at": "2026-12-26T07:50:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963615",
+          "published_at": "2026-12-26T07:50:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260127.aspx",
+          "published_at": "2026-12-26T10:03:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963757",
+          "published_at": "2026-12-26T10:12:23Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "2027年電競賽事行事曆：主要大賽與日期總覽",
+      "summary_zh": "2027年電競賽事行事曆公布，涵蓋各項主要大賽與日期總覽。",
+      "why_it_matters": null,
+      "original_title": "Esports calendar 2027: All major tournaments, events and dates",
+      "published_at": "2026-12-26T09:35:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVdaSnRxQlh3dmJ0M1NSWkdWazI5V2kyX2UyOEpRMzFPdFNHSTZ5bEtzT0hpRXhQN2JBNVZEM0hIUVhMekxtOHJvaEU1bVI4Z1FKTnlkdU54ejV5MWo2aGx4bndoU2lMaERjelZyX2xCRHNqUjlLajBzc3NSTDhmcnp6UXcwUFkxSHVzaHdteEpVc2ZSSXB4bWl1N2VPdzVzSkxpc3VlVQ?oc=5",
+          "published_at": "2026-12-26T09:35:21Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "前芬蘭CS2選手tomsku在泰國遭槍擊身亡",
+      "summary_zh": "前芬蘭CS2選手tomsku在泰國遭到槍擊身亡。",
+      "why_it_matters": null,
+      "original_title": "Former Finnish AWPer tomsku shot dead in Thailand",
+      "published_at": "2026-12-26T10:48:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RNWdKSXJSVjFlNDhxZHl4T3VQSHR4MGRKUy1XanZQY19XbWlBMUpaSUE1SzRleVViTlhVSWZkd0s3RVJYcFZRNTFoRUFobDZjRmFBc0dBNjNNUlc5c2dfampCeDlYcWRNNnVKNFZEN2Rpc0lPLXdkT1hB?oc=5",
+          "published_at": "2026-12-26T10:48:28Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "s1mple談執教：我不會想成為教練",
+      "summary_zh": "電競選手s1mple在談及執教話題時表示，自己並不想成為教練。",
+      "why_it_matters": null,
+      "original_title": "s1mple on coaching: “I wouldn’t want to become a coach”",
+      "published_at": "2026-12-26T10:42:58Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55UjNUZzRxLTVXMnBwa2FZQnE5aWlYV2I5RHAtZHdrcHdjVy1CRnFFNV9pUUZzRGdHUER3cnFZVFJYM1gzQnl6M2RvQlFrOThnVWx2S1ppaXIzM05McXI5bmdTM29hVl9aXzVWWDhDZHhNYkN2dGNvWk1vSEY?oc=5",
+          "published_at": "2026-12-26T10:42:58Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Faker貼心舉動再添一樁，發現記者遲到主動擺姿勢配合拍攝引發討論",
+      "summary_zh": "《英雄聯盟》選手Faker被爆出暖心事蹟，當發現記者遲到或來不及拍照時，主動擺出姿勢並對著黑螢幕配合拍攝，引發網路討論與稱讚。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》Faker超暖事蹟再+1！被爆發現記者遲到二話不說「主動擺姿勢」給畫面被讚爆",
+      "published_at": "2026-12-26T05:29:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOS1kyNUV2a2pCUGRFMHVhRVFHd2hhSWx4TDNPNlFBUXM0QjFra252U2hmLWVIWHZkMFdzUVFNOU9zZXhnNC1XYVRTNDVlR1pNQW12VHBCSUJDMmp4bUs4UjRqTWhhbW53cWF1elNVak9PYWZzUEQxOXF3TEJ1X1lGY3F1TE9JcTVvRFI1elBha25wMWpXNjJKQVNJeWpsbzhZcXJ1Z3d0MDd5OW56ZjVyNzJDRjhWVVBEb1dFdXFMZno4Y3ZJc2tJeTBaM2VEX2oyVS1KMWQ3RDh1YWpVeGJqMVNRbjRPUzg4VEJGRmNHQV9FVjBVR3c5eVIyRzdsLTVCalAxX3BEdWY1TkVCVjVLcHNfclpSMzRHTVQzTFpETGZ1SmtpWG1yZTViZy03emRhdERfd3lmdUM3Z19wWGVHRFIydWJhY1o1ZEx6SExjbjJiaTk0ZlFNU2VtelJ5RTVjT3JPZXlid2R3MFdSdkF3bjlLZkhMVFE5ZzlCb1g5TjkzMC1JdXlFNmpmdlVyZUg5a2Z0RFNOZnZEVEFoT2xSRlJrZmI5bWZqX2xBMWtFeU40cjd6Z1lMVUVndGhUdUJyd2VsRnFDbkE4QXdSaDQzNE5tOXNtLUN1TlA0ZlM3b0lSQkVMQWdURW5YT2xDOVdJRkZfUnVGQ2RyOWIxc2pMbnpxNkdHRXJTNmE1aWRza1phSWp2THRV?oc=5",
+          "published_at": "2026-12-26T05:29:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxPaFpBcXF2TWxVN0ZLcFFTaHMyYlk0MFFCWkRZaDQtSFkxeDFyZXVSeS04WWd1Uk9sREhLemIzR05PUDYwc3VGQjhUb1B1eGtESUc3c25zYXhzNHZJeV9RbGZKeGVQTy1FVkVrMm1YbzBXRmtGc21iQ0twZ2tPTWlDSklyOUlTcVBqTTBaWDB5ZDVERkxGWHJDMjBPTHBXT2JWa2N1U2pvSlU3bHZfdEFpb242LXB2WjhQNFpfZGF0RGFXV0I1Uk1HaGpuRUdyc3BQVkJMOTczblV1cy0wVFpRQ3psR3ZoZVBBNzJfcU84MzhteGJSdTlzYkIxYXZ3ckVkUDVqVmNoUDF6dENDOXJoQ1ZpWnZJQUF5cHRXUVlYa0VYWjFJUXNUR0xzZW1LT1d5Zmc1QXlId0hlWkZfOVNVRnQ2b1IwYWpPTnJjRnRnU0cyX2VUTTFGZmY0LVRBZC1qVG9pOGg2OThCVWNmR0lwSzhjcHFlX0hCa09qczh2LUhab3RyYXFZOEFUR0dJektQMXNYdlRoMVdGZFR4a1l2aFVURFlsaGFMcndudkFWQlhwSUxyMjFCdUtrY1c0SEItcllGOEtrZWJ6MkpXOFNHTjN2X0hmbE9IbE00?oc=5",
+          "published_at": "2026-12-26T07:58:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53970,
+    "output_tokens": 24219,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 53970,
+        "output_tokens": 24219
+      }
+    ],
+    "errors": [
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "導讀 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": [
+    {
+      "source_id": "rfi_zh",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.rfi.fr/tw/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    }
+  ]
+}
