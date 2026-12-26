@@ -1,0 +1,882 @@
+{
+  "edition_id": "2026-12-26-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-26T11:50:29.583463+08:00",
+  "window": {
+    "from": "2026-12-25T20:50:29.871662+08:00",
+    "to": "2026-12-26T11:50:29.583463+08:00"
+  },
+  "briefing": [
+    "俄羅斯在耶誕停火結束後向基輔發射彈道飛彈，市長呼籲居民前往避難。",
+    "前時代力量立委徐永明宣布加入民眾黨，並以推動司法改革為首要目標。",
+    "剛果民主共和國首都金夏沙因暴雨引發洪水與山崩，造成至少115人死亡。",
+    "海軍陸戰隊中尉排長營區輕生，法院認定連長職場霸凌判賠75萬元。",
+    "2026年台股ETF績效排行榜由半導體主題型ETF包辦前五名。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_015",
+    "evt_005",
+    "evt_014",
+    "evt_002"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49285.84,
+      "change": -98.28,
+      "change_pct": -0.199,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-26T03:52:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯在耶誕停火結束後對基輔發動飛彈攻擊",
+      "summary_zh": "烏克蘭當局表示，俄羅斯在為期2天的耶誕節停火結束1個多小時後，於25日晚間向首都基輔發射彈道飛彈。基輔市長克里契科回報市內傳出多次爆炸聲響，並呼籲居民前往避難。",
+      "why_it_matters": "顯示俄烏雙方的短暫停火協議未能緩解戰局，區域衝突持續升溫，對歐洲安全與地緣政治局勢帶來進一步壓力。",
+      "original_title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "published_at": "2026-12-25T22:27:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
+          "published_at": "2026-12-25T22:27:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963005",
+          "published_at": "2026-12-25T22:36:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJS2RYaUpHWXdKcUZ3S2lWa0hhRjQ3NkUzYjdRWldWbkZDeTBScmFEUVN5VDVURTlDRVNTeDQ5bXcxZm9iTklrZEJ1RkNHVEhH?oc=5",
+          "published_at": "2026-12-25T23:51:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963028",
+          "published_at": "2026-12-25T23:51:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CBS News（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
+          "published_at": "2026-12-26T01:29:00Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T02:03:46Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
+          "published_at": "2026-12-26T02:39:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963221",
+          "published_at": "2026-12-26T02:45:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
+      "summary_zh": "受惠於AI資本支出帶動，2026年台股ETF績效排行榜由半導體主題型ETF包辦前5名。其中，中信關鍵半導體（00891）今年以來報酬率約58.9%，暫居績效榜冠軍。",
+      "why_it_matters": "反映出過去一年AI相關供應鏈為台股帶來強勁動能，半導體類股仍是支撐台股ETF報酬率的關鍵核心。",
+      "original_title": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
+      "published_at": "2026-12-26T02:30:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260020.aspx",
+          "published_at": "2026-12-26T02:30:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963193",
+          "published_at": "2026-12-26T02:36:44Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "投顧展望2027年台股 預期慢牛走勢指數有望挑戰新高",
+      "summary_zh": "展望2027年台股，多家投顧高層一致預期走勢將轉為慢牛格局，高點落在下半年。在企業獲利成長可期下，樂觀情境認為指數有望挑戰5萬點。",
+      "why_it_matters": "法人對2027年台股抱持樂觀態度，預期企業獲利與慢牛走勢將成為影響台股長線表現的重要方向。",
+      "original_title": "4大投顧高層展望2027年台股：慢牛走勢 5萬點不是夢",
+      "published_at": "2026-12-26T00:57:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612260011.aspx",
+          "published_at": "2026-12-26T00:57:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9963078",
+          "published_at": "2026-12-26T01:06:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美股耶誕行情強勁反彈 投資人聚焦聯準會會議紀錄",
+      "summary_zh": "美國股市在耶誕節前夕強勁反彈，標普500指數六大交易日內大漲6.6%。投資人正聚焦即將公布的聯準會會議紀錄，以尋找未來升息步調的線索。",
+      "why_it_matters": "聯準會後續的貨幣政策走向與升息次數，將直接牽動美股及全球金融市場的資金流向。",
+      "original_title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄",
+      "published_at": "2026-12-26T02:18:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pN1o0TXUwbFA4Rm0za3pQZnVLU28zSXlyR2YyY1RWTEVPb01SVGt3VGdJNThtWEtrVkJnSHlPQ2lwdHdlRGhfeW1lTHN5UnNC?oc=5",
+          "published_at": "2026-12-26T02:18:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9963171",
+          "published_at": "2026-12-26T02:18:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "民主剛果首都暴雨成災 引發山崩釀至少115死",
+      "summary_zh": "剛果民主共和國首都金夏沙因連日暴雨引發洪水與山崩，道路遭到沖毀、房屋被泥流掩埋。當地官員指出，這起天災已造成至少115人死亡、12人失蹤，搜救行動持續進行中。",
+      "why_it_matters": "重大天災造成首都百餘人死傷，對當地基礎設施與社會安全帶來嚴重衝擊。",
+      "original_title": "民主剛果首都金夏沙暴雨成災 至少115人死亡、12人失蹤",
+      "published_at": "2026-12-25T16:08:22Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261225-%E5%89%9B%E6%9E%9C-%E9%87%91-%E9%A6%96%E9%83%BD%E9%87%91%E6%B2%99%E8%96%A9%E8%87%B4%E5%91%BD%E6%B4%AA%E7%81%BD-%E7%99%BE%E9%A4%98%E4%BA%BA%E9%81%87%E9%9B%A3",
+          "published_at": "2026-12-25T16:08:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260005.aspx",
+          "published_at": "2026-12-25T20:46:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962964",
+          "published_at": "2026-12-25T20:54:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "東森新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JSlpuX1p2VXFBU2k1YXRfdGlfU3c5OXN6NXpvSmkycUs5TnFZTXJGYndOeENtT0ZLQnN2bVBzLWdSUk1vRUllOVc0ZDBoRTRyX19j?oc=5",
+          "published_at": "2026-12-26T00:40:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "科威特指控無人機攻擊來自伊拉克 警告危險升級",
+      "summary_zh": "科威特指控24日針對該國發動的無人機攻擊來自伊拉克境內，並警告此舉將危及區域安全穩定。伊拉克民兵武裝真主黨旅則宣稱對此襲擊負責，以回應美國針對伊拉克的行動。",
+      "why_it_matters": "中東地區的安全情勢因無人機攻擊與民兵組織介入而再度升級，恐對區域穩定與美軍基地安全造成威脅。",
+      "original_title": "科威特指控無人機攻擊來自伊拉克境內 警告危險升級",
+      "published_at": "2026-12-25T19:49:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260004.aspx",
+          "published_at": "2026-12-25T19:49:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9962957",
+          "published_at": "2026-12-25T20:00:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261225-%E7%9C%9F%E4%B8%BB%E9%BB%A8%E6%97%85%E5%AE%A3%E5%B8%83%E8%A5%B2%E6%93%8A%E4%BA%86%E7%A7%91%E5%A8%81%E7%89%B9%E5%A2%83%E5%85%A7%E7%BE%8E%E8%BB%8D%E5%9F%BA%E5%9C%B0%EF%BC%8C-%E4%BB%A5%E5%9B%9E%E6%87%89%E7%BE%8E%E5%9C%8B%E9%87%9D%E5%B0%8D%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BE%B5%E7%95%A5%E8%A1%8C%E5%BE%91",
+          "published_at": "2026-12-25T21:16:53Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "北約將強化東翼防禦 以應對芬蘭領空遭疑似俄飛彈入侵",
+      "summary_zh": "在芬蘭領空遭疑似俄羅斯飛彈入侵並被擊落後，北約秘書長表示將持續強化東翼防禦。芬蘭國防部也指出，聖誕節當晚再傳出俄羅斯軍機涉嫌侵犯領空。",
+      "why_it_matters": "北約與俄羅斯在波羅的海及北歐地區的對峙情勢加劇，促使北約必須進一步強化歐洲東翼的軍事防禦。",
+      "original_title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "published_at": "2026-12-25T21:31:13Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261225-%E8%8A%AC%E8%98%AD%E5%9C%8B%E9%98%B2%E9%83%A8%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E8%BB%8D%E6%A9%9F%E6%B6%89%E5%AB%8C%E5%9C%A8%E8%81%96%E8%AA%95%E7%AF%80%E7%95%B6%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA",
+          "published_at": "2026-12-25T21:31:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "published_at": "2026-12-25T22:54:57Z",
+          "language": "en"
+        },
+        {
+          "name": "Reuters（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "published_at": "2026-12-26T00:10:31Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "孫正義看好AI革命 預估2040年產業規模達46兆美元",
+      "summary_zh": "軟銀集團創辦人孫正義看好AI長期發展，預估到了2040年，超級智慧結合具身機器人的產業規模將達到46兆美元，約佔全球GDP的20%。他呼籲加強AI監管，並看好相關供應鏈與企業的投資機會。",
+      "why_it_matters": "業界大老對AI與機器人產業提出長期規模預估，將影響全球資本市場對AI相關概念股與未來科技趨勢的佈局。",
+      "original_title": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
+      "published_at": "2026-12-26T03:10:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704991",
+          "published_at": "2026-12-26T03:10:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "高盛指AI投資2027年需拿出成績 輝達列待證明名單",
+      "summary_zh": "高盛指出AI行情正逐漸從半導體轉向應用端，並要求企業在2027年須以營收與獲利證明價值。輝達被高盛列入「待證明」名單，首選則轉向Meta、TWLO與PLTR等企業。",
+      "why_it_matters": "法人對AI投資價值的檢視標準轉趨嚴格，可能改變市場資金在AI硬體與軟體應用類股之間的配置。",
+      "original_title": "硬體狂歡正步入尾聲？高盛：AI投資2027需「拿出成績」、聚焦應用端、輝達遭列「待證明」名單",
+      "published_at": "2026-12-26T00:10:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6704757",
+          "published_at": "2026-12-26T00:10:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "international",
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "英雄聯盟亞運金牌教練首度公開 4 年抗癌故事：曾被告知只剩半年",
+      "summary_zh": "英雄聯盟亞運金牌教練首度公開自己經歷4年抗癌的故事，並透露曾被醫師告知只剩半年的生命，坦言當時內心非常希望能活下去。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》亞運金牌教練首曝4年抗癌故事！曾被告知只剩半年：我真的很想活下去",
+      "published_at": "2026-12-26T01:16:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPUWItbXlBSndaWnROQXYtLWZxeXhNM2tERnprSk5vNmtlWWlPakczZ25najl5QnJkQ19BTE9mcVVyWnNOZ1pybXZRWFVReEhrTnM3dTlXUnFsXzUtSTZ0Z2ZlSklWTkFrMU9UUnAzZFllMVNBRDVsc2s5eWt4LWJGVlk0S2RPSDZnN3oyYkh2Q09fb2wzcGY2VlpfNHo2VzhVVjFQel9GQ1p1ZEtlVjVzLXhhRHdnQks1TVZtSXhKTGoxQ01ZeDN1c1poWXdkanFUcXNod19RUWpQQXpHYWpxUTh1S2tqVEthNDNLVS1pR2p1a2Y2c1IxM29kZlAtNW1MNFcwS2pJbUpLOWNSRDRCel9HRV80SG1TYWI3MkZSUElRZWdaZll2cUJfNUpJXzZsLW5MMUt6eFQ1d2d3MWN3ODFRVzN3TkVMbVFLNzNyWUxnT0FZZ3ZHYWRJOUlaX3VoS2V0OHY5eGxkSTVRcDRVNlRNbnRxZ09iVjhvOFI1WlRGUjBpVFhvTzE5V2NqWTI4U201TTlVRERkcnFDM1p0cFMybTQtemw2eWZpc2dZUVd5Z0pYZ0VRdVRUZkpMTDdDZm1LcWpPSkx6bHZUN096RlExQTJyRzBIbnhtZGlVTmV2Y3pSajlkZktmbm16RkxNQUhSZDh6QUxCcUstY05JV09iLXpMVkQ5YnBIY0V5VFM?oc=5",
+          "published_at": "2026-12-26T01:16:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "無人機全非紅供應鏈政策 傳工程會擬暫緩至後年實施",
+      "summary_zh": "根據工程會近日公告的「遙控無人機採購作業指引」5.0版，行政院原訂2027年實施的無人機全非紅供應鏈政策將暫緩，原產地不設限的規定延至後年（2028年）1月1日實施。",
+      "why_it_matters": "台灣無人機供應鏈政策時程延後，將影響國內相關產業與政府採購廠商的備料及轉型規劃。",
+      "original_title": "「零紅」再等等！ 無人機全非紅供應鏈明年暫緩實施",
+      "published_at": "2026-12-26T00:27:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684142",
+          "published_at": "2026-12-26T00:27:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53blpVZnJ3al85c0ZPOFhrUUhqQ3NvdkpaVnF1M3FmbDhyTEtvd0U5RkNtYUVwczZGTzFsenVBRk1yQXFGNVNFeUhNY0xRLVA5YnBaMndwQUxlbml4Nms0SkphY1Y1TU9lTXfSAW9BVV95cUxQYWhlcUtzVFl0ejlGWWpRNEJlU0lXWWR0cDJ3VER6bFBBWFI1YTdfTVZpNGVUV0FnMnJJRW9TeWlCaEFvUmJ4YUJmajgtQ0dqWUhXZERjQjA2Qm00d1FiZHZ2UEwtcXVmT2dXYnd5UGM?oc=5",
+          "published_at": "2026-12-26T00:27:39Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "芬蘭稱擊落物疑似俄羅斯巡航飛彈 歐洲領導人關切",
+      "summary_zh": "芬蘭官方表示，日前在領空內擊落的飛行物極可能是內含炸藥的俄羅斯Kh-101巡弋飛彈，這是俄烏戰爭爆發以來首次在北歐和波羅的海地區攔截到俄國巡航飛彈。俄羅斯官方對此尚未做出回應。",
+      "why_it_matters": "俄羅斯巡航飛彈首次在北歐地區遭到北約成員國攔截，引發歐洲領導人高度關切，升高區域軍事衝突擴大的風險。",
+      "original_title": "芬蘭稱其擊落的飛行物疑似俄羅斯巡航導彈，歐洲領導人密集發聲",
+      "published_at": "2026-12-25T19:26:38Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E8%8A%AC%E8%98%AD%E7%A8%B1%E5%85%B6%E6%93%8A%E8%90%BD%E7%9A%84%E9%A3%9B%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BE%85%E6%96%AF%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88%EF%BC%8C%E6%AD%90%E6%B4%B2%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%AF%86%E9%9B%86%E7%99%BC%E8%81%B2",
+          "published_at": "2026-12-25T19:26:38Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
+          "published_at": "2026-12-26T01:29:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9963109",
+          "published_at": "2026-12-26T01:36:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "衛星空照顯示中國山東艦出塢 預期將升級搭載殲-35戰機",
+      "summary_zh": "衛星空照顯示中國山東艦在大修期間疑似出塢，外界預期未來將升級搭載殲-35匿蹤戰機。",
+      "why_it_matters": "反映中國航空母艦戰力與艦載機升級動向，牽動台海及印太區域的安全防衛態勢。",
+      "original_title": "衛星照曝「山東艦」大修疑出塢！ 預期升級搭載殲-35匿蹤戰機",
+      "published_at": "2026-12-25T23:29:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中時新聞網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Fb3Z2dHNVZGttOS1aWmtvcThzQ2FEd3pMM1hNLTN1TGktUEdlQjgtTnJKaktMQWJpSmU4UnRCX1BlN1RYWXNyVnM5OU9qdlV5Nzl1Sl8xY1ZHT2VHcW5XenluWHBUMlotd0hHb0Vn?oc=5",
+          "published_at": "2026-12-25T23:29:53Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "陸戰隊中尉排長營區輕生 法院認定連長霸凌判賠75萬元",
+      "summary_zh": "海軍陸戰隊99旅鄭姓中尉排長在營區自縊，高雄地院認定上尉連長反覆施壓構成職場霸凌並與死亡有因果關係，判決連長需賠償父母共75萬元。",
+      "why_it_matters": "突顯軍中管理與職場霸凌問題，引發社會對國軍內部管教制度及官兵心理健康維護的檢討。",
+      "original_title": "海陸中尉之死2-1》罵「壁雕」連續排3週值星 上尉連長被法院認定霸凌",
+      "published_at": "2026-12-26T01:25:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684166",
+          "published_at": "2026-12-26T01:25:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684176",
+          "published_at": "2026-12-26T01:29:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fRDZRZElmcUVUVXZocWc0Z1M2MHRrRmpCSk1nZzN3Y1BFOGYtUmpyeWNxemp4YnJuS1NpVVJkUmsxc1BocVhfSks1aHJjREhR0gFWQVVfeXFMTnI3UlRzV0lSNmc5Rm9fWXQzMURtbFVkQ3I4ZzZlU2JSZEtLc2k5QzFnYnVSOTRtOFVhcnJvZ3pYa3hNcHFpTVlNZnJZek9tYm1ybVJpUWc?oc=5",
+          "published_at": "2026-12-26T02:49:16Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "前時代力量立委徐永明宣布加入民眾黨 稱推動司改為首要目標",
+      "summary_zh": "前時代力量立委徐永明宣布加入台灣民眾黨，批評民進黨變得陌生並表示推動司法改革為首要目標。",
+      "why_it_matters": "前時代力量成員加入民眾黨，牽動在野政治勢力板塊整合與第三勢力政黨的發展。",
+      "original_title": "看清民進黨變得陌生！徐永明宣布加入民眾黨 推動司改為首要目標",
+      "published_at": "2026-12-25T18:22:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%BE%90%E6%B0%B8%E6%98%8E%E7%8D%B2%E9%BB%83%E5%9C%8B%E6%98%8C%E9%82%80%E8%AB%8B%E8%BD%89%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8-%E6%84%9F%E6%85%A8%E6%B0%91%E9%80%B2%E9%BB%A8%E8%AE%8A%E5%BE%97%E6%A8%A1%E7%B3%8A%E8%80%8C%E9%99%8C%E7%94%9F-022200654.html",
+          "published_at": "2026-12-25T18:22:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%BE%90%E6%B0%B8%E6%98%8E%E5%8A%A0%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8-%E7%A8%B1%E9%A6%96%E8%A6%81%E7%9B%AE%E6%A8%99%E6%98%AF%E6%8E%A8%E5%8B%95%E5%8F%B8%E6%B3%95%E6%94%B9%E9%9D%A9-030741453.html",
+          "published_at": "2026-12-25T19:07:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261226/3295033.htm",
+          "published_at": "2026-12-26T10:30:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ca0Z1REtUV000cDBsUmF3WDM0eWhQb2Vna0t6SG1WUVhYdlBicDNiYXRYakNOV2VJUXNCcTllcGZUT3BXanl1LW9Pb0JZVlhS0gFWQVVfeXFMUEZwVVk3N0pjZFFld1JiWU9udnpveGRWR0hwYXRHOHcxb2lkU0tfcXFJWUZJN3k1eXhOZWF3NkI4bzl4WDJ5OWpCc0lBZjJtTGdjalVpUWc?oc=5",
+          "published_at": "2026-12-26T02:35:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684230",
+          "published_at": "2026-12-26T03:02:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BX1FYakhMM0psbXJfclBtNlpxdWQzQk9FY0FraWJVM3NDdkxtak9XVGVzVnROVkNCbFBEN1ZEVlk4a3JaeGdyNTRvZGd5eF9kd1RhTS01WFZnVGx5eGEzMmltVTZOc0syMGfSAW9BVV95cUxPWUNhTGVlV1BXaGZfX2NkZXZOc01VbzU2elBlN1dXVVZsQjR5SWtaeWV3TnpYU2E2WWk1MC05WDJsbkZFaDMxcE0tNUNoWG5STDNsV2NNSV92cEd4Y3Y1WXBlZC1hTXlKU21taTB1OVE?oc=5",
+          "published_at": "2026-12-26T03:02:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684239",
+          "published_at": "2026-12-26T03:07:41Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "蔣萬安重申做完台北市長任期：不用把我放入2028人選",
+      "summary_zh": "台北市長蔣萬安重申會做完未來四年市長任期，並表示希望未來相關調查不用再把他放入2028總統大選可能人選中。",
+      "why_it_matters": null,
+      "original_title": "重申做完北市長任期 蔣萬安：不用再把我放入2028可能人選裡",
+      "published_at": "2026-12-25T18:59:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%B0%91%E8%AA%BF%E7%A8%B1%E8%97%8D%E7%87%9F%E6%9C%80%E8%83%BD%E8%88%87%E8%B3%B4%E6%B8%85%E5%BE%B7-%E6%88%B0%E4%BA%BA%E9%81%B8-%E8%94%A3%E8%90%AC%E5%AE%89-%E4%B8%8D%E7%94%A8%E5%86%8D%E6%8A%8A%E6%88%91%E6%94%BE%E5%85%A52028%E5%8F%AF%E8%83%BD%E4%BA%BA%E9%81%B8-025910044.html",
+          "published_at": "2026-12-25T18:59:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%87%8D%E7%94%B3%E5%81%9A%E5%AE%8C%E5%8C%97%E5%B8%82%E9%95%B7%E4%BB%BB%E6%9C%9F-%E8%94%A3%E8%90%AC%E5%AE%89-%E4%B8%8D%E7%94%A8%E5%86%8D%E6%8A%8A%E6%88%91%E6%94%BE%E5%85%A52028%E5%8F%AF%E8%83%BD%E4%BA%BA%E9%81%B8%E8%A3%A1-031627512.html",
+          "published_at": "2026-12-25T19:16:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261226/3295043.htm",
+          "published_at": "2026-12-26T10:49:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684245",
+          "published_at": "2026-12-26T03:16:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "吸引 280 萬人次評分，knight 以 8.96 分拿下 2026 虎撲 LPL 年度最高分",
+      "summary_zh": "選手knight在吸引280萬人次打分的虎撲LPL年度評分中，以8.96分拿下最高分。",
+      "why_it_matters": null,
+      "original_title": "280 萬人次打分，Knight 以 8.96 分拿下2026 虎撲LPL 年度最高分|BLG.Knight|BLG.Bin|LPL|虎撲_新浪新聞",
+      "published_at": "2026-12-25T13:11:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qMms3akIzMjdvLWNCSkxnZmdyMnBGUUlJMTJBcG9XLUNZZkZMY2xsYTd5NXlHMFZyamZBdVU5d2hqWlZFeWJpemswLWxvNEthUkkzNzhYRnh3LVdLcTNpOWkzZw?oc=5",
+          "published_at": "2026-12-25T13:11:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "立陶宛於 WEC26 擊敗羅馬尼亞與哈薩克，奪下 IESF 世界 CS2 冠軍",
+      "summary_zh": "立陶宛在WEC26賽事中擊敗羅馬尼亞與哈薩克，奪下IESF世界CS2冠軍。",
+      "why_it_matters": null,
+      "original_title": "Lithuania add IESF world CS2 title after toppling Romania and Kazakhstan at WEC26",
+      "published_at": "2026-12-25T22:10:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb05kcjFDT3ZkS3J2a1JRcjQyRXBZNlNBZjFjY2xqU1NkR1lCSW95OFdiOG5BTUE1NHBsd0VlUWdvckUwcG05V2xsdHhDTHhNOTFIZ2VrTnR4aHo0Q1ZOblZGdVNpQ09ncTFtanJ5aEdFcnR1MTIzZnRDOVAtcWNoREt3Q3RvNVExT2c4VDA2eVFtd0Z3SlN0aTZaZjR4Y1VadkRhZmZIem81UlREU3ZNUDFrNEs0VTg?oc=5",
+          "published_at": "2026-12-25T22:10:15Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2027 年 CS2 Major 賽事日程：5 月布宜諾斯艾利斯、11 月上海",
+      "summary_zh": "2027年CS2 Major賽事日程公布，分別將於5月在布宜諾斯艾利斯與11月在上海舉行。",
+      "why_it_matters": null,
+      "original_title": "CS2 Majors 2027: Buenos Aires in May, Shanghai in November and No Stop in Europe – Esports News Network",
+      "published_at": "2026-12-25T19:36:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ESTNN（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CQmZJVk1WbVo3Ynp6Qk9qcXhpbC1uZVUxSmxBYWZ1c3o0VG5qYTY4NnZZZFZXWGhKTGdCQllrSHJYT0dSeklBZ3EtRlNjZnBNWUQxME9ZYlh2d3BoOGMwc25hcUc2MFBrX0NXRDZMaw?oc=5",
+          "published_at": "2026-12-25T19:36:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 1,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "拉文納步行導覽十階段景點推薦",
+      "summary_zh": "官方旅遊資訊推薦了拉文納十階段的步行導覽景點。",
+      "why_it_matters": null,
+      "original_title": "Ravenna on foot, what to see in a 10-stage tour",
+      "published_at": "2026-12-25T19:39:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Visit Emilia Romagna（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXZrdG5semVPVllKeHJjR0F6S2FFWGxveXlWSmphd1NZbG5CeE1BZllOTzdtYi1HUWtLMlM2anZOOU5kblVHZ2M5N3FVdi1TOGljeUVjR0dxYm14OGExazZzdW4ya0F4bDFISTBUQ3V5OWFiOGE4cjF0VGpPWGNNdHhTY3ZmZGNIMUh3TkxTNWpvX0E4Tnc?oc=5",
+          "published_at": "2026-12-25T19:39:26Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 56019,
+    "output_tokens": 23916,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 56019,
+        "output_tokens": 23916
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
