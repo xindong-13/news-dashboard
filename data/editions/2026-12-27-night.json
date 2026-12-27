@@ -1,0 +1,856 @@
+{
+  "edition_id": "2026-12-27-night",
+  "edition_type": "night",
+  "published_at": "2026-12-27T20:50:31.986794+08:00",
+  "window": {
+    "from": "2026-12-27T11:50:32.043740+08:00",
+    "to": "2026-12-27T20:50:31.986794+08:00"
+  },
+  "briefing": [
+    "澎湖岸際發現疑似中國製的水下無人載具，海巡署已運回查驗。",
+    "加密貨幣交易所Coinbase遭駭客利用漏洞攻擊，約8,000萬至8,600萬美元加密資產被轉出。",
+    "以色列空襲黎巴嫩南部擊斃真主黨參謀長阿布伊薩，真主黨已證實死訊。",
+    "國軍代號聯勇的三軍聯合火力實彈測考將走入歷史，明年元旦起更名並縮短訓期。",
+    "國安局表示全台47處支援中共北斗衛星定位的天線已全數移除。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_007",
+    "evt_013",
+    "evt_002",
+    "evt_012"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49853.65,
+      "change": 603.22,
+      "change_pct": 1.225,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-27T12:53:26Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "澎湖海域發現疑似中國水下無人載具 海巡運回調查",
+      "summary_zh": "澎湖漁翁島遊客服務中心附近岸際發現1具疑似中國製的水下無人載具，外觀類似魚雷且印有天和防務字樣。海巡署目前已將其運回岸巡隊部，並預計近日運回台北查驗。",
+      "why_it_matters": "疑似中國無人載具現蹤澎湖岸際，涉及國防安全與海域監控，引起各界對周邊海域情勢的關注。",
+      "original_title": "澎湖海域發現疑似中國水下無人載具 海巡運回調查",
+      "published_at": "2026-12-27T07:51:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612270112.aspx",
+          "published_at": "2026-12-27T07:51:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5685110",
+          "published_at": "2026-12-27T08:00:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "東森新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LYktzVFl1VWxzLXpRR05QOHRabHZoRWxfcU9TME5CX1BoOU0zOGVqT1NNWk04bF9aMzZwRXVZbjgxTDBlTVlDRS0tODYyMnVxV1lESy13?oc=5",
+          "published_at": "2026-12-27T08:08:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685170",
+          "published_at": "2026-12-27T09:45:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國軍聯勇操演走入歷史 明年起更名並縮短訓期",
+      "summary_zh": "國軍代號聯勇的三軍聯合火力實彈測考將走入歷史，自明年元旦起更名為聯合兵種戰術暨實彈測考。此次調整將進訓週期由6週縮短為4週，兵力編組也回歸旅級單位既有建制兵力。",
+      "why_it_matters": "國軍重要實彈測考更名並縮短訓期、回歸建制，影響基層部隊的訓練模式與戰力整合。",
+      "original_title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
+      "published_at": "2026-12-27T05:36:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612270088.aspx",
+          "published_at": "2026-12-27T05:36:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685019",
+          "published_at": "2026-12-27T05:45:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "國安局：全台47處支援中共北斗衛星定位天線已全數移除",
+      "summary_zh": "境外衛星定位業者招募民眾在台設置全球導航衛星系統基準站，引發支援中共北斗衛星導航系統的國安疑慮。國安局表示，截至25日止，全台47處衛星定位天線已全數移除，調查局將持續追查金流與協力網路。",
+      "why_it_matters": "移除支援中共北斗衛星的天線有助於防範關鍵基礎設施與資安漏洞，對國家安全具直接影響。",
+      "original_title": "國安局：全數移除全台47處支援中共北斗衛星定位天線",
+      "published_at": "2026-12-27T04:04:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社 CNA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHUzdZMGlZNENNVWRTM0pxeVJhQkY4eF94M2pnRl9fcElpUXluTWtDQzhJUkZ4eVRITGR6Sy1iYzdKM3pJSy1WR1R4T1h0RFRsWHphU3lUOUtiQUM1VGJB?oc=5",
+          "published_at": "2026-12-27T04:04:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612270069.aspx",
+          "published_at": "2026-12-27T04:04:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美媒分析：中國艦艇近6年605次穿越第一島鏈 拓展遠洋戰力",
+      "summary_zh": "華爾街日報分析指出，中國海軍近6年間穿越日本週邊海峽達605次，突破第一島鏈並延伸至第二島鏈與西太平洋。此舉旨在拓展遠洋作戰能力、常態化部署及蒐集海洋情報。",
+      "why_it_matters": "中國海軍常態化突破第一島鏈，反映其遠洋戰力擴張，牽動印太區域的安全與防衛態勢。",
+      "original_title": "華爾街日報：中國艦艇近6年605次穿越第一島鏈 拓展遠洋戰力",
+      "published_at": "2026-12-27T09:53:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270141.aspx",
+          "published_at": "2026-12-27T09:53:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964907",
+          "published_at": "2026-12-27T10:01:09Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "葉門青年運動飛彈殘骸擊中利雅德 釀成兩名女性身亡",
+      "summary_zh": "利雅德遭到葉門青年運動的飛彈殘骸擊中，造成兩名女性身亡。這是沙烏地首都自10月以來首次因衝突出現人員傷亡。",
+      "why_it_matters": "葉門叛軍飛彈殘骸造成沙烏地首都人員傷亡，凸顯區域衝突有再度升溫並擴大影響範圍的風險。",
+      "original_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "published_at": "2026-12-27T12:01:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:01:12Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "喀麥隆演唱會場外發生踩踏事故 造成9人不幸身亡",
+      "summary_zh": "法國饒舌歌手提亞柯拉在喀麥隆首都雅恩德的體育場舉辦演出，大批群眾在場外入口處推擠踩踏。這起事故造成至少9名女性喪生。",
+      "why_it_matters": null,
+      "original_title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "published_at": "2026-12-27T04:49:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270079.aspx",
+          "published_at": "2026-12-27T04:49:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T07:26:19Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國逾50家支付系統遭駭客以AI工具入侵 企業被盜數百萬",
+      "summary_zh": "中國超過50家第三方支付機構的銀企直連結算帳戶遭到駭客利用人工智慧工具入侵，部分企業帳戶資金遭盜轉人民幣數百萬元。中國金融監管部門已發出風險提示。",
+      "why_it_matters": "中國金融系統首次遭AI工具大規模入侵支付結算帳戶，凸顯金融資安面臨新一波技術威脅。",
+      "original_title": "駭客入侵中國50家支付系統 企業被盜轉人民幣數百萬",
+      "published_at": "2026-12-27T07:18:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705829",
+          "published_at": "2026-12-27T07:18:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83",
+          "published_at": "2026-12-27T09:08:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-27T09:36:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612270144.aspx",
+          "published_at": "2026-12-27T10:05:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國11月工業利潤增速放緩 AI帶動電子業成長但汽車業下滑",
+      "summary_zh": "中國11月工業企業利潤增速降至4.9%，較10月的20.1%明顯放緩。其中人工智慧熱潮帶動電子製造業利潤翻倍，但汽車與傢俱等行業利潤大幅下滑。",
+      "why_it_matters": "中國工業利潤增速驟降且產業發展不均，反映其經濟復甦力道及內部需求仍受挑戰。",
+      "original_title": "中國11月工業利潤增速驟降：電子業利潤翻倍，汽車業下滑28.5%",
+      "published_at": "2026-12-27T10:17:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-27T10:17:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "傳中國科技巨頭擬向英特爾採購大量AI晶片 潛在金額達220億美元",
+      "summary_zh": "字節跳動、阿里巴巴和騰訊等中國科技巨頭已承諾向英特爾採購超過200萬顆人工智慧晶片，潛在交易金額高達220億美元。不過雙方尚未簽訂正式訂單，美國對華晶片出口管制可能成為變數。",
+      "why_it_matters": "若中國科技巨頭大舉轉向採購英特爾AI晶片，將影響全球半導體市場競爭格局及美國出口管制的成效。",
+      "original_title": "路透獨家：輝達在華受挫之際，英特爾獲得中國AI晶片大額採購承諾",
+      "published_at": "2026-12-27T08:19:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-27T08:19:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國晶片與台積電差距擴大至5到6年 設備出口限制成關鍵",
+      "summary_zh": "中芯國際共同創辦人謝志峰表示，中國晶片製造技術與台積電的差距已由約1年擴大至5至6年，設備進出口限制是主要原因。他指出台積電的優勢在於文化與交付能力。",
+      "why_it_matters": "中國半導體技術與台積電差距擴大，凸顯出口管制對中國先進製程發展的實質牽制效果。",
+      "original_title": "中國晶片製造與台積電差距擴大至5至6年！中芯國際共同創辦人：設備出口限制成關鍵",
+      "published_at": "2026-12-27T12:10:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705442",
+          "published_at": "2026-12-27T12:10:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "德銀：AI投資若急凍 美國GDP成長恐剩1%、Fed降息空間擴大",
+      "summary_zh": "德意志銀行警告，若人工智慧資本支出大幅降溫，美國2027年國內生產毛額成長率恐降至1%，並將推升失業率。在下行情境下，聯準會的貨幣政策可能由升息轉向降息。",
+      "why_it_matters": "AI投資佔美國名目GDP已達高點，若資本支出急凍將對美國總體經濟與聯準會貨幣政策產生重大衝擊。",
+      "original_title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大",
+      "published_at": "2026-12-27T11:10:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705606",
+          "published_at": "2026-12-27T11:10:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "crypto",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Coinbase遭駭客攻擊 約8000萬美元加密資產遭竊",
+      "summary_zh": "加密貨幣交易所Coinbase證實平台遭駭客利用存款處理漏洞攻擊，約有8,000萬至8,600萬美元的加密資產被轉出並換成以太幣與DAI。Coinbase表示僅少量公司自有資金受影響，未波及客戶資產。",
+      "why_it_matters": "大型加密貨幣交易所遭漏洞攻擊導致資產被盜，再次凸顯數位資產平台的資安防護與資金風險。",
+      "original_title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊 官方：未涉及客戶資金",
+      "published_at": "2026-12-27T10:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6705569",
+          "published_at": "2026-12-27T10:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964742",
+          "published_at": "2026-12-27T10:17:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列空襲黎巴嫩南部 真主黨證實參謀長身亡",
+      "summary_zh": "真主黨於27日證實，以色列空襲黎巴嫩首都貝魯特南方，擊斃其參謀長阿布伊薩。這是以色列總理艾森科特政府12月上台後首度大舉空襲黎巴嫩，黎巴嫩總統奧恩則譴責此舉不可接受並造成局勢升高。",
+      "why_it_matters": "這是以黎停火後以軍最接近首都的大規模空襲，也是新政府上台後首次針對真主黨高層，導致中東局勢再度升高。",
+      "original_title": "以色列空襲貝魯特 真主黨證實參謀長身亡",
+      "published_at": "2026-12-27T04:44:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270078.aspx",
+          "published_at": "2026-12-27T04:44:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270101.aspx",
+          "published_at": "2026-12-27T06:49:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964866",
+          "published_at": "2026-12-27T09:31:21Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "金門衛生局長僅具中國醫師執照 陸委會：學歷不採認",
+      "summary_zh": "金門縣長公布由僅具中國醫師執照的張陽揚出任衛生局長，引發外界質疑。陸委會對此表示，依兩岸關係條例規定，醫療法所稱醫事人員的中國大陸高等學校學歷依法不予採認。",
+      "why_it_matters": null,
+      "original_title": "金門衛生局長僅具中國醫師執照 陸委會：學歷不採認",
+      "published_at": "2026-12-27T04:05:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E7%A7%91%E9%87%91%E9%96%80%E8%A1%9B%E7%94%9F%E5%B1%80%E9%95%B7%E5%BC%B5%E9%99%BD%E6%8F%9A%E5%83%85%E6%8C%81%E4%B8%AD%E5%9C%8B%E9%86%AB%E5%B8%AB%E5%9F%B7%E7%85%A7-%E9%99%B8%E5%A7%94%E6%9C%83-%E5%AD%B8%E6%AD%B7%E4%B8%8D%E6%8E%A1%E8%AA%8D-120500098.html",
+          "published_at": "2026-12-27T04:05:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685100",
+          "published_at": "2026-12-27T07:57:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685152",
+          "published_at": "2026-12-27T09:29:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612270140.aspx",
+          "published_at": "2026-12-27T09:51:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685211",
+          "published_at": "2026-12-27T10:00:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "udn（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vdm1xNU5hcHgtcEZoUEtEVmp3Z1NiRHZ0X1VCaU5aZ2pSRGpZdnE1VldyUG5jQWo1dzQ2SWdJVmRxd1lTWW5KNm5qWHhGVmlf?oc=5",
+          "published_at": "2026-12-27T11:25:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "談2028提名時程 李四川：國民黨若不團結再早也沒用",
+      "summary_zh": "前台中市長盧秀燕表示2028年總統及立委選舉提名時程應越早越好。新北市長李四川對此回應指出，國民黨如果不團結，提名再早也沒有用，有意願參選的人應團結才能打贏選戰。",
+      "why_it_matters": null,
+      "original_title": "談2028提名時程 李四川：國民黨如不團結再早也沒用",
+      "published_at": "2026-12-27T07:57:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685101",
+          "published_at": "2026-12-27T07:57:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612270116.aspx",
+          "published_at": "2026-12-27T08:33:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5685141",
+          "published_at": "2026-12-27T08:45:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-27/1078986",
+          "published_at": "2026-12-27T10:04:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261227/3295586.htm",
+          "published_at": "2026-12-27T19:18:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "調查顯示近半數韓國電競戰隊去年收入低於 7.5 萬美元",
+      "summary_zh": "一項調查顯示，近半數受訪的韓國電競戰隊在過去一年的收入低於 7.5 萬美元。",
+      "why_it_matters": null,
+      "original_title": "Nearly Half of Korean Esports Teams Surveyed Earned Under $75,000 Last Year",
+      "published_at": "2026-12-27T05:03:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnp5UFA5aVdycHFZWjBHTWFjREhoVGo0bHFMMGNzTFBCQlNJM2huWkxRbXVSNzEwajVVU3hIRkxXOXB0YU9QSFhoVktlZEh4akx1a2dKMXFWWE1IaEd3N0J1U005UnY0QktZdUt4TUtLRGpoLTNjS1FiWnl3N1FCS2llM28yRTk3OWFDY0d1WHU?oc=5",
+          "published_at": "2026-12-27T05:03:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "SLL冬季賽決賽：Nuguri與Smeb所屬戰隊奪得冠軍",
+      "summary_zh": "SOOP英雄聯盟賽事 SLL 冬季賽決賽於27日舉行，最終由前職業選手 Nuguri 與 Smeb 所屬的戰隊奪下冠軍。",
+      "why_it_matters": null,
+      "original_title": "[SLL] 너구리&스맵의 낙구리방범대 우승 차지",
+      "published_at": "2026-12-27T05:28:19Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "워크투데이（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kREtfclZBZGl1N2RIaE04emZ3Wlp5bVdudVhLdVlDU3Z1cEpiaDVnWFpiWkxqVTZtTWRFQnBlV2lXdWljWTZ3QlR4N1lRU1d0ZHc1RVdNeFBfUTZ3TFYxVWwzVmZUUFp2MUxieA?oc=5",
+          "published_at": "2026-12-27T05:28:19Z",
+          "language": "ko"
+        },
+        {
+          "name": "월요신문（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rcjFYekRsQ051YmtPV0JvMlVPb3pkcGhlSDdCZDExakJSb0RFRWdtUWt0blVEUi0xSlhUbWVENjJsYkpaS1lJRE5BZTE1VDI1bVJCc1Itd0FwQUYxWnNQS3B5dXY2RGJHeEE?oc=5",
+          "published_at": "2026-12-27T08:58:15Z",
+          "language": "ko"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324968",
+          "published_at": "2026-12-27T12:39:38Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54c2c1VEd2ODFOUXloVmdHaUNmbk1nOWxKby01OXJCVzNZMVE0VEN3RE84Vm4ySDR0NUVmSGZZYjFJdVZQdWwxTlBZWjY4ZkFyQkpJV3JDdzdWZ0FwbFBfTEdQMnFUM1V1d1E?oc=5",
+          "published_at": "2026-12-27T12:39:38Z",
+          "language": "ko"
+        },
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEV5dDc4anpIZkVHUDljNEdTVVlXM2J3RjU4Ym9tOEJ0b2p1bGJ3TXdsUnlORXZSMzZpUXFxUDJweUQxNW04NTVXZ0tHWHJ2ZVZ6UzRWdjBVZTlBeWJEOGE5a0dzRjJfTF8tZEo5MlQ4RHRtbnZVbFR4X3QxeXpndEN2VmVjRjRBV3JtcndLTWZFMUN6VWlPWXRhWFZpZGxOdVE?oc=5",
+          "published_at": "2026-12-27T12:39:38Z",
+          "language": "en"
+        },
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWVHRE5WMlNsaDktdlNQUVdFTUhYMXNVb190Z1NLdGoyWEh4TXl3Mm5sb2lnajNWcU5UYW5HNkNOWTZ3ak4tSTNIUlpJODNnTFlzMFZpQUxWT19Yc3NxSXdnT2t0OVRNX3U1ZFI0WEk3bTFxOElSZXpTZmRCeTNaanYyOUF4Z2JHMDNlVkI2bEJNS1d5Skx0YWxlMjktYk9yRnktbElnMA?oc=5",
+          "published_at": "2026-12-27T12:39:38Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "回顧JackeyLove在TES效力期間榮譽：聯賽兩冠六亞",
+      "summary_zh": "選手 JackeyLove 在效力 TES 戰隊期間，共獲得聯賽兩冠六亞的成績，並在 MSI 賽事兩次無緣前四。",
+      "why_it_matters": null,
+      "original_title": "JackeyLove在TES生涯榮譽：聯賽兩冠六亞，MSI兩次無緣前四",
+      "published_at": "2026-12-27T05:22:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMcUg4b0d5WGpPd2pxWlFWRTJpMzdRU3MzOGtZYkZpWU1fbjhSYi1GelVJWjdDMFNtbk9UNHhMY0lLTmZjdXU4?oc=5",
+          "published_at": "2026-12-27T05:22:18Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT 2026 數據統計總覽",
+      "summary_zh": "Pley.gg 網站發布了 VCT 2026 賽季的數據統計總覽，包含擊殺、首殺、ACE 與殘局等數據。",
+      "why_it_matters": null,
+      "original_title": "VCT 2026 stats: kills, first kills, aces and clutches",
+      "published_at": "2026-12-27T12:45:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0NYaWJYdFNGcGV2cGNsdnhYM011Z1ByWEFrNVhaRWRQUk80YTJFRVNJRFFZMmRoM0phYmhGVWFxQXNnUGJ4bUtjaEFuSTNrR3VXMWIyT2Rla18xUWxfWFF2eXB3a1BKd2pZYTVMRDRUNzZic0lVLU5id3dMVUZYNS02QlhEd3M?oc=5",
+          "published_at": "2026-12-27T12:45:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "ESL 賽事在 2026 年 CS2 大型 LAN 賽中 FPS 表現最低",
+      "summary_zh": "根據數據統計，ESL 賽事在 2026 年的反恐精英2（CS2）大型實體 LAN 賽事中，被記錄到擁有最低的畫面幀率（FPS）表現。",
+      "why_it_matters": null,
+      "original_title": "ESL events had the lowest FPS at big CS2 LANs in 2026",
+      "published_at": "2026-12-27T09:30:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdGpEeG5UZ3ZlTjRRaGpmZHdYbFFHYnpsa3hvaHlGYzlEOTFrVU56TklzdGticjJIN3BwV09pX1JaU216RFNFWFh4eTFZYl81bVdmamxXMHIxc1FReWVnNThOelpndFVFQXRMc1NPakZoVjRzX1lIcThWYUt6U00?oc=5",
+          "published_at": "2026-12-27T09:30:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54414,
+    "output_tokens": 23560,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54414,
+        "output_tokens": 23560
+      }
+    ],
+    "errors": [
+      "摘要第 2 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
