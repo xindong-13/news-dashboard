@@ -1,0 +1,895 @@
+{
+  "edition_id": "2026-12-27-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-27T11:50:32.043740+08:00",
+  "window": {
+    "from": "2026-12-26T20:50:34.591854+08:00",
+    "to": "2026-12-27T11:50:32.043740+08:00"
+  },
+  "briefing": [
+    "美國最新貿易統計顯示台灣超越中國成為美國第3大商品進口來源。",
+    "中國宣稱結束東部海域專項執法行動，海巡署期間全程監控反制並獲國安會肯定。",
+    "受到寒流急凍全台影響，消防署統計4天內全台共發生228件非創傷OHCA救護案。",
+    "美軍過去一天內調派20多架空中加油機至佛羅裡達州，外界關注川普考慮對古巴採取軍事行動。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_008",
+    "evt_005",
+    "evt_011",
+    "evt_002"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:33:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.043,
+      "change": -0.053,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-24T08:00:23Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.028,
+      "change": 0.009962,
+      "change_pct": 0.1985,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-24T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3639.45,
+      "change": 16.21,
+      "change_pct": 0.45,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49309.24,
+      "change": -16.99,
+      "change_pct": -0.034,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-27T03:53:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣超越中國成美國第3大進口來源",
+      "summary_zh": "美國最新貿易統計顯示，去年11月至今年10月期間，台灣超越中國成為美國第3大商品進口來源。這12個月內，美國自台灣進口總值達2933億美元，摺合約新台幣9.7兆元，高於自中國進口的2895億美元。",
+      "why_it_matters": "反映台美貿易結構轉變與台灣供應鏈在全球市場的重要性顯著提升。",
+      "original_title": "台灣超越中國成美國第3大進口來源 近一年達9.7兆元",
+      "published_at": "2026-12-27T00:26:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612270017.aspx",
+          "published_at": "2026-12-27T00:26:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964178",
+          "published_at": "2026-12-27T00:36:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由財經（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYLThNNHZmUXpjMXBKT3l5OGhJT05zSHpGRnRBN3VCbm9zcHZGZTJkSFI2T0I5dVRHSWhBYnAwZW5ET3Q0NWxabUpYcFJBVUwtX2lBUE1lSGhDbFZVcHFj0gFkQVVfeXFMT3Z6VjVkazdTQmV1YVpVdml0NUh2bWZsQjlEYkdOUkNQXzREVnVEZXZJaVFMdEprOE56aS02dTlVeS1rVnJoYk9wYzZaUTM2eXJuaWZzZ1BGd0lBSHZYVXN5NzZidg?oc=5",
+          "published_at": "2026-12-27T00:47:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國海警騷擾商船 吳釗燮讚海巡捍衛航行自由",
+      "summary_zh": "中國海警船日前在台灣東部海域對航經商貨輪廣播呼叫，我國海巡署隨即廣播反制。國安會秘書長吳釗燮透過社群平台X發文，肯定海巡署不畏風浪勇敢出航，捍衛台灣合法權益與航行自由。",
+      "why_it_matters": "凸顯台海周邊灰色地帶衝突持續，政府高層公開力挺海巡署應對行動。",
+      "original_title": "中國海警騷擾商船 吳釗燮讚海巡勇敢捍衛航行自由",
+      "published_at": "2026-12-26T13:18:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612260169.aspx",
+          "published_at": "2026-12-26T13:18:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684671",
+          "published_at": "2026-12-26T13:30:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-26/1078908",
+          "published_at": "2026-12-26T14:37:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美股多數收高台指期夜盤下跌 晶片管制成市場變數",
+      "summary_zh": "美股主要指數24日多數收高，不過費城半導體指數下跌0.9%，台指期夜盤則下跌299點。投顧指出，年底市場除關注法人作帳外，晶片出口管制也是重要變數。",
+      "why_it_matters": "晶片管制變數與夜盤下跌可能牽動台股後續走勢與半導體族群表現。",
+      "original_title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數",
+      "published_at": "2026-12-27T02:14:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612270030.aspx",
+          "published_at": "2026-12-27T02:14:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9964280",
+          "published_at": "2026-12-27T02:21:27Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "SK海力士開始生產新一代HBM4E晶片迎戰對手",
+      "summary_zh": "韓國半導體大廠SK海力士於27日宣布，已開始生產新一代8層堆疊高頻寬記憶體晶片HBM4E。此舉旨在迎戰競爭對手三星的追趕。",
+      "why_it_matters": "顯示全球高頻寬記憶體（HBM）市場競爭白熱化，牽動AI晶片供應鏈版圖。",
+      "original_title": "SK海力士開始生產HBM4E 迎戰三星追趕",
+      "published_at": "2026-12-27T01:45:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612270025.aspx",
+          "published_at": "2026-12-27T01:45:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964230",
+          "published_at": "2026-12-27T01:51:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "尼坦雅胡號召特拉維夫抗議爆發警民衝突，釀31警傷29人被捕",
+      "summary_zh": "數千人響應以色列前總理尼坦雅胡號召，走上特拉維夫街頭抗議艾森科特政府。期間爆發警民衝突，造成31名員警受傷，並有29人被捕。",
+      "why_it_matters": "反映以色列內部政治對立加劇，可能對現政權穩定構成壓力。",
+      "original_title": "尼坦雅胡號召示威連兩週爆衝突 31警傷29人被捕",
+      "published_at": "2026-12-27T00:40:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T00:40:13Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNlR1VjZva1NNYkFvekZxbmZHbEYyWG1GU25vektRWkxMdTBBa19IbHpOY3RDS045SFVaakFyVS1BSjlTUldUZ3RuVEtOaG5tY05nMVVRS28xMkU?oc=5",
+          "published_at": "2026-12-27T00:40:13Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270020.aspx",
+          "published_at": "2026-12-27T01:01:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964203",
+          "published_at": "2026-12-27T01:12:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published_at": "2026-12-27T01:52:53Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄羅斯無人機闖入波蘭空域，北約東翼緊張局勢再升高",
+      "summary_zh": "波蘭軍方表示，一架俄羅斯無人機於26日侵入波蘭空域，停留約2分半後墜毀，未造成人員傷亡。隨著多國空域接連遭入侵，已使北大西洋公約組織東翼的緊張情勢升高。",
+      "why_it_matters": "加劇北約與俄羅斯之間的區域對峙風險，擴大東歐安全隱憂。",
+      "original_title": "俄無人機闖波蘭空域 北約東翼遭入侵事件頻傳",
+      "published_at": "2026-12-26T21:21:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%B3%A2%E8%98%AD%E7%A8%B1%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BE%85%E6%96%AF%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A0%98%E7%A9%BA%E4%B8%A6%E5%A2%9C%E6%AF%80",
+          "published_at": "2026-12-26T21:21:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270014.aspx",
+          "published_at": "2026-12-27T00:02:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964171",
+          "published_at": "2026-12-27T00:12:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "基輔數千戶公寓低溫斷暖，澤倫斯基警告俄軍恐發動大規模攻擊",
+      "summary_zh": "烏克蘭總統澤倫斯基指出，耶誕節停火結束後俄軍立刻發動飛彈與無人機猛轟，導致基輔數千棟公寓在低溫中無暖氣可用。他並警告俄方可能在跨年前發動大規模攻擊。",
+      "why_it_matters": "冬季基礎設施遭到破壞將嚴重影響烏克蘭民生，並使戰事持續緊繃。",
+      "original_title": "基輔數千棟公寓斷暖 澤倫斯基示警俄軍跨年前恐大規模攻擊",
+      "published_at": "2026-12-26T18:25:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270004.aspx",
+          "published_at": "2026-12-26T18:25:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E5%9F%BA%E8%BC%94%E6%95%B8%E5%8D%83%E6%A3%9F%E4%BD%8F%E5%AE%85%E6%A8%93%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%B7-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E8%BB%8D%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%A5%B2%E6%93%8A",
+          "published_at": "2026-12-26T21:24:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jcWxhbmlJZlVKcEpiU0tIY21ucnd5QmxpMHNLVHczV0dTSHQ1YjVSME5CZHdoS3NwNEhDdHE4T1g0TGYwT24zVXVOVUVwalJuMnJZaWxLcVN0YklwNTlMMjZDMXFqQdIBa0FVX3lxTE9PS2YxT1VqeXVUU0pzWjU5WTZZZk1QUmpCYUhwTS1tNm5MSHhUS2RaeWhpdHJKdl9nV1l5ZEd4UW9hWHQ4MlFWek91MmIxM0Z4aDhGb29rNzNabGNLOWxpbkc2R1JzaFJBckt3?oc=5",
+          "published_at": "2026-12-27T00:30:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普考慮對古巴採取軍事行動，美媒指出空中加油機抵達佛州",
+      "summary_zh": "在美國總統川普權衡是否對古巴採取軍事行動之際，開源航班追蹤資料顯示，美軍過去一天內已將20多架空中加油機調往佛羅裡達州。同時，外界也觀測到搜救機與大型軍艦逼近古巴外海。",
+      "why_it_matters": "美軍大批軍機船艦向加勒比海集結，升高區域軍事衝突的揣測與地緣政治風險。",
+      "original_title": "川普考慮對古巴動武 美媒：美軍10多架空中加油機抵佛羅里達州",
+      "published_at": "2026-12-26T17:55:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+          "published_at": "2026-12-26T17:55:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "published_at": "2026-12-26T21:04:40Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6-%E7%BE%8E%E8%BB%8D%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%A9%9F%E5%90%91%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90",
+          "published_at": "2026-12-26T21:17:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270015.aspx",
+          "published_at": "2026-12-27T00:22:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964175",
+          "published_at": "2026-12-27T00:30:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TXZ5UkNsQmp5OXlQaVZBWEVSQ1ZaVXdpSk5xWENUcFJxMmRFRTlLZ0swMGhHRWRBdmRFNkFlR0taaVdfaml6V05hRzZ0X2d00gFWQVVfeXFMUEFPZEtmdXFJZ1NfS2dWUjhBWHRWc3Y3U2xiVEwyNXI5WGF1LWdHZ0wzQng3Tjc4bWhhM21XY0lZTXpueGJPZWhhak1zekxGX1phLWZ1Q1E?oc=5",
+          "published_at": "2026-12-27T00:47:07Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964185",
+          "published_at": "2026-12-27T00:47:08Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964409",
+          "published_at": "2026-12-27T03:30:32Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "寒流急凍全台 4天共228人非創傷OHCA",
+      "summary_zh": "受到寒流影響，氣象署針對20縣市發布低溫特報。消防署統計指出，自23日至26日的4天內，全台共發生228件非創傷到院前心肺功能停止（OHCA）救護案。",
+      "why_it_matters": "低溫容易誘發心血管疾病，對高齡族群與醫療量能造成實質威脅。",
+      "original_title": "寒流急凍！全台4天共228人非創傷OHCA 消防署籲加強保暖",
+      "published_at": "2026-12-26T18:47:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%AF%92%E6%B5%81%E6%80%A5%E5%87%8D-%E5%85%A8%E5%8F%B04%E5%A4%A9%E5%85%B1228%E4%BA%BA%E9%9D%9E%E5%89%B5%E5%82%B7ohca-%E6%B6%88%E9%98%B2%E7%BD%B2%E7%B1%B2%E5%8A%A0%E5%BC%B7%E4%BF%9D%E6%9A%96-024713883.html",
+          "published_at": "2026-12-26T18:47:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684861",
+          "published_at": "2026-12-27T02:47:13Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以色列空襲鎖定真主黨高級軍事指揮官",
+      "summary_zh": "以色列軍方表示，他們於26日在貝魯特以南發動空襲，目標鎖定真主黨參謀長。軍方消息人士指出，目前尚無法確認其是否死亡。",
+      "why_it_matters": "若真主黨高層身亡，將對中東局勢與雙方衝突規模產生重大影響。",
+      "original_title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "published_at": "2026-12-26T23:56:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612270013.aspx",
+          "published_at": "2026-12-26T23:56:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9964168",
+          "published_at": "2026-12-27T00:06:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T00:38:41Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國宣稱結束東部海域執法 海巡署全程監控反制",
+      "summary_zh": "中國宣稱結束針對台灣東部海域的海上交通專項執法行動，海巡署則指出行動期間中國3艘公務船企圖幹擾商貨輪。我方艦艇全程監控，並以中英文廣播嚴正反制，外交部也對此予以譴責。",
+      "why_it_matters": "突顯中國持續透過公務船進行灰色地帶襲擾，挑戰我方海域管轄權。",
+      "original_title": "中國宣稱結束「台灣東部海域執法」 我海巡一路監控 廣播反制",
+      "published_at": "2026-12-26T13:42:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-26/1078906",
+          "published_at": "2026-12-26T13:42:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E6%B4%BE%E6%B5%B7%E8%AD%A6%E8%88%B9%E6%93%BE%E5%8F%B0-%E5%A4%96%E4%BA%A4%E9%83%A8%E6%89%B9-%E9%81%95%E5%8F%8D%E5%9C%8B%E9%9A%9B%E5%85%AC%E7%B4%84-%E7%B1%B2%E5%81%9C%E6%AD%A2%E7%81%B0%E5%B8%B6%E8%A5%B2%E6%93%BE-030956371.html",
+          "published_at": "2026-12-26T19:09:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1783768",
+          "published_at": "2026-12-26T21:30:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684877",
+          "published_at": "2026-12-27T03:09:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "十大投顧看2027年台股：指數有望挑戰6萬點",
+      "summary_zh": "受惠AI需求強勁，國內十大投顧預期台股今年將以歷史新高收官，展望2027年指數有望挑戰6萬點。投顧看好AI、生技、重電、鋼鐵與高現金殖利率等五大族群將成為盤面主流。",
+      "why_it_matters": "為市場投資人對台股未來長期表現提供樂觀的展望參考。",
+      "original_title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點",
+      "published_at": "2026-12-26T17:43:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963987",
+          "published_at": "2026-12-26T17:43:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963981",
+          "published_at": "2026-12-26T17:45:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MZG5KdlJrREwybzZuVHcyWUZrSDVCV3dGaUtLYW1oNENMN2NoMTF0cVBDemNBdDRMTHdoendFTU5NbU5sTENVZEtBcktKRXNK0gFWQVVfeXFMUEtJTTFqeWlheXlSc1JMaGl1Q3JGdElyVEw5VDFmcWZaTFJTV3M4U2Y0N3Z3RnJOaW1NNkNEb2NFdjBISUNFZnRjcWxNUjF3R043VVZnd0E?oc=5",
+          "published_at": "2026-12-26T17:45:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "封關倒數台股大漲逾9000點 挑戰締造多項歷史紀錄",
+      "summary_zh": "2026年台股將於本週四封關，截至24日加權股價指數已大漲9,076點，創下史上最大單年漲點。累計漲幅達31.3%，並挑戰締造連續四年漲幅超過二成及年漲萬點等紀錄。",
+      "why_it_matters": "台股創下史上最大單年漲點與連續四年漲逾兩成的紀錄，反映出今年強勁的市場表現並備受法人關注。",
+      "original_title": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄",
+      "published_at": "2026-12-26T18:08:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9963969",
+          "published_at": "2026-12-26T18:08:31Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNYWI3dzhfRVRISlFHWGhGTVN1V01HX1BOU3YzVG9KeU5qXzhWRzE0NDczeFFaUDFfcms1bnFOaFRnNDNIOWliSlFzX2tjSjJoMzZXeWdDNWNrYkJsZ1dFZlJlYTZrb2cyeWRrbXl2Qnlib0kwd0wxNkMwcVA1THdkeld2a0NwR2JpQ3J4cWhXNXF1aTJZVHVfUEktS2l3YWdMMTd3Y3ZMOXprdk5pN0pOTHphdXVyNXExb2NzczJDN2ZMOEJGbm5feWdWRWNjVGtSZ3hFSHVuSEpJTEYta2J1dW1PNzhvNGJ2T0Mwb2U1SC1nTDBVbkZ2U0dEeVdZUXNXdWVtdHRWaTgzY1U4eDhMbncyOHd0UWR5QzhUNHZVTzV3QzJlSFJXcG1aa0NyZlJZc3pVaVVQWDZYSnNEcjdRWjBwcjFpbGRrR2VZZmxHRUJ2eDZ5VTF1X1pRVE9DS1UzaXFpY1hNdUxDa2h1bEJ6THM5b2lwbDRLd3hfT3U1cW9SMk5lcEhaUHZrQjE1b1FhR3dxSVJ0WmZfakNiMlNBdHphRlVCZ1RDbUdTVE9KT1ktWXpxVElkeU1IUUt0LUtRTmJBUHMxYU1yMUs2ZVE?oc=5",
+          "published_at": "2026-12-27T01:59:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "提案與羅廷瑋鬧雙包 葉元之：助理寫的我也傻眼",
+      "summary_zh": "立法院審查中央政府總預算案時，國民黨立委葉元之與羅廷瑋針對文化部預算的提案內容多次鬧雙包，引發抄襲爭議。葉元之回應是助理寫的，看到也感到傻眼，民進黨立委吳思瑤則對此提出批評。",
+      "why_it_matters": null,
+      "original_title": "提案與藍委羅廷瑋鬧雙包 葉元之：助理寫的我也傻眼",
+      "published_at": "2026-12-26T18:55:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E6%8F%90%E6%A1%88%E8%88%87%E8%97%8D%E5%A7%94%E7%BE%85%E5%BB%B7%E7%91%8B%E9%AC%A7%E9%9B%99%E5%8C%85-%E8%91%89%E5%85%83%E4%B9%8B-%E5%8A%A9%E7%90%86%E5%AF%AB%E7%9A%84%E6%88%91%E4%B9%9F%E5%82%BB%E7%9C%BC-025527031.html",
+          "published_at": "2026-12-26T18:55:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684867",
+          "published_at": "2026-12-27T02:55:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684865",
+          "published_at": "2026-12-27T03:22:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "考試院分析：高普考新進公務員平均28歲",
+      "summary_zh": "考試院公布2023年至2025年高普考錄取人員意向調查分析，新進公務人員平均年齡為28.7歲，其中女性佔56.6％。超過97％具有學士以上學位，近半數自述大學成績排名前25％。",
+      "why_it_matters": null,
+      "original_title": "高普考新鮮人平均28歲 近半大學成績排名前25％",
+      "published_at": "2026-12-26T18:52:52Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E9%AB%98%E6%99%AE%E8%80%83%E6%96%B0%E9%AE%AE%E4%BA%BA%E5%B9%B3%E5%9D%8728%E6%AD%B2-%E8%BF%91%E5%8D%8A%E5%A4%A7%E5%AD%B8%E6%88%90%E7%B8%BE%E6%8E%92%E5%90%8D%E5%89%8D25-025252383.html",
+          "published_at": "2026-12-26T18:52:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684869",
+          "published_at": "2026-12-27T02:52:52Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2027 LCK季前排名預測：去年冠軍GEN為何僅排第五",
+      "summary_zh": "分析探討2027年LCK季前排名預測中，去年冠軍GEN戰隊僅排在第五名的原因。",
+      "why_it_matters": null,
+      "original_title": "2027 LCK 季前排名預測：為什麼去年LCK冠軍 GEN 只排第五",
+      "published_at": "2026-12-26T16:25:31Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "vocus.cc（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05R2U2ejZTTFhFOWZaREVnOGhPRm1GLUVlYllqN2h3QS0zRDV1YWxrb1J6RXExNDRxWkVBYlluUWdBMUNxNVdMcEtSNTA3YTFSd0R3S0hTMnBrbGFWZ2fSAWNBVV95cUxORGk5NUJxOG4zUVhmYmU2aTZuTVhGLUZpaGxUMHlTYXNlNzE0SnFQYjRzMTV0QU1fNFNFSDRJTGhHRjBHZ3FWMjQ0b1pnOVE0b3EtVjJNbENBemZKcXY3eDRqUnc?oc=5",
+          "published_at": "2026-12-26T16:25:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "HLTV 公布 2026 年百大選手：Legacy 選手 latto 排名第 17",
+      "summary_zh": "HLTV公布2026年百大選手名單，Legacy戰隊選手latto名列第17位。",
+      "why_it_matters": null,
+      "original_title": "HLTV Top 20 Players of 2026: Legacy's latto Ranks 17th",
+      "published_at": "2026-12-26T18:52:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnVzRDFscVZVUzBDaHluV2dza1NINUlvNzVwZFVEOHZvZTRTNlJlQlJRZ1ZVd2FHZXdQWnlhUGZRVmRoVkw0d0RKYkp5TXMzS2d4M2ctUHZPR0ktU1dST3ZlYUNkSW9EckR6T1pKMHd1LV9RN242SVlJNFZ6ejJkVVplaE9sM1MyRFRuVFdNSHIzVkpBaHVZTEhlVEZUc25vTi1CNlp3bmdwT0gt?oc=5",
+          "published_at": "2026-12-26T18:52:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "CS2 2026 年賽事回顧：一級賽事冠軍、Major 與最佳戰隊",
+      "summary_zh": "外媒回顧2026年CS2賽事，整理了一級賽事冠軍、Major賽事以及最佳戰隊表現。",
+      "why_it_matters": null,
+      "original_title": "CS2 2026 Recap: All Tier-1 Winners, Majors & Best Team",
+      "published_at": "2026-12-26T16:28:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlVqeldYR2k3bks3b2xwNUx4WkFxMDZXS3hWUGdqMzhrN1NOTUZDb0M1TC1tQjl4ampoNlhtbXk3VDdxeVVMaVZKWUx3UWgxSVpsbFpCbEhOZndTajBSd09CRF9wNkhtOUQ1allGZTZSb3BEek5WOW9zUVdZdUc5MGM5WGxqa2pQaGUybWp0YXNkNjMz?oc=5",
+          "published_at": "2026-12-26T16:28:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "LCK 公布 2027 賽季新規：五輪賽事共 150 場比賽",
+      "summary_zh": "LCK公布2027賽季新規，將進行五輪賽事、總計150場比賽，目前尚未公布LCK Cup的開始日期。",
+      "why_it_matters": null,
+      "original_title": "LCK 2027 Season: Five Rounds, 150 Matches and Still No LCK Cup Start Date – Esports News Network",
+      "published_at": "2026-12-26T14:13:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ESTNN（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3UHdCRU5yYUNVSVJmT0tkWER0QUluaFRobGR3amh0ZVVLMVFSSFFGVW1GZm5ndG83LXk4SUpPZFVWN2t3WFFZZlVWc2JfS3ltYkE5ajZPVTBIZEF3aTUta0JIRHFHOFVz?oc=5",
+          "published_at": "2026-12-26T14:13:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "GAM Esports成立12週年，為越南電競注入強心針",
+      "summary_zh": "越南戰隊GAM Esports慶祝成立12週年，持續為越南電競發展注入活力。",
+      "why_it_matters": null,
+      "original_title": "12 years of keeping the flame alive at GAM Esports and a boost for Vietnamese esports.",
+      "published_at": "2026-12-26T23:52:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Vietnam.vn（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2VMSk4zZ19ZV3U3cHFELTd5ZDlYUlJIREhnNUw3bl9WYk5xUGdsMGxBUWFHLUxya0trQndqdDd2TG0wblU0elR5SGtfQk1pOEI0MGljU05jODRQTnlncS1LOUExaGRWbXpwaDFmS09TR0dLUmpndllUaWdBRzR5ZXE2TV81VElrby1iT28zc3VsUmRwSFYyakcwakNJUQ?oc=5",
+          "published_at": "2026-12-26T23:52:45Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54445,
+    "output_tokens": 23756,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54445,
+        "output_tokens": 23756
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
