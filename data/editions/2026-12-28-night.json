@@ -1,0 +1,912 @@
+{
+  "edition_id": "2026-12-28-night",
+  "edition_type": "night",
+  "published_at": "2026-12-28T20:50:31.696287+08:00",
+  "window": {
+    "from": "2026-12-28T11:50:32.189631+08:00",
+    "to": "2026-12-28T20:50:31.696287+08:00"
+  },
+  "briefing": [
+    "美國總統川普宣布美軍已對古巴發動精準打擊，摧毀哈瓦那港的軍事設施與造船廠。",
+    "國發會公布11月景氣燈號續亮紅燈，已連續12個月亮紅燈刷新史上最長紅燈紀錄。",
+    "美國聯邦眾議院外交委員會亞太小組主席金映玉抵台訪問，將接受總統頒授大綬景星勳章。",
+    "針對美國總統川普宣稱台灣屬於中國的言論，台灣外交部重申台灣與中國互不隸屬。",
+    "新加坡對超速國際提出刑事起訴，指控該公司涉嫌非法轉運輝達晶片至中國。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_005",
+    "evt_003",
+    "evt_002",
+    "evt_011"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 37870.34,
+      "change": -169.68,
+      "change_pct": -0.45,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T05:33:16Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2120.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:50:51Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T18:41:06Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25187.151,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-24T19:15:59Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.031,
+      "change": -0.012,
+      "change_pct": -0.036,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-28T08:00:29Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.02,
+      "change": -0.012199,
+      "change_pct": -0.2424,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-28T12:54:14Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3595.91,
+      "change": -43.54,
+      "change_pct": -1.2,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T12:54:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 48336.66,
+      "change": -1503.91,
+      "change_pct": -3.017,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-28T12:54:39Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普宣布美軍對古巴發動精準打擊",
+      "summary_zh": "美國總統川普宣布美軍已對古巴發動精準打擊，摧毀哈瓦那港的軍事設施、海軍造船廠以及無人機與飛彈項目。川普表示，若古巴採取進攻性行動，將面臨更強大的打擊。",
+      "why_it_matters": "美國對古巴發動軍事打擊並揚言更嚴重反擊，恐加劇地緣政治緊張局勢並影響全球金融市場穩定。",
+      "original_title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "published_at": "2026-12-28T03:53:00Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%BB%8D-%E7%B2%BE%E6%BA%96%E6%89%93%E6%93%8A-%E5%93%88%E7%93%A6%E9%82%A3%E8%BB%8D%E4%BA%8B%E8%A8%AD%E6%96%BD-%E5%8F%A4%E5%B7%B4%E7%B8%BD%E7%B5%B1%E5%9B%9E%E6%87%89%E4%BA%86-115300740.html",
+          "published_at": "2026-12-28T03:53:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6706509",
+          "published_at": "2026-12-28T07:19:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E5%BF%AB%E8%A8%8A-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E7%BE%8E%E8%BB%8D%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%AF%A6%E6%96%BD%E4%BA%86%E7%B2%BE%E6%BA%96%E6%89%93%E6%93%8A",
+          "published_at": "2026-12-28T07:35:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280178.aspx",
+          "published_at": "2026-12-28T08:27:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/川普證實轟炸古巴：美軍摧毀無人機、飛彈設施/a-80303568?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-28T09:00:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280191.aspx",
+          "published_at": "2026-12-28T09:05:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E7%BE%8E%E8%BB%8D%E5%B0%8D%E5%8F%A4%E5%B7%B4%E7%9A%84%E7%A9%BA%E8%A5%B2%E7%94%B1f-35%E6%88%B0%E6%A9%9F%E5%9F%B7%E8%A1%8C",
+          "published_at": "2026-12-28T09:11:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280215.aspx",
+          "published_at": "2026-12-28T09:31:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T09:35:35Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280217.aspx",
+          "published_at": "2026-12-28T09:42:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280224.aspx",
+          "published_at": "2026-12-28T09:53:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280227.aspx",
+          "published_at": "2026-12-28T10:02:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280228.aspx",
+          "published_at": "2026-12-28T10:03:42Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280234.aspx",
+          "published_at": "2026-12-28T10:08:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZGZySktXWXFIclp1TXRBZXR2RkdGRFRua1drZ3ZnMF8yUVZJUC10c1RvRFI3MERWbmVUbURGbG92OEVLYTA3ZWd1aXJqN0ptYTZHSjJpM29yYlY3dGhqcEpWMjZaaWfSAWxBVV95cUxOMkNNTkRjSVcyeUhKa1J6SDZaVzQyLUlPTTJoVExMeUs5SlB6RVoxUWhJa04ybDllYzlfc2Y1NVpzNjFZRVBCOW51MUZ3SDY0eHRmUTlxak5vNjlyRWN0Qy1aWWx1Ukx2TXp3cEk?oc=5",
+          "published_at": "2026-12-28T10:21:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280271.aspx",
+          "published_at": "2026-12-28T11:31:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T11:42:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T12:07:00Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T12:28:29Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "published_at": "2026-12-28T12:48:41Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美眾議員金映玉訪台將接受總統授勳",
+      "summary_zh": "美國聯邦眾議院外交委員會亞太小組主席金映玉抵台訪問，期間將晉見總統賴清德並接受頒授「大綬景星勳章」。這是金映玉議員任內第4度訪台。",
+      "why_it_matters": "美國國會議員頻繁訪台並接受我國元首授勳，凸顯台美雙方持續深化國會外交與緊密夥伴關係。",
+      "original_title": "美眾議員金映玉訪台 將接受總統頒授大綬景星勳章",
+      "published_at": "2026-12-28T10:04:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612280229.aspx",
+          "published_at": "2026-12-28T10:04:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686129",
+          "published_at": "2026-12-28T10:12:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "11月景氣燈號連12紅 刷新史上最長紅燈紀錄",
+      "summary_zh": "國發會公布11月景氣燈號續亮代表熱絡的紅燈，已連續12個月亮紅燈，刷新史上最長紅燈紀錄。國發會預期，明年台灣經濟將呈現溫和穩健成長。",
+      "why_it_matters": "景氣燈號創下史上最長紅燈紀錄，顯示實質經濟持續穩健熱絡，對國內景氣與市場信心具正面意義。",
+      "original_title": "11月景氣燈號連12紅 持續刷新史上最長紅燈紀錄",
+      "published_at": "2026-12-28T08:07:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612280167.aspx",
+          "published_at": "2026-12-28T08:07:30Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQQVdsR0VnZnIyV1p0U3k1WDU5ZlFRMjhOaWFZa0RaQUk4SnFGRzFZUTh1dl9fa1NkTEZPMUVSbFRhR0p0VW1vOWxFZl91aEtxMU5KMkVMT3lYYVdsREF2Z3c3RU9CaC1WeU5IRGcwSUpJWENsRG5qOWF6WXZLYWVrek45RzdZXzVYSzVjdHp3bkRza2NnR09FNkU2bE11cDRnMHBZNU4xVVRZU1MxVWtseWp3Qzl1Z2E4R3pLTmgtS2E1VHFvTVk4ZkdLd21HeWFkTWlndUVmZm91OU9jb1lkamZBcHU2cDhPQzc5TlFKak00eVEta2h5MldRcHZkLUM5NXZobF9pSmhKZl9jUUw4clRxUE5yQXBJaHMzbDZPNUpxbW56NVpuWlI4dU9nOHdfMGVCNURUQ01fb0pSSEROc3h1bjM5NUxTMEFtT2doTHNWMGd6eXhib1JzLXFSUGQ3cjVCa2R6aHFBUQ?oc=5",
+          "published_at": "2026-12-28T08:48:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612280232.aspx",
+          "published_at": "2026-12-28T10:07:50Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普稱晶片管制法案將自動生效 亞股大多收低",
+      "summary_zh": "美國總統川普表示不會簽署加強晶片出口管制法案，但會讓法案自動生效。受此影響，亞洲股市今天大多收低，美股指數期貨也隨之下跌。",
+      "why_it_matters": "美國晶片管制法案自動生效及川普發言牽動半導體供應鏈，引發亞洲股市與美股期貨走低。",
+      "original_title": "憂美晶片管制法衝擊亞股挫低 美打擊古巴美指期下跌",
+      "published_at": "2026-12-28T09:32:16Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612280216.aspx",
+          "published_at": "2026-12-28T09:32:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E4%B8%8D%E6%9C%83%E7%B0%BD%E7%BD%B2%E5%B0%8D%E8%8F%AF%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E8%A3%BD%E6%B3%95%E6%A1%88%E4%BD%86%E6%9C%83%E4%BB%BB%E5%85%B6%E6%88%90%E7%82%BA%E6%B3%95%E5%BE%8B",
+          "published_at": "2026-12-28T11:42:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "涉嫌走私輝達晶片至中國 新加坡對超速國際提刑事起訴",
+      "summary_zh": "新加坡對科技公司超速國際（Megaspeed）提出刑事起訴，指控該公司涉嫌非法轉運價值超過1.6億美元、使用輝達晶片的伺服器至中國。這是該公司首次因涉嫌走私晶片遭到起訴。",
+      "why_it_matters": "新加坡率先對涉嫌走私輝達晶片至中國的企業進行刑事起訴，顯示各國正加強對美國AI晶片出口管制的執法與打擊轉運漏洞。",
+      "original_title": "涉走私英偉達芯片到中國 新加坡對Megaspeed提刑事起訴",
+      "published_at": "2026-12-28T04:43:25Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T04:43:25Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261228-%E6%B6%89%E8%B5%B0%E7%A7%81%E8%8B%B1%E5%81%89%E9%81%94%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9C%8B-%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B0%8Dmegaspeed%E6%8F%90%E5%88%91%E4%BA%8B%E8%B5%B7%E8%A8%B4",
+          "published_at": "2026-12-28T09:31:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2026-12-28T12:19:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "published_at": "2026-12-28T12:24:34Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普涉台發言稱台灣屬中國 外交部重申台灣互不隸屬",
+      "summary_zh": "針對美國總統川普宣稱台灣屬於中國的言論，台灣外交部回應表示，相關錯誤言論無助於台美供應鏈合作，並重申台灣就是台灣，與中國互不隸屬。",
+      "why_it_matters": "美國高層涉台言論引發我國外交部嚴正回應，凸顯台美關係在敏感發言下的立場拉鋸。",
+      "original_title": "特朗普涉台發言「台灣就是中國」 外交部重申：台美合作為和平基石但台灣就是台灣",
+      "published_at": "2026-12-28T08:12:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E7%99%BC%E8%A8%80-%E5%8F%B0%E7%81%A3%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9C%8B-%E5%A4%96%E4%BA%A4%E9%83%A8%E9%87%8D%E7%94%B3-%E5%8F%B0%E7%BE%8E%E5%90%88%E4%BD%9C%E7%82%BA%E5%92%8C%E5%B9%B3%E5%9F%BA%E7%9F%B3%E4%BD%86%E5%8F%B0%E7%81%A3%E5%B0%B1%E6%98%AF%E5%8F%B0%E7%81%A3",
+          "published_at": "2026-12-28T08:12:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "other",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "日本身障機構19死案兇手植松聖遭執行死刑",
+      "summary_zh": "日本法務省對2名死刑犯執行死刑，其中包括10年前在神奈川縣相模原市身心障礙福利機構犯下19死、26傷重大殺傷案的植松聖。植松聖至死未改變歧視身心障礙者的主張。",
+      "why_it_matters": "日本執行造成重大傷亡的兇手死刑，引發社會對司法正義與身心障礙者權益保障的關注。",
+      "original_title": "日本身障機構19死案凶手植松聖伏法 曾試圖尋求川普認同",
+      "published_at": "2026-12-28T07:15:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T07:15:27Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612280156.aspx",
+          "published_at": "2026-12-28T07:47:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "喜馬拉雅山區降雪及降雨量創新高 增加雪崩與滑坡風險",
+      "summary_zh": "喜馬拉雅山區在過去48小時內因降雪及降雨量創新高，導致至少12人喪生，專家將此歸因於厄爾尼諾現象。當地雪崩與山體滑坡的風險也隨之增加。",
+      "why_it_matters": "極端氣候導致喜馬拉雅山區降雨雪創新高並造成人員傷亡，凸顯區域氣候變遷與災害防範的急迫性。",
+      "original_title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
+      "published_at": "2026-12-28T06:19:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T06:19:55Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美國通膨恐卡在3% 聯準會面臨政策兩難",
+      "summary_zh": "美國企業因多重因素養成漲價習慣，調查顯示企業預估2026年將再漲價6%。聯準會恐面臨通膨長期卡在3%與升息壓抑經濟、避免衰退的兩難局面。",
+      "why_it_matters": "美國通膨可能僵固於3%並伴隨聯準會政策兩難，將牽動全球貨幣政策走向及金融市場利率預期。",
+      "original_title": "美國通膨恐卡在3%！Fed傳聲筒揭政策兩難：容忍高通膨或冒險引爆衰退",
+      "published_at": "2026-12-28T11:50:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6706853",
+          "published_at": "2026-12-28T11:50:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英特爾擬向中國科技巨頭銷售AI晶片搶攻市場空檔",
+      "summary_zh": "英特爾計畫向字節跳動、阿里巴巴、騰訊銷售超過200萬顆D270 AI推理晶片，交易金額估達160億至220億美元。受產能與美國出口管制影響，交付期預估延至2027年第二季。",
+      "why_it_matters": "英特爾擬向中國科技巨頭供應AI晶片搶攻市場，在美國出口管制下將影響全球半導體競爭格局。",
+      "original_title": "英特爾搶攻中國AI晶片市場 希望把握輝達的空檔期",
+      "published_at": "2026-12-28T11:40:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6706759",
+          "published_at": "2026-12-28T11:40:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "央行公布第三季國銀對美曝險金額創新高",
+      "summary_zh": "中央銀行公布9月底本國銀行對美曝險金額達2337.77億美元（約新台幣77兆元），季增112.49億美元，佔比創新高達30.43%，且連續45季超越中國。",
+      "why_it_matters": "國銀對美曝險金額創新高且持續超越中國，反映台灣金融機構的海外曝險重心高度集中於美國市場。",
+      "original_title": "央行：國銀Q3對美曝險金額逾77兆元 創新高",
+      "published_at": "2026-12-28T08:20:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央銀行",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-198434-064f6-1.html",
+          "published_at": "2026-12-28T08:20:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6706868",
+          "published_at": "2026-12-28T11:36:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "標普500指數2027年1月預測 摩根大通與瑞銀下修目標價",
+      "summary_zh": "摩根大通與瑞銀針對2027年1月標普500指數發布預測，並同步下修目標價。",
+      "why_it_matters": "外資大型機構下修標普500指數目標價，可能影響投資人對美股未來走勢的信心與資產配置。",
+      "original_title": "S&P 500 Forecast January 2027, JPMorgan and UBS Cut Targets",
+      "published_at": "2026-12-28T06:48:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Gotrade（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GZ3o5b01IQklheXZzUkhiaDRRRDc3TjI1cVNWaXIzb2ZHYl96QnJ3S1pYcnNhZnl2SGFoRHc5T1hDVUhqOTMyWGY2T2RLdVpwTGxhLWFaYTE0eGc5NTBDUHFLcDNBY2pld0tQNjRlUVF0dw?oc=5",
+          "published_at": "2026-12-28T06:48:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "綠營質疑藍白收中共資助與擋國安修法",
+      "summary_zh": "國民黨台南市議員當選人翁語含涉嫌接受中共資助賄選遭起訴，檢方調查指出其在中國曾向團員表示謝謝國台辦的酒。對此，民進黨發言人吳崢批評藍白候選人涉嫌接受中共資助已非首次，並質疑藍白阻擋國立修法是心裡有鬼。",
+      "why_it_matters": null,
+      "original_title": "藍白頻爆收中共資助 綠轟擋國安修法破千次：心裡有鬼？",
+      "published_at": "2026-12-28T08:50:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-28/1079148",
+          "published_at": "2026-12-28T08:50:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686014",
+          "published_at": "2026-12-28T09:03:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XNk1TT1hqakF6NWtwZlpvUFRSSFNZWFMwS1FqUHVMQnlNYVZwSWotb2l0WGtuYWJST29nV0hhVE85M2xqSWFnZjN4YW93M1ZRSjI4UWoxN25jaml3SkVsVmVHMlJHMWJHY3fSAW9BVV95cUxQTDZzZHBUcDREUW1HOHR0ZTlERjVoRWFzVVpNdk54TGstazRRTTVUeWo2alpCRmFmSXRuaDV4MkRHX3p1VUdwVGxGWEVNVzBmUW5tMVRreG9EWkM0bTE0eHI3aXE2VXRzOVhwWE1wVEE?oc=5",
+          "published_at": "2026-12-28T09:03:10Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261228/3296074.htm",
+          "published_at": "2026-12-28T17:19:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "盧秀燕批民進黨沒收反廢死公投",
+      "summary_zh": "針對台南殺警案二審改判無期徒刑引發不滿，前台中市長盧秀燕在台南表示民進黨沒收反廢死公投。她呼籲國民黨應回應民意，在2028年總統大選時再度推出反廢死公投。",
+      "why_it_matters": null,
+      "original_title": "殺警案改判無期引眾怒 盧秀燕批：民進黨沒收反廢死公投",
+      "published_at": "2026-12-28T04:41:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-28/1079081",
+          "published_at": "2026-12-28T04:41:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261228/3295925.htm",
+          "published_at": "2026-12-28T14:03:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685891",
+          "published_at": "2026-12-28T08:02:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民進黨指北市府盜用進場音樂侵權 將正式提告",
+      "summary_zh": "民進黨表示台北市長蔣萬安日前出席活動記者會時，未經授權播放蔡英文2016年擔任民進黨主席時的進場音樂，民進黨將正式提告捍衛權益。北市府則回應一向尊重智慧財產權並將配合相關司法程序。",
+      "why_it_matters": null,
+      "original_title": "民進黨：蔣市府盜用蔡英文進場樂侵權 將正式提告",
+      "published_at": "2026-12-28T05:01:20Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-28/1079090",
+          "published_at": "2026-12-28T05:01:20Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612280106.aspx",
+          "published_at": "2026-12-28T05:34:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261228/3296010.htm",
+          "published_at": "2026-12-28T15:48:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Valve創下將近21個月未推出新CS2寶箱的歷史最長紀錄",
+      "summary_zh": "Valve創下將近21個月未推出新CS2寶箱的歷史最長紀錄。",
+      "why_it_matters": null,
+      "original_title": "Valve Has Not Released a New CS2 Case in Nearly 21 Months, the Longest Wait Ever",
+      "published_at": "2026-12-28T11:20:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2VsdE5zSlJLTjg4TG5MR2ZwVHRYbWJ0UW1EYVJGclhFYWJubk83QkgtdmFrbDhLdGdfcUcwbDZ0R3ZBZWVwcjk4UE9WOTVtWGNMb3hFRHd6cXF6U0w2MnFFZVo1dlRnN0IxVWh2YVBVQzE2dmpRUkVsN2lLUEtFZENZTQ?oc=5",
+          "published_at": "2026-12-28T11:20:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "result",
+        "tournament"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "英雄聯盟SLL Winter決賽 Nuguri與Smeb聯手3比1奪冠",
+      "summary_zh": "在英雄聯盟SLL Winter決賽中，Nuguri與Smeb聯手以3比1奪下冠軍。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》SLL Winter 決賽 Nuguri 與 Smeb 聯手 3 比 1 奪冠",
+      "published_at": "2026-12-28T04:59:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Ludens Media（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Zcmg0RWJ2V0lEZVVXQ00yNHN1aFgyYU5weW5paDhzdi1PU1cxcGphZkd2M0c2UjExZUlkWFdZVE10X0h4QURvZks0OWJURURRMWlNRU9tUDNsNDBvUjdZMlRDaGtIQmhZ?oc=5",
+          "published_at": "2026-12-28T04:59:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL Lodz 2027賽事邀請隊伍、日期、獎金池與賽製出爐",
+      "summary_zh": "PGL Lodz 2027賽事的邀請隊伍、日期、獎金池與賽製已經出爐。",
+      "why_it_matters": null,
+      "original_title": "PGL Lodz 2027: Invited Teams, Dates, Prize Pool and Format",
+      "published_at": "2026-12-28T10:40:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWDY2UXNxSmFHUk8tV1NGYXhkTFVPUTRBTDlNazEtVTIzVHhOdV94aW1OaXBnUURaMV85RXhKV0p6dGhuLUhBendyemhseW1wN3lYVGVJai1iVUVhenZDMTg5aVI2LXFvOHBfVmZ4MnhUNHBoNW5CY3RseTN6MGs2SzBsMzVKVm8?oc=5",
+          "published_at": "2026-12-28T10:40:55Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "2026年電競數據：最多人觀看的遊戲、賽事與獎金池",
+      "summary_zh": "2026年電競數據公布了最多人觀看的遊戲、賽事與獎金池。",
+      "why_it_matters": null,
+      "original_title": "Esports statistics 2026: Most watched games, events and prize pools",
+      "published_at": "2026-12-28T10:24:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44R2laOGFGRHAxb0FiTjJJMk5IRS01SVJVRGtZejBjQ3hEM1FZU3Qtelg4LVlGT0JfNEFIbVRqaXN5N1l1VzFmeXNyRnJKOTdhOEFKTDhJekU?oc=5",
+          "published_at": "2026-12-28T10:24:18Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "回顧與挑戰：菲律賓電競在2026年的發展",
+      "summary_zh": "菲律賓電競在2026年經歷了突破、挑戰與局勢轉變的發展。",
+      "why_it_matters": null,
+      "original_title": "Breakthroughs, challenges, shifting tides define Philippine esports in 2026",
+      "published_at": "2026-12-28T04:33:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Philstar.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEhIUklYRmk4QnNGWHk0RlJ5d2ZEZmtSMUp5WU5NdHMwa2N4YVRqenRlckxiNHBJRG1ETjJLXzVFWkFVZmhkLTZiNlE3dDVFc2VJSDNkcm5OY2ZtM09uNFo3ZlhpR0tQNGlVb2VtYkR1RXRYY3ZYOG52azBVbnlDY3FRcDBLV3p0SlAtaDZYaGxENjdLUHNyc2hDWm9EZzZJXzdRWDVHZk04ODkxSmhySU9ldVJwVkJ5MDFuOFF30gHEAUFVX3lxTFBmS1JzS0J2X2dEckxaVG5HZUhESHc5aWVmWldnNnkwQUhrRWpEbGNnYlJoaUVLYU1ITWtweHhKMGYxeFo5aVk4RXlCWF9yaDNjR3cwMU4xdVp0X25lWEZoZHVmYmFlalJ1SnVmcTRtLU5meHJaYVk4TDFpbFRHdTJnWlRvdFY5QV9qZVNhVEw4cUsyX2tueG1IWEllNnhRcVU2b0FVbHhnamNBSWNQRmo1V2lZck5fcDJWZVktRG1YQnl4MXU?oc=5",
+          "published_at": "2026-12-28T04:33:00Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54942,
+    "output_tokens": 23205,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54942,
+        "output_tokens": 23205
+      }
+    ],
+    "errors": [
+      "分類第 1 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 9 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
