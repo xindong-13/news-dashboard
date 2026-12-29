@@ -1,0 +1,897 @@
+{
+  "edition_id": "2026-12-29-night",
+  "edition_type": "night",
+  "published_at": "2026-12-29T20:50:44.911890+08:00",
+  "window": {
+    "from": "2026-12-29T11:50:28.253703+08:00",
+    "to": "2026-12-29T20:50:44.911890+08:00"
+  },
+  "briefing": [
+    "美軍F-35A戰鬥機空襲古巴海軍造船廠，美國總統川普稱行動成功且古巴構成直接威脅，聯合國安理會將舉行緊急會議。",
+    "美國總統川普聲稱台灣是中國的一部分，民眾黨團將向AIT遞交抗議聲明，外交部強調台灣就是台灣並持續與美方溝通。",
+    "美國總統川普拒絕簽署晶片出口管制法案，強調美中關係與農民利益優先，引發外界關注是否將台灣晶片作為談判籌碼。",
+    "數位發展部指出因駭客利用AI工具繞過身分驗證，MyData平台有45萬8986戶的戶籍資料可能遭不當下載或讀取。"
+  ],
+  "headlines": [
+    "evt_002",
+    "evt_001",
+    "evt_004",
+    "evt_003",
+    "evt_009"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38774.44,
+      "change": 904.1,
+      "change_pct": 2.39,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2140.0,
+      "change": 20.0,
+      "change_pct": 0.94,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50481.92,
+      "change": -57.23,
+      "change_pct": -0.11,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T21:11:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7418.97,
+      "change": -11.96,
+      "change_pct": -0.16,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T21:03:52Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T21:06:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9825.074,
+      "change": 81.82,
+      "change_pct": 0.84,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-28T21:06:02Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.025,
+      "change": -0.006,
+      "change_pct": -0.018,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-29T08:00:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.076,
+      "change": 0.043806,
+      "change_pct": 0.8705,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-29T12:54:01Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3588.12,
+      "change": -4.8,
+      "change_pct": -0.13,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T12:54:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 48399.42,
+      "change": 62.76,
+      "change_pct": 0.13,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-29T12:54:35Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普稱台灣是中國一部分 民眾黨團嚴正抗議",
+      "summary_zh": "針對美國總統川普日前在訊息中聲稱台灣是中國的一部分，民眾黨立法院黨團表示將向AIT遞交聲明提出嚴正抗議，批評其言論偏離政策架構。外交部則回應指出台灣就是台灣，並強調持續與美方保持溝通。",
+      "why_it_matters": "美國總統公開將台灣與中國連結，引發台灣朝野與外交系統高度關注，可能牽動美台關係與區域安全走向。",
+      "original_title": "川普稱「台灣是中國一部分」 民眾黨團譴責：將向AIT抗議",
+      "published_at": "2026-12-29T12:44:00+08:00",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261229/3296448.htm",
+          "published_at": "2026-12-29T12:44:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612290153.aspx",
+          "published_at": "2026-12-29T06:28:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-29/1079317",
+          "published_at": "2026-12-29T07:22:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261229-%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%A9%E5%BA%A6%E5%85%AC%E9%96%8B%E5%B0%87%E5%8F%B0%E7%81%A3%E8%88%87%E4%B8%AD%E5%9C%8B%E9%80%A3%E7%B5%90-%E7%B4%90%E6%99%82-%E8%AD%A6%E5%91%8A%E7%BE%8E%E8%BF%91%E5%8D%8A%E4%B8%96%E7%B4%80%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E6%81%90%E8%BF%8E%E9%87%8D%E5%A4%A7%E8%BD%89%E8%AE%8A",
+          "published_at": "2026-12-29T08:54:16Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普稱美軍攻擊古巴行動完全成功 指其構成直接威脅",
+      "summary_zh": "美軍4架F-35A戰鬥機凌晨執行空襲任務，轟炸古巴海軍造船廠，造成多棟建築受損。美國總統川普稱該行動完全成功，指古巴對美國本土構成直接威脅，古巴總統則在美國大使館外向示威者喊話絕不投降。",
+      "why_it_matters": "美軍對古巴發動近年罕見的大規模軍事攻擊，引發區域緊張並受到聯合國與國際社會高度關注。",
+      "original_title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "published_at": "2026-12-29T05:16:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612290115.aspx",
+          "published_at": "2026-12-29T05:16:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290210.aspx",
+          "published_at": "2026-12-29T08:19:01Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
+          "published_at": "2026-12-29T09:08:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+          "published_at": "2026-12-29T09:44:54Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "published_at": "2026-12-29T09:55:34Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290262.aspx",
+          "published_at": "2026-12-29T09:59:53Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9969171",
+          "published_at": "2026-12-29T10:07:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+          "published_at": "2026-12-29T10:23:53Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290286.aspx",
+          "published_at": "2026-12-29T10:54:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9969255",
+          "published_at": "2026-12-29T11:00:40Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290292.aspx",
+          "published_at": "2026-12-29T11:07:58Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9969266",
+          "published_at": "2026-12-29T11:13:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "published_at": "2026-12-29T12:12:57Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "published_at": "2026-12-29T12:28:58Z",
+          "language": "en"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "published_at": "2026-12-29T12:33:22Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普拒簽晶片出口管制法案 牽動美中台角力",
+      "summary_zh": "美國總統川普表態拒絕簽署國會通過的晶片出口管制法案，但未予否決，並強調美中關係與農民利益優先。外界關注此舉是否將台灣晶片作為美中談判籌碼。",
+      "why_it_matters": "美國晶片管制政策若生變，將直接衝擊全球半導體供應鏈以及台灣的高科技出口與地緣政治地位。",
+      "original_title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "published_at": "2026-12-29T05:47:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T05:47:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "聯合國安理會將就美軍攻擊古巴舉行緊急會議",
+      "summary_zh": "在美軍對古巴發動空襲並引發廣泛譴責後，聯合國安理會宣布將就此事舉行緊急會議。此事件也在美國國會內部引發不同意見的討論。",
+      "why_it_matters": "美軍對古巴的軍事行動引發國際強烈反應，聯合國緊急會議將決定各國對此事的具體外交與安全表態。",
+      "original_title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "published_at": "2026-12-29T11:09:31Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+          "published_at": "2026-12-29T11:09:31Z",
+          "language": "en"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "published_at": "2026-12-29T11:20:54Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "加薩衛生部：以哈衝突巴勒斯坦死亡人數已達7萬5千人",
+      "summary_zh": "根據加薩衛生部指出，自以哈衝突爆發以來，巴勒斯坦的死亡人數已達到7萬5千人。以色列則表示其軍事目標是打擊構成威脅的哈瑪斯與其他武裝分子。",
+      "why_it_matters": "以哈衝突持續造成慘重的人道傷亡，死亡人數突破7萬5千人，牽動中東局勢與國際人道救援壓力。",
+      "original_title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "published_at": "2026-12-29T06:57:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+          "published_at": "2026-12-29T06:57:28Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美國商會：台灣具戰略重要性，呼籲維護台海和平",
+      "summary_zh": "台灣美國商會針對近期美國對台政策及半導體出口管制的發展表示，台灣在美國經濟中扮演不可或缺的戰略角色。商會呼籲政策制定者維護台海和平穩定，並保持雙邊互信與政策一致性。",
+      "why_it_matters": "美國商會公開呼籲維護台海穩定，凸顯台灣半導體與經濟戰略地位對美商營運的重要性。",
+      "original_title": "美國商會：台灣對美經濟具戰略重要性 呼籲維護台海和平",
+      "published_at": "2026-12-29T10:18:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612290271.aspx",
+          "published_at": "2026-12-29T10:18:12Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9969210",
+          "published_at": "2026-12-29T10:30:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外資連4買加碼台股224億元，買超ETF與電子股",
+      "summary_zh": "台股今天上漲904.10點，收在38774.44點，三大法人同步買超378.41億元。其中外資連續第4個交易日買超，今天加碼224.44億元，買超第一名為中信台灣收益（00406A）。",
+      "why_it_matters": "外資持續加碼台股並集中於電子股與ETF，顯示資金對台股後市保持信心，推升大盤指數表現。",
+      "original_title": "外資連4買加碼台股224億 買超ETF與電子股",
+      "published_at": "2026-12-29T09:41:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612290253.aspx",
+          "published_at": "2026-12-29T09:41:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9969128",
+          "published_at": "2026-12-29T09:54:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中國海警船侵擾金門水域 海巡署嚴正譴責破壞和平",
+      "summary_zh": "有4艘中國海警船今天侵擾金門水域，台灣海巡署派巡防艇全程併航監控。海巡署發布新聞稿嚴正譴責，指中方企圖片面改變現狀，增添兩岸紛擾並破壞區域和平穩定。",
+      "why_it_matters": "中國海警船再度侵擾金門水域，升高台海周邊緊張情勢，考驗我國海巡單位的應處能力。",
+      "original_title": "中國海警侵擾金門 海巡署：增添兩岸紛擾、破壞區域和平穩定",
+      "published_at": "2026-12-29T10:07:02Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612290266.aspx",
+          "published_at": "2026-12-29T10:07:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5687154",
+          "published_at": "2026-12-29T10:12:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "民進黨拍板徵召主播劉方慈 參與台中立委補選",
+      "summary_zh": "民進黨立委補選協調小組今天召開會議，經徵詢台中市長何欣純意見後，最終由黨主席賴清德拍板徵召民視主播劉方慈參選台中市立委補選。會中曾有中常委表達支持前議員何明傑。",
+      "why_it_matters": "民進黨拍板非典型人選參與台中立委補選，將牽動該選區的選情佈局與地方政治板塊。",
+      "original_title": "快訊／確定了！賴清德拍板徵召 劉方慈出線戰台中立委補選",
+      "published_at": "2026-12-29T09:01:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "三立新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YaUQxZzVvakxpZzlvY2xaNi01RDk1R3U0VnhjRE5VZkpuTDF2NGhmTDR1MFIwcUtXTXh4Y2MzSzBQRjRjNm9hb9IBTEFVX3lxTFA5QWkwaVlTVUJQcW1abWpKR2tONTNSUkhEdFU4OFlSUmpRT1htNGVxZE5sMkNhUWRrZXdCZk1pNmdDckhQTzVVVm8zSmM?oc=5",
+          "published_at": "2026-12-29T09:01:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-29/1079354",
+          "published_at": "2026-12-29T09:11:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612290244.aspx",
+          "published_at": "2026-12-29T09:15:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687102",
+          "published_at": "2026-12-29T09:21:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
+          "published_at": "2026-12-29T10:04:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687153",
+          "published_at": "2026-12-29T10:12:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "society",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "MyData爆資安事件，數發部：45萬戶籍資料恐外洩",
+      "summary_zh": "數發部表示，有駭客利用AI工具繞過身分驗證，透過API取得內政部戶籍資料，共計45萬8986戶的戶籍與身分證資料可能遭不當下載或讀取。MyData網站將於30日上午公告查詢網址供民眾確認。",
+      "why_it_matters": "發生大規模戶籍資料可能外洩的資安事件，影響近46萬戶民眾，對政府數位系統的資安防護敲響警鐘。",
+      "original_title": "MyData爆資安事件 數發部：45萬戶籍資料恐被不當下載",
+      "published_at": "2026-12-29T09:37:30Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612290251.aspx",
+          "published_at": "2026-12-29T09:37:30Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美收緊對華晶片管制 港府出口增幅顯著放緩",
+      "summary_zh": "受美國11月進一步收緊對華晶片出口管制影響，香港11月進出口數據遠遜市場預期，增幅明顯放緩。評論認為這將影響支撐香港經濟的動力，預料明年出口表現將不如今年。",
+      "why_it_matters": "美國收緊晶片管制直接衝擊以AI與貿易為動能的香港經濟，影響區域經貿表現。",
+      "original_title": "港府倚重AI撐經濟現變數 美收緊對華晶片管制後香港出口增幅急放緩",
+      "published_at": "2026-12-29T08:58:15Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261229-%E6%B8%AF%E5%BA%9C%E5%80%9A%E9%87%8Dai%E6%92%90%E7%B6%93%E6%BF%9F%E7%8F%BE%E8%AE%8A%E6%95%B8-%E7%BE%8E%E6%94%B6%E7%B7%8A%E5%B0%8D%E8%8F%AF%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%BE%8C%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3%E5%A2%9E%E5%B9%85%E6%80%A5%E6%94%BE%E7%B7%A9",
+          "published_at": "2026-12-29T08:58:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "crypto",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "南韓情報院：北韓今年竊取約2300億元虛擬資產創新高",
+      "summary_zh": "根據南韓國家情報院發布的報告指出，北韓在2026年從海外企業竊取價值達9.3兆韓元（約新台幣2300億元）的虛擬資產，創下歷史記錄新高。",
+      "why_it_matters": "北韓透過網路攻擊竊取龐大虛擬資產創新高，凸顯跨國加密資產的安全防護與防範駭客洗錢的急迫性。",
+      "original_title": "南韓：北韓今年竊取規模約2300億元虛擬資產 創紀錄新高",
+      "published_at": "2026-12-29T08:57:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612290222.aspx",
+          "published_at": "2026-12-29T08:57:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "前中國外交官指北京將反制美方科技出口管制 同時維持關係穩定",
+      "summary_zh": "一名長期擔任前中國駐美外交官員向NPR表示，北京當局可能會反制美國的科技出口管制措施。同時，北京也可能在反制之餘維持雙邊關係的穩定。",
+      "why_it_matters": "美中科技與外交角力可能持續，影響全球科技供應鏈與大國互動局勢。",
+      "original_title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "published_at": "2026-12-29T10:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+          "published_at": "2026-12-29T10:00:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "蒲亭就飛彈進入芬蘭領空致歉 歸咎於設備故障",
+      "summary_zh": "俄羅斯領導人蒲亭就飛彈進入芬蘭領空一事致歉，並將這起事件歸咎於設備故障。外媒指出這是罕見的接近道歉表態。",
+      "why_it_matters": "俄羅斯與芬蘭及北約邊境的安全情勢敏感，此事件與表態受到國際社會高度關注。",
+      "original_title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "published_at": "2026-12-29T12:08:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "published_at": "2026-12-29T12:08:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美債殖利率攀升壓抑高成長股 輝達恐難迎聖誕行情",
+      "summary_zh": "10年期美債殖利率升至5.1%以上並可能連續9日走升，提高折現率並壓抑高成長科技股。輝達股價今年重挫近25%，市場盼望的聖誕行情恐難實現。",
+      "why_it_matters": "美債殖利率走高將持續壓抑高科技成長股表現，影響相關投資人的市場信心。",
+      "original_title": "輝達恐與聖誕行情說再見！這回攪局的不是黃仁勳",
+      "published_at": "2026-12-29T12:30:08Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6708243",
+          "published_at": "2026-12-29T12:30:08Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "controversy",
+        "roster"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "英雄聯盟 DK 欠薪風波與戰隊求售事件始末整理",
+      "summary_zh": "英雄聯盟戰隊DK近期傳出欠薪風波，該隊曾在7月奪下EWC冠軍，但在12月面臨隊伍求售。相關報導整理了此事件的完整始末。",
+      "why_it_matters": "知名電競戰隊面臨財務危機與求售，反映出電競產業當前經營面臨的嚴峻考驗。",
+      "original_title": "《英雄聯盟》DK欠薪風波始末整理 7月奪EWC冠軍、12月隊伍求售",
+      "published_at": "2026-12-29T04:35:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "4Gamers（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDFRNWxaVWZURU56Vm1QTHdfTkRTRXRuX2dkSTBUMlRuNGlpdHlkYmI3aXhaNy1GRUZLanB6UU1uRFdDdlhvalJ6aGFMdXFiNFFBMVE1RGVEbVdQT1RyNEtfLW56WkE2N01hNEloX1huRERDeU5aVzZBV2dzaDNFN3lVQjdQZ2gwTDBmaXhmRzg?oc=5",
+          "published_at": "2026-12-29T04:35:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "COOL-STYLE 潮流生活網（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcVU0VzRWYklVeFdVcGhZLWRwRGQ1SElTdmt4eWZIdlNfXzVYVFM1cTlyN1ZEREluUW5fd1Z4Y0ZYNGdKM2xXR1RZeHpvckRnMXJKX0s0Q2RhMmp3Znp2U200ZUpiUXB4SzJUakE4M3EwSGxPZzVFWHVzYlJZYWdFQWdHUHJDSDFRYTFneTRHTHFXQzRHZnpkLUxac0F1RF96ZXlPOERUZTRmN0kxcl9ma1FUc0ItNnBLZ3l5X2ZINEh0MWYwalMwdXNyMVlKTzMwYnlaMnA5TU80b0I5Smh3VHJVME1PeUVVY25VZW16eHhFNGtjRTQ5d1RQenF2RWlHUkx1LXZSWlNwZy00SUJ2c05qTW9FT3VfUERPX0JXQTFWSnVlOGdOYkhaRlBRZFNNWWhfU1EwaTFoc2ZoeGh3NEZtNzZxZUhCQ04wV3VnMzZJUl8yb1h0N1QtZkoxTDVB0gHmAkFVX3lxTE1Qa3VTN0FDeUdKcmZLNkdqRDVmaFJWWXZNRExUbDIzS1IyaXBzMW5kalNHUFhNa3BZdjE5dW5fbDdFaFZzTEFIOERPSUY1TzlqQTFpSXp6bzZhS2hkdkllOWlTeGpzUm1lUzVVSU5IcVZmQjNNSWg5bEppRFRwc2RKNmpXa0dvX1BxZVowck82QXlINnd1RjdvY0h3WDl6eWhmcmNLWFYtYlJ6dTRnMUp1ckJ1R2hxMUlMVnFRNC1kYjZtNHNtZGJXc3NIS2lFN2F1ekMwYzdqdXVtSWdYUnhORjBtQnNJXy1nOWlKaTlTSmpzRERNRTBaenNtOWR0ZmlsLWhtNlU0Yy1FS2xGTzVjVUhyeDg2a01pS2ZmUGktNWctbUZpZnMzTU9uYVFDanJ0ZmVSWW04dUFfOXBGRzdGX3NNUl96bW12OEVtUWNSck9obEh4dGF0NDVzRXNDZTRZdkpJZkE?oc=5",
+          "published_at": "2026-12-29T08:15:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "DK與羅地技簽署3年長期合作夥伴關係",
+      "summary_zh": "迪플러스 기아（DK）在LCK 슬롯 매각 합의 시한을 앞두고 로지텍 코리아와 3년 장기 파트너십을 발표하며 협력을 2029년까지 연장했다. 또한 같은 날 회계 파트 인력 모집 공고도 공개했다.",
+      "why_it_matters": null,
+      "original_title": "LCK 합의 시한 앞둔 디플러스 기아, 3년 파트너십 발표·회계 채용 공고",
+      "published_at": "2026-12-29T04:59:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "뉴스탭（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95bkZIbFZtRmhPSEIyM1VQZkVkNXBaTDNYalJZODFCMTVMM0I3WFB4OVNhbk1pZTRMWkZ4dUh6ZGd5XzFaU3doSFp5YXpPLVJaQ3NVbjhJNkV3S0dudGlvdlZ3WVBfT2NuM2FNeQ?oc=5",
+          "published_at": "2026-12-29T04:59:49Z",
+          "language": "ko"
+        },
+        {
+          "name": "고카넷（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2eUZwVnFETDRLOUJKa25qMThKMDJWek5GdFRjLWpZd3pKeEc3bURhV0hhcWVxSENSblFNc2M4di0teXZNMHNvOG9PblBRdzFsaFN1SmF1OFpQVE0?oc=5",
+          "published_at": "2026-12-29T07:00:42Z",
+          "language": "ko"
+        },
+        {
+          "name": "한스경제（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEdWl5elNkLWticFpmbUUwVGNaM21LOWJQeTBvU2JmbVNwalNSb0FqRkFaMnhvQmhQMXB1VEo3TDVGSlFGdWNJejh2SzJ2N2ZLazJqdktITmlTSUxrSW1PUUNlTXpwX3BkN2pj?oc=5",
+          "published_at": "2026-12-29T07:15:03Z",
+          "language": "ko"
+        },
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1RlUkR4R1Nia1ZnOU1FelZ5QXZHZU93LXFJMUdYaDR4VnNsNTRoeUx5Y1VZTFJwMlBGbVFIaU4xcDhORlZEbGVrdTB0QlRqdDBxSW5HaHhDaDFSZTFFTl9rV08tNXE4N1Y2RXNQYnN0bjl6UzNLN3lOcE9RQV9IaFBKV2RaY19Eekpmc0VkaWZwQ2s?oc=5",
+          "published_at": "2026-12-29T08:57:04Z",
+          "language": "en"
+        },
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=325016",
+          "published_at": "2026-12-29T10:05:20Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83VjR3bUdGMGxycm10MkI1YlNINUlreWxTRWl1UVR5dWFtcWQtTUFfNkRJcklfNWZ4WmJXYmhtY1g1RFR5Umo1SGRWWlBfa2xtM0txcTJ1alB1WDZkTXc?oc=5",
+          "published_at": "2026-12-29T10:05:20Z",
+          "language": "ko"
+        },
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm4zT3A0OE9IMm5MaXZTUmRablJMM2NCamVZWWNFNFh3STAtcDVSSnZNdFloeXZvM0RwR291QXJZNmhYNm1ubllNWGR2X09CcFdBQVJVQjVyM0FHdXJKMEl5X3ZlSWFFYlZaUUJQUno2aVFJUldYTVJHRENrN2s1YTMzSHJMeHhxRk1uVmI3WkU1amNIWEEwcXBTcDBVbDR6bTNfaWNscEY1RmxBRFI0?oc=5",
+          "published_at": "2026-12-29T10:05:20Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪外掛風波波及 Munchkin 與 johnqt 等職業選手",
+      "summary_zh": "特戰英豪近期爆發外掛風波，波及了Munchkin與johnqt等職業選手。",
+      "why_it_matters": null,
+      "original_title": "Valorant Hack Wave Hits Munchkin, johnqt and Other Pros",
+      "published_at": "2026-12-29T09:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "theloadout.com（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTU5oQ3FtbzVkYllsNDFJYU9WNGc5cy1KNU9HVHF3c29ONjlmTk1NWGIxV0thQmszQ1ZPZnYyMHF3eFl2eXRvNHFrVm1sV0pkaVFuWF9MMS1tdl9NM0ZMM0tKUEpHeW4yZ2Y5Q0FRR0lxcXhadkZrLTVMUE9SMFZiRXY3QQ?oc=5",
+          "published_at": "2026-12-29T09:00:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "retirement"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "apEX 談 ZywOo：可能不會打太久就會選擇退役",
+      "summary_zh": "apEX在談到ZywOo時表示，對方可能不會打太久就會選擇退役。",
+      "why_it_matters": null,
+      "original_title": "apEX on ZywOo: “We might expect to have an early retirement”",
+      "published_at": "2026-12-29T10:35:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SEpGMGpYdVRYQnVIZVlVTTZRbVVrdHdFZG1UcklSWXpxa2RqZ3F3emQyZGh3dzM5MUF5MWtiUzdJTi13MUVOcHptbHBzRUxuYVY1c2FYR2hObDJxSjl4TjVVdzdjNW8?oc=5",
+          "published_at": "2026-12-29T10:35:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "PGL 公布羅茲發 CS2 賽事 14 支參賽隊單",
+      "summary_zh": "PGL公布了羅茲發CS2賽事的14支參賽隊伍名單。",
+      "why_it_matters": null,
+      "original_title": "Spirit, Aurora and The MongolZ missing as PGL names 14 teams for Łódź CS2 event",
+      "published_at": "2026-12-29T10:31:55Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports News UK（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXhGeXdubklxdENDV3BjRGxYcHI2d3RyNUtaVlZIWEN4SlVSNnVra1NLSTcyZXRXQVZaeUstenlwY3RpWlZHeWRTRngyczFhZVVNdFhOekg3TkdFS0pxMnpvZzJSc2w4Z28tUEpFWXFlUmplNVNVT3dqN3F4OFplRjgxSndpTFNKaU9ibGJOTGtFWEt1?oc=5",
+          "published_at": "2026-12-29T10:31:55Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 52954,
+    "output_tokens": 23140,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 52954,
+        "output_tokens": 23140
+      }
+    ],
+    "errors": [
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 4 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 8 批 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
