@@ -1,0 +1,888 @@
+{
+  "edition_id": "2026-12-30-noon",
+  "edition_type": "noon",
+  "published_at": "2026-12-30T11:50:31.156126+08:00",
+  "window": {
+    "from": "2026-12-29T20:50:44.911890+08:00",
+    "to": "2026-12-30T11:50:31.156126+08:00"
+  },
+  "briefing": [
+    "美國空襲古巴首都哈瓦那引發國際譴責，英國與法國在聯合國安理會緊急會議上拒絕支持美軍行動。",
+    "受到地緣政治與美股收黑影響，台股今天開盤下跌超過400點，失守月線。",
+    "數位發展部MyData平台爆發資安事件，約45萬餘戶的戶籍資料可能遭不當下載或讀取。",
+    "總統賴清德表示民主友邦正透過緊密安全合作強化第一島鏈集體嚇阻，以應對中國持續侵擾。"
+  ],
+  "headlines": [
+    "evt_005",
+    "evt_013",
+    "evt_006",
+    "evt_001",
+    "evt_004"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38764.08,
+      "change": -10.36,
+      "change_pct": -0.03,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-30T03:53:25Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2155.0,
+      "change": 15.0,
+      "change_pct": 0.7,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-30T03:53:27Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:11:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7393.4,
+      "change": -25.57,
+      "change_pct": -0.34,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:02:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24936.332,
+      "change": -154.3,
+      "change_pct": -0.61,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9634.797,
+      "change": -190.28,
+      "change_pct": -1.94,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:06:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.017,
+      "change": -0.008,
+      "change_pct": -0.024,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-30T03:49:10Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.072,
+      "change": 0.005755,
+      "change_pct": 0.1136,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-30T03:53:12Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3549.99,
+      "change": 8.54,
+      "change_pct": 0.24,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-30T03:53:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 86.64,
+      "change": 2.17,
+      "change_pct": 2.569,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-22T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47980.01,
+      "change": -1169.84,
+      "change_pct": -2.38,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2026-12-30T03:53:18Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴總統：民主友邦強化第一島鏈集體嚇阻 應對中國侵擾",
+      "summary_zh": "總統賴清德表示，中國持續透過軍演及公務船巡航等灰色地帶侵擾，企圖片面改變台海與區域現狀。民主正義友邦正透過緊密安全合作強化第一島鏈集體嚇阻，台灣也必須肩負自我防衛責任。",
+      "why_it_matters": "顯示台灣面對中國持續軍事與灰色地帶壓力時，正深化與理念相近民主國家的安全合作以強化區域嚇阻。",
+      "original_title": "賴總統：中國侵擾 民主友邦強化第一島鏈集體嚇阻",
+      "published_at": "2026-12-30T02:54:21Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612300056.aspx",
+          "published_at": "2026-12-30T02:54:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687653",
+          "published_at": "2026-12-30T03:00:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美中軍力報告：中國未改變對台動武方針",
+      "summary_zh": "美國國防部發布2026年中國軍力報告指出，中國未顯示有意改變對台動武方針。北京推動軍事現代化，目標在2027年建立3大戰略能力，包含在美國介入情況下以可接受代價贏得入侵台灣等衝突。",
+      "why_it_matters": "評估中國對台軍事威脅與2027年戰略能力建構時程，為美國防務與台海安全的重要觀察指標。",
+      "original_title": "美國防部「中國軍力報告」：中國未改變可能對台動武方針",
+      "published_at": "2026-12-30T01:48:44Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612300039.aspx",
+          "published_at": "2026-12-30T01:48:44Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687562",
+          "published_at": "2026-12-30T02:00:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "美議員金映玉：美國會持續支持台灣 政策不會改變",
+      "summary_zh": "針對美國總統川普近日發言引起關注，美國聯邦眾議員金映玉接受專訪時表示，美國國會一再展現對台實際支持，台灣不需要擔心美國對台政策會改變。",
+      "why_it_matters": "凸顯美國國會跨黨派對台支持的延續性，有助於穩定台美關係與國內對美政策的信心。",
+      "original_title": "金映玉：美國會一再展現對台支持 台灣不需擔心政策改變【專訪】",
+      "published_at": "2026-12-30T01:40:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612300035.aspx",
+          "published_at": "2026-12-30T01:40:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687554",
+          "published_at": "2026-12-30T01:54:03Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美車市迎歷史性轉折：日韓三大廠銷量預料首超底特律三巨頭",
+      "summary_zh": "美國汽車市場研究機構預測指出，日本豐田、本田及韓國現代汽車集團今年在美國的新車銷量總和，預料將首度超越底特律三大車廠通用、福特及斯特蘭蒂斯。",
+      "why_it_matters": "反映美國汽車市場競爭格局的歷史性轉折，亞洲車廠在美市佔率超越美國本土傳統三大車廠。",
+      "original_title": "美車市迎歷史性轉折 日韓3大廠美國銷量預料首超底特律3巨頭",
+      "published_at": "2026-12-30T01:34:33Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+          "published_at": "2026-12-30T01:34:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9970104",
+          "published_at": "2026-12-30T01:45:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美空襲古巴引發國際譴責，英法罕見與華府立場分歧",
+      "summary_zh": "美國空襲古巴首都哈瓦那引發國際譴責，英國與法國在聯合國安理會緊急會議上拒絕支持美軍行動。美國民主黨議員則計畫提出戰爭權力決議案，預計下週在眾議院表決。",
+      "why_it_matters": "美軍空襲古巴引發歐洲盟友與國內民主黨的反彈，凸顯跨大西洋盟邦關係緊張及美國會的權力角力。",
+      "original_title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+      "published_at": "2026-12-29T20:20:35Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+          "published_at": "2026-12-29T20:20:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%AE%89%E7%90%86%E6%9C%83%E9%99%B7%E5%85%A5%E5%AD%A4%E7%AB%8B-%E6%8F%90%E5%87%BA%E8%A7%A3%E9%99%A4%E7%A6%81%E9%81%8B%E5%9B%9B%E9%A0%85%E6%A2%9D%E4%BB%B6",
+          "published_at": "2026-12-29T21:25:06Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E5%BE%B7%E5%9C%8B%E6%94%BF%E7%95%8C%E5%92%8C%E5%AA%92%E9%AB%94%E7%9C%8B%E7%BE%8E%E5%9C%8B%E8%A5%B2%E6%93%8A%E5%8F%A4%E5%B7%B4",
+          "published_at": "2026-12-29T21:37:15Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+          "published_at": "2026-12-29T22:11:00Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T01:21:28Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T01:33:11Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+          "published_at": "2026-12-30T01:41:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9970121",
+          "published_at": "2026-12-30T01:55:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300045.aspx",
+          "published_at": "2026-12-30T02:27:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9970255",
+          "published_at": "2026-12-30T02:36:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+          "published_at": "2026-12-30T03:48:39Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "政府MyData系統傳戶籍資料外洩 內政部盤點調查中",
+      "summary_zh": "數位發展部MyData平台爆發資安事件，約45萬8986戶的戶籍資料可能遭不當下載或讀取。內政部已展開盤點調查，數發部則封鎖境外IP並提供民眾上網查詢。",
+      "why_it_matters": "影響近46萬戶民眾的個資安全，並引發在野黨對政府資安防護與通報機制的質疑。",
+      "original_title": "MyData逾45萬筆戶籍資料恐外洩 內政部：正在盤點調查中",
+      "published_at": "2026-12-29T14:00:23Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612290329.aspx",
+          "published_at": "2026-12-29T14:00:23Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261230/3296930.htm",
+          "published_at": "2026-12-30T09:56:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687595",
+          "published_at": "2026-12-30T02:34:17Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6708854",
+          "published_at": "2026-12-30T03:04:07Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Google表示尖端AI程式碼在聖誕節期間遭到竊取",
+      "summary_zh": "Google表示，其尖端人工智慧程式碼在聖誕節期間遭到竊取。此次事件增添了一系列與先進人工智慧系統崛起相關的網路攻擊威脅。",
+      "why_it_matters": null,
+      "original_title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "published_at": "2026-12-30T03:43:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T03:43:45Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "研調估台積電包辦本季晶圓代工九成新增營收，全年業績續創新高",
+      "summary_zh": "研調機構Counterpoint Research預估，台積電今年美元營收將再創歷史新高。本季全球晶圓代工市場每增加10美元營收，就有近9美元來自台積電。",
+      "why_it_matters": "凸顯台積電在全球晶圓代工市場的絕對主導地位，並將帶動全年美元業績續創歷史新高。",
+      "original_title": "全球晶圓代工市場第4季新增營收 台積電包辦九成 全年美元業績可望再創高",
+      "published_at": "2026-12-29T18:42:41Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9969674",
+          "published_at": "2026-12-29T18:42:41Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "UDN（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YQUkxbFBMcXdSaWptWlNiOU85TkRSRUpfbU1QTTBXa1poOGtUd2JUSW1zbXFOdnhGRzRQODRtSG85NVJscWtJRUQ3cVhFRHY30gFWQVVfeXFMT0h2eXpBajd4Ni1LTHl0MXBRbGVMTUVLbU1xVS1yNjliRjVpQ1prWUJJbUZDclh2dUlGUW9reTJrVDBiUXJYeUszMWRoRGJSQTl2VnRsSVE?oc=5",
+          "published_at": "2026-12-29T18:42:41Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "finance",
+      "subcategory": "crypto",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "越南發布首張加密交易所牌照，揮別灰色地帶引進外資",
+      "summary_zh": "越南財政部頒發首張加密資產交易平台牌照予SCEX，宣告該國加密市場正式揮別灰色地帶邁向合規監管。此舉納管近兩成持幣人口，並為傳統銀行及國際巨頭鋪平進場之路。",
+      "why_it_matters": "東南亞第二大加密市場正式納入合規監管，有助於吸引外資與傳統金融機構進場。",
+      "original_title": "越南加密貨幣揮別灰色地帶 發首張交易所牌照引外資",
+      "published_at": "2026-12-30T00:31:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+          "published_at": "2026-12-30T00:31:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "俄烏計畫於12月底再次大規模交換戰俘",
+      "summary_zh": "俄羅斯首席談判代表梅金斯基表示，俄羅斯和烏克蘭將於12月30日和31日再度大規模交換戰俘，人數為1400人。",
+      "why_it_matters": null,
+      "original_title": "俄羅斯與烏克蘭計畫於12月30日和31日再次交換戰俘",
+      "published_at": "2026-12-29T22:56:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E4%BF%84%E7%BE%85%E6%96%AF%E8%88%87%E7%83%8F%E5%85%8B%E8%98%AD%E8%A8%88%E7%95%AB%E6%96%BC12%E6%9C%8830%E6%97%A5%E5%92%8C31%E6%97%A5%E5%86%8D%E6%AC%A1%E4%BA%A4%E6%8F%9B%E6%88%B0%E4%BF%98",
+          "published_at": "2026-12-29T22:56:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "民主黨擬加強AI審查，馬斯克等科技大咖明年2月赴眾院作證",
+      "summary_zh": "包含馬斯克在內的5位美國主要人工智慧公司執行長，預計於明年2月9日赴眾議院作證。這顯示即將掌握國會多數席次的民主黨，打算以強硬態度加強審查人工智慧產業。",
+      "why_it_matters": "美國國會對大型AI企業的監管力道加大，未來可能影響AI產業的發展規範與合規成本。",
+      "original_title": "民主黨擬加強AI審查 馬斯克等科技大咖明年2/9赴眾院作證",
+      "published_at": "2026-12-29T19:08:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+          "published_at": "2026-12-29T19:08:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "published_at": "2026-12-29T21:53:43Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "分析師看好輝達推AI晶片租賃模式 華爾街看好本益比提升",
+      "summary_zh": "分析師看好輝達推出人工智慧晶片租賃模式，認為可增加經常性收入並提升獲利可預測性，華爾街看好其本益比或升至15至20倍。面對美國可能禁止向中國銷售Blackwell晶片，輝達股價收跌1.23%。",
+      "why_it_matters": "「以租代買」模式有助於緩解出口管制壓力並改變輝達的估值結構，牽動半導體與AI類股走向。",
+      "original_title": "輝達「以租代買」有望翻轉估值！華爾街看本益比上看20倍",
+      "published_at": "2026-12-30T03:11:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6708225",
+          "published_at": "2026-12-30T03:11:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "地緣政治與資安危機衝擊 台股開盤下跌逾400點失守月線",
+      "summary_zh": "受到地緣政治與美股收黑影響，台股今天開盤下跌超過400點，失守月線，早盤最低觸及38,403點。資安軟體與矽光子概念股走強，航運與金融權值股則逆勢撐盤。",
+      "why_it_matters": "台股大跌逾400點並失守月線，顯示地緣政治風險與美股走勢對台股盤勢造成直接壓力，投資人需留意上檔年線反壓。",
+      "original_title": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
+      "published_at": "2026-12-29T22:09:43Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612300013.aspx",
+          "published_at": "2026-12-29T22:09:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612300017.aspx",
+          "published_at": "2026-12-29T23:54:55Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9969939",
+          "published_at": "2026-12-30T00:00:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612300029.aspx",
+          "published_at": "2026-12-30T01:14:22Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9970060",
+          "published_at": "2026-12-30T01:21:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6708742",
+          "published_at": "2026-12-30T02:22:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Anthropic坦承Claude Desktop防詐程式碼範圍過廣 已關閉並刪除資料",
+      "summary_zh": "Anthropic承認Claude Desktop的反詐欺檢測程式碼範圍過廣，在12月15日至27日期間影響了不到10%的個人帳戶。該公司表示現已關閉並刪除相關資料，並強調測試僅為打擊假帳號與轉售，未讀取聊天或鍵入內容。",
+      "why_it_matters": "此事件引發外界對AI應用程式隱私與資料收集範圍的疑慮，直接挑戰了Anthropic的安全性承諾。",
+      "original_title": "Claude被曝監控用戶電腦 Anthropic認了：檢測程式碼超範圍",
+      "published_at": "2026-12-30T02:00:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6708607",
+          "published_at": "2026-12-30T02:00:18Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "published_at": "2026-12-30T03:26:36Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 3,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "駐美F-16戰機地面滑行碰撞 空軍：人員均安",
+      "summary_zh": "空軍司令部表示，派駐美國莫里斯基地的2架F-16 BLK20型戰機，在美國當地時間29日中午進行例行訓練地面滑行時發生碰撞與起火。事件造成機體受損，人員均安，肇因由美方調查中。",
+      "why_it_matters": null,
+      "original_title": "2架駐美F-16戰機地面滑行碰撞 空軍：人員均安",
+      "published_at": "2026-12-30T00:36:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612300023.aspx",
+          "published_at": "2026-12-30T00:36:09Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687485",
+          "published_at": "2026-12-30T00:45:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2026-12-30/1079401",
+          "published_at": "2026-12-30T01:21:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261230/3296931.htm",
+          "published_at": "2026-12-30T10:03:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Dplus KIA薪資糾紛引發電競產業全面審查",
+      "summary_zh": "Dplus KIA爆發薪資糾紛後，南韓文化部長姜幼貞與電競選手會面討論對策，引發電競產業全面審查。同時，該戰隊在欠薪未解的情況下宣布與Logitech續約3年。",
+      "why_it_matters": null,
+      "original_title": "Dplus KIA pay dispute prompts industry-wide esports review",
+      "published_at": "2026-12-30T01:00:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "파이낸셜뉴스（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1Wll0YmtrLTl1bEMzZ0tROWJ5TEU4Z1BERC04WWxNU21UUjQzeVVLX2NtejdCSzVtLVZGTVNkZUZNNVg2OFhpT2hHQ2Z3cjR0X3p1a3VvdUI?oc=5",
+          "published_at": "2026-12-30T01:00:00Z",
+          "language": "en"
+        },
+        {
+          "name": "파이낸셜뉴스（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvdFhDNWtEczdQRV9qTDFGYTZpME9oRER0LVdhSC1hYmstY1EtNm1lV2plTFMwYkNVc3Qxc3NnZ2w4SHRUank3TC05UjAyNmh4cDVtS0dFNFlmZw?oc=5",
+          "published_at": "2026-12-30T01:00:00Z",
+          "language": "ko"
+        },
+        {
+          "name": "Ludens Media（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rSGlZajkzWHpvUHV2OV9YSWtyUWNSTzlwbGJndVlYLTZueTgzS2lMcFU0bWE4aVNUYlowci1WUUpoTzlBVUE5S2ttZGVWcWR5TmNHUWhGOUJYUXlmblgyNDlIYzZsa040UXg2d3drQQ?oc=5",
+          "published_at": "2026-12-30T02:42:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "Inven Global（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObloyeWN3SnpIWm9OVEtTNVNFQnZkV3lfWE9CaW95YmtaUkE0R2NOZ3hWVURadm80VEgzVkdUV0lZeUVnSEx5aExaVGpYekV4RUFnV0dLenFxNmdEaDdXTW9yZXlSa2dYdnJsQ0pwWDRPMjdFQXV0QTFxNVpPMEFuX1dPX0YtaXo3U1NQNUJvN0E2dXFLT0FtdmZFYi1OSEY2Vk1v?oc=5",
+          "published_at": "2026-12-30T03:19:26Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "FalleN 結束十年等待，帶領 Furia 贏得 CS2 Major 冠軍",
+      "summary_zh": "選手 FalleN 結束十年等待，帶領 Furia 贏得 Counter-Strike 2 Major 冠軍。",
+      "why_it_matters": null,
+      "original_title": "FalleN ends 10-year wait as Furia win Counter-Strike 2 Major",
+      "published_at": "2026-12-29T19:01:17Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Oyun Günlüğü（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEFTTGVLX2FHMEI0cnNLWlBjcHBJWjNRanYtbnl0VlRWYlZyOUw1T29xSUE0bl92VlI1RXhGSGNHNTVETTU4ZHF6MmE0NDVFbHpaaUlLa2hWY2dvWlI3cGZuNTFjUjk3SzkyclRvLWpoWFRBanBxcnBwSzNDbUpwMlBfTm02WTZpYlkzNzNmRmhUUHVlZHBzZHZrOG0?oc=5",
+          "published_at": "2026-12-29T19:01:17Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "HeavyGod 拿下 HLTV 2026 年百大選手第 14 名",
+      "summary_zh": "HeavyGod 獲 HLTV 評選為 2026 年百大選手的第 14 名。",
+      "why_it_matters": null,
+      "original_title": "HeavyGod takes 14th place in HLTV's top 20 players of 2026",
+      "published_at": "2026-12-29T16:22:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Skin.Club Community（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVB0d2hqMTdZVWxhRzN4cTBLZVRkNnBPcVFMR3pjMVJuWk9TU1N2TVZOWHptRnctbkNaTERXV1IwQk01MnRldXJfQlZDNkY5LTVmRDhkNHZJMHhBM2VqSGRubHB4MWZCS0FIOW5mOUJpZ2sxa1MxU1NMTUFFZWJCbFlGdERLT255VHE1eHJHSFU?oc=5",
+          "published_at": "2026-12-29T16:22:09Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3R4el9yVXMwWUI0SmNoTVhocnFJejVMNjljeDNRMFRDZjJvSGlrcjNMUXVmQUlwUDRZcXpLNDNHZkswa0tERVhTNGxzZmtDa3VLZEV3X0c3UHphTy1JX0pSUGYyN21oTWYwdTF2T013dWZJU0pDMGdLVE1CTFhmN3o1NUpjdjRidGhPaDR1SURDTm9sdUtoS3Q4cDVIUVR0NlZ3X18xYW8wUkZlVE9B?oc=5",
+          "published_at": "2026-12-29T18:20:44Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "Bilibili Gaming 是 2026 年進行最多場英雄聯盟競技比賽的戰隊",
+      "summary_zh": "根據 Sheep Esports 統計，Bilibili Gaming 是 2026 年進行最多場英雄聯盟競技比賽的戰隊。",
+      "why_it_matters": null,
+      "original_title": "Bilibili Gaming is the team that played the most games in competitive LoL in 2026",
+      "published_at": "2026-12-29T13:45:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSE12a09BMFdWbUtodXhYNzNrcy1CWEgxYkFsX0xmUzd5NmJZOGMzVDZfOGM5WlJydEtka2FjdWlURVlCdV9QNzZvREZlS3EwZzhLU2xBQnc3cjVDa2VTV2NUaGF2WXNNbHVPWURTdGkyS0NHVkhOUy1DQW5tVnNPQWNjN3pzRlA2NG16elkxQ3NXMXNDU1ZHZUgtdk42MGN2NW1aay1pSjNOdW45MUpQVzY4Ym1WZE5TX0E4TklFQ1F1NFk?oc=5",
+          "published_at": "2026-12-29T13:45:09Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "特戰英豪Crazy Raccoon與ZETA DIVISION交手展望",
+      "summary_zh": "特戰英豪賽事中，Crazy Raccoon 與 ZETA DIVISION 即將交手，外界關注誰能帶領日本戰區邁向 2027 年。",
+      "why_it_matters": null,
+      "original_title": "Crazy Raccoon vs. ZETA DIVISION: Who will lead Japan in 2027?",
+      "published_at": "2026-12-30T03:43:09Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "VALO2ASIA（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHBGdkU2Uk84MHpMd0lia3ItdUlhdy1nT05BTG1WdmZvUi1DRFF4MUQ1dzJKOWRYOUxkMDA2M2xxTDF2WUlPbWtnQmVrbnJWZEVDR2xPSjFJcmR3S0Y0dGFZdXVSZlJqb0JnWldvenpBS0pkaENOSTVoUUdHbzNKUmdqdHpCX2UwTUNCZDdxbjZPWkxWNHphdU9B?oc=5",
+          "published_at": "2026-12-30T03:43:09Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 54020,
+    "output_tokens": 23664,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 14,
+        "input_tokens": 54020,
+        "output_tokens": 23664
+      }
+    ],
+    "errors": [
+      "分類第 3 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 3 批 / gemini：gemini HTTP 503（第 2 次）"
+    ]
+  },
+  "source_errors": []
+}
