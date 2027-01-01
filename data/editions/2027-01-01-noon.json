@@ -1,0 +1,837 @@
+{
+  "edition_id": "2027-01-01-noon",
+  "edition_type": "noon",
+  "published_at": "2027-01-01T11:50:30.467324+08:00",
+  "window": {
+    "from": "2026-12-31T20:50:29.138550+08:00",
+    "to": "2027-01-01T11:50:30.467324+08:00"
+  },
+  "briefing": [
+    "財政部宣布116年普發現金1萬元，首批458萬人將於1月26日直接入帳。",
+    "總統賴清德表示中國對台威脅向水下遠海延伸，並回應台灣就是台灣。",
+    "台股2026年封關收在38,835.27點，創下歷年最大年度漲點紀錄。",
+    "白宮宣布將進口自加拿大的汽車及零組件關稅從25%調高至35%。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_003",
+    "evt_013",
+    "evt_008"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38835.27,
+      "change": -240.64,
+      "change_pct": -0.62,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2150.0,
+      "change": -25.0,
+      "change_pct": -1.15,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:03:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24493.168,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9339.921,
+      "change": -151.43,
+      "change_pct": -1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.088,
+      "change": 0.038,
+      "change_pct": 0.115,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-31T08:00:41Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.2,
+      "change": 0.133752,
+      "change_pct": 2.6401,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-31T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3571.66,
+      "change": 46.47,
+      "change_pct": 1.32,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 80.9,
+      "change": -1.52,
+      "change_pct": -1.8442,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49250.31,
+      "change": -1893.21,
+      "change_pct": -3.702,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2027-01-01T03:52:24Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "普發現金1萬元首批458萬人1月26日入帳 財政部公布領取管道",
+      "summary_zh": "財政部宣布116年普發現金1萬元，首批458萬人將於1月26日直接入帳。領取管道包含ATM、郵局等共5種，發放作業持續至116年8月31日止。",
+      "why_it_matters": "直接關係到全台民眾的現金紅包領取時程與管道，對提振國內消費信心具有直接影響。",
+      "original_title": "萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程",
+      "published_at": "2027-01-01T03:30:45Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711080",
+          "published_at": "2027-01-01T03:30:45Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台股2026封關寫下六大紀錄，全年大漲逾9800點市值衝127兆",
+      "summary_zh": "台股2026年封關收在38,835.27點，全年大漲9,871.67點、漲幅34.08%，創下歷年最大年度漲點紀錄。年底上市總市值達127兆3,703.58億元，外資及陸資累計賣超3兆5,080.44億元。",
+      "why_it_matters": "台股全年創下多項歷史新高紀錄與龐大市值，反映出台灣資本市場在2026年的極端量價表現與外資動向。",
+      "original_title": "台股2026封關寫六大紀錄 量價齊締新猷、外資提款創高、市值衝127兆元",
+      "published_at": "2027-01-01T00:10:06Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710847",
+          "published_at": "2027-01-01T00:10:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美股三大指數連四黑封關，油價飆升與升息預期打擊市場",
+      "summary_zh": "受油價急升與聯準會可能進一步緊縮的預期打擊，美股三大指數連四黑封關。白宮同時宣布自2027年起對進口精煉銅課徵15%至30%關稅。",
+      "why_it_matters": "美國貨幣政策走向與關稅新政牽動全球金融市場與供應鏈成本，對跨國企業及國際股市表現有重大影響。",
+      "original_title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
+      "published_at": "2026-12-31T22:11:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710487",
+          "published_at": "2026-12-31T22:11:49Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德：中國威脅向水下遠海延伸，有信心維護主權",
+      "summary_zh": "總統賴清德表示，中國對台威脅已向水下及遠海延伸，呈現立體化、常態化與假借執法之名行擴張之實的新樣態。他強調台灣有信心與能力維護國家主權與安全。",
+      "why_it_matters": "反映兩岸軍事與安全局勢的最新變化，直接牽動台灣國防戰略與區域安全評估。",
+      "original_title": "賴總統：中國威脅向水下遠海延伸 有信心、有能力維護主權",
+      "published_at": "2026-12-31T18:44:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%9C%8B%E5%B0%8D%E5%8F%B0%E5%A8%81%E8%84%85%E6%9C%9D%E6%B0%B4%E4%B8%8B-%E9%81%A0%E6%B5%B7%E5%BB%B6%E4%BC%B8-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E6%9C%89%E4%BF%A1%E5%BF%83%E5%8F%8A%E8%83%BD%E5%8A%9B%E7%B6%AD%E8%AD%B7%E5%9C%8B%E5%AE%B6%E4%B8%BB%E6%AC%8A-024400545.html",
+          "published_at": "2026-12-31T18:44:00Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010037.aspx",
+          "published_at": "2027-01-01T01:13:33Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689586",
+          "published_at": "2027-01-01T01:55:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電1月14日舉行法說會 聚焦營運展望與資本支出",
+      "summary_zh": "台積電預計於1月14日舉行法人說明會，營運展望與資本支出將成為投資人研判產業景氣的重要風向球。美國出口管制法案與新國會就任也備受關注。",
+      "why_it_matters": "台積電的法說會動向與資本支出規模是全球半導體景氣及台股科技類股走勢的重要指標。",
+      "original_title": "台積電法說會1/14登場 聚焦營運展望與資本支出",
+      "published_at": "2027-01-01T02:32:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+          "published_at": "2027-01-01T02:32:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9974593",
+          "published_at": "2027-01-01T02:45:28Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美歐股市2026年表現分歧 美股全年漲幅創2022年以來最小",
+      "summary_zh": "美歐股市2026年表現分歧，美股三大指數受AI投資疑慮與地緣政治風險拖累，全年漲幅創2022年以來最小。泛歐指數全年累計上漲11.9%，表現連續兩年優於標普500指數。",
+      "why_it_matters": "顯示全球主要股市在AI熱潮與貨幣緊縮下的資金配置差異，影響全球投資人對美歐市場的配置策略。",
+      "original_title": "美股2026漲幅不如歐股 AI熱潮與地緣風險成市場焦點",
+      "published_at": "2026-12-31T21:51:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010018.aspx",
+          "published_at": "2026-12-31T21:51:48Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010024.aspx",
+          "published_at": "2027-01-01T00:13:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/123398/9974373",
+          "published_at": "2027-01-01T00:21:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普稱美國正努力協助受困古巴的美國人撤離",
+      "summary_zh": "美國總統川普表示，政府正努力協助受困古巴的美國人撤離。國務院並指出美國人的安全沒有比這更高的優先事項。",
+      "why_it_matters": null,
+      "original_title": "Trump says US working to get stranded Americans out of Cuba",
+      "published_at": "2026-12-31T20:27:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "published_at": "2026-12-31T20:27:00Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T21:46:27Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普促援引冷戰反共法 展開聯邦調查與執法",
+      "summary_zh": "美國總統川普發布備忘錄，敦促依據1954年《共產主義控制法》展開聯邦調查與執法行動。此舉引發外界對言論自由及可能鎖定特定組織的疑慮。",
+      "why_it_matters": "美國重啟冷戰時期的反共法律可能影響國內政治團體與言論自由空間，牽動美國內政與法律爭議。",
+      "original_title": "川普促援引冷戰反共法 展開聯邦調查與執法",
+      "published_at": "2027-01-01T00:40:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710971",
+          "published_at": "2027-01-01T00:40:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010058.aspx",
+          "published_at": "2027-01-01T02:17:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9974548",
+          "published_at": "2027-01-01T02:30:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9974660",
+          "published_at": "2027-01-01T03:10:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美新國會將開議 民主黨推100小時議程制衡川普",
+      "summary_zh": "美國新一屆國會將於1月3日開議，掌控眾議院的民主黨領袖公布最初100小時議程。預告將優先推動撤銷醫療補助削減、結束對伊朗戰事及廢除川普的關稅政策。",
+      "why_it_matters": "新國會的立法議程將直接對抗或制衡川普政府的行政權與關稅等核心政策。",
+      "original_title": "美新一屆國會1/3開議 民主黨「100小時議程」制衡川普",
+      "published_at": "2027-01-01T02:09:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010056.aspx",
+          "published_at": "2027-01-01T02:09:14Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9974531",
+          "published_at": "2027-01-01T02:21:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普將台灣與中國混為一談，張善政批非常不尊重",
+      "summary_zh": "針對美國總統川普在社群平台發文反對晶片出口管制法案時，將台灣與中國混為一談，桃園市長張善政批其非常不尊重台灣且非常不可取。",
+      "why_it_matters": "涉及美台高層言論互動與台灣主權定位認知，引發國內政壇對對美關係的議論。",
+      "original_title": "川普將台灣與中國混為一談 張善政：非常不尊重台灣，非常不可取",
+      "published_at": "2026-12-31T19:06:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo 新聞",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%87%E5%8F%B0%E7%81%A3%E8%88%87%E4%B8%AD%E5%9C%8B%E6%B7%B7%E7%82%BA-%E8%AB%87-%E5%BC%B5%E5%96%84%E6%94%BF-%E9%9D%9E%E5%B8%B8%E4%B8%8D%E5%B0%8A%E9%87%8D%E5%8F%B0%E7%81%A3-%E9%9D%9E%E5%B8%B8%E4%B8%8D%E5%8F%AF%E5%8F%96-030605780.html",
+          "published_at": "2026-12-31T19:06:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689652",
+          "published_at": "2027-01-01T03:06:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "反駁川普言論，賴清德：台灣就是台灣",
+      "summary_zh": "針對川普近期將台灣製造晶片與中國混為一談的言論，總統賴清德回應表示台灣就是台灣、中國就是中國。他並以台積電赴美投資為例，指中國不可能讓台積電赴美投資來反駁。",
+      "why_it_matters": "台灣最高領導人針對美國總統言論公開澄清主權界線與半導體產業獨立性，對台灣國際定位有指標意義。",
+      "original_title": "反駁川普！賴清德：台灣就是台灣 中國不可能讓台積電赴美投資",
+      "published_at": "2027-01-01T01:06:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2027-01-01/1079823",
+          "published_at": "2027-01-01T01:06:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689572",
+          "published_at": "2027-01-01T01:43:04Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dmE3V19wWkx6ZnIyTmptNUF3UzloRkNjYUNqaThsTUdBZFM3SlhGTEJMT1owaG9LTElONTRJWWdBSnpTUTZpYjZ2WVVnaGdOTHZsbUxzTld1VEd5aS1jTVQ4ZzhJQms4X3fSAW9BVV95cUxPRmlSOHk0N19HUGNsdGtvTmVQdnpISlMwaHFyVUM5WEFtYi1sYzRja0tDdnZaUWJYeWl5WHVJLU9MdHF0bTBVbXV2OEtWSzZEOGJpQXJBLS1QM3ZxQ2FCX0s5TFQtZGVoMks2QkJGazQ?oc=5",
+          "published_at": "2027-01-01T01:43:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台灣經濟創雙位數成長 總統揭6大方向守護和平",
+      "summary_zh": "總統賴清德在新年談話中指出，台灣去年經濟創下雙位數成長，預估經濟成長率達13.28%、出口突破9000億美元。他並揭示6大施政方向，期盼打造強大安定的台灣。",
+      "why_it_matters": "官方公布的年度經濟數據與施政方針，反映台灣整體經濟表現與政府未來一年的施政重點。",
+      "original_title": "台灣經濟創雙位數成長 總統揭6大方向以實力守護和平",
+      "published_at": "2027-01-01T02:59:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010071.aspx",
+          "published_at": "2027-01-01T02:59:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689671",
+          "published_at": "2027-01-01T03:18:43Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普提高對加拿大汽車關稅 美加貿易戰升溫",
+      "summary_zh": "白宮宣布將進口自加拿大的汽車及零組件關稅從25%調高至35%。加拿大總理卡尼批評此舉毫無正當理由並違反美墨加貿易協定，警告若新關稅實施將採取反制措施。",
+      "why_it_matters": "美加貿易磨擦升高並涉及汽車關稅與反制措施，可能衝擊北美汽車產業供應鏈。",
+      "original_title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "published_at": "2026-12-31T22:38:51Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+          "published_at": "2026-12-31T22:38:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published_at": "2026-12-31T23:20:27Z",
+          "language": "en"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "published_at": "2026-12-31T23:22:08Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T23:49:15Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+          "published_at": "2027-01-01T01:30:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9974453",
+          "published_at": "2027-01-01T01:37:02Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "印控克什米爾發生雪崩 造成嚴重傷亡與搜救困難",
+      "summary_zh": "印控克什米爾發生雪崩掩埋村莊，造成至少60人死亡。官員表示，由於天氣條件極端惡劣，遺體搜索工作面臨困難。",
+      "why_it_matters": "造成至少60人死亡的嚴重雪崩災害，搜救因極端天氣受阻。",
+      "original_title": "印控克什米爾雪崩造成嚴重傷亡",
+      "published_at": "2027-01-01T01:43:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T01:43:18Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
+          "published_at": "2027-01-01T01:43:18Z",
+          "language": "en"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T02:36:29Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美光股價連9跌創多年最長紀錄，市場憂慮AI與記憶體景氣",
+      "summary_zh": "美光股價週四下跌2.6%至680.03美元，創下連9日收黑、累計跌約20%的多年最長連跌紀錄。市場憂慮記憶體景氣循環與AI需求不明，加上競爭威脅，使庫藏股買回利多熱度快速消退。",
+      "why_it_matters": "美光股價連跌及市場對AI與記憶體景氣的憂慮，可能牽動相關科技股與供應鏈表現。",
+      "original_title": "美光連跌9個交易日 庫藏股買回利多熱度已快速消退",
+      "published_at": "2026-12-31T23:10:03Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710932",
+          "published_at": "2026-12-31T23:10:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710705",
+          "published_at": "2027-01-01T00:00:05Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9974726",
+          "published_at": "2027-01-01T03:36:25Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "DRX計劃於2027年在新加坡股市上市以多元化營收",
+      "summary_zh": "電競戰隊DRX計劃於2027年在新加坡股市上市，期望藉此多元化營收來源。",
+      "why_it_matters": null,
+      "original_title": "DRX plans Singapore stock market debut in 2027 amid push to diversify revenue",
+      "published_at": "2026-12-31T16:28:34Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "The Esports Advocate（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRV9aaDJFUm5YZFFId0RydnpHZUZBZDRQbWlBTnJ0UkRmTEFhRFJoV05DZDk5TVZBVUNFVXVlY01zVnc4WFN2M3FucHEtMXNReGFCWnBOeWJGd04yNlJfQUxXZEVfSkowS0UxRVh3?oc=5",
+          "published_at": "2026-12-31T16:28:34Z",
+          "language": "en"
+        },
+        {
+          "name": "Dot Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UMlA4RkRlSjc2VzUxRTFiX2lmWnJnOVpTemJJYzhDeUQ0Zm5kYkk3RHNQNkJRbi1iSGR1dXd3ak55SUQ4WFNOVE1aX2ZQQUlaczBFclVnMHJrR2dRRVBGRGotbWVPYTlqUDdjd29ZTGJqMFYwVW93?oc=5",
+          "published_at": "2026-12-31T16:51:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Spinx 獲選 HLTV 2026 年度選手排行榜第 12 名",
+      "summary_zh": "選手 Spinx 獲選進入 HLTV 2026 年度選手排行榜第 12 名。",
+      "why_it_matters": null,
+      "original_title": "Spinx Ranked 12th in HLTV's Top 20 Players of 2026",
+      "published_at": "2026-12-31T17:27:57Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXMxWVRJQUlwSVlSRFp0MlZxVkJDZXNrZmh0a09wN0lTNkdqemxuNjF4Nlp1OFZGTU1HWmJGY2dhc2tHYWV0Tk1WdWN5ZGFrZ1dhTi1ZOUVsTFYzNWZ1S3VMZUlZV3lNM1RKU3JIOTZfOWIzRmd0UV9kS0ZYZ1hHSGxLM3NrWC10M0FxeTJMN2lhRGhfY2lPMVp4VG9EVnBNRGtMaUc4RW5BQzhFTUVr?oc=5",
+          "published_at": "2026-12-31T17:27:57Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "2026年電競回顧：未能跟上產業擴張的基本面與信任危機",
+      "summary_zh": "2026年電競產業回顧指出，產業在擴張的同時未能跟上基本面與信任危機。",
+      "why_it_matters": null,
+      "original_title": "2026 e스포츠 결산, 커진 판을 못 따라간 기본과 신뢰",
+      "published_at": "2027-01-01T01:54:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "게임뷰（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SZDVtdXNJWkthbVFQSW9RTFNyY1E0UUdZQzZMT1JRQ0czcEFCZEpSUXZKVmxWd3p5SlVVajBqU09kTHpCeGl4LTd6TUZMQ2JFTXp2UWxacDdPTFZyN0xXcFlTUWV6R29KQmc?oc=5",
+          "published_at": "2027-01-01T01:54:00Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 2,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "karrigan 談 2027 年動向：我該退役嗎？",
+      "summary_zh": "選手 karrigan 談論 2027 年的動向，並拋出是否該退役的疑問。",
+      "why_it_matters": null,
+      "original_title": "karrigan on 2027: “Do I retire?”",
+      "published_at": "2026-12-31T16:32:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFBfS3RzSkFoV3phZ3R4X21rVXBvTE41QmQzdXRfX0txbEg2bzhQZm5IUnF3YUgtVXlzTUY5MjdDVkcxTC1ma0dKQ3BBRGI2RTMtdlJzcTMydXlQeHNZLV9SaGFCdjRJQlZ4VmZ3b3pQNWRYOWUtMU03YWVtcDVtUTFSLVlNQQ?oc=5",
+          "published_at": "2026-12-31T16:32:10Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "result"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Team Liquid 成為 VCT 2026 延長賽表現最好的隊伍",
+      "summary_zh": "根據統計，Team Liquid 成為 VCT 2026 延長賽表現最好的隊伍。",
+      "why_it_matters": null,
+      "original_title": "Team Liquid was the best overtime team in VCT 2026",
+      "published_at": "2026-12-31T15:45:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Sheep Esports（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkxiVjRUNFFJYXFXcndZU1hnVnFiRWN1SEV4MWZ2akhvbjQ0aGg4dFlRTTA3Wm5ISEc0T1hVWEVjQ1k5WVh0NnFzYmNxaGZUV0tPdl82bkZoSGlEeTh1dkpyZFhmeDV4TW9SMUV6ZHRfOFRyWjJnXzBJYXgwZU1SajlPQmJMNWJJaVRibXducjZudWdSa1AyN2Fn?oc=5",
+          "published_at": "2026-12-31T15:45:12Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53104,
+    "output_tokens": 23184,
+    "calls": 13,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 53104,
+        "output_tokens": 23184
+      }
+    ],
+    "errors": []
+  },
+  "source_errors": []
+}
