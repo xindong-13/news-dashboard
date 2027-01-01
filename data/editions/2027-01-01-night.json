@@ -1,0 +1,818 @@
+{
+  "edition_id": "2027-01-01-night",
+  "edition_type": "night",
+  "published_at": "2027-01-01T20:50:25.037030+08:00",
+  "window": {
+    "from": "2027-01-01T11:50:30.467324+08:00",
+    "to": "2027-01-01T20:50:25.037030+08:00"
+  },
+  "briefing": [
+    "美國總統川普簽署法案納入台美太空援助法案，外交部表達感謝並期盼深化太空合作。",
+    "總統賴清德於元旦談話重新定義2027年，掌握國家命運的自主詮釋權。",
+    "英國正式實施無菸世代禁令，禁止向2009年後出生者販售菸品。",
+    "中國廣州中級人民法院宣告恆大地產集團破產。",
+    "韓國電競戰隊Dplus KIA傳出薪資拖欠風波，LCK官方已介入調查。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_003",
+    "evt_004",
+    "evt_005"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38835.27,
+      "change": -240.64,
+      "change_pct": -0.62,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2150.0,
+      "change": -25.0,
+      "change_pct": -1.15,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:03:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24493.168,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9339.921,
+      "change": -151.43,
+      "change_pct": -1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.088,
+      "change": 0.038,
+      "change_pct": 0.115,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-31T08:00:41Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.2,
+      "change": 0.133752,
+      "change_pct": 2.6401,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-31T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3577.45,
+      "change": 52.26,
+      "change_pct": 1.48,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 80.9,
+      "change": -1.52,
+      "change_pct": -1.8442,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 49321.98,
+      "change": -1658.51,
+      "change_pct": -3.253,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2027-01-01T12:53:19Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "川普簽署NASA授權法案 外交部：深化台美太空合作",
+      "summary_zh": "美國總統川普簽署「2026年美國國家航空暨太空總署授權法案」，法案納入台美太空援助法案，要求NASA等機關在生效後90天內協調擴大與台灣民用太空合作。外交部長林佳龍對此表達誠摯感謝與歡迎，期盼深化雙方在太空科技領域的交流。",
+      "why_it_matters": "此法案透過立法程序具體深化台美在民用太空、衛星及大氣研究等領域的合作，象徵雙方科技夥伴關係的進一步提升。",
+      "original_title": "川普簽署NASA授權法案 外交部：具體深化台美太空合作",
+      "published_at": "2027-01-01T06:06:59Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689769",
+          "published_at": "2027-01-01T06:06:59Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2027-01-01/1079867",
+          "published_at": "2027-01-01T06:19:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20270101/3298329.htm",
+          "published_at": "2027-01-01T14:43:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010138.aspx",
+          "published_at": "2027-01-01T06:47:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689854",
+          "published_at": "2027-01-01T08:38:11Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "歐盟關切中國侵擾台灣東部海域 吳釗燮表感謝",
+      "summary_zh": "歐盟對外事務部發言人韋甘德針對中國近期在台灣以東海域的活動表達關切，指相關活動危及區域穩定及國際航運安全。國安會秘書長吳釗燮對此發聲表達感謝，並表示中國理應被點名譴責。",
+      "why_it_matters": "歐盟公開關切並表態反對片面改變台海現狀，顯示國際社會對台海及印太區域航運安全的重視。",
+      "original_title": "歐盟關切中國侵擾台灣東部海域 吳釗燮：理應被點名譴責",
+      "published_at": "2027-01-01T11:42:46Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010205.aspx",
+          "published_at": "2027-01-01T11:42:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689957",
+          "published_at": "2027-01-01T11:59:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010209.aspx",
+          "published_at": "2027-01-01T12:27:56Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "廣州法院宣告恆大地產破產",
+      "summary_zh": "中國廣州中級人民法院近日宣告恆大地產集團破產。此舉標誌著這家房地產龍頭企業在經歷多年債務危機後，正式進入破產程序。",
+      "why_it_matters": "恆大地產正式宣告破產象徵中國房地產巨頭瓦解，並持續加深中國房市危機對整體經濟與消費的負面影響。",
+      "original_title": "廣州法院宣告恆大地產破產",
+      "published_at": "2027-01-01T06:25:28Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T06:25:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/恒大地产正式破产-碧桂园暂停外债偿还/a-80330435?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2027-01-01T10:44:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20270101-%E4%B8%AD%E5%9C%8B%E6%B3%95%E9%99%A2%E5%AE%A3%E5%91%8A%E6%81%86%E5%A4%A7%E5%9C%B0%E7%94%A2%E7%A0%B4%E7%94%A2",
+          "published_at": "2027-01-01T12:22:06Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "英國無菸世代禁令生效 2009年後出生者終身禁買菸",
+      "summary_zh": "英國於2027年元旦正式實施「無菸世代」禁令，成為歐洲第一個實施此限制的國家。該禁令規定禁止向2009年1月1日或之後出生者販售菸品，未來年滿18歲的民眾也無法合法購買香菸或煙草。",
+      "why_it_matters": "英國開歐洲先河實施終身禁菸令，未來將長期改變年輕世代的消費與公衛結構。",
+      "original_title": "英國無菸世代禁令生效開歐洲先河 2009年後出生者終身禁買菸",
+      "published_at": "2027-01-01T09:25:56Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T09:25:56Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010200.aspx",
+          "published_at": "2027-01-01T11:20:35Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9975306",
+          "published_at": "2027-01-01T11:30:42Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 4,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "Dplus KIA薪資拖欠風波延燒，LCK官方介入調查",
+      "summary_zh": "韓國電競戰隊Dplus KIA傳出薪資拖欠風波，引發體育ESG責任論等後續討論。LCK官方已介入調查此事件。",
+      "why_it_matters": "LCK官方介入調查知名戰隊的薪資問題，凸顯電競產業在面對營運危機時的選手權益保障與管理規範受到高度關注。",
+      "original_title": "디플러스 기아 ‘월급 체불’ 후폭풍... LCK가 칼 빼들었다, 스포츠ESG 책임론 부상",
+      "published_at": "2027-01-01T05:48:26Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "韓國 Inven",
+          "url": "https://www.inven.co.kr/webzine/news/?news=325074",
+          "published_at": "2027-01-01T05:48:26Z",
+          "language": "ko"
+        },
+        {
+          "name": "인벤（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKMW9NUFZveE1uS1lfN0R0SmhiXzh0M1ZpVDdPZHJHSE9yX2hKdmxXZzRQNXg2dHA1WDhCekZITnVBRk9iLUxIdHl0QWFzMC1MSTUtZVYxMUNFM280Y2c?oc=5",
+          "published_at": "2027-01-01T05:48:26Z",
+          "language": "ko"
+        },
+        {
+          "name": "STN SPORTS（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWc3A4U2pnZVp6bmVCRUM4TlNfZmRDOWpfRzNLc3RwZy1SWXVfVnlhTjdQN1VqRWNNNFRaeU01M3dJZnlzMlVNNHE4M0U3UnUtc09GUVcyczlrX3dXYTNRdHFLeEFKTXQ3OTJncXVpSQ?oc=5",
+          "published_at": "2027-01-01T06:54:00Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "finance",
+      "subcategory": "us_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達創 4 年來最差年度股價表現，華爾街仍看好 2027 年翻身",
+      "summary_zh": "AI晶片巨頭輝達在2026年全年股價重挫超過27%，創下自2022年以來最差的年度表現，市值降至3.2兆美元。不過，華爾街分析師仍多保持樂觀，看好其在2027年能夠強勢反彈與重整旗鼓。",
+      "why_it_matters": "作為全球AI晶片指標企業，輝達的股價表現與後續反彈動能將牽動整體科技股及半導體市場的走向。",
+      "original_title": "輝達股價創4年最差表現 華爾街仍看好2027翻身",
+      "published_at": "2027-01-01T04:25:27Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710928",
+          "published_at": "2027-01-01T04:25:27Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010139.aspx",
+          "published_at": "2027-01-01T06:48:18Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "黨政人士：總統元旦談話重新定義2027年 掌握自主詮釋權",
+      "summary_zh": "總統賴清德於元旦談話中透過台灣解嚴40週年等歷史節點，重新定義2027年。黨政人士指出，此舉旨在將外界對解放軍建軍百年的關注焦點，從台海可能發生什麼轉向台灣能夠成就什麼，藉此掌握國家命運的自主詮釋權。",
+      "why_it_matters": "在解放軍建軍百年的敏感時間點，總統府透過元旦談話主動定調國家戰略敘事，影響國際對台海局勢的解讀。",
+      "original_title": "總統元旦談話 黨政人士：掌握國家自主詮釋權重新定義2027",
+      "published_at": "2027-01-01T07:28:36Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010147.aspx",
+          "published_at": "2027-01-01T07:28:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "海鯤號進入深水潛航測試 總統賴清德肯定台船團隊",
+      "summary_zh": "總統賴清德1日參觀台灣國防產業特展，聽取台船公司介紹國造潛艦海鯤號的測試現況。台船表示海鯤號已進入深水潛航測試，將在確保品質與安全的前提下達成交艦目標。",
+      "why_it_matters": "國造潛艦海鯤號進入深水潛航測試階段，為台灣國防自主與海軍戰力提升的重要里程碑。",
+      "original_title": "台船拚海鯤號交艦 賴總統邀民眾鼓掌打氣",
+      "published_at": "2027-01-01T06:43:10Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701010135.aspx",
+          "published_at": "2027-01-01T06:43:10Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "world",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普簽署法案禁止中國汽車進入美國市場",
+      "summary_zh": "美國總統川普簽署「聯網車安全法案」，未來15年內禁止中國製車商進入美國市場，商務部未來並可延長禁令。中國商務部對此表達強烈不滿與堅決反對，並表示將採取反制措施捍衛中企權益。",
+      "why_it_matters": "美國立法將中國汽車全面擋在市場之外，將進一步加劇美中貿易與地緣政治緊張，並影響全球汽車供應鏈。",
+      "original_title": "川普簽署法案 中國汽車至少15年進不了美國",
+      "published_at": "2027-01-01T04:44:13Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202701010110.aspx",
+          "published_at": "2027-01-01T04:44:13Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T06:00:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2027-01-01T12:26:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "印控克什米爾特大雪崩釀31死 26人失聯搜救中",
+      "summary_zh": "印控克什米爾一處偏遠村莊日前發生特大雪崩，當地救援人員持續在深雪與極凍低溫中搜救。目前已知至少有31人喪生，另有26人下落不明。",
+      "why_it_matters": "嚴重雪崩造成重大傷亡與失聯，當地惡劣天候也嚴重阻礙了救援進度。",
+      "original_title": "印控克什米爾特大雪崩已確認31人喪生，尚有26人下落不明",
+      "published_at": "2027-01-01T11:52:54Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "published_at": "2027-01-01T11:52:54Z",
+          "language": "en"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E7%88%BE%E7%89%B9%E5%A4%A7%E9%9B%AA%E5%B4%A9%E5%B7%B2%E7%A2%BA%E8%AA%8D31%E4%BA%BA%E5%96%AA%E7%94%9F%EF%BC%8C%E5%B0%9A%E6%9C%8926%E4%BA%BA%E4%B8%8B%E8%90%BD%E4%B8%8D%E6%98%8E",
+          "published_at": "2027-01-01T12:03:31Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台積電傳調漲先進製程價格，手機晶片廠成本壓力恐加劇",
+      "summary_zh": "傳出晶圓代工廠台積電今年第1季先進製程價格將調漲5%至10%。半導體專家指出，此舉將使手機晶片廠面臨的利潤壓縮壓力進一步加劇，但對人工智慧需求的影響微乎其微。",
+      "why_it_matters": "台積電調漲先進製程價格將直接推升下游手機晶片廠的生產成本，牽動行動通訊產業的供應鏈毛利。",
+      "original_title": "台積電傳調漲先進製程價格 手機晶片廠壓力恐加劇",
+      "published_at": "2027-01-01T04:51:24Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+          "published_at": "2027-01-01T04:51:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "world",
+      "subcategory": "disaster",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中國新疆通報 MERS 疫情累計 3 例確診 1 死，WHO 正追查感染源",
+      "summary_zh": "世界衛生組織表示，中國新疆烏魯木齊累計通報3例中東呼吸症候群冠狀病毒感染症（MERS）確診、1人死亡，為中國首度通報本土感染。首例的一名同住家人採檢結果也呈陽性，WHO正追查感染源並確認是否有人傳人現象。",
+      "why_it_matters": "中國出現首起MERS本土確診與死亡案例，且出現同住家人採檢陽性狀況，引發國際衛生組織關注是否發生人傳人風險。",
+      "original_title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
+      "published_at": "2027-01-01T06:12:57Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701010129.aspx",
+          "published_at": "2027-01-01T06:12:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6710489",
+          "published_at": "2027-01-01T11:50:15Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "研調估 2026 年第四季全球晶圓代工增量多數由台積電貢獻",
+      "summary_zh": "受AI需求推升先進製程與封裝影響，台積電2026年營收預估達1760億美元、年增44%，產能利用率約97%。研調估算，2026年第四季全球晶圓代工增量近90%由台積電貢獻，其CoWoS封裝產能仍吃緊並外包給AMKR與SPIL。",
+      "why_it_matters": "顯示台積電在先進製程與AI晶片代工市場具高度主導地位，其營收與產能增長對台灣半導體產業鏈具有關鍵影響。",
+      "original_title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "published_at": "2027-01-01T08:50:14Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711153",
+          "published_at": "2027-01-01T08:50:14Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "world",
+      "subcategory": "tech",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "輝達力挺 Starcloud 獲 FCC 放行，擬營運衛星打造太空資料中心",
+      "summary_zh": "輝達投資的Starcloud獲美國聯邦通信委員會（FCC）批准，成為美國第二家獲得相關許可的企業。該公司擬營運最多8.8萬顆位於372至528英里軌道的運算衛星，以打造太空資料中心。",
+      "why_it_matters": "反映太空資料中心與衛星運算獲得美國監管機構放行，未來可能推動太空科技與AI算力結合的新發展方向。",
+      "original_title": "輝達力挺Starcloud獲FCC放行！擬營運最多8.8萬顆衛星 打造太空資料中心",
+      "published_at": "2027-01-01T08:44:39Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711094",
+          "published_at": "2027-01-01T08:44:39Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711278",
+          "published_at": "2027-01-01T12:10:05Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "工商團體肯定總統元旦談話 籲均衡發展與減輕負擔",
+      "summary_zh": "賴清德總統於元旦談話中提出新年六大方向，包含每年投入250億元協助中小微企業導入AI及鼓勵企業為員工加薪等措施。工商團體對此表達肯定，但也呼籲政府落實政策時須兼顧產業均衡發展並減輕企業經營負擔。",
+      "why_it_matters": "政策方向直接牽動中小企業數位轉型與企業加薪補助，對台灣產業升級及勞動市場有實質影響。",
+      "original_title": "工商團體肯定總統元旦談話方向 籲支持產業均衡發展、減輕企業負擔",
+      "published_at": "2027-01-01T08:29:49Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9975176",
+          "published_at": "2027-01-01T08:29:49Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9975300",
+          "published_at": "2027-01-01T11:24:51Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "taiwan",
+      "subcategory": "cross_strait",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "習近平發表元旦賀詞提及祖國統一 賴清德重申兩岸互不隸屬",
+      "summary_zh": "中國國家主席習近平發表新年賀詞呼籲參與祖國統一大業，對台措辭較去年轉趨柔和。台灣總統賴清德則在元旦談話重申兩岸互不隸屬，追求民主不應被視為挑釁，並強調台灣製造與中國製造不可混為一談。",
+      "why_it_matters": "兩岸領導人元旦對台海關係與經濟定位的表態，為新一年的兩岸互動與經貿立場定調。",
+      "original_title": "習近平新年喊「祖國統一」 賴清德駁「台灣製造」非中國",
+      "published_at": "2027-01-01T05:16:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/習近平新年喊「祖國統一」-賴清德駁「台灣製造」非中國/a-80329580?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2027-01-01T05:16:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E8%B3%B4%E6%B8%85%E5%BE%B7%E5%85%83%E6%97%A6%E8%AB%87%E8%A9%B1%E7%B1%B2%E7%B6%AD%E6%8C%81%E5%8F%B0%E6%B5%B7%E5%92%8C%E5%B9%B3%E7%8F%BE%E7%8B%80",
+          "published_at": "2027-01-01T09:08:38Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy",
+        "other"
+      ],
+      "league": "lck",
+      "region_tags": [],
+      "title_zh": "AD Esports因償還母公司借款導致薪資延遲，將進行會計稽核",
+      "summary_zh": "AD Esports因償還母公司借款導致薪資延遲發放，未來將進行會計稽核與防範資金外流。",
+      "why_it_matters": null,
+      "original_title": "모기업 차입금 상환하다 급여 밀렸다…에이디이스포츠, 자금 유출 막고 회계 검증 받는다",
+      "published_at": "2027-01-01T11:03:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "위키트리（Google 뉴스）",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1Q1VZTWRIMzhIaVYzMF9wM3FTM1BUVDZUMVlXUVpOenVDcGpQS3R4Sm1HNl9BUnlndjJIeHpzeGdjOUVCYXEtNmNEQVVVeFNZSUNQR2ZB?oc=5",
+          "published_at": "2027-01-01T11:03:00Z",
+          "language": "ko"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "BLAST新加坡公開賽將於2027年3月舉行",
+      "summary_zh": "BLAST新加坡公開賽預定於2027年3月15日至28日舉行，比賽項目為CS2。",
+      "why_it_matters": null,
+      "original_title": "BLAST Premier Open Singapore: 15-28 March 2027, CS2",
+      "published_at": "2027-01-01T10:12:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "GameTrader.SG（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDRKN0d4NmVLUWxpT0prU05XZTJENUZyQWp5V0RwOC02ZE9rbmpEdXc4Tm5yX1N4SmxLWnFhVVcwMUk2eVk3SmtqUW1BQS13WndDMmVXb1Y5cndZcHlwclVXTmJ4ajhTNE9rQWVMY0llQjBNMVNlTXFtZHhHbzNLbA?oc=5",
+          "published_at": "2027-01-01T10:12:00Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "Lynn Vision歷經五次CS2 Major後宣布解散",
+      "summary_zh": "戰隊Lynn Vision在歷經五次CS2 Major後宣布解散，擁有人表示在其管理期間戰隊從未實現獲利。",
+      "why_it_matters": null,
+      "original_title": "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch",
+      "published_at": "2027-01-01T07:33:37Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Esports Insider（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJhR21iNEZHekg0Z1dLbXN3bmtGY2lyREFGR0tlajNESmNNTjUxTlh5am5JTXNqSlBvQ2tNTXdCMmlWOURacUg2U0ZVMDBIVmRuSkpnanVJUUk5bTh5aUlkR3lYQkpFd3F2ZlRTWElfYUlxbWNDOEpIVlJKc2lTVUZBdjFLNWUzekpQblJYSlJOTE5DQ0F3VjFvV2Fkb1BtT19KRjdoSVBrZnBvcEt1Yjc5UEJhMnBXOFBFOVE4Yk1JZw?oc=5",
+          "published_at": "2027-01-01T07:33:37Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 2,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT 2027賽季戰隊組合包推出日期洩漏",
+      "summary_zh": "VCT 2027賽季的戰隊組合包推出日期遭到洩漏。",
+      "why_it_matters": null,
+      "original_title": "VCT 2027 Team Capsules Reveal Date Leaked",
+      "published_at": "2027-01-01T12:03:12Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "TalkEsport（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnBiUkJiMDIzM2c5cFFPeWxuYW1qanYxZDhObVdvVGh4QURIUjNhOHFfby1aMmlRWU1ERU15YVNkNGd1VkZCXzVBRS0yR2hma3M3Z2U1S01LQ29ubXRiaUlCejlwQzhpeVRDb1NjX09yWndaNTRtVW9hVGJsMko4UWRnenBLVmVOV2c?oc=5",
+          "published_at": "2027-01-01T12:03:12Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 57505,
+    "output_tokens": 23740,
+    "calls": 15,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 15,
+        "input_tokens": 57505,
+        "output_tokens": 23740
+      }
+    ],
+    "errors": [
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
