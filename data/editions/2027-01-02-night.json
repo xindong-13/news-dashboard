@@ -1,0 +1,936 @@
+{
+  "edition_id": "2027-01-02-night",
+  "edition_type": "night",
+  "published_at": "2027-01-02T20:50:25.747016+08:00",
+  "window": {
+    "from": "2027-01-02T11:50:41.206114+08:00",
+    "to": "2027-01-02T20:50:25.747016+08:00"
+  },
+  "briefing": [
+    "美國與以色列再度聯手空襲伊朗多處目標與核設施，伊朗隨即展開反擊，並造成美軍使館與荷莫茲海峽航運受影響。",
+    "總統賴清德宣布因經濟表現佳且稅收有賸餘，將普發現金每人新台幣1萬元並預計於春節前發放。",
+    "美國債券殖利率創下25年新高，強勢美元進一步加劇全球通膨壓力。",
+    "副總統蕭美琴訪問奧地利推動文化外交，外交部並因中東情勢緊張啟動駐外館處護僑應變機制。"
+  ],
+  "headlines": [
+    "evt_001",
+    "evt_002",
+    "evt_003",
+    "evt_005",
+    "evt_008"
+  ],
+  "markets": [
+    {
+      "symbol": "taiex",
+      "name": "台股加權指數",
+      "price": 38835.27,
+      "change": -240.64,
+      "change_pct": -0.62,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:33:15Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "price": 2150.0,
+      "change": -25.0,
+      "change_pct": -1.15,
+      "currency": "TWD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T05:30:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "dji",
+      "name": "道瓊工業指數",
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:10:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "spx",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:03:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "nasdaq",
+      "name": "那斯達克",
+      "price": 24493.168,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "sox",
+      "name": "費城半導體",
+      "price": 9339.921,
+      "change": -151.43,
+      "change_pct": -1.6,
+      "currency": null,
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:05:57Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "usdtwd",
+      "name": "美元兌台幣",
+      "price": 33.088,
+      "change": 0.038,
+      "change_pct": 0.115,
+      "currency": null,
+      "unit": null,
+      "decimals": 3,
+      "as_of": "2026-12-31T08:00:41Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "us10y",
+      "name": "美國10年期公債殖利率",
+      "price": 5.2,
+      "change": 0.133752,
+      "change_pct": 2.6401,
+      "currency": null,
+      "unit": "%",
+      "decimals": 3,
+      "as_of": "2026-12-31T22:05:00Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "gold",
+      "name": "黃金（現貨）",
+      "price": 3577.45,
+      "change": 52.26,
+      "change_pct": 1.48,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-31T21:40:04Z",
+      "date_only": false,
+      "source": "cnyes"
+    },
+    {
+      "symbol": "wti",
+      "name": "原油（WTI）",
+      "price": 80.9,
+      "change": -1.52,
+      "change_pct": -1.8442,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 2,
+      "as_of": "2026-12-29T21:00:00Z",
+      "date_only": true,
+      "source": "fred"
+    },
+    {
+      "symbol": "btc",
+      "name": "比特幣",
+      "price": 47002.71,
+      "change": -2322.21,
+      "change_pct": -4.708,
+      "currency": "USD",
+      "unit": null,
+      "decimals": 0,
+      "as_of": "2027-01-02T12:54:08Z",
+      "date_only": false,
+      "source": "cnyes"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美以再度空襲伊朗 伊拉克與沙烏地美軍使館傳遭攻擊",
+      "summary_zh": "美國與以色列再度聯手空襲伊朗，伊朗隨即展開反擊。美國駐利雅德與巴格達的大使館皆傳出遭受攻擊。",
+      "why_it_matters": "中東衝突擴大並波及多國使館，升高區域安全風險與地緣政治緊張。",
+      "original_title": "美以再襲引發伊朗反擊 美駐沙烏地、伊拉克使館傳遇襲",
+      "published_at": "2027-01-02T04:02:36Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711659",
+          "published_at": "2027-01-02T04:02:36Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T04:26:32Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HNFp3QnRWeVh3MVlhbV9LRl96X1poenJpa0xmZDcwVmRvNWxnZ0V0REhkem5xTmNRYk1GbC1vWlZUQWhoTEpXTkdVOWlJVE5oaTE3UG5CR3liaUU2aGZaLTZ1X0hHcE3SAWxBVV95cUxOVTVULUlKVmJROVNfc184X29MbHY5aEMteHRURnUzM3Z6aDJ4dVBSSUlFa2VpbWZQcGlPM0hVZTJ2dnd0b1dONzhmN0VyQVQtSHpHWE9pdXdnbzlsMUtHcEMtTVBKZzBFa1QtZG4?oc=5",
+          "published_at": "2027-01-02T04:40:45Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:53:12Z",
+          "language": "en"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020114.aspx",
+          "published_at": "2027-01-02T07:37:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20270102-%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E8%BD%9F%E7%82%B8%E4%BC%8A%E6%9C%97-%E5%8B%95%E7%94%A8-%E7%82%B8%E5%BD%88%E4%B9%8B%E6%AF%8D",
+          "published_at": "2027-01-02T08:27:03Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020136.aspx",
+          "published_at": "2027-01-02T08:59:50Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020149.aspx",
+          "published_at": "2027-01-02T09:06:19Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976360",
+          "published_at": "2027-01-02T09:07:57Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976376",
+          "published_at": "2027-01-02T09:14:47Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020160.aspx",
+          "published_at": "2027-01-02T09:32:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976406",
+          "published_at": "2027-01-02T09:45:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/美以重启对伊朗打击-最高领袖生死不明/a-80334822?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2027-01-02T09:50:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+          "published_at": "2027-01-02T10:28:23Z",
+          "language": "en"
+        },
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6711853",
+          "published_at": "2027-01-02T10:48:46Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020181.aspx",
+          "published_at": "2027-01-02T10:57:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976465",
+          "published_at": "2027-01-02T11:06:52Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T11:15:04Z",
+          "language": "en"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976515",
+          "published_at": "2027-01-02T11:55:21Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T12:31:31Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_002",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "以軍稱空襲伊朗數百目標 正確認認最高領袖是否身亡",
+      "summary_zh": "以色列軍方聲稱在空襲伊朗數百個目標時，曾試圖擊殺伊朗最高領袖穆吉塔巴．哈米尼，目前正確認其是否身亡。此外，報導指伊朗前首席核談判代表賈利利等要員在襲擊中喪生。",
+      "why_it_matters": "伊朗高層官員與最高領袖生死未卜，可能導致中東政局與權力結構出現重大轉變。",
+      "original_title": "以軍宣布空襲伊朗數百目標 正確認最高領袖是否身亡",
+      "published_at": "2027-01-02T05:44:16Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020093.aspx",
+          "published_at": "2027-01-02T05:44:16Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20270102-%E4%BB%A5%E8%BB%8D%E8%AD%89%E5%AF%A6%E5%B0%8D%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A0%98%E8%A2%96%E5%AF%A6%E6%96%BD%E6%89%93%E6%93%8A-%E6%95%88%E6%9E%9C%E4%BB%8D%E5%9C%A8%E6%A0%B8%E6%9F%A5%E4%B8%AD",
+          "published_at": "2027-01-02T09:23:28Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020169.aspx",
+          "published_at": "2027-01-02T10:06:02Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976435",
+          "published_at": "2027-01-02T10:12:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20270102-%E4%BC%8A%E6%9C%97%E5%89%8D%E9%A6%96%E5%B8%AD%E6%A0%B8%E8%AB%87%E5%88%A4%E4%BB%A3%E8%A1%A8%E8%B3%88%E5%88%A9%E5%88%A9%E7%AD%89%E8%A6%81%E5%93%A1%E5%AE%98%E5%AE%A3%E5%9C%A8%E7%BE%8E%E4%BB%A5%E8%A5%B2%E6%93%8A%E4%B8%AD%E8%BA%AB%E4%BA%A1",
+          "published_at": "2027-01-02T10:43:36Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_003",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "賴清德宣布普發現金1萬元 春節前就能領到",
+      "summary_zh": "總統賴清德今天宣布，因2026年台灣經濟表現佳且稅收增加、預算有賸餘，將普發現金每人新台幣1萬元，預計春節前即可領到。",
+      "why_it_matters": "直接影響全體台灣民眾的財務收益與春節消費動能。",
+      "original_title": "賴總統：普發現金1萬元 春節前就能領到",
+      "published_at": "2027-01-02T07:39:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701020115.aspx",
+          "published_at": "2027-01-02T07:39:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_004",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 5,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "國際原子能總署證實 伊朗福爾多核設施在美以空襲中遇襲",
+      "summary_zh": "國際原子能總署發布聲明證實，伊朗的福爾多核設施在美國與以色列恢復的大規模空襲中遇襲。",
+      "why_it_matters": "核設施遇襲可能引發國際社會對核安危機與區域核武發展的高度關切。",
+      "original_title": "美國與以色列恢復大規模空襲 伊朗福爾多核設施遇襲",
+      "published_at": "2027-01-02T09:38:46Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976399",
+          "published_at": "2027-01-02T09:38:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_005",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "副總統蕭美琴訪問奧地利展開文化外交",
+      "summary_zh": "副總統蕭美琴在外交部長林佳龍陪同下訪問奧地利，並於今天返回台北。她表示此行希望透過文化外交穩健推動總合外交，讓國際社會習慣台灣的存在並轉而支持。",
+      "why_it_matters": null,
+      "original_title": "台灣副總統蕭美琴罕見訪問奧地利 展開“文化外交”之旅",
+      "published_at": "2027-01-02T06:41:54Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2027-01-02/1079943",
+          "published_at": "2027-01-02T06:41:54Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20270102/3298699.htm",
+          "published_at": "2027-01-02T14:50:00+08:00",
+          "language": "zh-TW"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701020105.aspx",
+          "published_at": "2027-01-02T07:03:43Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "法廣 RFI",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20270102-%E5%8F%B0%E7%81%A3%E5%89%AF%E7%B8%BD%E7%B5%B1%E8%95%AD%E7%BE%8E%E7%90%B4%E7%BD%95%E8%A6%8B%E8%A8%AA%E5%95%8F%E5%A5%A7%E5%9C%B0%E5%88%A9-%E5%B1%95%E9%96%8B-%E6%96%87%E5%8C%96%E5%A4%96%E4%BA%A4-%E4%B9%8B%E6%97%85",
+          "published_at": "2027-01-02T09:40:34Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "德國之聲",
+          "url": "https://www.dw.com/zh/台湾副总统萧美琴罕见访问奥地利-寻求深化对欧关系/a-80335103?maca=chi-rss-chi-all-1127-xml-mrss",
+          "published_at": "2027-01-02T12:09:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_006",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "川普發布軍事打擊地圖 顯示伊朗多處地點遇襲",
+      "summary_zh": "美軍聯手以色列再度對伊朗發動大規模攻擊後，美國總統川普在社群平台發布地圖，顯示伊朗境內27省、159處地點遭到襲擊並發生爆炸。",
+      "why_it_matters": null,
+      "original_title": "川普秀軍事打擊地圖 顯示伊朗27省159地點遇襲",
+      "published_at": "2027-01-02T10:53:26Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020180.aspx",
+          "published_at": "2027-01-02T10:53:26Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976464",
+          "published_at": "2027-01-02T11:00:24Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_007",
+      "category": "world",
+      "subcategory": "conflict",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "中東衝突再起 美軍暫停引導油輪通過荷莫茲海峽",
+      "summary_zh": "美國與以色列再度空襲伊朗後，根據美國官員與歐洲油輪船東表示，美軍已暫停引導船隻通過荷莫茲海峽直到另行通知。",
+      "why_it_matters": null,
+      "original_title": "中東衝突再起 美軍暫停引導油輪通過荷莫茲海峽",
+      "published_at": "2027-01-02T09:42:51Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202701020164.aspx",
+          "published_at": "2027-01-02T09:42:51Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5599/9976418",
+          "published_at": "2027-01-02T09:54:22Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_008",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "低軌衛星市場持續擴張 FCC批准新創公司部署衛星",
+      "summary_zh": "美國聯邦傳播委員會在2026年底批准輝達支持的新創公司Starcloud部署並營運最多8萬8000枚低軌衛星。這項太空資料中心網路計畫有助於開拓太空算力新藍海。",
+      "why_it_matters": null,
+      "original_title": "AI資料中心邁向太空 低軌衛星市場2027年持續擴張",
+      "published_at": "2027-01-02T06:30:29Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202701020099.aspx",
+          "published_at": "2027-01-02T06:30:29Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5612/9976243",
+          "published_at": "2027-01-02T06:36:46Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_009",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "回應川普涉台言論 蕭美琴：讓國際認知利益與台灣息息相關",
+      "summary_zh": "針對美國總統川普的涉台言論，副總統蕭美琴表示，台灣的根本視角是國家利益，政府的目標是讓其他國家認知到其自身利益與台灣的安全及實力強化息息相關。",
+      "why_it_matters": null,
+      "original_title": "回應川普涉台說法 蕭美琴點關鍵：讓國際認知到利益與台灣息息相關",
+      "published_at": "2027-01-02T07:36:11Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "新頭殼",
+          "url": "https://newtalk.tw/news/view/2027-01-02/1079947",
+          "published_at": "2027-01-02T07:36:11Z",
+          "language": "zh-TW"
+        },
+        {
+          "name": "ETtoday",
+          "url": "https://www.ettoday.net/news/20270102/3298722.htm",
+          "published_at": "2027-01-02T15:39:00+08:00",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_010",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "中東情勢緊張 外交部啟動駐外館處護僑應變機制",
+      "summary_zh": "因應美伊新一波空襲與伊朗反擊導致中東情勢緊張，且伊朗、伊拉克及以色列等已宣布關閉或限制空域，台灣外交部已指示駐外館處啟動護僑應變機制關懷當地台民。",
+      "why_it_matters": null,
+      "original_title": "中東情勢緊張 外交部指示駐外館處啟動護僑應變機制",
+      "published_at": "2027-01-02T09:38:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202701020162.aspx",
+          "published_at": "2027-01-02T09:38:47Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_011",
+      "category": "taiwan",
+      "subcategory": "politics",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "台中立委補選藍白合　盧秀燕感謝鄭麗文",
+      "summary_zh": "前台中市長盧秀燕針對國民黨立委補選人選提名底定發文，感謝黨中央聽見台灣聲音，讓願意為台灣努力的力量團結起來。",
+      "why_it_matters": null,
+      "original_title": "台中立委補選藍白合 盧秀燕發文感謝鄭麗文",
+      "published_at": "2027-01-02T12:43:26Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690439",
+          "published_at": "2027-01-02T12:43:26Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_012",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美債殖利率創 25 年新高，強勢美元加劇全球通膨壓力",
+      "summary_zh": "美國債券殖利率創下25年新高，強勢美元進一步加劇全球通膨壓力。",
+      "why_it_matters": null,
+      "original_title": "美債殖利率創25年新高 強勢美元加劇全球通膨壓力",
+      "published_at": "2027-01-02T08:18:53Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVWVsa0FwbGloSnUyajZoWDhpUzZsMmxidElHVVNwXzRia3ZYWmdKM0Q5OHJVRHo4bFE1Snh6SlJQa1FDUTZ1V3JBVHcxLWRqWXlObEVWNV9mdWhxMHJla0JfaWdEM2hsVlRYd29XOEROTFg5RXZrVlUwb21iVUlaclhEZGlmSjRSWDdYekRSVnBJWnpqbVFDMl9zcFdHQlhHSE9BX3o4UldmWEEwUVVPeGpZSkU2OF84R0RGdVpkbm85NGRPLVBCWTJqalJVdTRkNVFUYkdpYTB4S0tycWZVMUJMNGdGYjNUS2k0YUJpcE1MTnYwejh3bEQwdFdpNlk0UWJuR3pWYTFER0J2LWJnU19Yb1NYOC0temtFMy1YX1Nzckt4Nm9UaVVCM1Ywd2dhQjdXbnMyV2pVb3Y5N1hnYXBPRUhQRjZCUDNGczJsS0pHUU43RDBxVGpDcHZkMlJzdkE?oc=5",
+          "published_at": "2027-01-02T08:18:53Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_013",
+      "category": "finance",
+      "subcategory": "industry",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "外媒解析台積電難以取代關鍵 魏哲家昔日名言成焦點",
+      "summary_zh": "外媒解析台積電難以取代的關鍵原因，並指出魏哲家過去的名言道出核心，讓對手只能苦追。",
+      "why_it_matters": "台積電的競爭優勢與動向直接牽動台灣半導體產業鏈與台股整體表現。",
+      "original_title": "台積電難以取代的原因！外媒曝答案「魏哲家早說過」對手只能苦追 經典名言道出關鍵",
+      "published_at": "2027-01-02T10:10:00Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPTGpPRl9MblZmS0k5SVpyU0RlM0p0SGNqS055OVBETTl3dUFRdTlmZVFYTDFPNjJVaXgyTXM0dW55UzQ2UmFKZjczU3ItMmp2Y29VdDc0VE9GSTdzLWNsV1RmZ0E3dEFtTzdKeTQ4ZTRWNXF4a3VuVnNBeGIybFdYblA0a2NuWmhPNlc4MU5sX183ZXVTTDhWUDNsWUpaSnRCR2NSSmEtdC0yMFA4MWhOV2NMMVNHaVBManUtQ3ZMa3dDaEM1N0hodkM4Y1Y1Umt5R2ZZTVY0Q24zdVVGY0J5bHVZeXhQSXk2QXVPU3JqbTR4dmZYT2ZkbllnTHBzSzltUV8yY2pLWnRlZDZzVTJpeldRVEFRcmE3UXhsVTIzd3NWWFdBckdqTExfV0lGbklYUk5PMFlVLXVMUGdma1hWNEwteWhtZktncFVNcWFIaGRxclFNdkFsMWpiNXJ3SzhnVzV5WXpfbzdLVW1MRGJ3d2llSmstVUhUVjNmX25fRkpBaGtXOXJMclVGX3BTSWpESzlSbDh6ZEZvYVp5OEdBellkVHE5UWNSRVM1MlFJSWp5QjVBTG9XNl9fWjhFaVdFc0dlak4yQ0lVR0FLNWY1eXhDUEc3OExNQ3Fnbzc5alJiY3RzekpFZ0pQQlF6T1h6Nm5McTZLbjF6SGNMMWh5SUVDUmQ?oc=5",
+          "published_at": "2027-01-02T10:10:00Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_014",
+      "category": "finance",
+      "subcategory": "tw_stock",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [
+        "taiwan"
+      ],
+      "title_zh": "台指期夜盤示警 專家憂台股恐面臨沈重賣壓",
+      "summary_zh": "專家指出台指期夜盤出現凶兆，擔憂台股下週可能面臨血洗千點的沉重賣壓。",
+      "why_it_matters": "台指期夜盤的劇烈波動預示台股開盤可能遭遇沈重賣壓，投資人應注意風險。",
+      "original_title": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "published_at": "2027-01-02T08:11:04Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo股市（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNN2lycng1VDdLWWs5YjA0TjZXcEFaMWlURXFzWEhIcWs1czBORWVQVHBPR1RKZEp0NG5JZ3BxbTJIT2JQWWVob1NXcUtxaDBjRkNxNWZIdm5rcHh5bHVtVnBzLTEzUjlVQTRIblgzYndRaHlTNkNUQ19FMGd1THdrbDlHc1BIbnFkSE5ENDktUXlTOTc1TEM4d3VVM1VjeFFpTVVqcktsQzQzX3VEOHN5UWFILUY5eDhSYTc3eWdwLUN1RGRsZnNjSldEeUxzMHRMMGxPc29ORTdHQTdOTU91VUFLd0dVZUZYVF80a05RTGczTjBHQTN3b3N4SmRNTDNReHVjTk1vM091MWpRamVSMmxSLWRhQm1DakdGV1RTTzBpZkhqYkE0dkJ6aTg0QjBMemV4NW1EX1hMOHlCdG9UaEh5dVF1ZnphX3UyRWNYV01xWVhFbzNsZzU5bHF0OWFjZndpNjFNb3ZLMU5UQTJhSkFfTUxZTldPaFR6cUd2OVJJeHIwU3BnZktpMnNvTWpkbmI1Zm8wdmUxMkxBY1VUbVpxaDBDakR3ZFk0dVZzVXZwMGU4WWpNUVRB?oc=5",
+          "published_at": "2027-01-02T08:11:04Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_015",
+      "category": "finance",
+      "subcategory": "macro",
+      "importance": 4,
+      "esports_tags": [],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "美伊衝突升溫帶動油價大漲 分析師指股市核心仍在AI",
+      "summary_zh": "美國再度攻擊伊朗使美伊衝突升溫並帶動油價大漲，分析師認為政治因素影響有限，股市核心仍在AI產業的實質需求變化。",
+      "why_it_matters": "美伊衝突與油價變動牽動市場神經，但分析師指出AI需求才是決定股市走勢的核心關鍵。",
+      "original_title": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
+      "published_at": "2027-01-02T04:24:35Z",
+      "ai_processed": true,
+      "follow_up": true,
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5607/9976082",
+          "published_at": "2027-01-02T04:24:35Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_016",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "controversy"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "LPL 季後賽賽程引發爭議，IG 賽制與對陣圖引發討論",
+      "summary_zh": "LPL季後賽賽程與對陣圖引發爭議，官方被指暗改賽程且IG沒有復活甲。",
+      "why_it_matters": null,
+      "original_title": "LPL季後賽爭議出現！官方暗改賽程，IG沒有復活甲，對陣圖也變了",
+      "published_at": "2027-01-02T10:17:18Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "搜狐网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kV0FlSjhoX0JTT1hSc05zd3p2RmpmTG4zd1dReFJyQ2lvMW5CRlV3dmpJOFhoUzlvS0VxckFWeWJFMUtpbkx5c3NKb19jNElaXzVR?oc=5",
+          "published_at": "2027-01-02T10:17:18Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_017",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament",
+        "result"
+      ],
+      "league": "lpl",
+      "region_tags": [],
+      "title_zh": "XLG 與 TE 於半決賽零封對手，攜手晉級 LPL 聯賽盃",
+      "summary_zh": "XLG與TE在半決賽中零封對手，雙雙攜手晉級LPL聯賽盃。",
+      "why_it_matters": null,
+      "original_title": "半決賽零封對手，XLG 和 TE 攜手晉級LPL 聯賽盃",
+      "published_at": "2027-01-02T04:06:47Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "直播吧（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00NEVWUUp3NDNCajRJaXJaYkpIWXVaWW8xcy1RSjE3c3g5Y0tUdU54WFpnNWdOeXJub05WVjFDZGtRVzRWYks5Y0ZoX2RFbDdFN2sxeWk5MFBBanFOSlMxbUI1N2xQdnhscnhDTGZRU3RSTkdyMG5KaV93?oc=5",
+          "published_at": "2027-01-02T04:06:47Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xODFzT20yY0wyN0Z4ZkxFODNPVW5PQWpfdWhwYXJDd2dPMWVrN1J2eU9zZDlqOHliWE1RY1pXR0JZNXM3VjFrY0ZEMHljN3J6Z0RjUEFBV282TjIxSXlNNWV0cw?oc=5",
+          "published_at": "2027-01-02T04:09:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lV0RSaWFqeEIyM05Pb2JiVUExM0pVNVNaVF9BcnJZQmY0d2g5WEZyY2dobmplRk1KQm1qQ3BPNGZnWms3ZS1rS2NUZWlNWE1JSFd4LVhfUDdOcXZXSVZEaWo1RQ?oc=5",
+          "published_at": "2027-01-02T07:23:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCajUzSGJIeHFESWFBSlNYOUJRaFVoUnNDWDBkZnpxY2U5RHJ0Y1VxVEx5a3NXWnlOTkRIejgyNUpSTXREYUlKclVEU3Z2RXVkRWQ5d2h4U18xcTJSSlJyUzZZWQ?oc=5",
+          "published_at": "2027-01-02T08:42:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDNWhuNW1zWWVkaU1JckZtM1RxdlZWNFg0ZU9RSkZkbDE3SzFxbzQ5TGZUREY2SVo5R3U5LWJRN2NLLWlsOUMtM3RmVjRSRnJseUxQcWNQeFhmdkFWR29QcDhsTQ?oc=5",
+          "published_at": "2027-01-02T08:44:00Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "虎扑体育网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xZ3FVZGpmNVp5dFZhZUlpQjRXMFkxbGlac3VaY2pNTDBtMkx4eGFtLTZoSkNtN2w1LTZSX241TDZWQ0JUQ3d0WjdJUQ?oc=5",
+          "published_at": "2027-01-02T08:49:54Z",
+          "language": "zh-CN"
+        },
+        {
+          "name": "新浪网（Google 新聞（簡中））",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pLWxSWVRzMzd1UkhLRjBUTUpSVi1sczhVRUxScmp4Q0QwWnJDTnhJSXZfQ0hYMmZHOUowdzFmSTZqYV9tRms5UVNfdjE4cHNWMm1CNG04Z1JVMlBwdk43a0FkUQ?oc=5",
+          "published_at": "2027-01-02T09:25:00Z",
+          "language": "zh-CN"
+        }
+      ]
+    },
+    {
+      "id": "evt_018",
+      "category": "esports",
+      "subcategory": "lol",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": "international",
+      "region_tags": [],
+      "title_zh": "BLG 奪冠故事感動五月天阿信，Bin 跨年追星成功獲親筆簽名",
+      "summary_zh": "BLG的奪冠故事感動了五月天主唱阿信，選手Bin在跨年時成功追星並獲得親筆簽名的螢光棒。",
+      "why_it_matters": null,
+      "original_title": "《英雄聯盟》BLG奪冠故事感動五月天阿信！Bin跨年追星成功 螢光棒獲親筆簽名",
+      "published_at": "2027-01-02T08:50:48Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Yahoo新聞（Google 新聞）",
+          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOMS1GUEpvYmt5U3F2alhLZ0VrV192NE43a3RyZmwzTG9QcG5sLU0wUVNFUkVYb2hwR3U2TEdIa0lEaWl0N01LSjNuUzd0aUZGQWtpWmVzTFcxZS1kdHhSY1JNbFVqOW1pdktsbVlISjlIdzFSTi1mRDU2Y0dYTG1VNUtRU3NyMlg2QkR0QVVmeGo3ZG9CV3Bqc1F4V09lcnU0N1VaV3FnT25xQ1AyYmJzVDE0YTVpOUNiOHNrOGlEX0RfV04tSlBIdWptdGE2VWVwODFha1I4SmFtck9RY0lQRVZZR2lyNUlZekVmaU8wZTBvaU1oX2twQ24yZkJuT2lDbkdBUHJGbFU4TnpENmJHbDNMTWlzY3I3eDVfS3hzSlJ0eV9BQWpvYWxCYXBWVkhlRU9WbHNmanNnd2dIVjZQTmFfaEVtVU9oQnhfYWlZekxyZ3dmNlc3bnNjblpub1RDRXBiM1RESm1zelJsU1NUQWhwTU9FZVdSS2M2b1BXOUVGWTlrR00wN0o5UFhGd3dqaV9yZkxQWllpdmVrRllJY3cxQmtWRmwwV3JYbnZTemRHbVpoUnJYQ3ZMU2s2bHQxb3lWQ3Z6NTBXYXR3VWNteHhVVDhyUjlDX0VrRg?oc=5",
+          "published_at": "2027-01-02T08:50:48Z",
+          "language": "zh-TW"
+        }
+      ]
+    },
+    {
+      "id": "evt_019",
+      "category": "esports",
+      "subcategory": "valorant",
+      "importance": 3,
+      "esports_tags": [
+        "tournament"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "VCT 2027 Kickoff 賽程、48 支隊伍與賽制全解析",
+      "summary_zh": "VCT 2027 Kickoff公布了賽程、48支參賽隊伍以及賽制詳情。",
+      "why_it_matters": null,
+      "original_title": "VCT 2027 Kickoff: Dates, 48 Teams, Format & Schedule",
+      "published_at": "2027-01-02T11:38:05Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Everything Edinburgh（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yOXJxRVhNelVLZjdBR1k4MFJ6UmtydUVYZlc0SVNsX2FlLWY0T09aajJLcUtIT1g4LW92MkEzTDlPZXZqVmVDUlJGcThKel9BN1NZcXV5V0YyRVlSS2M1Rl82aDNaYmdKaE92X0x4MA?oc=5",
+          "published_at": "2027-01-02T11:38:05Z",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "evt_020",
+      "category": "esports",
+      "subcategory": "cs2",
+      "importance": 3,
+      "esports_tags": [
+        "other"
+      ],
+      "league": null,
+      "region_tags": [],
+      "title_zh": "tabseN 效力 BIG 達連續十年，創下 CS 歷史紀錄",
+      "summary_zh": "tabseN效力BIG戰隊達連續十年，創下CS歷史紀錄。",
+      "why_it_matters": null,
+      "original_title": "tabseN Makes CS History With 10 Straight Years at BIG",
+      "published_at": "2027-01-02T09:19:50Z",
+      "ai_processed": true,
+      "follow_up": false,
+      "sources": [
+        {
+          "name": "Pley.gg（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwb2JGa0h5QzlzT2lTZmpJYmI0WTJ4dWE1QWtFcHg1c3VvemhwRnNtN3NGOUVYVWJkSk9OaWhmTU84ZlhuQmNkRHZGcVI5RWdqQ0tLUWRnaw?oc=5",
+          "published_at": "2027-01-02T09:19:50Z",
+          "language": "en"
+        },
+        {
+          "name": "EGamersWorld（Google News）",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU29rcG9XTE8zWUQ1UDlTSEEzTjJLb1NFeHRTbXNZbXpsUkc5NlFnc21EeDFOWVdEb0djZ3lFS0pRc0dEUTJqczFDNlRJWVFPek0zcUdXTndRQUN4WFBGaTNlbk9sQ2Y5WWp3TTV4eTdnVWRVQ2xrQ1cyZDZqZUtMWE1xRWpGeUcwTUpqa0lVZTN4OS1XVlpneWNXXzFhLURqNzlpSjAzb2JYSUcwLXB3?oc=5",
+          "published_at": "2027-01-02T10:08:46Z",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 53948,
+    "output_tokens": 22839,
+    "calls": 14,
+    "degraded": false,
+    "breakdown": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "calls": 13,
+        "input_tokens": 47776,
+        "output_tokens": 20413
+      },
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 6172,
+        "output_tokens": 2426
+      }
+    ],
+    "errors": [
+      "分類第 2 批 / gemini：gemini HTTP 503（第 1 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 2 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 3 次）",
+      "分類第 2 批 / gemini：gemini HTTP 503（第 4 次）",
+      "分類第 6 批 / gemini：gemini HTTP 503（第 1 次）",
+      "最後檢查 / gemini：gemini HTTP 503（第 1 次）",
+      "摘要第 1 批 / gemini：gemini HTTP 503（第 1 次）"
+    ]
+  },
+  "source_errors": []
+}
